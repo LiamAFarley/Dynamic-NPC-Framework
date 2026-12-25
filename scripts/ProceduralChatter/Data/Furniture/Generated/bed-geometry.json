@@ -1,0 +1,9606 @@
+{
+ "models": {
+  "meshes/f/active_de_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.2,
+     "foot": 117.8,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 92.1,
+     "headRise": 0.7,
+     "headboard": 11.7,
+     "left": 50.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 19.26
+    }
+   }
+  },
+  "meshes/f/active_de_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.8,
+     "foot": 89.0,
+     "footRise": 5.4,
+     "footboard": 27.1,
+     "head": 62.0,
+     "headRise": 12.1,
+     "headboard": 27.9,
+     "left": 34.9,
+     "overhead": null,
+     "pillow": 14.6,
+     "railL": 17.0,
+     "railR": 17.0,
+     "right": 35.5,
+     "sitRailL": 15.4,
+     "sitRailR": 15.4,
+     "sling": true,
+     "top": -17.18
+    }
+   }
+  },
+  "meshes/f/active_de_bed_03.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 45.3,
+     "foot": 112.3,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 83.7,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 46.8,
+     "overhead": 55.5,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -18.3
+    },
+    "sleep_top": {
+     "floor": 127.2,
+     "foot": 112.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 46.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 45.3,
+     "right": 46.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 63.61
+    }
+   }
+  },
+  "meshes/f/active_de_bed_04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 112.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 48.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_05.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 48.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 108.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 108.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/f/active_de_bed_06.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.6,
+     "foot": 121.4,
+     "footRise": 0.4,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 0.6,
+     "headboard": 8.0,
+     "left": 47.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 106.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.64
+    },
+    "sleep_right": {
+     "floor": 51.1,
+     "foot": 122.0,
+     "footRise": 0.9,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 1.1,
+     "headboard": 8.3,
+     "left": 107.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.19
+    }
+   }
+  },
+  "meshes/f/active_de_bed_07.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/f/active_de_bed_08.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/f/active_de_bed_09.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 45.3,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": 63.9,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -22.53
+    },
+    "sleep_top": {
+     "floor": 135.7,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 45.3,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 67.84
+    }
+   }
+  },
+  "meshes/f/active_de_bed_10.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_11.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_12.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_13.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_14.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/f/active_de_bed_15.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 115.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 47.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 107.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 115.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 107.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/f/active_de_bed_16.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 115.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 48.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 108.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 115.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 108.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/f/active_de_bed_17.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.2,
+     "foot": 119.2,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 92.6,
+     "headRise": 0.7,
+     "headboard": 11.7,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 19.26
+    }
+   }
+  },
+  "meshes/f/active_de_bed_18.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.2,
+     "foot": 119.2,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 92.6,
+     "headRise": 0.7,
+     "headboard": 11.7,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 19.26
+    }
+   }
+  },
+  "meshes/f/active_de_bed_19.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.2,
+     "foot": 119.2,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 92.6,
+     "headRise": 0.7,
+     "headboard": 11.7,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 19.26
+    }
+   }
+  },
+  "meshes/f/active_de_bed_20.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.5,
+     "foot": 134.1,
+     "footRise": 0.5,
+     "footboard": 0.0,
+     "head": 113.0,
+     "headRise": 0.5,
+     "headboard": 7.5,
+     "left": 49.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 109.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.51
+    },
+    "sleep_right": {
+     "floor": 51.2,
+     "foot": 134.0,
+     "footRise": 0.8,
+     "footboard": 0.0,
+     "head": 113.0,
+     "headRise": 0.7,
+     "headboard": 8.6,
+     "left": 110.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.24
+    }
+   }
+  },
+  "meshes/f/active_de_bed_21.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 115.4,
+     "footRise": 0.0,
+     "footboard": 23.9,
+     "head": 86.6,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 60.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/f/active_de_bed_22.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.2,
+     "foot": 115.3,
+     "footRise": 0.0,
+     "footboard": 23.9,
+     "head": 86.6,
+     "headRise": 0.0,
+     "headboard": 40.3,
+     "left": 60.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.61
+    }
+   }
+  },
+  "meshes/f/active_de_bed_23.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.2,
+     "foot": 115.5,
+     "footRise": 0.0,
+     "footboard": 23.8,
+     "head": 86.7,
+     "headRise": 0.0,
+     "headboard": 40.3,
+     "left": 60.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.65
+    }
+   }
+  },
+  "meshes/f/active_de_bed_24.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.0,
+     "foot": 115.2,
+     "footRise": 0.0,
+     "footboard": 24.0,
+     "head": 86.6,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 60.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.49
+    }
+   }
+  },
+  "meshes/f/active_de_bed_25.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.0,
+     "foot": 115.2,
+     "footRise": 0.0,
+     "footboard": 24.0,
+     "head": 86.6,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 60.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.5
+    }
+   }
+  },
+  "meshes/f/active_de_bed_26.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/f/active_de_bed_27.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/f/active_de_bed_28.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.7,
+     "foot": 66.1,
+     "footRise": 6.4,
+     "footboard": 14.6,
+     "head": 38.1,
+     "headRise": 13.0,
+     "headboard": 14.6,
+     "left": 35.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 17.0,
+     "railR": 17.0,
+     "right": 35.5,
+     "sitRailL": 15.4,
+     "sitRailR": 15.4,
+     "sling": true,
+     "top": -18.23
+    }
+   }
+  },
+  "meshes/f/active_de_bed_29.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 5.6,
+     "foot": 66.6,
+     "footRise": 7.5,
+     "footboard": 17.3,
+     "head": 38.6,
+     "headRise": 14.1,
+     "headboard": 17.3,
+     "left": 34.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 20.3,
+     "railR": 20.3,
+     "right": 34.7,
+     "sitRailL": 18.7,
+     "sitRailR": 18.7,
+     "sling": true,
+     "top": -28.85
+    }
+   }
+  },
+  "meshes/f/active_de_bed_30.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 5.6,
+     "foot": 66.6,
+     "footRise": 7.5,
+     "footboard": 17.3,
+     "head": 38.6,
+     "headRise": 14.1,
+     "headboard": 17.3,
+     "left": 34.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 20.3,
+     "railR": 20.3,
+     "right": 34.7,
+     "sitRailL": 18.7,
+     "sitRailR": 18.7,
+     "sling": true,
+     "top": -43.37
+    }
+   }
+  },
+  "meshes/f/active_de_bedroll.nif": {
+   "bedType": "bedroll",
+   "slots": {
+    "sleep_main": {
+     "floor": 16.0,
+     "foot": 86.3,
+     "footRise": -0.4,
+     "footboard": 0.0,
+     "head": 67.0,
+     "headRise": 8.3,
+     "headboard": 0.0,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 8.7,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 3.33
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.6,
+     "foot": 116.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 76.5,
+     "headRise": 9.8,
+     "headboard": 44.0,
+     "left": 48.8,
+     "overhead": 96.4,
+     "pillow": 9.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.03
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_05.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_06.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 118.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.6,
+     "headRise": 9.8,
+     "headboard": 44.3,
+     "left": 51.7,
+     "overhead": 96.4,
+     "pillow": 9.8,
+     "railL": 1.3,
+     "railR": 1.3,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.03
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 118.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.8,
+     "headRise": 9.8,
+     "headboard": 44.3,
+     "left": 111.7,
+     "overhead": 96.4,
+     "pillow": 9.8,
+     "railL": 1.3,
+     "railR": 1.3,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.03
+    }
+   }
+  },
+  "meshes/f/furn_com_bed_07.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/f/furn_com_bunk_01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/f/furn_com_bunk_02.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/f/furn_dwrv_bed00.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 31.7,
+     "foot": 0.0,
+     "footRise": 0.9,
+     "footboard": 0.4,
+     "head": 0.0,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 0.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.3,
+     "railR": 0.1,
+     "right": 0.0,
+     "sitRailL": 0.3,
+     "sitRailR": 0.1,
+     "sling": false,
+     "top": -32.45
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed01a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed01b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed01c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed01d.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 32.4,
+     "left": 63.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 31.8,
+     "left": 123.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed02b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 32.4,
+     "left": 63.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 31.8,
+     "left": 123.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed02c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 32.4,
+     "left": 63.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 31.8,
+     "left": 123.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed02d.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 32.4,
+     "left": 63.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 31.8,
+     "left": 123.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed03a.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 50.1,
+     "overhead": 62.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_top": {
+     "floor": 142.6,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 49.1,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 111.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed03b.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 50.1,
+     "overhead": 62.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_top": {
+     "floor": 142.6,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 49.1,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 111.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed03c.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 50.1,
+     "overhead": 62.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_top": {
+     "floor": 142.6,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 49.1,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 111.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_m_bed03d.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 49.1,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 50.1,
+     "overhead": 62.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_top": {
+     "floor": 142.6,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.9,
+     "headRise": 0.0,
+     "headboard": 23.1,
+     "left": 50.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 49.1,
+     "right": 50.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 111.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed01a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed01b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed01c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 56.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 116.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_right": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 116.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 56.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed02b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 56.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 116.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_right": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 116.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 56.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed02c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 56.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 116.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_right": {
+     "floor": 34.8,
+     "foot": 107.7,
+     "footRise": 1.6,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.2,
+     "headboard": 0.0,
+     "left": 116.0,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 56.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed03a.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": 82.1,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_top": {
+     "floor": 127.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 37.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 127.68
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed03b.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": 82.1,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_top": {
+     "floor": 127.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 37.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 127.68
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_p_bed03c.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 34.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.1,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": 82.1,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 34.67
+    },
+    "sleep_top": {
+     "floor": 127.8,
+     "foot": 107.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 2.3,
+     "headboard": 0.0,
+     "left": 48.9,
+     "overhead": null,
+     "pillow": 2.9,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 37.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 127.68
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed01a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed01b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed01c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed01d.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 30.84
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed02b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed02c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed02d.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 112.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.32
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed03a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed03b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed03c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed03d.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 63.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 123.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    },
+    "sleep_right": {
+     "floor": 54.9,
+     "foot": 114.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 44.5,
+     "left": 123.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 63.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 31.56
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed04a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.5,
+     "headRise": 0.0,
+     "headboard": 44.7,
+     "left": 50.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed04b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.5,
+     "headRise": 0.0,
+     "headboard": 44.7,
+     "left": 50.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed04c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.5,
+     "headRise": 0.0,
+     "headboard": 44.7,
+     "left": 50.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed04d.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.5,
+     "headRise": 0.0,
+     "headboard": 44.7,
+     "left": 50.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.26
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed05a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 110.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.3,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.22
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed05b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 110.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.3,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.22
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed05c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 110.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.3,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.22
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed05d.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 110.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 86.3,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.22
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed06a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 113.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.23
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed06b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 113.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.23
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed06c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 113.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.23
+    }
+   }
+  },
+  "meshes/hf/f/hf_furn_rga_r_bed06d.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.4,
+     "foot": 113.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.8,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 50.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.23
+    }
+   }
+  },
+  "meshes/hf/x/hf_ex_rh_flowbed_01a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 196.5,
+     "foot": 122.3,
+     "footRise": -2.7,
+     "footboard": 0.0,
+     "head": 94.5,
+     "headRise": -3.6,
+     "headboard": 0.0,
+     "left": 82.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 142.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 23.32
+    },
+    "sleep_right": {
+     "floor": 196.5,
+     "foot": 122.5,
+     "footRise": -2.7,
+     "footboard": 0.0,
+     "head": 94.3,
+     "headRise": -3.6,
+     "headboard": 0.0,
+     "left": 142.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 82.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 23.32
+    }
+   }
+  },
+  "meshes/hf/x/hf_ex_rh_flowbed_01b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 196.5,
+     "foot": 122.3,
+     "footRise": -2.7,
+     "footboard": 0.0,
+     "head": 94.5,
+     "headRise": -3.6,
+     "headboard": 0.0,
+     "left": 82.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 142.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 23.32
+    },
+    "sleep_right": {
+     "floor": 196.5,
+     "foot": 122.5,
+     "footRise": -2.7,
+     "footboard": 0.0,
+     "head": 94.3,
+     "headRise": -3.6,
+     "headboard": 0.0,
+     "left": 142.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 82.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 23.32
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed01a.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed01b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed01c.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed01d.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 60.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 120.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_right": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 120.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed02b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 60.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 120.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_right": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 120.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed02c.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 60.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 120.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_right": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 120.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed02d.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 60.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 120.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_right": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 120.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 60.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed03a.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": 56.2,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_top": {
+     "floor": 131.8,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 48.9,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 100.51
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed03b.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": 56.2,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_top": {
+     "floor": 131.8,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 48.9,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 100.51
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed03c.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": 56.2,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_top": {
+     "floor": 131.8,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 48.9,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 100.51
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_m_bed03d.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 48.9,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": 56.2,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.58
+    },
+    "sleep_top": {
+     "floor": 131.8,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.8,
+     "headRise": 0.0,
+     "headboard": 21.1,
+     "left": 45.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 48.9,
+     "right": 45.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 100.51
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed1.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.2,
+     "head": 68.9,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 39.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.2,
+     "railR": 8.2,
+     "right": 39.6,
+     "sitRailL": 8.2,
+     "sitRailR": 8.2,
+     "sling": false,
+     "top": 44.52
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed2.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.2,
+     "head": 68.9,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 39.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.2,
+     "railR": 8.2,
+     "right": 39.6,
+     "sitRailL": 8.2,
+     "sitRailR": 8.2,
+     "sling": false,
+     "top": 44.52
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed3.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.2,
+     "head": 68.9,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 39.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.2,
+     "railR": 8.2,
+     "right": 39.6,
+     "sitRailL": 8.2,
+     "sitRailR": 8.2,
+     "sling": false,
+     "top": 44.52
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed4.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 36.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 96.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    },
+    "sleep_right": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 96.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 36.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed5.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 36.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 96.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    },
+    "sleep_right": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 96.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 36.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed6.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 36.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 96.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    },
+    "sleep_right": {
+     "floor": 44.5,
+     "foot": 89.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.0,
+     "headRise": 0.5,
+     "headboard": 37.7,
+     "left": 96.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 36.9,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.49
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed7.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 44.5,
+     "foot": 88.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.9,
+     "headRise": 0.6,
+     "headboard": 44.9,
+     "left": 37.8,
+     "overhead": 54.5,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 41.3,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.47
+    },
+    "sleep_top": {
+     "floor": 122.6,
+     "foot": 87.5,
+     "footRise": -1.2,
+     "footboard": 7.5,
+     "head": 70.6,
+     "headRise": 0.6,
+     "headboard": 36.3,
+     "left": 37.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 7.5,
+     "railR": 7.5,
+     "railUp": 52.8,
+     "right": 41.5,
+     "sitRailL": 7.5,
+     "sitRailR": 7.5,
+     "sling": false,
+     "top": 122.61
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed8.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 44.5,
+     "foot": 88.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.9,
+     "headRise": 0.6,
+     "headboard": 44.9,
+     "left": 37.8,
+     "overhead": 54.5,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 41.3,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.47
+    },
+    "sleep_top": {
+     "floor": 122.6,
+     "foot": 87.0,
+     "footRise": -1.2,
+     "footboard": 7.5,
+     "head": 71.2,
+     "headRise": 0.6,
+     "headboard": 36.3,
+     "left": 37.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 7.5,
+     "railR": 7.5,
+     "railUp": 52.8,
+     "right": 41.5,
+     "sitRailL": 13.4,
+     "sitRailR": 7.5,
+     "sling": false,
+     "top": 122.61
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_bre_p_bed9.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 44.5,
+     "foot": 88.2,
+     "footRise": -1.2,
+     "footboard": 8.3,
+     "head": 69.9,
+     "headRise": 0.6,
+     "headboard": 44.9,
+     "left": 37.8,
+     "overhead": 54.5,
+     "pillow": 0.0,
+     "railL": 8.3,
+     "railR": 8.3,
+     "right": 41.3,
+     "sitRailL": 8.3,
+     "sitRailR": 8.3,
+     "sling": false,
+     "top": 44.47
+    },
+    "sleep_top": {
+     "floor": 122.6,
+     "foot": 87.0,
+     "footRise": -1.2,
+     "footboard": 7.5,
+     "head": 71.1,
+     "headRise": 0.6,
+     "headboard": 36.3,
+     "left": 37.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 7.5,
+     "railR": 7.5,
+     "railUp": 52.8,
+     "right": 41.5,
+     "sitRailL": 13.4,
+     "sitRailR": 7.5,
+     "sling": false,
+     "top": 122.61
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_01a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_01b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_02b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_03a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_03b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_04a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_04b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_05a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_05b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_06a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_06b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_07a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_07b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_08a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 41.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 101.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    },
+    "sleep_right": {
+     "floor": 55.7,
+     "foot": 104.9,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 87.3,
+     "headRise": 0.0,
+     "headboard": 44.8,
+     "left": 101.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 41.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/hr/f/hr_furn_wi_bed_08b.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 55.7,
+     "foot": 105.0,
+     "footRise": 0.0,
+     "footboard": 44.9,
+     "head": 86.8,
+     "headRise": 0.0,
+     "headboard": 40.6,
+     "left": 39.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 39.4,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 15.75
+    }
+   }
+  },
+  "meshes/oaab/u/com_m_bed_d_brown.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/oaab/u/com_m_bed_d_red.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/oaab/u/com_m_bed_s_brown.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/oaab/u/com_p_bed_d_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 54.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 114.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 114.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/oaab/u/com_p_bed_d_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 54.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 114.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 114.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/oaab/u/com_p_loftbed.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 154.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 82.89
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_d2_blue.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 51.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.2,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 111.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_d2_red.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 51.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 111.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_d_red.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    },
+    "sleep_right": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_s2_blue.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.6,
+     "foot": 117.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 75.9,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_s2_red.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.6,
+     "foot": 117.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 75.9,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/oaab/u/com_r_bed_s_red.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 56.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    }
+   }
+  },
+  "meshes/oaab/u/complnbedstraw.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 11.6,
+     "foot": 111.0,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 81.9,
+     "headRise": 1.2,
+     "headboard": 0.0,
+     "left": 55.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 6.09
+    }
+   }
+  },
+  "meshes/oaab/u/comrchcnpybed_bludwn.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    },
+    "sleep_right": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    }
+   }
+  },
+  "meshes/oaab/u/comrchcnpybed_bluup.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    },
+    "sleep_right": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    }
+   }
+  },
+  "meshes/oaab/u/comrchcnpybed_crown.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 16.0,
+     "foot": 46.0,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 18.0,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 2.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 62.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.0
+    },
+    "sleep_right": {
+     "floor": 16.0,
+     "foot": 46.0,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 18.0,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 62.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 2.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.0
+    }
+   }
+  },
+  "meshes/oaab/u/comrchcnpybed_reddwn.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    },
+    "sleep_right": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    }
+   }
+  },
+  "meshes/oaab/u/comrchcnpybed_redup.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    },
+    "sleep_right": {
+     "floor": 203.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 203.34
+    }
+   }
+  },
+  "meshes/oaab/u/de_p_bed_b_red.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 45.3,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": 63.9,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -22.53
+    },
+    "sleep_top": {
+     "floor": 135.7,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 45.3,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 67.84
+    }
+   }
+  },
+  "meshes/oaab/u/de_p_bed_d_blue.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 48.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 108.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 108.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/oaab/u/de_p_bed_d_brown.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 48.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 108.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 108.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/oaab/u/de_p_bedsinglegreen.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/oaab/u/de_r_bed_d2_blue.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.6,
+     "foot": 121.4,
+     "footRise": 0.5,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 0.6,
+     "headboard": 8.0,
+     "left": 47.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 106.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.63
+    },
+    "sleep_right": {
+     "floor": 51.1,
+     "foot": 122.0,
+     "footRise": 0.9,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 1.1,
+     "headboard": 8.4,
+     "left": 107.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.17
+    }
+   }
+  },
+  "meshes/oaab/u/de_r_bed_d2_green.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.6,
+     "foot": 121.4,
+     "footRise": 0.4,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 0.6,
+     "headboard": 8.0,
+     "left": 47.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 106.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.64
+    },
+    "sleep_right": {
+     "floor": 51.1,
+     "foot": 122.0,
+     "footRise": 0.9,
+     "footboard": 0.0,
+     "head": 91.0,
+     "headRise": 1.1,
+     "headboard": 8.3,
+     "left": 107.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.19
+    }
+   }
+  },
+  "meshes/oaab/u/de_r_bed_d_blue.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_b01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 113.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.6,
+     "headRise": 0.0,
+     "headboard": 23.9,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 114.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.7,
+     "headRise": 0.0,
+     "headboard": 24.2,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_b02.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 113.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.6,
+     "headRise": 0.0,
+     "headboard": 23.9,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 114.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.7,
+     "headRise": 0.0,
+     "headboard": 24.2,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_b03.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 113.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.6,
+     "headRise": 0.0,
+     "headboard": 23.9,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 114.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.7,
+     "headRise": 0.0,
+     "headboard": 24.2,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_d01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_d02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_d03.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_d04.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_d05.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.2,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_s01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.5,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_s02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.5,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_s03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.5,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_s04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.5,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/de_rm_bed_s05.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.5,
+     "headRise": 0.0,
+     "headboard": 30.1,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/oaab/u/deplnbedloft01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 162.2,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 67.84
+    }
+   }
+  },
+  "meshes/oaab/u/deplnbedloft03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 162.2,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 67.84
+    }
+   }
+  },
+  "meshes/oaab/u/deplnbedloft09.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 162.2,
+     "foot": 116.0,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 87.4,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 67.84
+    }
+   }
+  },
+  "meshes/oaab/u/deplnhammockrug01.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 27.1,
+     "foot": 77.1,
+     "footRise": 2.1,
+     "footboard": 15.3,
+     "head": 46.0,
+     "headRise": 8.6,
+     "headboard": 15.3,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 6.1,
+     "railL": 15.2,
+     "railR": 15.0,
+     "right": 44.8,
+     "sitRailL": 12.7,
+     "sitRailR": 12.7,
+     "sling": true,
+     "top": -13.88
+    }
+   }
+  },
+  "meshes/oaab/u/deplnhammockrug02.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 27.1,
+     "foot": 77.1,
+     "footRise": 2.1,
+     "footboard": 15.3,
+     "head": 46.0,
+     "headRise": 8.6,
+     "headboard": 15.3,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 6.1,
+     "railL": 15.2,
+     "railR": 15.0,
+     "right": 44.8,
+     "sitRailL": 12.7,
+     "sitRailR": 12.7,
+     "sling": true,
+     "top": -13.88
+    }
+   }
+  },
+  "meshes/oaab/u/deplnhammockrug03.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 27.1,
+     "foot": 77.1,
+     "footRise": 2.1,
+     "footboard": 15.3,
+     "head": 46.0,
+     "headRise": 8.6,
+     "headboard": 15.3,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 6.1,
+     "railL": 15.2,
+     "railR": 15.0,
+     "right": 44.8,
+     "sitRailL": 12.7,
+     "sitRailR": 12.7,
+     "sling": true,
+     "top": -13.88
+    }
+   }
+  },
+  "meshes/oaab/u/deplnhammockrug04.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 27.1,
+     "foot": 77.1,
+     "footRise": 2.1,
+     "footboard": 15.3,
+     "head": 46.0,
+     "headRise": 8.6,
+     "headboard": 15.3,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 6.1,
+     "railL": 15.2,
+     "railR": 15.0,
+     "right": 44.8,
+     "sitRailL": 12.7,
+     "sitRailR": 12.7,
+     "sling": true,
+     "top": -13.88
+    }
+   }
+  },
+  "meshes/oaab/u/deplnhammockrug05.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 27.1,
+     "foot": 77.1,
+     "footRise": 2.1,
+     "footboard": 15.3,
+     "head": 46.0,
+     "headRise": 8.6,
+     "headboard": 15.3,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 6.1,
+     "railL": 15.2,
+     "railR": 15.0,
+     "right": 44.8,
+     "sitRailL": 12.7,
+     "sitRailR": 12.7,
+     "sling": true,
+     "top": -13.88
+    }
+   }
+  },
+  "meshes/oaab/u/derchhammockrug01.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 26.0,
+     "foot": 95.8,
+     "footRise": 2.3,
+     "footboard": 27.2,
+     "head": 67.8,
+     "headRise": 9.7,
+     "headboard": 30.2,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 13.9,
+     "railL": 15.9,
+     "railR": 15.9,
+     "right": 41.5,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": true,
+     "top": -13.96
+    }
+   }
+  },
+  "meshes/oaab/u/derchhammockrug02.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 26.0,
+     "foot": 95.8,
+     "footRise": 2.3,
+     "footboard": 27.2,
+     "head": 67.8,
+     "headRise": 9.7,
+     "headboard": 30.2,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 13.9,
+     "railL": 15.9,
+     "railR": 15.9,
+     "right": 41.5,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": true,
+     "top": -13.96
+    }
+   }
+  },
+  "meshes/oaab/u/derchhammockrug03.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 26.0,
+     "foot": 95.8,
+     "footRise": 2.3,
+     "footboard": 27.2,
+     "head": 67.8,
+     "headRise": 9.7,
+     "headboard": 30.2,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 13.9,
+     "railL": 15.9,
+     "railR": 15.9,
+     "right": 41.5,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": true,
+     "top": -13.96
+    }
+   }
+  },
+  "meshes/oaab/u/derchhammockrug04.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 26.0,
+     "foot": 95.8,
+     "footRise": 2.3,
+     "footboard": 27.2,
+     "head": 67.8,
+     "headRise": 9.7,
+     "headboard": 30.2,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 13.9,
+     "railL": 15.9,
+     "railR": 15.9,
+     "right": 41.5,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": true,
+     "top": -13.96
+    }
+   }
+  },
+  "meshes/oaab/u/derchhammockrug05.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 26.0,
+     "foot": 95.8,
+     "footRise": 2.3,
+     "footboard": 27.2,
+     "head": 67.8,
+     "headRise": 9.7,
+     "headboard": 30.2,
+     "left": 41.0,
+     "overhead": null,
+     "pillow": 13.9,
+     "railL": 15.9,
+     "railR": 15.9,
+     "right": 41.5,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": true,
+     "top": -13.96
+    }
+   }
+  },
+  "meshes/oaab/u/hammocklongrug01.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 23.0,
+     "foot": 77.4,
+     "footRise": 2.0,
+     "footboard": 15.1,
+     "head": 46.2,
+     "headRise": 8.5,
+     "headboard": 15.1,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 5.9,
+     "railL": 15.0,
+     "railR": 14.9,
+     "right": 44.8,
+     "sitRailL": 12.6,
+     "sitRailR": 12.6,
+     "sling": true,
+     "top": -21.3
+    }
+   }
+  },
+  "meshes/oaab/u/hammocklongrug02.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 23.0,
+     "foot": 77.4,
+     "footRise": 2.0,
+     "footboard": 15.1,
+     "head": 46.2,
+     "headRise": 8.5,
+     "headboard": 15.1,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 5.9,
+     "railL": 15.0,
+     "railR": 14.9,
+     "right": 44.8,
+     "sitRailL": 12.6,
+     "sitRailR": 12.6,
+     "sling": true,
+     "top": -21.3
+    }
+   }
+  },
+  "meshes/oaab/u/hammocklongrug03.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 23.0,
+     "foot": 77.4,
+     "footRise": 2.0,
+     "footboard": 15.1,
+     "head": 46.2,
+     "headRise": 8.5,
+     "headboard": 15.1,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 5.9,
+     "railL": 15.0,
+     "railR": 14.9,
+     "right": 44.8,
+     "sitRailL": 12.6,
+     "sitRailR": 12.6,
+     "sling": true,
+     "top": -21.3
+    }
+   }
+  },
+  "meshes/oaab/u/hammocklongrug04.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 23.0,
+     "foot": 77.4,
+     "footRise": 2.0,
+     "footboard": 15.1,
+     "head": 46.2,
+     "headRise": 8.5,
+     "headboard": 15.1,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 5.9,
+     "railL": 15.0,
+     "railR": 14.9,
+     "right": 44.8,
+     "sitRailL": 12.6,
+     "sitRailR": 12.6,
+     "sling": true,
+     "top": -21.3
+    }
+   }
+  },
+  "meshes/oaab/u/hammocklongrug05.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 23.0,
+     "foot": 77.4,
+     "footRise": 2.0,
+     "footboard": 15.1,
+     "head": 46.2,
+     "headRise": 8.5,
+     "headboard": 15.1,
+     "left": 43.0,
+     "overhead": null,
+     "pillow": 5.9,
+     "railL": 15.0,
+     "railR": 14.9,
+     "right": 44.8,
+     "sitRailL": 12.6,
+     "sitRailR": 12.6,
+     "sling": true,
+     "top": -21.3
+    }
+   }
+  },
+  "meshes/oaab/u/hammockshortrug01.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.4,
+     "foot": 73.1,
+     "footRise": 6.0,
+     "footboard": 15.7,
+     "head": 47.4,
+     "headRise": 7.8,
+     "headboard": 15.6,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.9,
+     "railL": 14.8,
+     "railR": 14.8,
+     "right": 43.0,
+     "sitRailL": 13.4,
+     "sitRailR": 13.4,
+     "sling": true,
+     "top": -21.93
+    }
+   }
+  },
+  "meshes/oaab/u/hammockshortrug02.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.4,
+     "foot": 73.1,
+     "footRise": 6.0,
+     "footboard": 15.7,
+     "head": 47.4,
+     "headRise": 7.8,
+     "headboard": 15.6,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.9,
+     "railL": 14.8,
+     "railR": 14.8,
+     "right": 43.0,
+     "sitRailL": 13.4,
+     "sitRailR": 13.4,
+     "sling": true,
+     "top": -21.93
+    }
+   }
+  },
+  "meshes/oaab/u/hammockshortrug03.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.4,
+     "foot": 73.1,
+     "footRise": 6.0,
+     "footboard": 15.7,
+     "head": 47.4,
+     "headRise": 7.8,
+     "headboard": 15.6,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.9,
+     "railL": 14.8,
+     "railR": 14.8,
+     "right": 43.0,
+     "sitRailL": 13.4,
+     "sitRailR": 13.4,
+     "sling": true,
+     "top": -21.93
+    }
+   }
+  },
+  "meshes/oaab/u/hammockshortrug04.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.4,
+     "foot": 73.1,
+     "footRise": 6.0,
+     "footboard": 15.7,
+     "head": 47.4,
+     "headRise": 7.8,
+     "headboard": 15.6,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.9,
+     "railL": 14.8,
+     "railR": 14.8,
+     "right": 43.0,
+     "sitRailL": 13.4,
+     "sitRailR": 13.4,
+     "sling": true,
+     "top": -21.93
+    }
+   }
+  },
+  "meshes/oaab/u/hammockshortrug05.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 22.4,
+     "foot": 73.1,
+     "footRise": 6.0,
+     "footboard": 15.7,
+     "head": 47.4,
+     "headRise": 7.8,
+     "headboard": 15.6,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.9,
+     "railL": 14.8,
+     "railR": 14.8,
+     "right": 43.0,
+     "sitRailL": 13.4,
+     "sitRailR": 13.4,
+     "sling": true,
+     "top": -21.93
+    }
+   }
+  },
+  "meshes/oaab/u/prisonbed.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 20.0,
+     "foot": 90.9,
+     "footRise": -0.4,
+     "footboard": 0.0,
+     "head": 63.7,
+     "headRise": -1.1,
+     "headboard": 0.0,
+     "left": 37.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 38.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.66
+    }
+   }
+  },
+  "meshes/oaab/u/roughbedstraw.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 33.6,
+     "foot": 100.8,
+     "footRise": 1.5,
+     "footboard": 0.0,
+     "head": 72.5,
+     "headRise": 3.7,
+     "headboard": 0.0,
+     "left": 42.9,
+     "overhead": null,
+     "pillow": 4.5,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 43.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 14.02
+    }
+   }
+  },
+  "meshes/oaab/u/roughhammock.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 78.9,
+     "foot": 82.3,
+     "footRise": 1.6,
+     "footboard": 35.2,
+     "head": 36.2,
+     "headRise": 17.5,
+     "headboard": 17.8,
+     "left": 36.7,
+     "overhead": 12.0,
+     "pillow": 0.0,
+     "railL": 6.2,
+     "railR": 6.3,
+     "right": 36.4,
+     "sitRailL": 6.2,
+     "sitRailR": 6.3,
+     "sling": true,
+     "top": 38.16
+    }
+   }
+  },
+  "meshes/oaab/u/strawbed.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 15.4,
+     "foot": 97.7,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 70.7,
+     "headRise": 3.8,
+     "headboard": 0.0,
+     "left": 43.5,
+     "overhead": null,
+     "pillow": 3.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.38
+    }
+   }
+  },
+  "meshes/pc/f/pc_active_ex_bedroll.nif": {
+   "bedType": "bedroll",
+   "slots": {
+    "sleep_main": {
+     "floor": 8.4,
+     "foot": 84.6,
+     "footRise": -0.3,
+     "footboard": 0.0,
+     "head": 56.0,
+     "headRise": 6.4,
+     "headboard": 0.0,
+     "left": 39.0,
+     "overhead": null,
+     "pillow": 8.4,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 37.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 3.64
+    }
+   }
+  },
+  "meshes/pc/f/pc_f_com_r_bedcpy01a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 109.3,
+     "footRise": 0.0,
+     "footboard": 44.4,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 41.0,
+     "left": 51.7,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 44.3,
+     "railR": 44.3,
+     "right": 111.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 109.1,
+     "footRise": 0.0,
+     "footboard": 44.4,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 41.0,
+     "left": 111.7,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 44.3,
+     "railR": 44.3,
+     "right": 51.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    }
+   }
+  },
+  "meshes/pc/f/pc_f_com_r_bedcpy01b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 112.0,
+     "footRise": 0.0,
+     "footboard": 45.0,
+     "head": 81.1,
+     "headRise": 0.0,
+     "headboard": 44.4,
+     "left": 51.6,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 43.1,
+     "railR": 43.1,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 112.0,
+     "footRise": 0.0,
+     "footboard": 45.0,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 44.4,
+     "left": 111.6,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 43.1,
+     "railR": 43.1,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    }
+   }
+  },
+  "meshes/pc/f/pc_f_com_r_bedcpy02a.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 109.3,
+     "footRise": 0.0,
+     "footboard": 44.4,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 41.0,
+     "left": 51.7,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 44.3,
+     "railR": 44.3,
+     "right": 111.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 109.1,
+     "footRise": 0.0,
+     "footboard": 44.4,
+     "head": 84.0,
+     "headRise": 0.0,
+     "headboard": 41.0,
+     "left": 111.7,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 44.3,
+     "railR": 44.3,
+     "right": 51.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    }
+   }
+  },
+  "meshes/pc/f/pc_f_com_r_bedcpy02b.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 112.0,
+     "footRise": 0.0,
+     "footboard": 45.0,
+     "head": 81.1,
+     "headRise": 0.0,
+     "headboard": 44.4,
+     "left": 51.6,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 43.1,
+     "railR": 43.1,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 112.0,
+     "footRise": 0.0,
+     "footboard": 45.0,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 44.4,
+     "left": 111.6,
+     "overhead": 128.4,
+     "pillow": 0.0,
+     "railL": 43.1,
+     "railR": 43.1,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 57.64
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_com_bunk_02.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_com_bunk_03.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_com_bunk_04.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_com_bunk_05.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_com_bunk_06.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_impr_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 29.5,
+     "foot": 118.5,
+     "footRise": -0.0,
+     "footboard": 9.7,
+     "head": 75.3,
+     "headRise": -0.0,
+     "headboard": 40.5,
+     "left": 41.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 9.7,
+     "railR": 9.7,
+     "right": 41.4,
+     "sitRailL": 9.7,
+     "sitRailR": 9.7,
+     "sling": false,
+     "top": -2.2
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_impr_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 25.7,
+     "foot": 117.9,
+     "footRise": -0.5,
+     "footboard": 12.3,
+     "head": 76.0,
+     "headRise": 0.0,
+     "headboard": 44.3,
+     "left": 41.3,
+     "overhead": null,
+     "pillow": 3.8,
+     "railL": 13.6,
+     "railR": 13.6,
+     "right": 41.4,
+     "sitRailL": 13.6,
+     "sitRailR": 13.6,
+     "sling": false,
+     "top": -6.02
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_impr_bunk_01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 29.5,
+     "foot": 110.5,
+     "footRise": 0.0,
+     "footboard": 9.8,
+     "head": 83.4,
+     "headRise": 0.0,
+     "headboard": 9.8,
+     "left": 41.3,
+     "overhead": 90.5,
+     "pillow": 0.0,
+     "railL": 9.8,
+     "railR": 9.8,
+     "right": 41.3,
+     "sitRailL": 9.8,
+     "sitRailR": 9.8,
+     "sling": false,
+     "top": -2.21
+    },
+    "sleep_top": {
+     "floor": 124.4,
+     "foot": 110.5,
+     "footRise": 0.0,
+     "footboard": 9.8,
+     "head": 83.4,
+     "headRise": 0.0,
+     "headboard": 9.8,
+     "left": 41.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 9.8,
+     "railR": 9.8,
+     "railUp": 39.2,
+     "right": 41.3,
+     "sitRailL": 9.8,
+     "sitRailR": 9.8,
+     "sling": false,
+     "top": 92.72
+    }
+   }
+  },
+  "meshes/pc/f/pc_furn_impr_bunk_02.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 29.0,
+     "foot": 111.5,
+     "footRise": -0.1,
+     "footboard": 9.8,
+     "head": 82.9,
+     "headRise": 0.2,
+     "headboard": 10.2,
+     "left": 41.5,
+     "overhead": 86.9,
+     "pillow": 0.0,
+     "railL": 9.7,
+     "railR": 10.2,
+     "right": 41.6,
+     "sitRailL": 9.5,
+     "sitRailR": 10.2,
+     "sling": false,
+     "top": -2.65
+    },
+    "sleep_top": {
+     "floor": 122.3,
+     "foot": 111.6,
+     "footRise": -0.5,
+     "footboard": 10.6,
+     "head": 82.9,
+     "headRise": 1.1,
+     "headboard": 11.9,
+     "left": 41.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 10.4,
+     "railR": 11.9,
+     "railUp": 38.6,
+     "right": 41.6,
+     "sitRailL": 9.8,
+     "sitRailR": 11.9,
+     "sling": false,
+     "top": 90.57
+    }
+   }
+  },
+  "meshes/pc/i/pc_in_ar_bed.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 29.3,
+     "foot": 125.8,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 78.7,
+     "headRise": -0.0,
+     "headboard": 28.6,
+     "left": 18.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 78.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -1.64
+    },
+    "sleep_right": {
+     "floor": 29.3,
+     "foot": 125.8,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 78.7,
+     "headRise": -0.0,
+     "headboard": 28.6,
+     "left": 78.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 18.1,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -1.64
+    }
+   }
+  },
+  "meshes/pi/f/pi_furn_ca_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 14.8,
+     "foot": 91.6,
+     "footRise": -0.4,
+     "footboard": 0.0,
+     "head": 64.2,
+     "headRise": -1.1,
+     "headboard": 0.0,
+     "left": 36.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 37.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.7
+    }
+   }
+  },
+  "meshes/pi/f/tsa_furn_bed.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 40.2,
+     "foot": 185.4,
+     "footRise": 0.0,
+     "footboard": 2.3,
+     "head": 157.4,
+     "headRise": -0.0,
+     "headboard": 2.3,
+     "left": 29.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 14.0,
+     "railR": 14.0,
+     "right": 89.8,
+     "sitRailL": 14.0,
+     "sitRailR": 14.0,
+     "sling": false,
+     "top": 35.3
+    },
+    "sleep_right": {
+     "floor": 40.2,
+     "foot": 185.4,
+     "footRise": 0.0,
+     "footboard": 2.3,
+     "head": 157.4,
+     "headRise": -0.0,
+     "headboard": 2.3,
+     "left": 89.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 14.0,
+     "railR": 14.0,
+     "right": 29.8,
+     "sitRailL": 14.0,
+     "sitRailR": 14.0,
+     "sling": false,
+     "top": 35.3
+    }
+   }
+  },
+  "meshes/pi/f/yn_furnm_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 34.5,
+     "foot": 136.3,
+     "footRise": -0.3,
+     "footboard": 5.3,
+     "head": 89.5,
+     "headRise": 1.5,
+     "headboard": 5.2,
+     "left": 44.5,
+     "overhead": null,
+     "pillow": 3.8,
+     "railL": 9.7,
+     "railR": 9.7,
+     "right": 44.5,
+     "sitRailL": 9.7,
+     "sitRailR": 9.7,
+     "sling": false,
+     "top": 34.52
+    }
+   }
+  },
+  "meshes/pi/f/yn_furnm_bed_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 36.4,
+     "foot": 137.1,
+     "footRise": -0.6,
+     "footboard": 5.7,
+     "head": 88.7,
+     "headRise": 2.1,
+     "headboard": 5.5,
+     "left": 32.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 7.8,
+     "railR": 7.8,
+     "right": 92.8,
+     "sitRailL": 7.8,
+     "sitRailR": 7.8,
+     "sling": false,
+     "top": 36.4
+    },
+    "sleep_right": {
+     "floor": 36.2,
+     "foot": 137.1,
+     "footRise": -0.5,
+     "footboard": 5.9,
+     "head": 88.7,
+     "headRise": 2.3,
+     "headboard": 5.7,
+     "left": 92.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 8.0,
+     "railR": 8.0,
+     "right": 32.8,
+     "sitRailL": 8.0,
+     "sitRailR": 8.0,
+     "sling": false,
+     "top": 36.22
+    }
+   }
+  },
+  "meshes/pi/f/yn_furnp_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 40.6,
+     "foot": 96.3,
+     "footRise": -0.3,
+     "footboard": 5.2,
+     "head": 68.4,
+     "headRise": -0.3,
+     "headboard": 5.2,
+     "left": 55.2,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 4.7,
+     "railR": 4.7,
+     "right": 55.2,
+     "sitRailL": 4.7,
+     "sitRailR": 4.7,
+     "sling": false,
+     "top": 40.62
+    }
+   }
+  },
+  "meshes/pi/f/yn_furnp_bed_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 42.1,
+     "foot": 117.3,
+     "footRise": 0.8,
+     "footboard": 0.0,
+     "head": 89.8,
+     "headRise": 1.2,
+     "headboard": 12.1,
+     "left": 65.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 125.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.1
+    },
+    "sleep_right": {
+     "floor": 42.1,
+     "foot": 117.3,
+     "footRise": 0.8,
+     "footboard": 0.0,
+     "head": 89.8,
+     "headRise": 1.2,
+     "headboard": 12.1,
+     "left": 125.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 65.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 42.1
+    }
+   }
+  },
+  "meshes/pi/f/yn_furnp_hammock_01.nif": {
+   "bedType": "hammock",
+   "slots": {
+    "sleep_main": {
+     "floor": 4.6,
+     "foot": 74.6,
+     "footRise": 5.4,
+     "footboard": 20.4,
+     "head": 54.6,
+     "headRise": 6.3,
+     "headboard": 20.3,
+     "left": 32.5,
+     "overhead": null,
+     "pillow": 6.3,
+     "railL": 19.2,
+     "railR": 18.6,
+     "right": 32.1,
+     "sitRailL": 18.1,
+     "sitRailR": 17.6,
+     "sling": false,
+     "top": 4.8
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_com_bunk_01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 42.7,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": 67.0,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -28.39
+    },
+    "sleep_top": {
+     "floor": 136.0,
+     "foot": 117.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 89.6,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 50.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 42.1,
+     "right": 50.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 64.95
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_bedroll.nif": {
+   "bedType": "bedroll",
+   "slots": {
+    "sleep_main": {
+     "floor": 8.4,
+     "foot": 84.6,
+     "footRise": -0.3,
+     "footboard": 0.0,
+     "head": 56.0,
+     "headRise": 6.4,
+     "headboard": 0.0,
+     "left": 39.0,
+     "overhead": null,
+     "pillow": 8.4,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 37.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 3.64
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_bedst_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 14.9,
+     "foot": 114.8,
+     "footRise": -0.4,
+     "footboard": 0.0,
+     "head": 76.5,
+     "headRise": -3.0,
+     "headboard": 0.0,
+     "left": 45.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 44.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 9.07
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_05.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_06.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 62.2,
+     "foot": 119.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 80.0,
+     "headRise": 7.1,
+     "headboard": 2.4,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -22.71
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_07.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 62.2,
+     "foot": 119.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 80.0,
+     "headRise": 7.1,
+     "headboard": 2.4,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -22.71
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_c_bed_08.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.2,
+     "foot": 117.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 74.2,
+     "headRise": 7.1,
+     "headboard": 36.5,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -28.05
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_n_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 62.2,
+     "foot": 119.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 80.0,
+     "headRise": 7.1,
+     "headboard": 2.4,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -22.71
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_n_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 62.2,
+     "foot": 119.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 80.0,
+     "headRise": 7.1,
+     "headboard": 2.4,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -22.71
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_n_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.2,
+     "foot": 117.7,
+     "footRise": 0.0,
+     "footboard": 2.4,
+     "head": 74.2,
+     "headRise": 7.1,
+     "headboard": 36.5,
+     "left": 49.7,
+     "overhead": null,
+     "pillow": 7.1,
+     "railL": 2.4,
+     "railR": 2.4,
+     "right": 49.6,
+     "sitRailL": 2.4,
+     "sitRailR": 2.4,
+     "sling": false,
+     "top": -28.05
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_n_bed_04.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 61.8,
+     "foot": 122.4,
+     "footRise": 0.0,
+     "footboard": 2.8,
+     "head": 77.3,
+     "headRise": 9.8,
+     "headboard": 2.8,
+     "left": 59.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 119.5,
+     "sitRailL": 2.8,
+     "sitRailR": 2.8,
+     "sling": false,
+     "top": -23.11
+    },
+    "sleep_right": {
+     "floor": 61.8,
+     "foot": 122.4,
+     "footRise": 0.0,
+     "footboard": 2.8,
+     "head": 77.3,
+     "headRise": 9.8,
+     "headboard": 2.8,
+     "left": 119.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 59.5,
+     "sitRailL": 2.8,
+     "sitRailR": 2.8,
+     "sling": false,
+     "top": -23.11
+    }
+   }
+  },
+  "meshes/sky/f/sky_act_furn_n_bed_05.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 61.8,
+     "foot": 122.4,
+     "footRise": 0.0,
+     "footboard": 2.8,
+     "head": 77.3,
+     "headRise": 9.8,
+     "headboard": 2.8,
+     "left": 59.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 119.5,
+     "sitRailL": 2.8,
+     "sitRailR": 2.8,
+     "sling": false,
+     "top": -23.11
+    },
+    "sleep_right": {
+     "floor": 61.8,
+     "foot": 122.4,
+     "footRise": 0.0,
+     "footboard": 2.8,
+     "head": 77.3,
+     "headRise": 9.8,
+     "headboard": 2.8,
+     "left": 119.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 59.5,
+     "sitRailL": 2.8,
+     "sitRailR": 2.8,
+     "sling": false,
+     "top": -23.11
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_alt_bed_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 42.7,
+     "foot": 0.0,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 0.0,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 42.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 2.6,
+     "railR": 2.6,
+     "right": 102.4,
+     "sitRailL": 2.6,
+     "sitRailR": 2.6,
+     "sling": false,
+     "top": 27.09
+    },
+    "sleep_right": {
+     "floor": 42.7,
+     "foot": 0.0,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 0.0,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 102.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 2.6,
+     "railR": 2.6,
+     "right": 42.4,
+     "sitRailL": 2.6,
+     "sitRailR": 2.6,
+     "sling": false,
+     "top": 27.09
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_orc_bedr_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 21.3,
+     "foot": 8.2,
+     "footRise": -1.5,
+     "footboard": 0.0,
+     "head": 0.0,
+     "headRise": 1.8,
+     "headboard": 0.2,
+     "left": 8.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.2,
+     "railR": 0.2,
+     "right": 8.3,
+     "sitRailL": 0.2,
+     "sitRailR": 0.2,
+     "sling": false,
+     "top": -4.63
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_rea_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 40.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.3,
+     "headRise": 0.0,
+     "headboard": 30.7,
+     "left": 46.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -9.52
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_rea_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 40.4,
+     "foot": 111.4,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 84.3,
+     "headRise": 0.0,
+     "headboard": 30.7,
+     "left": 46.5,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -9.52
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_rea_bed_03.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 39.6,
+     "foot": 112.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 31.6,
+     "left": 58.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 118.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -10.27
+    },
+    "sleep_right": {
+     "floor": 39.6,
+     "foot": 112.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 31.6,
+     "left": 118.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 58.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -10.27
+    }
+   }
+  },
+  "meshes/sky/f/sky_furn_rea_bed_04.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 39.6,
+     "foot": 112.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 31.6,
+     "left": 58.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 118.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -10.27
+    },
+    "sleep_right": {
+     "floor": 39.6,
+     "foot": 112.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 31.6,
+     "left": 118.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 58.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -10.27
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 56.6,
+     "foot": 103.1,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 56.6,
+     "foot": 103.1,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 56.6,
+     "foot": 103.1,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 56.6,
+     "foot": 103.1,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_05.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 52.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_right": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 112.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_06.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 52.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_right": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 112.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_07.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 52.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_right": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 112.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_08.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 52.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_right": {
+     "floor": 56.6,
+     "foot": 106.1,
+     "footRise": 0.0,
+     "footboard": 5.4,
+     "head": 80.7,
+     "headRise": 0.0,
+     "headboard": 44.9,
+     "left": 112.9,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_09.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 56.6,
+     "foot": 103.7,
+     "footRise": 0.0,
+     "footboard": 44.3,
+     "head": 83.1,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": 42.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_top": {
+     "floor": 145.4,
+     "foot": 105.5,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 55.9,
+     "right": 43.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 145.37
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_10.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 56.6,
+     "foot": 103.7,
+     "footRise": 0.0,
+     "footboard": 44.3,
+     "head": 83.1,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": 42.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_top": {
+     "floor": 145.4,
+     "foot": 105.5,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 55.9,
+     "right": 43.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 145.37
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_11.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 56.6,
+     "foot": 103.7,
+     "footRise": 0.0,
+     "footboard": 44.3,
+     "head": 83.1,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": 42.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_top": {
+     "floor": 145.4,
+     "foot": 105.5,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 55.9,
+     "right": 43.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 145.37
+    }
+   }
+  },
+  "meshes/sum/f/sum_furn_p_bed_12.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 56.6,
+     "foot": 103.7,
+     "footRise": 0.0,
+     "footboard": 44.3,
+     "head": 83.1,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.9,
+     "overhead": 42.4,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 42.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 56.63
+    },
+    "sleep_top": {
+     "floor": 145.4,
+     "foot": 105.5,
+     "footRise": 0.0,
+     "footboard": 5.6,
+     "head": 81.3,
+     "headRise": 0.0,
+     "headboard": 45.0,
+     "left": 42.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 55.9,
+     "right": 43.0,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 145.37
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 45.3,
+     "foot": 112.3,
+     "footRise": -0.0,
+     "footboard": 0.0,
+     "head": 83.7,
+     "headRise": -0.0,
+     "headboard": 0.0,
+     "left": 46.8,
+     "overhead": 55.5,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -18.3
+    },
+    "sleep_top": {
+     "floor": 127.2,
+     "foot": 112.3,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.7,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 46.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 45.3,
+     "right": 46.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 63.61
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 112.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 48.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 47.9,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_04.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 8.0,
+     "left": 48.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 108.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    },
+    "sleep_right": {
+     "floor": 51.0,
+     "foot": 114.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 87.8,
+     "headRise": 0.0,
+     "headboard": 5.9,
+     "left": 108.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 18.4
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_05.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_06.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_07.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_08.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_09.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_10.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_11.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 48.1,
+     "foot": 113.0,
+     "footRise": 0.0,
+     "footboard": 24.3,
+     "head": 83.9,
+     "headRise": 0.0,
+     "headboard": 40.4,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 57.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.57
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_12.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_13.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_14.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_de_bed_15.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 23.3,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 41.5,
+     "left": 52.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 112.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    },
+    "sleep_right": {
+     "floor": 47.6,
+     "foot": 116.2,
+     "footRise": 0.0,
+     "footboard": 25.0,
+     "head": 87.4,
+     "headRise": 0.0,
+     "headboard": 39.7,
+     "left": 112.0,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 52.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 2.02
+    }
+   }
+  },
+  "meshes/tr/f/tr_act_t_bed_01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 52.3,
+     "foot": 117.8,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 92.9,
+     "headRise": 0.0,
+     "headboard": 4.4,
+     "left": 46.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 46.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.58
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_bed_04.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 51.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.2,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 111.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_bed_05.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.6,
+     "foot": 117.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 75.9,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_m_bed_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_m_bed_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 64.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 124.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 124.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 64.5,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_m_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 49.1,
+     "foot": 115.9,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 88.3,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 51.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 51.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 17.75
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_p_bed_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 54.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 114.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 114.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_p_bed_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 54.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 114.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    },
+    "sleep_right": {
+     "floor": 49.1,
+     "foot": 118.6,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 85.4,
+     "headRise": 0.0,
+     "headboard": 13.6,
+     "left": 114.1,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.3,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 20.28
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_p_bedpri.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 20.0,
+     "foot": 90.9,
+     "footRise": -0.4,
+     "footboard": 0.0,
+     "head": 63.7,
+     "headRise": -1.1,
+     "headboard": 0.0,
+     "left": 37.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 38.2,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.66
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_p_bedstr.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 11.6,
+     "foot": 111.0,
+     "footRise": 0.6,
+     "footboard": 0.0,
+     "head": 81.9,
+     "headRise": 1.2,
+     "headboard": 0.0,
+     "left": 55.3,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 54.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 6.09
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_r_bed_01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 59.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 119.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    },
+    "sleep_right": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 119.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 59.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_r_bed_02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 51.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 111.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    },
+    "sleep_right": {
+     "floor": 57.6,
+     "foot": 119.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 74.1,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 111.7,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 2.8,
+     "railR": 2.8,
+     "right": 51.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_r_bed_03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 171.3,
+     "foot": 121.1,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 93.1,
+     "headRise": 0.0,
+     "headboard": 0.0,
+     "left": 56.7,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 54.7,
+     "right": 56.7,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 85.67
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_com_r_bed_04.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 57.6,
+     "foot": 117.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 75.9,
+     "headRise": 9.8,
+     "headboard": 19.5,
+     "left": 48.8,
+     "overhead": null,
+     "pillow": 9.8,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 48.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 16.15
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_b01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 114.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.6,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_b02.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 114.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.6,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_b03.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 53.4,
+     "foot": 114.2,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 82.6,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": 58.8,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": -26.33
+    },
+    "sleep_top": {
+     "floor": 135.3,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 19.8,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "railUp": 53.4,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 55.58
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_d01.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_d02.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_d03.nif": {
+   "bedType": "double",
+   "slots": {
+    "sleep_left": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 45.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 105.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    },
+    "sleep_right": {
+     "floor": 49.5,
+     "foot": 113.7,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.0,
+     "headRise": 0.0,
+     "headboard": 21.2,
+     "left": 105.8,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 45.8,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_s01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 20.0,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_s02.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 20.0,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_de_rm_bed_s03.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 50.7,
+     "foot": 113.5,
+     "footRise": 0.0,
+     "footboard": 0.0,
+     "head": 83.3,
+     "headRise": 0.0,
+     "headboard": 20.0,
+     "left": 49.6,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.0,
+     "railR": 0.0,
+     "right": 49.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 10.3
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_dreu_bed_01.nif": {
+   "bedType": "bunk",
+   "slots": {
+    "sleep_bottom": {
+     "floor": 123.1,
+     "foot": 68.1,
+     "footRise": 15.0,
+     "footboard": 26.8,
+     "head": 34.6,
+     "headRise": 23.0,
+     "headboard": 45.0,
+     "left": 18.8,
+     "overhead": 12.2,
+     "pillow": 0.0,
+     "railL": 44.9,
+     "railR": 44.9,
+     "right": 17.9,
+     "sitRailL": 44.9,
+     "sitRailR": 44.9,
+     "sling": false,
+     "top": 92.44
+    },
+    "sleep_top": {
+     "floor": 219.1,
+     "foot": 118.4,
+     "footRise": 12.7,
+     "footboard": 0.0,
+     "head": 28.9,
+     "headRise": 28.7,
+     "headboard": 44.8,
+     "left": 14.7,
+     "overhead": 12.0,
+     "pillow": 0.0,
+     "railL": 7.5,
+     "railR": 0.2,
+     "railUp": 125.7,
+     "right": 28.6,
+     "sitRailL": 0.0,
+     "sitRailR": 0.0,
+     "sling": false,
+     "top": 188.44
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_dwrv_bed00.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 7.9,
+     "foot": 0.0,
+     "footRise": 11.5,
+     "footboard": 3.1,
+     "head": 20.6,
+     "headRise": 25.5,
+     "headboard": 0.5,
+     "left": 4.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.5,
+     "railR": 11.7,
+     "right": 51.2,
+     "sitRailL": 0.1,
+     "sitRailR": 9.1,
+     "sling": false,
+     "top": -57.45
+    }
+   }
+  },
+  "meshes/tr/f/tr_furn_dwrv_bed01.nif": {
+   "bedType": "single",
+   "slots": {
+    "sleep_main": {
+     "floor": 7.9,
+     "foot": 0.0,
+     "footRise": 11.5,
+     "footboard": 3.1,
+     "head": 20.6,
+     "headRise": 25.5,
+     "headboard": 0.5,
+     "left": 4.4,
+     "overhead": null,
+     "pillow": 0.0,
+     "railL": 0.5,
+     "railR": 11.7,
+     "right": 51.2,
+     "sitRailL": 0.1,
+     "sitRailR": 9.1,
+     "sling": false,
+     "top": -57.45
+    }
+   }
+  }
+ },
+ "version": 1
+}

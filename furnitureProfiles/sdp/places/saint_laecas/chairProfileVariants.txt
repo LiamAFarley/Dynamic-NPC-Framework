@@ -1,0 +1,7 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_imp_furnr_chair_01	meshes/tr/f/tr_furn_com_chair_01.nif	t_imp_furnr_chair_01	default	0	0	10	-39	-180	Saint Laeca TR Imperial chair yaw-0 print; promoted after repeated fallback reports for this explicit record.	15	30	saint_laecas	Saint Laeca
+t_imp_furnr_chair_01	meshes/tr/f/tr_furn_com_chair_01.nif	t_imp_furnr_chair_01	default	90	0	10	-40	180	Saint Laeca TR Imperial chair yaw-90 print; promoted after repeated fallback reports for this explicit record.	50	70	saint_laecas	Saint Laeca
+t_imp_furnr_chair_03	meshes/tr/f/tr_furn_com_chair_03.nif	t_imp_furnr_chair_03	default	180	0	5	-33	-180	Saint Laeca TR Imperial chair yaw-180 print; promoted after repeated fallback reports for this explicit record.	150	170	saint_laecas	Saint Laeca
+t_imp_furnr_chair_03	meshes/tr/f/tr_furn_com_chair_03.nif	t_imp_furnr_chair_03	default	180	0	0	-40	-180	Saint Laeca TR Imperial chair negative-yaw print; split from the positive-yaw row instead of replacing it.	-160	-145	saint_laecas	Saint Laeca

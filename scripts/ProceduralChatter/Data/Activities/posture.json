@@ -1,0 +1,22 @@
+{
+  "take_a_seat": {
+    "id": "take_a_seat",
+    "enabled": true,
+    "location": "interior",
+    "posture": "sit",
+    "frequency": 0.2,
+    "fromStanding": true,
+    "guard": false,
+    "sequenceRef": "take_a_seat"
+  },
+  "lean_at_counter": {
+    "id": "lean_at_counter",
+    "enabled": true,
+    "location": "interior",
+    "posture": "stand",
+    "frequency": 0.12,
+    "fromStanding": true,
+    "guard": false,
+    "sequenceRef": "lean_at_counter"
+  }
+}

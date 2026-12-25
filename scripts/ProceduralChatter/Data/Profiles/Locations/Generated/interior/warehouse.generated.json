@@ -1,0 +1,2209 @@
+{
+  "locations": {
+    "interior_03aa124ce74e566e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Raran Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, raran warehouse"
+        ]
+      }
+    },
+    "interior_19ef78a638029346": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Briricca Private Bank",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, briricca private bank"
+        ]
+      }
+    },
+    "interior_1c02f5a4c09107e9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, East Empire Company",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_noble"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, east empire company"
+        ]
+      }
+    },
+    "interior_1c140f1f796bcc9a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Olive Ridley: Hold",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "olive ridley: hold"
+        ]
+      }
+    },
+    "interior_1d6e3a6c9c63b3ee": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, East Empire Company Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, east empire company warehouse"
+        ]
+      }
+    },
+    "interior_24d0b608dace6f40": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Briricca Private Bank",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, briricca private bank"
+        ]
+      }
+    },
+    "interior_2cd307cb216db4f3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Contraband Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, contraband warehouse"
+        ]
+      }
+    },
+    "interior_2fa9925abdf46af7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vadaryn Plantation, Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vadaryn plantation, storage"
+        ]
+      }
+    },
+    "interior_32345de480266ce3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Grey-Walker",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "grey-walker"
+        ]
+      }
+    },
+    "interior_3fcac767e6b2e30d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dren Plantation, Shipping House",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dren plantation, shipping house"
+        ]
+      }
+    },
+    "interior_4830f810c130debf": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Docks: Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, docks: warehouse"
+        ]
+      }
+    },
+    "interior_5089bee7a84420db": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ebonheart, East Empire North Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ebonheart, east empire north warehouse"
+        ]
+      }
+    },
+    "interior_543497d3adf27b77": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Abecean Trading Company Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, abecean trading company warehouse"
+        ]
+      }
+    },
+    "interior_54aa0ff47568884b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Granary: Silo",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, granary: silo"
+        ]
+      }
+    },
+    "interior_5d0a09f09949f941": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Zirconia",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zirconia"
+        ]
+      }
+    },
+    "interior_61897f6991ed4ca7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Nibabi",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nibabi"
+        ]
+      }
+    },
+    "interior_624374814b0b3810": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Briricca Private Bank",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, briricca private bank"
+        ]
+      }
+    },
+    "interior_6da193c275b66abf": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Briricca Private Bank",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, briricca private bank"
+        ]
+      }
+    },
+    "interior_7ab11eca43f894a3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlan Oek, Docks Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlan oek, docks warehouse"
+        ]
+      }
+    },
+    "interior_7cf9c086645d8718": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, warehouse"
+        ]
+      }
+    },
+    "interior_87cc2105a3e23b7f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlan Oek, Idera Bethendas: Slave Merchant",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlan oek, idera bethendas: slave merchant"
+        ]
+      }
+    },
+    "interior_8ba59ad71f94393a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dondril, Farm Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dondril, farm storage"
+        ]
+      }
+    },
+    "interior_8d6c46aad95deda1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar West, Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, warehouse"
+        ]
+      }
+    },
+    "interior_8d7959447341d74c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Abecean Trading Company: Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, abecean trading company: warehouse"
+        ]
+      }
+    },
+    "interior_a41208d82d3a2022": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, City Granary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, city granary"
+        ]
+      }
+    },
+    "interior_b6b42cec59c3b7fd": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Briricca Private Bank: Offices",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, briricca private bank: offices"
+        ]
+      }
+    },
+    "interior_bbbdae126f7317dc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Hlaalu Council Company Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, hlaalu council company warehouse"
+        ]
+      }
+    },
+    "interior_c7cf6cf9827874f6": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Hlaalu Council Company Bank",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, hlaalu council company bank"
+        ]
+      }
+    },
+    "interior_c8d0f7ade1397960": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Slave Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, slave market"
+        ]
+      }
+    },
+    "interior_ccb52a974f315520": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Ouada, Guar Farm: Stash Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel ouada, guar farm: stash shack"
+        ]
+      }
+    },
+    "interior_cfdba8ae5a088296": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Granary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, granary"
+        ]
+      }
+    },
+    "interior_d12b35b61d64e08f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vathras Plantation, Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vathras plantation, warehouse"
+        ]
+      }
+    },
+    "interior_d4cda57a81770007": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Briricca Private Bank: Top Floor",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, briricca private bank: top floor"
+        ]
+      }
+    },
+    "interior_d67bb51a31bb837f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Adavrin Plantation, Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "adavrin plantation, storage"
+        ]
+      }
+    },
+    "interior_da3ae0447d491e75": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hearthrend: Hold",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hearthrend: hold"
+        ]
+      }
+    },
+    "interior_e5643bab1d83d6a9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dinagimusa",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dinagimusa"
+        ]
+      }
+    },
+    "interior_e838e60933de8e7b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Salthearth, Farm Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "salthearth, farm storage"
+        ]
+      }
+    },
+    "interior_ea48a5f2e9d2750d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Mothran Plantation, Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mothran plantation, storage"
+        ]
+      }
+    },
+    "interior_efea26612597ec0a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Dockyard Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, dockyard warehouse"
+        ]
+      }
+    },
+    "interior_f09c255bdabcacd4": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Velani Farm, Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "velani farm, storage"
+        ]
+      }
+    },
+    "interior_f0c21c8e7c848624": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Suran, Suran Slave Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "suran, suran slave market"
+        ]
+      }
+    },
+    "interior_fd97a4b9e5c320a0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ebonheart, East Empire South Warehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ebonheart, east empire south warehouse"
+        ]
+      }
+    }
+  },
+  "npcs": {
+    "tr_m7_q_ahabhud": {
+      "cellEntries": {
+        "hlan oek, idera bethendas: slave merchant": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

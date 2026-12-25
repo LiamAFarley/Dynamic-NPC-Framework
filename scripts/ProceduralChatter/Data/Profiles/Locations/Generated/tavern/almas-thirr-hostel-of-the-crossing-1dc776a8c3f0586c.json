@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1dc776a8c3f0586c": {
+      "displayName": "Almas Thirr, Hostel of the Crossing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, hostel of the crossing"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

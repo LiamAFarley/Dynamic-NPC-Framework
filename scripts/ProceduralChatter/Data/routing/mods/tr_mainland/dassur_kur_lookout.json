@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Dassur-Kur Lookout": {"exits": [
+        {"position": [4800, 3904, 15424]},
+        {"position": [4928, 4160, 16064]}
+    ]}
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "npcs": {
+    "breton dancer girl": {
+      "displayName": "Marelle",
+      "description": "Dances at Desele's House from 14 to 4, sleeps or sits from 4 to 9, and has the day to 14 to spend like anybody in the house, in ordinary clothes.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Suran, Desele's House of Earthly Delights",
+      "originCell": "Suran, Desele's House of Earthly Delights",
+      "wardrobe": [
+        "expensive_shirt_01",
+        "expensive_skirt_01",
+        "common_shoes_02"
+      ],
+      "nativePositions": {
+        "Suran, Desele's House of Earthly Delights": {
+          "position": {
+            "x": 520.7,
+            "y": -534.4,
+            "z": 44.6
+          },
+          "yaw": 5.2832,
+          "wanderPackage": {
+            "type": "wander",
+            "radius": 128,
+            "idle": {
+              "idle2": 20,
+              "idle3": 20,
+              "idle4": 20,
+              "idle5": 10
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "14-4"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "4-9"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Suran, Desele's House of Earthly Delights"
+        },
+        "patch": {
+          "Sunday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nord dancer girl": {
+      "displayName": "Runa",
+      "description": "Dances at Desele's House from 14 to 4, sleeps or sits from 4 to 9, and has the day to 14 to spend like anybody in the house, in ordinary clothes.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Suran, Desele's House of Earthly Delights",
+      "originCell": "Suran, Desele's House of Earthly Delights",
+      "wardrobe": [
+        "common_shirt_04",
+        "common_skirt_04",
+        "common_shoes_04"
+      ],
+      "nativePositions": {
+        "Suran, Desele's House of Earthly Delights": {
+          "position": {
+            "x": 515.9,
+            "y": -273.3,
+            "z": 24.4
+          },
+          "yaw": 4.7832,
+          "wanderPackage": {
+            "type": "wander",
+            "radius": 128,
+            "idle": {
+              "idle2": 20,
+              "idle3": 20,
+              "idle4": 20,
+              "idle5": 10
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "14-4"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "4-9"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Suran, Desele's House of Earthly Delights"
+        },
+        "patch": {
+          "Sunday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "redguard dancer girl": {
+      "displayName": "Caminda",
+      "description": "Dances at Desele's House from 14 to 4, sleeps or sits from 4 to 9, and has the day to 14 to spend like anybody in the house, in ordinary clothes.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Suran, Desele's House of Earthly Delights",
+      "originCell": "Suran, Desele's House of Earthly Delights",
+      "wardrobe": [
+        "expensive_shirt_02",
+        "expensive_skirt_02",
+        "common_shoes_05"
+      ],
+      "nativePositions": {
+        "Suran, Desele's House of Earthly Delights": {
+          "position": {
+            "x": 531.9,
+            "y": -15.5,
+            "z": 44.6
+          },
+          "yaw": 4.2832,
+          "wanderPackage": {
+            "type": "wander",
+            "radius": 128,
+            "idle": {
+              "idle2": 20,
+              "idle3": 20,
+              "idle4": 20,
+              "idle5": 10
+            }
+          }
+        }
+      },
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "14-4"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "4-9"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Suran, Desele's House of Earthly Delights"
+        },
+        "patch": {
+          "Sunday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-4": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Dancing",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "stage_dance"
+                  },
+                  "where": {
+                    "native": true
+                  }
+                }
+              ]
+            },
+            "4-9": {
+              "cell": "Suran, Desele's House of Earthly Delights",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:00",
+                  "do": {
+                    "sleep": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

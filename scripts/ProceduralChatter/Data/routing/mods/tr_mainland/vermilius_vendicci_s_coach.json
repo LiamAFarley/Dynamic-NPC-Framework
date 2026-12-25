@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Vermilius Vendicci's Coach": {"exits": [
+        {"position": [-15.66, 5.59, -1.3]}
+    ]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_7744c58415069637": {
+      "displayName": "Firewatch, The Howling Noose",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, the howling noose"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "sold fine-hair": {
+      "displayName": "Sold Fine-Hair",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (sold song folder, ported to bard_song_sold): performs in Dagon Fel, The End of the World 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Dagon Fel, The End of the World",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Dagon Fel, The End of the World",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Dagon Fel, The End of the World"
+            },
+            "2-5": {
+              "cell": "Dagon Fel, The End of the World"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Dagon Fel, The End of the World": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

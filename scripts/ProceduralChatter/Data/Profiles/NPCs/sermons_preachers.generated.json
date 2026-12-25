@@ -1,0 +1,871 @@
+{
+  "npcs": {
+    "methal seran": {
+      "displayName": "Methal Seran",
+      "description": "Sermon preacher, Ald-ruhn, Temple (Morrowind), sermons-and-preachers set RD. Runs sermon_rd Sundays 05:00-14:00; schedule destination \"ald-ruhn, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ald-ruhn, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Ald-ruhn, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_rd",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "llarara omayn": {
+      "displayName": "Llarara Omayn",
+      "description": "Sermon preacher, Balmora, Temple (Morrowind), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"balmora, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Balmora, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "mehra drora": {
+      "displayName": "Mehra Drora",
+      "description": "Sermon preacher, Gnisis, Temple (Morrowind), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"gnisis, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Gnisis, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Gnisis, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "elynu saren": {
+      "displayName": "Elynu Saren",
+      "description": "Sermon preacher, Suran, Suran Temple (Morrowind), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"suran, suran temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Suran, Suran Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Suran, Suran Temple",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rirnas athren": {
+      "displayName": "Rirnas Athren",
+      "description": "Sermon preacher, Vivec, Hlaalu Temple (Morrowind), sermons-and-preachers set RD. Runs sermon_rd Sundays 05:00-14:00; schedule destination \"vivec, hlaalu temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Vivec, Hlaalu Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Vivec, Hlaalu Temple",
+              "tag": "Sermon",
+              "routine": "sermon_rd",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "eldrilu dalen": {
+      "displayName": "Eldrilu Dalen",
+      "description": "Sermon preacher, Vos, Vos Chapel (Morrowind), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"vos, vos chapel\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Vos, Vos Chapel",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Vos, Vos Chapel",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tralas rendas": {
+      "displayName": "Tralas Rendas",
+      "description": "Sermon preacher, Maar Gan, Shrine (Morrowind), sermons-and-preachers set RD. Runs sermon_rd Sundays 05:00-14:00; schedule destination \"maar gan, shrine\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Maar Gan, Shrine",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Maar Gan, Shrine",
+              "tag": "Sermon",
+              "routine": "sermon_rd",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sortis rathryon": {
+      "displayName": "Sortis Rathryon",
+      "description": "Sermon preacher, Molag Mar, Temple (Morrowind), sermons-and-preachers set RD. Runs sermon_rd Sundays 05:00-14:00; schedule destination \"molag mar, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Molag Mar, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Molag Mar, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_rd",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tholer saryoni": {
+      "displayName": "Tholer Saryoni",
+      "description": "Sermon preacher, Vivec, High Fane (Morrowind), sermons-and-preachers set RD. Runs sermon_rd Sundays 05:00-14:00; schedule destination \"vivec, high fane\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Vivec, High Fane",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Vivec, High Fane",
+              "tag": "Sermon",
+              "routine": "sermon_rd",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lalatia varian": {
+      "displayName": "Lalatia Varian",
+      "description": "Sermon preacher, Ebonheart, Imperial Chapels (Morrowind), custom Imperial Cult corpus (snippet sermon_ic_ebonheart). Runs sermon_ic_ebonheart Sundays 05:00-14:00; schedule destination \"ebonheart, imperial chapels\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ebonheart, Imperial Chapels",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Ebonheart, Imperial Chapels",
+              "tag": "Sermon",
+              "routine": "sermon_ic_ebonheart",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "aunius autrus": {
+      "displayName": "Aunius Autrus",
+      "description": "Sermon preacher, Sadrith Mora, Wolverine Hall: Imperial Shrine (Morrowind), custom Imperial Cult corpus (snippet sermon_ic_wolverine_hall). Runs sermon_ic_wolverine_hall Sundays 05:00-14:00; schedule destination \"sadrith mora, wolverine hall: imperial shrine\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Sadrith Mora, Wolverine Hall: Imperial Shrine",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Sadrith Mora, Wolverine Hall: Imperial Shrine",
+              "tag": "Sermon",
+              "routine": "sermon_ic_wolverine_hall",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_valara filansi": {
+      "displayName": "Valara Filansi",
+      "description": "Sermon preacher, Ald Iuval, Temple (TR_Mainland), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"ald iuval, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ald Iuval, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Ald Iuval, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m3_giln ullor": {
+      "displayName": "Giln Ullor",
+      "description": "Sermon preacher, Almas Thirr, Monastery of St. Veloth (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"almas thirr, monastery of st. veloth\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Almas Thirr, Monastery of St. Veloth",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Almas Thirr, Monastery of St. Veloth",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m3_manyn llando": {
+      "displayName": "Manyn Llando",
+      "description": "Sermon preacher, Almas Thirr, Temple (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"almas thirr, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Almas Thirr, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Almas Thirr, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m4_tt_nalvs_andolin": {
+      "displayName": "Nalvs Andolin",
+      "description": "Sermon preacher, Bal Foyen, Temple (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"bal foyen, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Bal Foyen, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Bal Foyen, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_nivis serethran": {
+      "displayName": "Nivis Serethran",
+      "description": "Sermon preacher, Hlan Oek, Temple (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"hlan oek, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Hlan Oek, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Hlan Oek, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_traynili rovel": {
+      "displayName": "Traynili Rovel",
+      "description": "Sermon preacher, Narsis, Eight-Bones Temple (TR_Mainland), sermons-and-preachers set DFN. Runs sermon_dfn Sundays 05:00-14:00; schedule destination \"narsis, eight-bones temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, Eight-Bones Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Narsis, Eight-Bones Temple",
+              "tag": "Sermon",
+              "routine": "sermon_dfn",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_erver drinith": {
+      "displayName": "Erver Drinith",
+      "description": "Sermon preacher, Narsis, Shrine of the Hidden Saints (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"narsis, shrine of the hidden saints\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, Shrine of the Hidden Saints",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Narsis, Shrine of the Hidden Saints",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m1_ratagos": {
+      "displayName": "Ratagos",
+      "description": "Sermon preacher, Ranyon-ruhn, Temple (TR_Mainland), sermons-and-preachers set VC. Runs sermon_vc Sundays 05:00-14:00; schedule destination \"ranyon-ruhn, temple\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ranyon-ruhn, Temple",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Ranyon-ruhn, Temple",
+              "tag": "Sermon",
+              "routine": "sermon_vc",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m1_tarom": {
+      "displayName": "Tarom",
+      "description": "Sermon preacher, Firewatch, Grand Chapel of Akatosh (TR_Mainland), custom Imperial Cult corpus (snippet sermon_ic_firewatch_akatosh). Runs sermon_ic_firewatch_akatosh Sundays 05:00-14:00; schedule destination \"firewatch, grand chapel of akatosh\". Walks to his captured native anchor (bard stage pattern).",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Firewatch, Grand Chapel of Akatosh",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Firewatch, Grand Chapel of Akatosh",
+              "tag": "Sermon",
+              "routine": "sermon_ic_firewatch_akatosh",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        },
+        "default": {
+          "cell": "Firewatch, Grand Chapel of Akatosh"
+        }
+      }
+    },
+    "tr_m2_cantorius tramel": {
+      "displayName": "Cantorius Tramel",
+      "description": "Sermon preacher, Helnim, Chapel of Kynareth (TR_Mainland), custom Imperial Cult corpus (snippet sermon_ic_helnim_kynareth). Runs sermon_ic_helnim_kynareth Sundays 05:00-14:00; schedule destination \"helnim, chapel of kynareth\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Helnim, Chapel of Kynareth",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Helnim, Chapel of Kynareth",
+              "tag": "Sermon",
+              "routine": "sermon_ic_helnim_kynareth",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_maria afrana": {
+      "displayName": "Maria Afrana",
+      "description": "Sermon preacher, Hlerynhul, Chapel of Dibella (TR_Mainland), custom Imperial Cult corpus (snippet sermon_ic_hlerynhul_dibella). Runs sermon_ic_hlerynhul_dibella Sundays 05:00-14:00; schedule destination \"hlerynhul, chapel of dibella\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Hlerynhul, Chapel of Dibella",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Hlerynhul, Chapel of Dibella",
+              "tag": "Sermon",
+              "routine": "sermon_ic_hlerynhul_dibella",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_lysima venitus": {
+      "displayName": "Lysima Venitus",
+      "description": "Sermon preacher, Narsis, Chapel of Zenithar (TR_Mainland), custom Imperial Cult corpus (snippet sermon_ic_narsis_zenithar). Runs sermon_ic_narsis_zenithar Sundays 05:00-14:00; schedule destination \"narsis, chapel of zenithar\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, Chapel of Zenithar",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Narsis, Chapel of Zenithar",
+              "tag": "Sermon",
+              "routine": "sermon_ic_narsis_zenithar",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tr_m3_valacca prontia": {
+      "displayName": "Valacca Prontia",
+      "description": "Sermon preacher, Old Ebonheart, Grand Chapel of Talos (TR_Mainland), custom Imperial Cult corpus (snippet sermon_ic_old_ebonheart_talos). Runs sermon_ic_old_ebonheart_talos Sundays 05:00-14:00; schedule destination \"old ebonheart, grand chapel of talos\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Old Ebonheart, Grand Chapel of Talos",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Old Ebonheart, Grand Chapel of Talos",
+              "tag": "Sermon",
+              "routine": "sermon_ic_old_ebonheart_talos",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sky_qre_kw2_dadadar": {
+      "displayName": "Dada-Dar",
+      "description": "Sermon preacher, Karthwasten, Imperial Cult Chapel (Sky_Main), custom Imperial Cult corpus (snippet sermon_ic_karthwasten). Runs sermon_ic_karthwasten Sundays 05:00-14:00; schedule destination \"karthwasten, imperial cult chapel\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Karthwasten, Imperial Cult Chapel",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Karthwasten, Imperial Cult Chapel",
+              "tag": "Sermon",
+              "routine": "sermon_ic_karthwasten",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sky_qre_dse1_cypriana": {
+      "displayName": "Cypriana",
+      "description": "Sermon preacher, Taurus Hall, Imperial Cult Shrine (Sky_Main), custom Imperial Cult corpus (snippet sermon_ic_taurus_hall). Runs sermon_ic_taurus_hall Sundays 05:00-14:00; schedule destination \"taurus hall, imperial cult shrine\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Taurus Hall, Imperial Cult Shrine",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Taurus Hall, Imperial Cult Shrine",
+              "tag": "Sermon",
+              "routine": "sermon_ic_taurus_hall",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "pc_m1_caroleveltia": {
+      "displayName": "Carole Veltia",
+      "description": "Sermon preacher, Anvil, Temple of Dibella Estetica: Auditorium (Cyr_Main), custom Imperial Cult corpus (snippet sermon_ic_anvil_auditorium). Runs sermon_ic_anvil_auditorium Sundays 05:00-14:00; schedule destination \"anvil, temple of dibella estetica\".",
+      "inheritsNpcProfiles": [
+        "sermon_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Anvil, Temple of Dibella Estetica: Auditorium",
+        "patch": {
+          "Sunday": {
+            "9-14": {
+              "cell": "Anvil, Temple of Dibella Estetica: Auditorium",
+              "tag": "Sermon",
+              "routine": "sermon_ic_anvil_auditorium",
+              "routinePolicy": {
+                "cycle": true,
+                "role": "preacher",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "audience": {
+                  "kind": "sermon",
+                  "layout": "nave",
+                  "capacity": 8,
+                  "sweep": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

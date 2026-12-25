@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+furn_de_r_chair_03	meshes/vasit_furn_de_chair_03.nif	furn_de_r_chair_03	default	270	0	7	2	180	Vivec Library/Mehra Redoran chair yaw-270 visible-model correction from repeated intentional prints.	-85	-60	vivec	Vivec

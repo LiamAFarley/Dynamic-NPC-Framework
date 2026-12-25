@@ -1,0 +1,46 @@
+{
+  "buildings": {
+    "Hlan Oek, Council Club": {"exits": [
+        {"position": [-256, -128, 0]}
+    ]},
+    "Hlan Oek, Gedras Relvi's House": {"exits": [
+        {"position": [-256, -128, 0]}
+    ]},
+    "Hlan Oek, Guard Tower North": {"exits": [
+        {"position": [0, 0, 0]}
+    ]},
+    "Hlan Oek, Guard Tower South": {"exits": [
+        {"position": [3712, 3904, 15296]}
+    ]},
+    "Hlan Oek, Idera Bethendas: Slave Merchant": {"exits": [
+        {"position": [3616, 4128, 12288]}
+    ]},
+    "Hlan Oek, Keep: Top": {"exits": [
+        {"position": [5056, 4480, 15424]}
+    ]},
+    "Hlan Oek, Lantern's Depot": {"exits": [
+        {"position": [3776, 4224, 5440]}
+    ]},
+    "Hlan Oek, Lodyna Garer: Pawnbroker": {"exits": [
+        {"position": [1.51, 127.94, 0]}
+    ]},
+    "Hlan Oek, Morning Sun Cornerclub": {"exits": [
+        {"position": [4032, 3200, 15552]}
+    ]},
+    "Hlan Oek, Sathis Manor": {"exits": [
+        {"position": [0, 0, 0]}
+    ]},
+    "Hlan Oek, Shipbuilders and Sailors Hall": {"exits": [
+        {"position": [4992, 4032, 13888]},
+        {"position": [6016, 4544, 13888]},
+        {"position": [5632, 4672, 14144]},
+        {"position": [6016, 3520, 13888]}
+    ]},
+    "Hlan Oek, Valeyn Adas: Master-at-Arms": {"exits": [
+        {"position": [3968, 4160, 15680]}
+    ]},
+    "Hlan Oek, Varinisi Onosi's House": {"exits": [
+        {"position": [4160, 4224, 15411.79]}
+    ]}
+  }
+}

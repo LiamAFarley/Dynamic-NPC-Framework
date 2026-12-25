@@ -1,0 +1,2882 @@
+{
+  "locations": {
+    "interior_03e04782ac8612a6": {
+      "displayName": "Etana Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "etana egg mine"
+        ]
+      }
+    },
+    "interior_0735736ecf17abdd": {
+      "displayName": "Akamora, Varen-Salenith Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, varen-salenith egg mine"
+        ]
+      }
+    },
+    "interior_084c57d95cc7dfe1": {
+      "displayName": "Nanit-Kur Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanit-kur egg mine"
+        ]
+      }
+    },
+    "interior_092595ddcb9b035c": {
+      "displayName": "Madas-Zebba Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "madas-zebba egg mine"
+        ]
+      }
+    },
+    "interior_0c0ca6ebc7a90c6c": {
+      "displayName": "Vandasir Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vandasir egg mine"
+        ]
+      }
+    },
+    "interior_0e14791eaf2675c2": {
+      "displayName": "Gnisis, Eggmine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gnisis, eggmine"
+        ]
+      }
+    },
+    "interior_0f0ece642f6524de": {
+      "displayName": "Pulu-Asha Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pulu-asha egg mine"
+        ]
+      }
+    },
+    "interior_1637adc3917fb80e": {
+      "displayName": "Akamora, Indaren-Veri Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, indaren-veri egg mine"
+        ]
+      }
+    },
+    "interior_17f41b10f60b390c": {
+      "displayName": "Kulunut Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kulunut egg mine"
+        ]
+      }
+    },
+    "interior_1b71a64fab466bf9": {
+      "displayName": "Akamora, Abanidanon Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, abanidanon egg mine"
+        ]
+      }
+    },
+    "interior_1c2942d99484df58": {
+      "displayName": "Maelu Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "maelu egg mine"
+        ]
+      }
+    },
+    "interior_1fa20a22f09164d4": {
+      "displayName": "Tel Gilan, Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel gilan, egg mine"
+        ]
+      }
+    },
+    "interior_2645fcdafae5d0b0": {
+      "displayName": "Nethre-Pulu Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nethre-pulu egg mine"
+        ]
+      }
+    },
+    "interior_2681237507aac439": {
+      "displayName": "Tabiash Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tabiash egg mine"
+        ]
+      }
+    },
+    "interior_29012382d61dbefd": {
+      "displayName": "Etu-Saras Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "etu-saras egg mine"
+        ]
+      }
+    },
+    "interior_2b241371f17db8a1": {
+      "displayName": "Hlaalu Egg Mine, Lower Queen's Chamber",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mine__obj_mine_ore_vein"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, lower queen's chamber"
+        ]
+      }
+    },
+    "interior_2e9916a4fc8355e7": {
+      "displayName": "Rurvyn Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_noble"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "rurvyn egg mine"
+        ]
+      }
+    },
+    "interior_2fbecc33ce633829": {
+      "displayName": "Shulk Egg Mine, Mining Camp",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "shulk egg mine, mining camp"
+        ]
+      }
+    },
+    "interior_307aeefd0e965b8e": {
+      "displayName": "Hlaalu Egg Mine, Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, storage"
+        ]
+      }
+    },
+    "interior_31e7ecab964e1142": {
+      "displayName": "Dansudipat Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dansudipat egg mine"
+        ]
+      }
+    },
+    "interior_361e1fe8625ecc02": {
+      "displayName": "Sannisaran Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sannisaran egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_40927093984ede26": {
+      "displayName": "Munat Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mine__obj_mine_ore_vein"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty__obj_practice_on_dummy"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "munat egg mine"
+        ]
+      }
+    },
+    "interior_454301ec82879356": {
+      "displayName": "Jherun Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "jherun egg mine"
+        ]
+      }
+    },
+    "interior_4570a84265536d07": {
+      "displayName": "Ilu-Shuma Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ilu-shuma egg mine"
+        ]
+      }
+    },
+    "interior_45caee0ac1ee2b92": {
+      "displayName": "Eluba-Addon Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "eluba-addon egg mine"
+        ]
+      }
+    },
+    "interior_4ba2fa892eef0b61": {
+      "displayName": "Matus-Akin Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "matus-akin egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_50b8acf4a69fe9d3": {
+      "displayName": "Kaushaspi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kaushaspi egg mine"
+        ]
+      }
+    },
+    "interior_516ff04243cdb37d": {
+      "displayName": "TR_HOLD_Pulu-Asha Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tr_hold_pulu-asha egg mine"
+        ]
+      }
+    },
+    "interior_530a0aaab72b1636": {
+      "displayName": "Nanit-Kur Egg Mine, Central Chamber",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanit-kur egg mine, central chamber"
+        ]
+      }
+    },
+    "interior_56680327aecf13eb": {
+      "displayName": "Hlaalu Egg Mine, Lower Kwama Tunnels",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, lower kwama tunnels"
+        ]
+      }
+    },
+    "interior_5e35fea129aa97cd": {
+      "displayName": "Soludanni Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "soludanni egg mine"
+        ]
+      }
+    },
+    "interior_67f5ae5eafe45fcf": {
+      "displayName": "Geras Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "geras egg mine"
+        ]
+      }
+    },
+    "interior_6ec8985fafd6d01f": {
+      "displayName": "Vedas Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vedas egg mine"
+        ]
+      }
+    },
+    "interior_6fca22f0663d6a09": {
+      "displayName": "Belsabi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mine__obj_mine_ore_vein"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "belsabi egg mine"
+        ]
+      }
+    },
+    "interior_71cd7445113dac0a": {
+      "displayName": "Sannisaran Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sannisaran egg mine"
+        ]
+      }
+    },
+    "interior_725db9550529c927": {
+      "displayName": "Kapid-Namisat Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kapid-namisat egg mine"
+        ]
+      }
+    },
+    "interior_74adbc74c17f0e0c": {
+      "displayName": "Panabanit-Nimawia Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "panabanit-nimawia egg mine"
+        ]
+      }
+    },
+    "interior_7779ca9cf08c29e9": {
+      "displayName": "Sarimisun-Assa Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sarimisun-assa egg mine"
+        ]
+      }
+    },
+    "interior_8388ec3b4699126a": {
+      "displayName": "Ishal-Mul Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishal-mul egg mine"
+        ]
+      }
+    },
+    "interior_866014abec7fc6f4": {
+      "displayName": "Dansudipat Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dansudipat egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_8caf2df96eee8980": {
+      "displayName": "Neleni-Shalsar Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "neleni-shalsar egg mine"
+        ]
+      }
+    },
+    "interior_92737b3e6a291cf6": {
+      "displayName": "Darvonis Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_94ae253cdf17712e": {
+      "displayName": "Yama-Haddan Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "yama-haddan egg mine"
+        ]
+      }
+    },
+    "interior_95c381b7da7d1b21": {
+      "displayName": "Panud Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "panud egg mine"
+        ]
+      }
+    },
+    "interior_9c58bd615421b1a4": {
+      "displayName": "Hassat-Nirram Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mine__obj_mine_ore_vein"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hassat-nirram egg mine"
+        ]
+      }
+    },
+    "interior_a3765b0d181ed32b": {
+      "displayName": "Ahallaraddon Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahallaraddon egg mine"
+        ]
+      }
+    },
+    "interior_a43e0d7b41003b14": {
+      "displayName": "Darvonis Egg Mine, Mining Camp",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis egg mine, mining camp"
+        ]
+      }
+    },
+    "interior_ab82f723b14d99c0": {
+      "displayName": "Darvonis Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis egg mine"
+        ]
+      }
+    },
+    "interior_ab82fef20a798117": {
+      "displayName": "Pudai Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pudai egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_af3d3f26af116990": {
+      "displayName": "Adavrin Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "adavrin egg mine"
+        ]
+      }
+    },
+    "interior_b8c048b2be3587e6": {
+      "displayName": "Dallatsul Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dallatsul egg mine"
+        ]
+      }
+    },
+    "interior_bb38dae397150d0c": {
+      "displayName": "Puzur-Attin Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "puzur-attin egg mine"
+        ]
+      }
+    },
+    "interior_bc1ba16274b61696": {
+      "displayName": "Bin-Shual Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bin-shual egg mine"
+        ]
+      }
+    },
+    "interior_bfed5cbf5112b65f": {
+      "displayName": "Sinamusa Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sinamusa egg mine"
+        ]
+      }
+    },
+    "interior_c37a9cb8c7203e70": {
+      "displayName": "Omaynis, Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "omaynis, egg mine"
+        ]
+      }
+    },
+    "interior_c61a3bbf1652c6e5": {
+      "displayName": "Namidan Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "namidan egg mine"
+        ]
+      }
+    },
+    "interior_c62fe3403660c716": {
+      "displayName": "Herothran Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "herothran egg mine"
+        ]
+      }
+    },
+    "interior_cdf93a8cda5853d5": {
+      "displayName": "Hlaalu Egg Mine, Upper Queen's Chamber",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, upper queen's chamber"
+        ]
+      }
+    },
+    "interior_ced107690ce0ba90": {
+      "displayName": "Silkun-Tirlo Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "silkun-tirlo egg mine"
+        ]
+      }
+    },
+    "interior_d109e276b63075bb": {
+      "displayName": "Denaven-Zerabu Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "denaven-zerabu egg mine"
+        ]
+      }
+    },
+    "interior_d2062cbe0e58c56c": {
+      "displayName": "Pilnusibi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pilnusibi egg mine"
+        ]
+      }
+    },
+    "interior_d27329ba265a94a3": {
+      "displayName": "Denaven-Duladdon Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "denaven-duladdon egg mine"
+        ]
+      }
+    },
+    "interior_d54b5e6e4cb16a23": {
+      "displayName": "Enravel Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "enravel egg mine"
+        ]
+      }
+    },
+    "interior_d6164703a894c05e": {
+      "displayName": "Pryai-Nur Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mine__obj_mine_ore_vein"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pryai-nur egg mine"
+        ]
+      }
+    },
+    "interior_d98e30c427621339": {
+      "displayName": "Hawia Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hawia egg mine"
+        ]
+      }
+    },
+    "interior_d9abca8e83c68a49": {
+      "displayName": "Velonith, Muddunshipal Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "velonith, muddunshipal egg mine"
+        ]
+      }
+    },
+    "interior_dca818ca9299f7ed": {
+      "displayName": "Akamora, Tiranat-Parys Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, tiranat-parys egg mine"
+        ]
+      }
+    },
+    "interior_ddaaf076a7dea3a5": {
+      "displayName": "Ralit Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ralit egg mine"
+        ]
+      }
+    },
+    "interior_def16f5e905743ad": {
+      "displayName": "Sodri-Tilur Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sodri-tilur egg mine"
+        ]
+      }
+    },
+    "interior_dfa4d2aecc7dabee": {
+      "displayName": "Akamora, Aravel-Senim Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, aravel-senim egg mine"
+        ]
+      }
+    },
+    "interior_e1ec326dc40db983": {
+      "displayName": "Zunawi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zunawi egg mine"
+        ]
+      }
+    },
+    "interior_e55d6735f1c08c5a": {
+      "displayName": "Kaushaspi Egg Mine, Queen's Lair",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kaushaspi egg mine, queen's lair"
+        ]
+      }
+    },
+    "interior_e5b0f893caa193a6": {
+      "displayName": "Hlaalu Egg Mine, Upper Kwama Tunnels",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, upper kwama tunnels"
+        ]
+      }
+    },
+    "interior_e6738a2b91d394ba": {
+      "displayName": "Sasamsi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sasamsi egg mine"
+        ]
+      }
+    },
+    "interior_e7ef016871a4a3e8": {
+      "displayName": "Abebaal Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "abebaal egg mine"
+        ]
+      }
+    },
+    "interior_e982545fa45543b4": {
+      "displayName": "Gnisis, Lower Eggmine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gnisis, lower eggmine"
+        ]
+      }
+    },
+    "interior_ed19b1f06ff6ffd0": {
+      "displayName": "Ibdali-Shipsi Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ibdali-shipsi egg mine"
+        ]
+      }
+    },
+    "interior_f33265bd01d43a4a": {
+      "displayName": "Hlaalu Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine"
+        ]
+      }
+    },
+    "interior_f7aca1832a79e924": {
+      "displayName": "Matus-Akin Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "matus-akin egg mine"
+        ]
+      }
+    },
+    "interior_f95422f0537970ca": {
+      "displayName": "Maesa-Shammus Egg Mine",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_egg_mine__obj_harvest_kwama_eggs"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "maesa-shammus egg mine"
+        ]
+      }
+    },
+    "interior_fa012c64d0c59f64": {
+      "displayName": "Narsis, Egg Mine Storage",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, egg mine storage"
+        ]
+      }
+    }
+  },
+  "npcs": {
+    "dead random female": {
+      "cellEntries": {
+        "maelu egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "panabanit-nimawia egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "pudai egg mine, queen's lair": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dead random male": {
+      "cellEntries": {
+        "madas-zebba egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "sarimisun-assa egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "miner_dead00": {
+      "cellEntries": {
+        "eluba-addon egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "matus-akin egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "matus-akin egg mine, queen's lair": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "sinamusa egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "miner_dead01": {
+      "cellEntries": {
+        "matus-akin egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "matus-akin egg mine, queen's lair": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ],
+        "panabanit-nimawia egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_ungolfin": {
+      "cellEntries": {
+        "ilu-shuma egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "warrior dead 02": {
+      "cellEntries": {
+        "maesa-shammus egg mine": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

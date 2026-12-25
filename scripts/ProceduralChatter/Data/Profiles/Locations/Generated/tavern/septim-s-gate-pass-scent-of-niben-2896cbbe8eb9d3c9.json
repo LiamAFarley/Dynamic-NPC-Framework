@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_2896cbbe8eb9d3c9": {
+      "displayName": "Septim's Gate Pass, Scent of Niben",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "septim's gate pass, scent of niben"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

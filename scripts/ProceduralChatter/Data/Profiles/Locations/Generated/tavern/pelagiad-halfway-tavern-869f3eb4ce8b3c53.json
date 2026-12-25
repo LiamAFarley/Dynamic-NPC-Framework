@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_869f3eb4ce8b3c53": {
+      "displayName": "Pelagiad, Halfway Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pelagiad, halfway tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

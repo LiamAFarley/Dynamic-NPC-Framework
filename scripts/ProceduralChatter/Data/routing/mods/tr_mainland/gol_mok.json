@@ -1,0 +1,9 @@
+{
+  "buildings": {
+    "Gol Mok, Salvani Manor": {"exits": [
+        {"position": [4032, 3712, 12608]},
+        {"position": [4032, 4224, 12864]},
+        {"position": [4416, 3584, 12352]}
+    ]}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Cheers": {
+    "GenericCheers": {
+      "priority": 10,
+      "conditions": {},
+      "chunks": {
+        "Cheers": {
+          "speaker": 1,
+          "lines": [
+            { "type": "Generic", "pool": "Cheers", "next": "End" }
+          ]
+        }
+      }
+    },
+    "GenericJeers": {
+      "priority": 10,
+      "conditions": {},
+      "chunks": {
+        "Jeer": {
+          "speaker": 1,
+          "lines": [
+            { "type": "Generic", "pool": "Jeers", "next": "End" }
+          ]
+        }
+      }
+    }
+  }
+}

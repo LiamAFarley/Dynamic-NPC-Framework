@@ -1,0 +1,204 @@
+{
+  "UniqueSnippets": {
+    "Practice_Hit": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Good hit!",
+              "id": "Practice_Hit_01"
+            },
+            {
+              "text": "Well struck!",
+              "id": "Practice_Hit_02"
+            },
+            {
+              "text": "Better!",
+              "id": "Practice_Hit_03"
+            },
+            {
+              "text": "That's it!",
+              "id": "Practice_Hit_04"
+            },
+            {
+              "text": "Clean strike!",
+              "id": "Practice_Hit_05"
+            },
+            {
+              "text": "Nicely done!",
+              "id": "Practice_Hit_06"
+            },
+            {
+              "text": "There it is!",
+              "id": "Practice_Hit_07"
+            },
+            {
+              "text": "Now you have it!",
+              "id": "Practice_Hit_08"
+            }
+          ]
+        }
+      }
+    },
+    "Practice_Dodge": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Too slow!",
+              "id": "Practice_Dodge_01"
+            },
+            {
+              "text": "You left yourself open!",
+              "id": "Practice_Dodge_02"
+            },
+            {
+              "text": "Ah!",
+              "id": "Practice_Dodge_03"
+            },
+            {
+              "text": "Not today!",
+              "id": "Practice_Dodge_04"
+            },
+            {
+              "text": "Missed me!",
+              "id": "Practice_Dodge_05"
+            },
+            {
+              "text": "Watch your feet!",
+              "id": "Practice_Dodge_06"
+            },
+            {
+              "text": "Too far, too wide!",
+              "id": "Practice_Dodge_07"
+            }
+          ]
+        }
+      }
+    },
+    "Practice_Attack": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Keep your guard up!",
+              "id": "Practice_Attack_02"
+            },
+            {
+              "text": "Here I come!",
+              "id": "Practice_Attack_06"
+            },
+            {
+              "text": "Mind yourself!",
+              "id": "Practice_Attack_07"
+            },
+            {
+              "text": "Block that!",
+              "id": "Practice_Attack_08"
+            },
+            {
+              "text": "Stay sharp!",
+              "id": "Practice_Attack_09"
+            }
+          ]
+        }
+      }
+    },
+    "Practice_Taunt": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Again!",
+              "id": "Practice_Attack_01"
+            },
+            {
+              "text": "Swing harder!",
+              "id": "Practice_Attack_03"
+            },
+            {
+              "text": "Put some weight behind it!",
+              "id": "Practice_Attack_04"
+            },
+            {
+              "text": "Come on, try me!",
+              "id": "Practice_Attack_05"
+            }
+          ]
+        }
+      }
+    },
+    "Spar_Open": {
+      "priority": 100,
+      "chunks": {
+        "Open": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Ready yourself.",
+              "id": "Spar_Open_01"
+            },
+            {
+              "text": "Whenever you are.",
+              "id": "Spar_Open_02"
+            },
+            {
+              "text": "Let's see what you've learned.",
+              "id": "Spar_Open_03"
+            },
+            {
+              "text": "Show me.",
+              "id": "Spar_Open_05"
+            },
+            {
+              "text": "No holding back.",
+              "id": "Spar_Open_06"
+            }
+          ]
+        }
+      }
+    },
+    "Spar_Close": {
+      "priority": 100,
+      "chunks": {
+        "Close": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Well fought.",
+              "id": "Spar_Close_01"
+            },
+            {
+              "text": "Good bout.",
+              "id": "Spar_Close_02"
+            },
+            {
+              "text": "Again, another day.",
+              "id": "Spar_Close_03"
+            },
+            {
+              "text": "You're improving.",
+              "id": "Spar_Close_04"
+            },
+            {
+              "text": "That'll do for now.",
+              "id": "Spar_Close_05"
+            },
+            {
+              "text": "Well done.",
+              "id": "Spar_Close_06"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

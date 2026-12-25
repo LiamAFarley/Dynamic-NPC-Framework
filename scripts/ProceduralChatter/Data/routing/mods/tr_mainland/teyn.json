@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Teyn, Bola Rervam's Shack": {"exits": [
+        {"position": [307.27, 148.34, -21.48]}
+    ]},
+    "Teyn, Lighthouse": {"exits": [
+        {"position": [4016, 3712, 15252.03]}
+    ]}
+  }
+}

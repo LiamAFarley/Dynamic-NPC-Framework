@@ -1,0 +1,5402 @@
+{
+  "store_counter_buy": {
+    "schemaVersion": 1,
+    "tags": ["shopping"],
+    "interruptsSolo": true,
+    "posture": "stand",
+    "description": "A customer walks up to the merchant and asks for the kind of ware the shop sells. The merchant has none left, or produces one, holds it up and either passes it over for payment or puts it away when the customer declines.",
+    "roles": {
+      "buyer": {
+        "required": true
+      },
+      "merchant": {
+        "required": true,
+        "resolve": {
+          "service": [
+            "publican",
+            "trader"
+          ],
+          "maxDistance": 4096,
+          "requireStanding": true
+        }
+      }
+    },
+    "props": {
+      "ware_potions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_potion_cheap_01.nif",
+          "meshes/m/misc_potion_standard_01.nif",
+          "meshes/m/misc_potion_quality_01.nif",
+          "meshes/m/misc_potion_exclusive_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_potion_cheap_01.nif": {
+            "translation": [
+              6.5926,
+              16.723,
+              0.0009
+            ],
+            "rotation": [
+              -90.0004,
+              -100.0,
+              -7.9996
+            ]
+          },
+          "meshes/m/misc_potion_standard_01.nif": {
+            "translation": [
+              6.3402,
+              14.9266,
+              0.0009
+            ],
+            "rotation": [
+              -90.0004,
+              -100.0,
+              -7.9996
+            ]
+          },
+          "meshes/m/misc_potion_quality_01.nif": {
+            "translation": [
+              6.1349,
+              13.4663,
+              0.0009
+            ],
+            "rotation": [
+              -90.0004,
+              -100.0,
+              -7.9996
+            ]
+          },
+          "meshes/m/misc_potion_exclusive_01.nif": {
+            "translation": [
+              6.5926,
+              16.723,
+              0.0009
+            ],
+            "rotation": [
+              -90.0004,
+              -100.0,
+              -7.9996
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_potions",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_potion_cheap_01.nif",
+              "rule": "rest",
+              "type": "Potion",
+              "centre": [
+                0.0115,
+                0.014,
+                0.2428
+              ],
+              "size": [
+                7.8499,
+                7.84,
+                16.4179
+              ]
+            }
+          ]
+        }
+      },
+      "ware_ingredients": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_saltrice_01.nif",
+          "meshes/n/ingred_comberry_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_saltrice_01.nif": {
+            "translation": [
+              4.5623,
+              2.2842,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/n/ingred_comberry_01.nif": {
+            "translation": [
+              4.5615,
+              1.2918,
+              0.1152
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_ingredients",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_saltrice_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                -0.0
+              ],
+              "size": [
+                2.221,
+                10.1815,
+                0.9963
+              ]
+            }
+          ]
+        }
+      },
+      "ware_alchemy_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_mortarpestle_a_01.nif",
+          "meshes/m/misc_mortarpestle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_mortarpestle_a_01.nif": {
+            "translation": [
+              4.3392,
+              0.6965,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_mortarpestle_01.nif": {
+            "translation": [
+              4.334,
+              0.6597,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_alchemy_tools",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_mortarpestle_a_01.nif",
+              "rule": "rest",
+              "type": "Apparatus",
+              "centre": [
+                0.2001,
+                -0.0777,
+                5.9407
+              ],
+              "size": [
+                11.0545,
+                10.0638,
+                5.5113
+              ]
+            }
+          ]
+        }
+      },
+      "ware_clothing": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/c/c_m_shirt_gnd_common01.nif",
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif",
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif",
+          "meshes/c/c_common_wool01shirtgnd.nif",
+          "meshes/c/c_m_pants_gnd_common01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/c/c_m_shirt_gnd_common01.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif": {
+            "translation": [
+              2.3669,
+              13.8241,
+              -3.3609
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_common_wool01shirtgnd.nif": {
+            "translation": [
+              3.0368,
+              13.7575,
+              -3.3378
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_pants_gnd_common01.nif": {
+            "translation": [
+              2.8361,
+              13.192,
+              1.6261
+            ],
+            "rotation": [
+              73.6525,
+              83.0294,
+              68.0876
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "meshFromTarget": "stock_clothing",
+        "worldScale": {
+          "basis": [
+            0,
+            0,
+            0
+          ]
+        },
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/c/c_m_shirt_gnd_common01.nif",
+              "rule": "rest",
+              "type": "Clothing",
+              "centre": [
+                0.0,
+                0.0,
+                3.4263
+              ],
+              "size": [
+                9.9472,
+                13.4892,
+                3.4522
+              ]
+            }
+          ]
+        }
+      },
+      "ware_helmets": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_helm_01.nif",
+          "meshes/a/a_steel_helmet.nif",
+          "meshes/a/a_helm_silver.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_helm_01.nif": {
+            "translation": [
+              8.6026,
+              7.8782,
+              -1.2207
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_steel_helmet.nif": {
+            "translation": [
+              4.969,
+              10.1807,
+              0.2829
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_helm_silver.nif": {
+            "translation": [
+              4.8794,
+              6.9795,
+              0.1371
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_helmets",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_helm_01.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0754,
+                3.4451,
+                -0.15
+              ],
+              "size": [
+                7.0351,
+                11.3182,
+                8.7481
+              ]
+            }
+          ]
+        }
+      },
+      "ware_cuirasses": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_cuirass_gnd.nif",
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif",
+          "meshes/a/a_bonemold_cuirass_gnd.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_cuirass_gnd.nif": {
+            "translation": [
+              11.9868,
+              12.8675,
+              -3.0304
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif": {
+            "translation": [
+              11.2139,
+              12.935,
+              -2.9765
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_bonemold_cuirass_gnd.nif": {
+            "translation": [
+              10.1145,
+              13.0442,
+              -3.0142
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "meshFromTarget": "stock_cuirasses",
+        "worldScale": {
+          "basis": [
+            0,
+            0,
+            0
+          ],
+          "keep": [
+            "x"
+          ]
+        },
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_cuirass_gnd.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0,
+                0.5939,
+                5.5472
+              ],
+              "size": [
+                12.3645,
+                17.8206,
+                5.8281
+              ]
+            }
+          ]
+        }
+      },
+      "ware_weapons": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/w/w_iron_dagger.nif",
+          "meshes/w/w_silver_dagger.nif",
+          "meshes/w/w_dagger_chitin.nif"
+        ],
+        "meshTransforms": {
+          "meshes/w/w_iron_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_silver_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_dagger_chitin.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_weapons",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/w/w_iron_dagger.nif",
+              "rule": "origin",
+              "type": "Weapon"
+            }
+          ]
+        }
+      },
+      "ware_books": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_octavo_01.nif",
+          "meshes/m/text_octavo_03.nif",
+          "meshes/m/text_octavo_06.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_octavo_01.nif": {
+            "translation": [
+              4.5784,
+              2.3905,
+              0.0009
+            ],
+            "rotation": [
+              -90.0,
+              -10.0,
+              -8.0
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_03.nif": {
+            "translation": [
+              0.6347,
+              2.9448,
+              -0.7013
+            ],
+            "rotation": [
+              -90.0,
+              -10.0,
+              -8.0
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_06.nif": {
+            "translation": [
+              4.5784,
+              2.3906,
+              0.0009
+            ],
+            "rotation": [
+              -90.0,
+              -10.0,
+              -8.0
+            ],
+            "scale": 0.5
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_books",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_octavo_01.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                0.1108,
+                -0.0033,
+                0.0
+              ],
+              "size": [
+                18.5061,
+                16.1001,
+                3.0081
+              ]
+            }
+          ]
+        }
+      },
+      "ware_scrolls": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_scroll_02.nif",
+          "meshes/m/text_paper_roll_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_scroll_02.nif": {
+            "translation": [
+              4.3687,
+              0.9065,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/text_paper_roll_01.nif": {
+            "translation": [
+              4.4139,
+              1.2285,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_scrolls",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_scroll_02.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                -0.0128,
+                0.0043,
+                3.2389
+              ],
+              "size": [
+                17.8987,
+                6.9681,
+                3.2394
+              ]
+            }
+          ]
+        }
+      },
+      "ware_enchanting": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_soulgem_petty.nif",
+          "meshes/m/misc_soulgem_lesser.nif",
+          "meshes/m/misc_soulgem_common.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_soulgem_petty.nif": {
+            "translation": [
+              4.6114,
+              2.6338,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_lesser.nif": {
+            "translation": [
+              4.6999,
+              3.2635,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_common.nif": {
+            "translation": [
+              4.7109,
+              3.3416,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_enchanting",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_soulgem_petty.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                1.6636,
+                5.846,
+                1.7492
+              ]
+            }
+          ]
+        }
+      },
+      "ware_pawnbroker": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/pick_apprentice_01.nif",
+          "meshes/m/probe_apprentice_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/pick_apprentice_01.nif": {
+            "translation": [
+              4.4242,
+              1.3016,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/probe_apprentice_01.nif": {
+            "translation": [
+              4.4293,
+              1.3381,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_pawnbroker",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/pick_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Lockpick",
+              "centre": [
+                0.0,
+                0.0,
+                0.3846
+              ],
+              "size": [
+                0.6751,
+                11.0008,
+                0.3886
+              ]
+            },
+            {
+              "from": "meshes/m/probe_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Probe",
+              "centre": [
+                -0.0016,
+                -0.0066,
+                0.3846
+              ],
+              "size": [
+                1.7559,
+                10.1553,
+                0.4254
+              ]
+            }
+          ]
+        }
+      },
+      "ware_repair_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_hammer10.nif",
+          "meshes/m/repair_journeyman_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_hammer10.nif": {
+            "translation": [
+              4.257,
+              0.2597,
+              0.0154
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/repair_journeyman_01.nif": {
+            "translation": [
+              4.1182,
+              -0.7517,
+              0.0588
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_repair_tools",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_hammer10.nif",
+              "rule": "rest",
+              "type": "Repair",
+              "centre": [
+                0.0005,
+                0.0257,
+                1.8764
+              ],
+              "size": [
+                7.0,
+                17.4296,
+                3.2253
+              ]
+            }
+          ]
+        }
+      },
+      "ware_provisions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_bread_01.nif",
+          "meshes/n/ingred_scuttle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_bread_01.nif": {
+            "translation": [
+              4.7892,
+              3.8991,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_scuttle_01.nif": {
+            "translation": [
+              4.3106,
+              0.4935,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_provisions",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_bread_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                12.99,
+                4.8741,
+                3.427
+              ]
+            }
+          ]
+        }
+      },
+      "ware_general": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_com_wood_cup_01.nif",
+          "meshes/m/misc_com_wood_bowl_01.nif",
+          "meshes/m/misc_redware_cup.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_com_wood_cup_01.nif": {
+            "translation": [
+              5.2028,
+              6.8414,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_com_wood_bowl_01.nif": {
+            "translation": [
+              4.6524,
+              2.9253,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_redware_cup.nif": {
+            "translation": [
+              4.9791,
+              5.2503,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_general",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_com_wood_cup_01.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                -0.1408,
+                0.0,
+                0.0
+              ],
+              "size": [
+                4.529,
+                4.4645,
+                6.5982
+              ]
+            }
+          ]
+        }
+      },
+      "ware_minerals": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_rawebony_01.nif",
+          "meshes/n/ingred_diamond_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_rawebony_01.nif": {
+            "translation": [
+              4.5522,
+              2.2126,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_diamond_01.nif": {
+            "translation": [
+              4.5814,
+              2.4202,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_minerals",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_rawebony_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                3.1658,
+                4.5235,
+                1.524
+              ]
+            }
+          ]
+        }
+      },
+      "purse_trade_buyer": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_purse_trade_buyer_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "purse_trade_receiver": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_purse_trade_receiver_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "purse_tied": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_purse_tied.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "purse_open": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_purse_open.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "coins_give": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_give.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "coins_receive": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_receive.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "shelf_potions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_potion_cheap_01.nif",
+          "meshes/m/misc_potion_standard_01.nif",
+          "meshes/m/misc_potion_quality_01.nif",
+          "meshes/m/misc_potion_exclusive_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_potion_cheap_01.nif": {
+            "translation": [
+              6.753579,
+              2.053971,
+              -12.633198
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_standard_01.nif": {
+            "translation": [
+              6.775797,
+              2.061062,
+              -10.286617
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_quality_01.nif": {
+            "translation": [
+              6.770265,
+              2.045166,
+              -8.820201
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_exclusive_01.nif": {
+            "translation": [
+              6.767985,
+              2.042885,
+              -12.0944
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          }
+        },
+        "meshFromTarget": "stock_potions",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_potion_cheap_01.nif",
+              "rule": "top",
+              "type": "Potion",
+              "centre": [
+                0.0115,
+                0.014,
+                0.2428
+              ],
+              "size": [
+                7.8499,
+                7.84,
+                16.4179
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_ingredients": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_saltrice_01.nif",
+          "meshes/n/ingred_comberry_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_saltrice_01.nif": {
+            "translation": [
+              4.5623,
+              2.2842,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/n/ingred_comberry_01.nif": {
+            "translation": [
+              4.5615,
+              1.2918,
+              0.1152
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_ingredients",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_saltrice_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                -0.0
+              ],
+              "size": [
+                2.221,
+                10.1815,
+                0.9963
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_alchemy_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_mortarpestle_a_01.nif",
+          "meshes/m/misc_mortarpestle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_mortarpestle_a_01.nif": {
+            "translation": [
+              4.3392,
+              0.6965,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_mortarpestle_01.nif": {
+            "translation": [
+              4.334,
+              0.6597,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "stock_alchemy_tools",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_mortarpestle_a_01.nif",
+              "rule": "rest",
+              "type": "Apparatus",
+              "centre": [
+                0.2001,
+                -0.0777,
+                5.9407
+              ],
+              "size": [
+                11.0545,
+                10.0638,
+                5.5113
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_clothing": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/c/c_m_shirt_gnd_common01.nif",
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif",
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif",
+          "meshes/c/c_common_wool01shirtgnd.nif",
+          "meshes/c/c_m_pants_gnd_common01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/c/c_m_shirt_gnd_common01.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif": {
+            "translation": [
+              2.3669,
+              13.8241,
+              -3.3609
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_common_wool01shirtgnd.nif": {
+            "translation": [
+              3.0368,
+              13.7575,
+              -3.3378
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_pants_gnd_common01.nif": {
+            "translation": [
+              2.8361,
+              13.192,
+              1.6261
+            ],
+            "rotation": [
+              73.6525,
+              83.0294,
+              68.0876
+            ]
+          }
+        },
+        "meshFromTarget": "stock_clothing",
+        "worldScale": {
+          "basis": [
+            -6.471,
+            2.596,
+            95.4177
+          ],
+          "keep": [
+            "x"
+          ]
+        },
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/c/c_m_shirt_gnd_common01.nif",
+              "rule": "rest",
+              "type": "Clothing",
+              "centre": [
+                0.0,
+                0.0,
+                3.4263
+              ],
+              "size": [
+                9.9472,
+                13.4892,
+                3.4522
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_helmets": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_helm_01.nif",
+          "meshes/a/a_steel_helmet.nif",
+          "meshes/a/a_helm_silver.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_helm_01.nif": {
+            "translation": [
+              8.6026,
+              7.8782,
+              -1.2207
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_steel_helmet.nif": {
+            "translation": [
+              4.969,
+              10.1807,
+              0.2829
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_helm_silver.nif": {
+            "translation": [
+              4.8794,
+              6.9795,
+              0.1371
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_helmets",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_helm_01.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0754,
+                3.4451,
+                -0.15
+              ],
+              "size": [
+                7.0351,
+                11.3182,
+                8.7481
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_cuirasses": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_cuirass_gnd.nif",
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif",
+          "meshes/a/a_bonemold_cuirass_gnd.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_cuirass_gnd.nif": {
+            "translation": [
+              11.9868,
+              12.8675,
+              -3.0304
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif": {
+            "translation": [
+              11.2139,
+              12.935,
+              -2.9765
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_bonemold_cuirass_gnd.nif": {
+            "translation": [
+              10.1145,
+              13.0442,
+              -3.0142
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          }
+        },
+        "meshFromTarget": "stock_cuirasses",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_cuirass_gnd.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0,
+                0.5939,
+                5.5472
+              ],
+              "size": [
+                12.3645,
+                17.8206,
+                5.8281
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_weapons": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/w/w_iron_dagger.nif",
+          "meshes/w/w_silver_dagger.nif",
+          "meshes/w/w_dagger_chitin.nif"
+        ],
+        "meshTransforms": {
+          "meshes/w/w_iron_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_silver_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_dagger_chitin.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_weapons",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/w/w_iron_dagger.nif",
+              "rule": "origin",
+              "type": "Weapon"
+            }
+          ]
+        }
+      },
+      "shelf_books": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_octavo_01.nif",
+          "meshes/m/text_octavo_03.nif",
+          "meshes/m/text_octavo_06.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_octavo_01.nif": {
+            "translation": [
+              9.168,
+              8.5471,
+              5.1471
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_03.nif": {
+            "translation": [
+              9.5853,
+              8.1551,
+              1.1441
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_06.nif": {
+            "translation": [
+              9.3643,
+              8.9368,
+              4.8419
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          }
+        },
+        "meshFromTarget": "stock_books",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_octavo_01.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                0.1108,
+                -0.0033,
+                0.0
+              ],
+              "size": [
+                18.5061,
+                16.1001,
+                3.0081
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_scrolls": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_scroll_02.nif",
+          "meshes/m/text_paper_roll_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_scroll_02.nif": {
+            "translation": [
+              4.3687,
+              0.9065,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/text_paper_roll_01.nif": {
+            "translation": [
+              4.4139,
+              1.2285,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "stock_scrolls",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_scroll_02.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                -0.0128,
+                0.0043,
+                3.2389
+              ],
+              "size": [
+                17.8987,
+                6.9681,
+                3.2394
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_enchanting": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_soulgem_petty.nif",
+          "meshes/m/misc_soulgem_lesser.nif",
+          "meshes/m/misc_soulgem_common.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_soulgem_petty.nif": {
+            "translation": [
+              4.6114,
+              2.6338,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_lesser.nif": {
+            "translation": [
+              4.6999,
+              3.2635,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_common.nif": {
+            "translation": [
+              4.7109,
+              3.3416,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_enchanting",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_soulgem_petty.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                1.6636,
+                5.846,
+                1.7492
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_pawnbroker": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/pick_apprentice_01.nif",
+          "meshes/m/probe_apprentice_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/pick_apprentice_01.nif": {
+            "translation": [
+              4.4242,
+              1.3016,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/probe_apprentice_01.nif": {
+            "translation": [
+              4.4293,
+              1.3381,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_pawnbroker",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/pick_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Lockpick",
+              "centre": [
+                0.0,
+                0.0,
+                0.3846
+              ],
+              "size": [
+                0.6751,
+                11.0008,
+                0.3886
+              ]
+            },
+            {
+              "from": "meshes/m/probe_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Probe",
+              "centre": [
+                -0.0016,
+                -0.0066,
+                0.3846
+              ],
+              "size": [
+                1.7559,
+                10.1553,
+                0.4254
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_repair_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_hammer10.nif",
+          "meshes/m/repair_journeyman_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_hammer10.nif": {
+            "translation": [
+              4.257,
+              0.2597,
+              0.0154
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/repair_journeyman_01.nif": {
+            "translation": [
+              4.1182,
+              -0.7517,
+              0.0588
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_repair_tools",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_hammer10.nif",
+              "rule": "rest",
+              "type": "Repair",
+              "centre": [
+                0.0005,
+                0.0257,
+                1.8764
+              ],
+              "size": [
+                7.0,
+                17.4296,
+                3.2253
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_provisions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_bread_01.nif",
+          "meshes/n/ingred_scuttle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_bread_01.nif": {
+            "translation": [
+              4.7892,
+              3.8991,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_scuttle_01.nif": {
+            "translation": [
+              4.3106,
+              0.4935,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "stock_provisions",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_bread_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                12.99,
+                4.8741,
+                3.427
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_general": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_com_wood_cup_01.nif",
+          "meshes/m/misc_com_wood_bowl_01.nif",
+          "meshes/m/misc_redware_cup.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_com_wood_cup_01.nif": {
+            "translation": [
+              5.2028,
+              6.8414,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_com_wood_bowl_01.nif": {
+            "translation": [
+              4.6524,
+              2.9253,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_redware_cup.nif": {
+            "translation": [
+              4.9791,
+              5.2503,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "stock_general",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_com_wood_cup_01.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                -0.1408,
+                0.0,
+                0.0
+              ],
+              "size": [
+                4.529,
+                4.4645,
+                6.5982
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_minerals": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_rawebony_01.nif",
+          "meshes/n/ingred_diamond_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_rawebony_01.nif": {
+            "translation": [
+              4.5522,
+              2.2126,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_diamond_01.nif": {
+            "translation": [
+              4.5814,
+              2.4202,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "stock_minerals",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_rawebony_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                3.1658,
+                4.5235,
+                1.524
+              ]
+            }
+          ]
+        }
+      },
+      "ware_drinks": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/potion_local_brew_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/potion_local_brew_01.nif": {
+            "translation": [
+              5.9828,
+              12.3836,
+              0.0009
+            ],
+            "rotation": [
+              -90.0004,
+              -100.0,
+              -7.9996
+            ]
+          }
+        },
+        "pickMeshOnce": true,
+        "fixedScale": true,
+        "meshFromTarget": "stock_drinks",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/potion_local_brew_01.nif",
+              "rule": "rest",
+              "type": "Potion",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                8.0326,
+                8.0225,
+                11.7952
+              ]
+            }
+          ]
+        }
+      },
+      "shelf_drinks": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_com_bottle_01.nif",
+          "meshes/n/potion_local_brew_01.nif",
+          "meshes/n/potion_comberry_brandy_01.nif",
+          "meshes/n/potion_cyro_whiskey_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_com_bottle_01.nif": {
+            "translation": [
+              6.7683,
+              2.0432,
+              -11.6423
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_local_brew_01.nif": {
+            "translation": [
+              6.770998,
+              2.045899,
+              -7.767702
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_comberry_brandy_01.nif": {
+            "translation": [
+              6.770098,
+              2.044999,
+              -9.059801
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_cyro_whiskey_01.nif": {
+            "translation": [
+              6.773517,
+              2.04842,
+              -4.148304
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          }
+        },
+        "meshFromTarget": "stock_drinks",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_com_bottle_01.nif",
+              "rule": "top",
+              "type": "Miscellaneous",
+              "centre": [
+                -0.0,
+                -0.0,
+                -0.0
+              ],
+              "size": [
+                5.8316,
+                5.8243,
+                15.6698
+              ]
+            },
+            {
+              "from": "meshes/n/potion_local_brew_01.nif",
+              "rule": "top",
+              "type": "Potion",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                8.0326,
+                8.0225,
+                11.7952
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "targets": {
+      "stock_potions": {
+        "keysFrom": "store_browse_buy.stock_potions",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_ingredients": {
+        "keysFrom": "store_browse_buy.stock_ingredients",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_alchemy_tools": {
+        "keysFrom": "store_browse_buy.stock_alchemy_tools",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_clothing": {
+        "keysFrom": "store_browse_buy.stock_clothing",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_helmets": {
+        "keysFrom": "store_browse_buy.stock_helmets",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_cuirasses": {
+        "keysFrom": "store_browse_buy.stock_cuirasses",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_weapons": {
+        "keysFrom": "store_browse_buy.stock_weapons",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_books": {
+        "keysFrom": "store_browse_buy.stock_books",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_scrolls": {
+        "keysFrom": "store_browse_buy.stock_scrolls",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_enchanting": {
+        "keysFrom": "store_browse_buy.stock_enchanting",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_pawnbroker": {
+        "keysFrom": "store_browse_buy.stock_pawnbroker",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_repair_tools": {
+        "keysFrom": "store_browse_buy.stock_repair_tools",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_provisions": {
+        "keysFrom": "store_browse_buy.stock_provisions",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_general": {
+        "keysFrom": "store_browse_buy.stock_general",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_minerals": {
+        "keysFrom": "store_browse_buy.stock_minerals",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      },
+      "stock_drinks": {
+        "keysFrom": "store_browse_buy.stock_drinks",
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      }
+    },
+    "steps": [
+      {
+        "id": "approach",
+        "role": "buyer",
+        "action": "moveTo",
+        "anchor": "merchant",
+        "meet": {
+          "spacing": 32
+        },
+        "arriveDistance": 25,
+        "timeout": 45,
+        "onFailure": "abort"
+      },
+      {
+        "id": "buyer_face",
+        "role": "buyer",
+        "action": "orient",
+        "toward": "merchant",
+        "timeout": 8,
+        "onFailure": "abort"
+      },
+      {
+        "id": "merchant_face",
+        "role": "merchant",
+        "action": "orient",
+        "toward": "buyer",
+        "timeout": 8,
+        "onFailure": "abort"
+      },
+      {
+        "id": "faced",
+        "action": "barrier",
+        "waitFor": [
+          "buyer_face",
+          "merchant_face"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "greet",
+        "role": "merchant",
+        "action": "speak",
+        "snippet": "Merchant_Greet",
+        "chunk": "Greet",
+        "focus": false,
+        "timeout": 10,
+        "onFailure": "skip",
+        "chance": 60
+      },
+      {
+        "id": "greeted",
+        "action": "barrier",
+        "waitFor": [
+          "greet"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "skip"
+      },
+      {
+        "template": "ware_choice"
+      },
+      {
+        "template": "counter_ask"
+      },
+      {
+        "template": "ware_offer"
+      },
+      {
+        "template": "shop_handoff"
+      },
+      {
+        "template": "payment"
+      },
+      {
+        "id": "merchant_face_back",
+        "role": "merchant",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "walk_back",
+        "role": "buyer",
+        "action": "moveTo",
+        "timeout": 60,
+        "onFailure": "skip",
+        "return": true
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "inventoryPolicy": "disabled",
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "stepTemplates": {
+      "ware_choice": {
+        "stepsFrom": "store_request_handoff.ware_choice",
+        "rows": [
+          {
+            "key": "ask",
+            "first": "ask_",
+            "none": "ask_general"
+          }
+        ]
+      },
+      "counter_ask": {
+        "rows": [
+          {
+            "key": "potions",
+            "chunk": "Potions"
+          },
+          {
+            "key": "ingredients",
+            "chunk": "Ingredients"
+          },
+          {
+            "key": "alchemy_tools",
+            "chunk": "AlchemyTools"
+          },
+          {
+            "key": "clothing",
+            "chunk": "Clothing"
+          },
+          {
+            "key": "helmets",
+            "chunk": "Helmets"
+          },
+          {
+            "key": "cuirasses",
+            "chunk": "Cuirasses"
+          },
+          {
+            "key": "weapons",
+            "chunk": "Weapons"
+          },
+          {
+            "key": "books",
+            "chunk": "Books"
+          },
+          {
+            "key": "scrolls",
+            "chunk": "Scrolls"
+          },
+          {
+            "key": "enchanting",
+            "chunk": "SoulGems"
+          },
+          {
+            "key": "pawnbroker",
+            "chunk": "PawnTools"
+          },
+          {
+            "key": "repair_tools",
+            "chunk": "RepairTools"
+          },
+          {
+            "key": "provisions",
+            "chunk": "Provisions"
+          },
+          {
+            "key": "drinks",
+            "chunk": "Provisions"
+          },
+          {
+            "key": "general",
+            "chunk": "Housewares"
+          },
+          {
+            "key": "minerals",
+            "chunk": "Minerals"
+          }
+        ],
+        "steps": [
+          {
+            "id": "ask_{key}",
+            "role": "buyer",
+            "action": "speak",
+            "snippet": "Shop_Buyer_Request",
+            "chunk": "{row.chunk}",
+            "timeout": 10,
+            "focus": false,
+            "onFailure": "skip"
+          },
+          {
+            "id": "asked_{key}",
+            "action": "barrier",
+            "waitFor": [
+              "ask_{key}"
+            ],
+            "quorum": "all",
+            "timeout": 20,
+            "onTimeout": "skip"
+          },
+          {
+            "id": "ask_deal_{key}",
+            "action": "branch",
+            "choose": {
+              "type": "weighted",
+              "branches": [
+                {
+                  "weight": 7,
+                  "next": "fetch_{key}"
+                },
+                {
+                  "weight": 1,
+                  "next": "ask_none_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ask_none_{key}",
+            "role": "merchant",
+            "action": "speak",
+            "snippet": "Shop_Merchant_NoStock",
+            "chunk": "NoStock",
+            "timeout": 10,
+            "focus": false,
+            "onFailure": "skip"
+          },
+          {
+            "id": "ask_noned_{key}",
+            "action": "barrier",
+            "waitFor": [
+              "ask_none_{key}"
+            ],
+            "quorum": "all",
+            "timeout": 20,
+            "onTimeout": "skip"
+          },
+          {
+            "id": "ask_noack_{key}",
+            "role": "buyer",
+            "action": "speak",
+            "snippet": "Shop_Acknowledge",
+            "chunk": "Ack",
+            "timeout": 10,
+            "focus": false,
+            "onFailure": "skip"
+          },
+          {
+            "id": "ask_noacked_{key}",
+            "action": "barrier",
+            "waitFor": [
+              "ask_noack_{key}"
+            ],
+            "quorum": "all",
+            "timeout": 20,
+            "onTimeout": "skip",
+            "next": "merchant_face_back"
+          }
+        ]
+      },
+      "ware_offer": {
+        "stepsFrom": "store_request_handoff.ware_offer",
+        "rows": [
+          {
+            "key": "fetch_potions",
+            "kind": "potions",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Potions",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_bottle_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_potions",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Potions",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_bottle_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_potions",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_ingredients",
+            "kind": "ingredients",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Ingredients",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_ingredients",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Ingredients",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_ingredients",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_alchemy_tools",
+            "kind": "alchemy_tools",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "AlchemyTools",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_alchemy_tools",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "AlchemyTools",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_alchemy_tools",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_clothing",
+            "kind": "clothing",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Clothing",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_two_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_clothing",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Clothing",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_two_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_clothing",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_helmets",
+            "kind": "helmets",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Helmets",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_helmets",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Helmets",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_helmets",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_cuirasses",
+            "kind": "cuirasses",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Cuirasses",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_two_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_cuirasses",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Cuirasses",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_two_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_cuirasses",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_two_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_weapons",
+            "kind": "weapons",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Weapons",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_weapons",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Weapons",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_weapons",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_books",
+            "kind": "books",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Books",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_book_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_books",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Books",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_book_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_book_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_books",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_book_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_book_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_scrolls",
+            "kind": "scrolls",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Scrolls",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_scrolls",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Scrolls",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_scrolls",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_enchanting",
+            "kind": "enchanting",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "SoulGems",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_enchanting",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "SoulGems",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_enchanting",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_pawnbroker",
+            "kind": "pawnbroker",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "PawnTools",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_pawnbroker",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "PawnTools",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_pawnbroker",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_repair_tools",
+            "kind": "repair_tools",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "RepairTools",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_repair_tools",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "RepairTools",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_repair_tools",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_provisions",
+            "kind": "provisions",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Provisions",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_provisions",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Provisions",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_provisions",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_drinks",
+            "kind": "drinks",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Provisions",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_bottle_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_drinks",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Provisions",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_bottle_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_drinks",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_bottle_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_general",
+            "kind": "general",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Housewares",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_general",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Housewares",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_general",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          },
+          {
+            "key": "fetch_minerals",
+            "kind": "minerals",
+            "draw": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Reply",
+                "chunk": "Minerals",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_reach",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_draw",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "cues": [
+                      {
+                        "at": 0.0,
+                        "action": "prop.attach",
+                        "ref": "shelf_minerals",
+                        "atKey": "attach",
+                        "persist": true
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "show": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Merchant_Show",
+                "chunk": "Minerals",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "away": [
+              {
+                "action": "speak",
+                "snippet": "Shop_Acknowledge",
+                "chunk": "Ack",
+                "timeout": 10
+              },
+              {
+                "action": "group",
+                "timeout": 30,
+                "steps": [
+                  {
+                    "action": "animate",
+                    "animation": "pc_inspect_one_r_stow",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 15,
+                    "keepPlaying": true,
+                    "cues": [
+                      {
+                        "at": 1.0,
+                        "action": "prop.clear",
+                        "ref": "shelf_minerals",
+                        "atKey": "release"
+                      }
+                    ]
+                  },
+                  {
+                    "action": "animate",
+                    "animation": "pc_pocket_r_back",
+                    "mask": 14,
+                    "loops": 0,
+                    "timeout": 8
+                  }
+                ]
+              }
+            ],
+            "yes": 6,
+            "no": 1,
+            "giveWay": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Agree",
+                "chunk": "Agree",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ],
+            "hold": [
+              {
+                "action": "speak",
+                "snippet": "Sell_Hold",
+                "chunk": "Line",
+                "timeout": 10
+              },
+              {
+                "action": "animate",
+                "animation": "pc_inspect_one_r_inspect",
+                "mask": 14,
+                "loops": 99,
+                "timeout": 15,
+                "durationFrom": "line"
+              }
+            ]
+          }
+        ]
+      },
+      "shop_handoff": {
+        "stepsFrom": "store_request_handoff.shop_handoff",
+        "rows": [
+          {
+            "key": "potions",
+            "ware": "potions",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_bottle_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_potions",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_potions",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_potions",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "ingredients",
+            "ware": "ingredients",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_ingredients",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_ingredients",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_ingredients",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "alchemy_tools",
+            "ware": "alchemy_tools",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_alchemy_tools",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_alchemy_tools",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_alchemy_tools",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "clothing",
+            "ware": "clothing",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_two",
+            "hands": "two",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_clothing",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_two_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_clothing",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_clothing",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "helmets",
+            "ware": "helmets",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_helmets",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_helmets",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_helmets",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "cuirasses",
+            "ware": "cuirasses",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_two",
+            "hands": "two",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_cuirasses",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_two_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_cuirasses",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_cuirasses",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "weapons",
+            "ware": "weapons",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_weapons",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_weapons",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_weapons",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "books",
+            "ware": "books",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_book_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_books",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_books",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_books",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "scrolls",
+            "ware": "scrolls",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_scrolls",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_scrolls",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_scrolls",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "enchanting",
+            "ware": "enchanting",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_enchanting",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_enchanting",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_enchanting",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "pawnbroker",
+            "ware": "pawnbroker",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_pawnbroker",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_pawnbroker",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_pawnbroker",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "repair_tools",
+            "ware": "repair_tools",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_repair_tools",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_repair_tools",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_repair_tools",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "provisions",
+            "ware": "provisions",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_provisions",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_provisions",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_provisions",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "drinks",
+            "ware": "drinks",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_bottle_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_drinks",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_drinks",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_drinks",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "general",
+            "ware": "general",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_general",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_general",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_general",
+                "atKey": "stow"
+              }
+            ]
+          },
+          {
+            "key": "minerals",
+            "ware": "minerals",
+            "giver": "merchant",
+            "taker": "buyer",
+            "pose": "pc_inspect_one_r",
+            "hands": "one",
+            "then": "buy_pick_payment",
+            "cues": [
+              {
+                "at": 0.76,
+                "action": "speak",
+                "snippet": "Shop_Merchant_Agree",
+                "chunk": "Agree"
+              },
+              {
+                "at": 1.33,
+                "action": "prop.clear",
+                "ref": "shelf_minerals",
+                "atKey": "contact"
+              }
+            ],
+            "take": "pc_handoff_one_take",
+            "takeCues": [
+              {
+                "at": 1.33,
+                "action": "prop.attach",
+                "ref": "ware_minerals",
+                "atKey": "contact"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "ware_minerals",
+                "atKey": "stow"
+              }
+            ]
+          }
+        ]
+      },
+      "payment": {
+        "stepsFrom": "store_browse_buy.payment",
+        "rows": [
+          {
+            "key": "buy",
+            "payer": "buyer",
+            "payee": "merchant",
+            "paySnippet": "Shop_Pay_Over",
+            "payChunk": "Pay",
+            "thanksSnippet": "Shop_Pay_Thanks",
+            "thanksChunk": "Thanks",
+            "then": "merchant_face_back"
+          }
+        ]
+      }
+    }
+  }
+}

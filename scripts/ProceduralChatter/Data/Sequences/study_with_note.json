@@ -1,0 +1,120 @@
+{
+  "study_with_note": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "tableForm": "compare_paper_book",
+    "description": "Bounded study: lifts a book, reads, points at a passage, takes a note, compares it against the book and puts both away. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_book_support_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "note": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_note_consult_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "read",
+        "role": "subject",
+        "action": "group",
+        "timeout": 60,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_read_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "book",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_point",
+            "mask": 14,
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_note_take",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.25,
+                "action": "prop.attach",
+                "ref": "note",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_note_compare",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_note_stow",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1,
+                "action": "prop.clear",
+                "ref": "note"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.1,
+                "action": "prop.clear",
+                "ref": "book"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

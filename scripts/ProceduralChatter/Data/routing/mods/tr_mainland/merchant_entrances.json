@@ -1,0 +1,373 @@
+{
+  "buildings": {
+    "Acre of Saint Meris": {"entrances": [
+        {"position": [-128, -512, -128]}
+    ]},
+    "Aimrah, The Sailors' Inn": {"entrances": [
+        {"position": [4352, 5948.66, 14656]}
+    ]},
+    "Akamora, Guard Tower": {"entrances": [
+        {"position": [-256, -784, 384]}
+    ]},
+    "Akamora, Morag Tong Guildhall": {"entrances": [
+        {"position": [6143.96, 3071, 15241.1]}
+    ]},
+    "Akamora, The Laughing Goblin": {"entrances": [
+        {"position": [3759.99, 4303.97, 5.19]}
+    ]},
+    "Akamora, Underground Bazaar": {"entrances": [
+        {"position": [4176, 4000, 15696]}
+    ]},
+    "Almas Thirr, Underworks": {"entrances": [
+        {"position": [2112, -1472, 12032]}
+    ]},
+    "Alt Bosara, Tel Vaerin": {"entrances": [
+        {"position": [3927.6, 3906.98, 16041.33]}
+    ]},
+    "Andar Mok, Andalas Tradehouse": {"entrances": [
+        {"position": [3976.36, 3817.74, 13769.55]}
+    ]},
+    "Arvud, Bazaar": {"entrances": [
+        {"position": [0, 320, 0]}
+    ]},
+    "Bahrammu, Elammu Andrani: Trader": {"entrances": [
+        {"position": [3898.97, 3863.84, 14659.35]}
+    ]},
+    "Bal Foyen, Andas Estate: Manor": {"entrances": [
+        {"position": [5676, 7144, 12431.89]}
+    ]},
+    "Bal Foyen, Angunas: Pawnbroker": {"entrances": [
+        {"position": [4352, 3136, 13760]}
+    ]},
+    "Bal Foyen, Brewers and Fishmongers Hall": {"entrances": [
+        {"position": [4352, 3968, 15680]}
+    ]},
+    "Bal Foyen, Cat-Catchers' Cornerclub": {"entrances": [
+        {"position": [-383.77, -960.53, -896]}
+    ]},
+    "Bal Foyen, Chapel of Mara": {"entrances": [
+        {"position": [1368, 7272, 12008]}
+    ]},
+    "Bal Foyen, Council Club": {"entrances": [
+        {"position": [3968, 3840, 12416]}
+    ]},
+    "Bal Foyen, Elar Fandas: Bookseller": {"entrances": [
+        {"position": [2735.94, 3840, 18192]}
+    ]},
+    "Bal Foyen, Felanius Civeran: Trader": {"entrances": [
+        {"position": [4480, 5488, 13824]}
+    ]},
+    "Bal Foyen, Guild of Mages": {"entrances": [
+        {"position": [7616, 5376, 15808]}
+    ]},
+    "Bal Foyen, Hlaalu Council Manor": {"entrances": [
+        {"position": [3584, 6816, 12096]}
+    ]},
+    "Bal Foyen, Imperial Commission": {"entrances": [
+        {"position": [7616, 5120, 14464]}
+    ]},
+    "Bal Foyen, Morag Tong Guild": {"entrances": [
+        {"position": [2112, 4544, 13760]}
+    ]},
+    "Bal Foyen, Nevusa Falen: Alchemist": {"entrances": [
+        {"position": [3712, 4224, 15552]}
+    ]},
+    "Bal Foyen, Rivyn Dalvani: Trader": {"entrances": [
+        {"position": [2688, 3776, 13888]}
+    ]},
+    "Bal Foyen, The Dancing Cup": {"entrances": [
+        {"position": [4348, 3780, 14591.94]}
+    ]},
+    "Bal Foyen, Ulran Teryon: Fine Weaponsmith": {"entrances": [
+        {"position": [0, -192, 48.68]}
+    ]},
+    "Bal Foyen, Wharfside Guard Tower": {"entrances": [
+        {"position": [3824, 4048, 15680]}
+    ]},
+    "Bosmora, Marketplace": {"entrances": [
+        {"position": [3409.75, 4032.44, 15264]}
+    ]},
+    "Darvonis, Dust Market": {"entrances": [
+        {"position": [1600, 4347.3, 15232]}
+    ]},
+    "Dondril, Farmers and Caravaners Hall": {"entrances": [
+        {"position": [4927.87, 3483.77, 15424]}
+    ]},
+    "Dreynim Spa, North Wing": {"entrances": [
+        {"position": [3443, 4160, 14976]}
+    ]},
+    "Ebon Tower, Legion: Headquarters": {"entrances": [
+        {"position": [4164, 4728.24, 12128]}
+    ]},
+    "Ebon Tower, Mara's Tower": {"entrances": [
+        {"position": [3404, 1368, 15664]}
+    ]},
+    "Enamor Dayn, Tradehouse": {"entrances": [
+        {"position": [3888, 4064, 15680]}
+    ]},
+    "Felms Ithul, Guar-Knacker's Keel": {"entrances": [
+        {"position": [4075.12, 4215.08, 14762.49]}
+    ]},
+    "Firemoth Legion Fort, Keep": {"entrances": [
+        {"position": [4672, 3520, 15872]}
+    ]},
+    "Firewatch, Drakelight Beacon": {"entrances": [
+        {"position": [395.19, -699.22, -510.9]}
+    ]},
+    "Firewatch, Dustmoth Legion Garrison: East Tower": {"entrances": [
+        {"position": [5440, 4736, 15616]}
+    ]},
+    "Firewatch, Dustmoth Legion Garrison: West Tower": {"entrances": [
+        {"position": [4416, 3776, 14336]}
+    ]},
+    "Firewatch, Fort Symmachus": {"entrances": [
+        {"position": [3872, 5024, 15680]}
+    ]},
+    "Firewatch, Guild of Fighters": {"entrances": [
+        {"position": [3680, 3312, 15808]}
+    ]},
+    "Firewatch, Guild of Mages": {"entrances": [
+        {"position": [5530.47, 2421.78, 10840.27]}
+    ]},
+    "Fort Ancylis, Eastern Keep": {"entrances": [
+        {"position": [6467.13, 4187.6, 11808]}
+    ]},
+    "Fort Ancylis, Main Keep": {"entrances": [
+        {"position": [3396.61, 5311.86, 12704.68]}
+    ]},
+    "Fort Umbermoth, Interior": {"entrances": [
+        {"position": [3632, 4048, 14576]}
+    ]},
+    "Gah Sadrith, Market": {"entrances": [
+        {"position": [-448, 192, 768]}
+    ]},
+    "Gorne, Chandler's Hall": {"entrances": [
+        {"position": [4384, 3776, 14744.73]}
+    ]},
+    "Helnim, Fort Servas": {"entrances": [
+        {"position": [3968, 4032, 15712]}
+    ]},
+    "Hlan Oek, Council Club": {"entrances": [
+        {"position": [-256, -128, 0]}
+    ]},
+    "Hlan Oek, Hlaalu Council Company Tradehouse": {"entrances": [
+        {"position": [512, -128, 256]}
+    ]},
+    "Hlan Oek, Lantern's Depot": {"entrances": [
+        {"position": [3776, 4224, 5440]}
+    ]},
+    "Hlan Oek, Lodyna Garer: Pawnbroker": {"entrances": [
+        {"position": [1.51, 127.94, 0]}
+    ]},
+    "Hlan Oek, Morning Sun Cornerclub": {"entrances": [
+        {"position": [4032, 3200, 15552]}
+    ]},
+    "Hlerynhul, Chapel of Dibella": {"entrances": [
+        {"position": [3488, 4576, 12712]}
+    ]},
+    "Hlerynhul, Dithisi Andral: Alchemist": {"entrances": [
+        {"position": [3840, 4032, 15680]}
+    ]},
+    "Hlerynhul, Farmers and Laborers Hall": {"entrances": [
+        {"position": [5312, 3648, 13440]}
+    ]},
+    "Hlerynhul, Garyne Selos: Potter": {"entrances": [
+        {"position": [4736, 4608, 15296]}
+    ]},
+    "Hlerynhul, Guild of Fighters": {"entrances": [
+        {"position": [3968, 3904, 15616]}
+    ]},
+    "Hlerynhul, Hleryn Estate": {"entrances": [
+        {"position": [3712, 4096, 14592]}
+    ]},
+    "Hlerynhul, Keep": {"entrances": [
+        {"position": [4032, 3968, 15680]}
+    ]},
+    "Hlerynhul, Myron Rothalen: Fine Outfitter": {"entrances": [
+        {"position": [3456, 2176, 14272]}
+    ]},
+    "Hlerynhul, The Musty Mudcrab": {"entrances": [
+        {"position": [4224, 4472.49, 16448.06]}
+    ]},
+    "Hlerynhul, Vermilion Hound Cornerclub": {"entrances": [
+        {"position": [4480, 3968, 15680]}
+    ]},
+    "Llothanis, The Water's Shadow Tavern": {"entrances": [
+        {"position": [3471.48, 4478.85, 8146.02]}
+    ]},
+    "Marog, Ash Market": {"entrances": [
+        {"position": [3648, 3643.61, 14336]}
+    ]},
+    "Ministry of Doctrine, Ordinator Barracks": {"entrances": [
+        {"position": [4608, 3772, 11392]}
+    ]},
+    "Monastery of St. Felms, Tower of Contemplation": {"entrances": [
+        {"position": [1016.68, 1518.84, 1191.88]}
+    ]},
+    "Nanaav, Distiller's Hall": {"entrances": [
+        {"position": [3552, 4096, 14425]}
+    ]},
+    "Nanaav, Miner's Hall": {"entrances": [
+        {"position": [3968, 4576, 15768.74]}
+    ]},
+    "Nanaav, Retainer Dormitories": {"entrances": [
+        {"position": [4000, 5056, 15896.73]}
+    ]},
+    "Narsis, Arena": {"entrances": [
+        {"position": [4000, 5280, 14880]}
+    ]},
+    "Narsis, Atestas' Pawn & Loan": {"entrances": [
+        {"position": [512, -128, -128]}
+    ]},
+    "Narsis, Bakers and Distillers Hall": {"entrances": [
+        {"position": [3584, 2176, 12288]}
+    ]},
+    "Narsis, Brevur Heights": {"entrances": [
+        {"position": [3904, 4736, 15296]}
+    ]},
+    "Narsis, Brewers and Fishmongers Hall": {"entrances": [
+        {"position": [4672, 3968, 15840]}
+    ]},
+    "Narsis, Canyon Air Inn": {"entrances": [
+        {"position": [-128, 0, 0]}
+    ]},
+    "Narsis, Chapel of Zenithar": {"entrances": [
+        {"position": [9600, 5248, 12519.47]}
+    ]},
+    "Narsis, Council Club": {"entrances": [
+        {"position": [3744, 4192, 13568]}
+    ]},
+    "Narsis, Dovis Radreno: Jeweler": {"entrances": [
+        {"position": [0, -128, 0]}
+    ]},
+    "Narsis, Dravos Turil: Exquisite Goods": {"entrances": [
+        {"position": [5440, 4736, 15616]}
+    ]},
+    "Narsis, Farmers and Laborers Hall": {"entrances": [
+        {"position": [3936, 3840, 16128]}
+    ]},
+    "Narsis, Feldryn Tero: Bonesmith": {"entrances": [
+        {"position": [-128, -384, 0]}
+    ]},
+    "Narsis, Fighting Chance": {"entrances": [
+        {"position": [4160, 4288, 15680]}
+    ]},
+    "Narsis, Furnishers and Caravaners Hall": {"entrances": [
+        {"position": [1280, 0, 0]}
+    ]},
+    "Narsis, Gold Dragon Inn": {"entrances": [
+        {"position": [-96, -96, 32]}
+    ]},
+    "Narsis, Grand Bazaar": {"entrances": [
+        {"position": [1725.23, 6080, 13760]}
+    ]},
+    "Narsis, Heron Hall": {"entrances": [
+        {"position": [3136, 4352, 15808]}
+    ]},
+    "Narsis, Hlaalu Theater": {"entrances": [
+        {"position": [0, 128, 0]}
+    ]},
+    "Narsis, Irusa Sanys: Alchemist": {"entrances": [
+        {"position": [4480, 3872, 13856]}
+    ]},
+    "Narsis, Lladres Sadreno: Fine Foods": {"entrances": [
+        {"position": [-128, 576, 0]}
+    ]},
+    "Narsis, Mesa Exchange": {"entrances": [
+        {"position": [64, -128, 0]}
+    ]},
+    "Narsis, Morag Tong Guildhall": {"entrances": [
+        {"position": [-1024, 128, 0]}
+    ]},
+    "Narsis, Potters and Glassworkers Hall": {"entrances": [
+        {"position": [3584, 3968, 15616]}
+    ]},
+    "Narsis, Redwater Theater": {"entrances": [
+        {"position": [4160, 3904, 15744]}
+    ]},
+    "Narsis, Shali Erethi: Outfitter": {"entrances": [
+        {"position": [4288, 3904, 15360]}
+    ]},
+    "Narsis, Tanners and Miners Hall": {"entrances": [
+        {"position": [320, 2624, 15296]}
+    ]},
+    "Narsis, The Fortuna": {"entrances": [
+        {"position": [-128, 768, 256]}
+    ]},
+    "Narsis, The Last Drop": {"entrances": [
+        {"position": [4232, 3976, 15472]}
+    ]},
+    "Narsis, The Purple Lantern": {"entrances": [
+        {"position": [4480, 3776, 13440]}
+    ]},
+    "Narsis, Ulvini Balen: Fine Clothier": {"entrances": [
+        {"position": [-32, -128, 32]}
+    ]},
+    "Nivalis, Icebreaker Keep": {"entrances": [
+        {"position": [4352, 4160, 13376]}
+    ]},
+    "Old Ebonheart, Eurilon: Weaponsmith": {"entrances": [
+        {"position": [-248.55, -383.86, 356.07]}
+    ]},
+    "Old Ebonheart, Grand Chapel of Talos: Towers": {"entrances": [
+        {"position": [-1024, 384, 3312]}
+    ]},
+    "Omaynis, Aro Helseri: Trader": {"entrances": [
+        {"position": [-130.99, -897.29, 127.94]}
+    ]},
+    "Othmura, Muck-Raker's Hangout": {"entrances": [
+        {"position": [3200, 3904, 14912]}
+    ]},
+    "Othrenis, Grass Market": {"entrances": [
+        {"position": [3520, 3067.67, 12224]}
+    ]},
+    "Ranyon-ruhn, Silt Strider Tower": {"entrances": [
+        {"position": [4096, 5312, 13888]}
+    ]},
+    "Roa Dyr, Craftsmen's Hall": {"entrances": [
+        {"position": [-2176, 608, -39.35]}
+    ]},
+    "Sadrathim, Chapel of Stendarr": {"entrances": [
+        {"position": [5598.1, 1123.69, 12392.23]}
+    ]},
+    "Sadrathim, Vulam's Net": {"entrances": [
+        {"position": [384, -1728, 14016]}
+    ]},
+    "Sailen, The Toiling Guar": {"entrances": [
+        {"position": [3792, 4144, 11648]}
+    ]},
+    "Septim's Gate Pass, Main Keep": {"entrances": [
+        {"position": [3520, 3968, 14464]}
+    ]},
+    "Septim's Gate Pass, Northern Gatehouse": {"entrances": [
+        {"position": [4992, 6464, 14720]}
+    ]},
+    "Shipal-Sharai, Cervo Cantaber: Master Arbalest": {"entrances": [
+        {"position": [-768, -128, -128]}
+    ]},
+    "Supai Caravanserai, Inn": {"entrances": [
+        {"position": [6034.8, 4514.9, 13504]}
+    ]},
+    "Surol Suth's Shack": {"entrances": [
+        {"position": [3415.39, 5209.92, 15144.47]}
+    ]},
+    "Tel Muthada, Lower Tower": {"entrances": [
+        {"position": [0, -1152, 896]}
+    ]},
+    "Tel Ouada, The Magic Mudcrab": {"entrances": [
+        {"position": [-243.1, -911.85, -251.6]}
+    ]},
+    "Uddanu, Tower": {"entrances": [
+        {"position": [-312, 0, -64.65]}
+    ]},
+    "Verulas Pass, Tunnels": {"entrances": [
+        {"position": [3035.42, 4344.79, 15098.46]}
+    ]},
+    "Vhul, Moss Market": {"entrances": [
+        {"position": [1020.26, 4544, 12096]}
+    ]},
+    "Windmoth Legion Fort, Interior": {"entrances": [
+        {"position": [4288, 4560, 12256]}
+    ]}
+  }
+}

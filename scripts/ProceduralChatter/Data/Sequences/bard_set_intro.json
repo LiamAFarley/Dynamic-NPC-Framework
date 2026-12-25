@@ -1,0 +1,66 @@
+{
+  "bard_set_intro": {
+    "schemaVersion": 1,
+    "description": "One-shot set intro (routinePolicy.intro): the bard tears down whatever he is doing, walks to his own captured native anchor - the spot the mod observed him at, never a hard-coded world coordinate - takes his performing stance, takes the lute out for the whole set (routine-scoped prop: it survives the per-song runs and is cleared when the routine ends) and greets the room. The song cycle then runs from that spot, one song per run.",
+    "priority": 10,
+    "roles": {
+      "bard": {}
+    },
+    "targets": {
+      "stage": {
+        "source": "nativeOrigin",
+        "slot": "pose",
+        "reserve": false
+      }
+    },
+    "props": {
+      "lute": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/am/am_lute.nif",
+        "bone": "Shield Bone"
+      }
+    },
+    "steps": [
+      {
+        "id": "to_stage",
+        "role": "bard",
+        "action": "moveTo",
+        "target": "stage.approach",
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_stance",
+        "role": "bard",
+        "action": "pose",
+        "target": "stage.pose",
+        "posture": "stand",
+        "timeout": 15,
+        "onFailure": "skip"
+      },
+      {
+        "id": "lute_up",
+        "role": "bard",
+        "action": "prop.attach",
+        "ref": "lute",
+        "hold": "routine",
+        "timeout": 10
+      },
+      {
+        "id": "opening",
+        "role": "bard",
+        "action": "speak",
+        "snippet": "Bard_Opening",
+        "chunk": "Opening",
+        "timeout": 15,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

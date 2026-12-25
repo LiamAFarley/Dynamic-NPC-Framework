@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_fb318acf482bd1af": {
+      "displayName": "Narsis, Gold Dragon Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, gold dragon inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

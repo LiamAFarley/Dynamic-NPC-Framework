@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_222cb328fe3afaac": {
+      "displayName": "Hlan Oek, Morning Sun Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlan oek, morning sun cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

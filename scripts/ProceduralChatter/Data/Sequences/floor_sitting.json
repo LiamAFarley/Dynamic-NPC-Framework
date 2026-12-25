@@ -1,0 +1,136 @@
+{
+  "sit_on_floor": {
+    "schemaVersion": 1,
+    "description": "Sit on the floor in place for about a minute and a half, then stand (Daily Chores Ashlander and slave sitting at speed 0.5). Men and women use their own pair of poses; slaves sit hunched, and beast-race slaves use the beast clip.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_pose",
+        "action": "branch",
+        "choose": {
+          "type": "condition",
+          "branches": [
+            { "condition": { "class": ["slave"], "race": ["argonian", "khajiit", "t_els_cathay", "t_els_cathay-raht", "t_els_ohmes-raht", "t_els_suthay", "t_els_dagi-raht", "t_els_tojay"] }, "next": "sit_slave_beast" },
+            { "condition": { "class": ["slave"] }, "next": "sit_slave" },
+            { "condition": { "gender": "f" }, "next": "pick_female" },
+            { "next": "pick_male" }
+          ]
+        }
+      },
+      {
+        "id": "pick_female",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "sit_female_1" },
+            { "weight": 1, "next": "sit_female_2" }
+          ]
+        }
+      },
+      {
+        "id": "pick_male",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "sit_male_1" },
+            { "weight": 1, "next": "sit_male_2" }
+          ]
+        }
+      },
+      {
+        "id": "sit_male_1",
+        "role": "worker",
+        "action": "animate",
+        "animation": "rafsit1_dc",
+        "loops": 14,
+        "mask": 15,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 120,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "sit_male_2",
+        "role": "worker",
+        "action": "animate",
+        "animation": "rafsit2_dc",
+        "loops": 14,
+        "mask": 15,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 120,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "sit_female_1",
+        "role": "worker",
+        "action": "animate",
+        "animation": "rafsitf1_dc",
+        "loops": 14,
+        "mask": 15,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 120,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "sit_female_2",
+        "role": "worker",
+        "action": "animate",
+        "animation": "rafsitf2_dc",
+        "loops": 14,
+        "mask": 15,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 120,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "sit_slave",
+        "role": "worker",
+        "action": "animate",
+        "animation": "rafsitk2_dc",
+        "loops": 14,
+        "mask": 15,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 120,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "sit_slave_beast",
+        "role": "worker",
+        "action": "animate",
+        "animation": "slave9_dc",
+        "loops": 0,
+        "mask": 15,
+        "speed": 1.0,
+        "forceLoop": true,
+        "timeout": 100,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "UniqueSnippets": {
+    "BardSongs_Bathmar": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_bathmar_hail_to_the_ancient_spirits"
+            },
+            {
+              "id": "bard_bathmar_reach_hunting_hymn"
+            },
+            {
+              "id": "bard_bathmar_reach_witch_chant"
+            },
+            {
+              "id": "bard_bathmar_red_eagles_song"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_DfTelv": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_dftelv_house_telvanni_song_f"
+            },
+            {
+              "id": "bard_dftelv_song_of_fate_f"
+            },
+            {
+              "id": "bard_dftelv_the_spotted_towers_f"
+            },
+            {
+              "id": "bard_dftelv_the_waiting_door_f"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Divine": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_divine_chant1"
+            },
+            {
+              "id": "bard_divine_chant2"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Fathusa": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_fathusa_armiger_marching_song_f"
+            },
+            {
+              "id": "bard_fathusa_brave_little_scrib_song_f"
+            },
+            {
+              "id": "bard_fathusa_red_mountain_drinking_song_f"
+            },
+            {
+              "id": "bard_fathusa_six_are_the_walking_ways_f"
+            },
+            {
+              "id": "bard_fathusa_song_of_the_word_f"
+            },
+            {
+              "id": "bard_fathusa_the_cliff_strider_song_f"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Hession": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_hession_charge_of_the_welkynar"
+            },
+            {
+              "id": "bard_hession_folly_of_man"
+            },
+            {
+              "id": "bard_hession_praise_be_ancestor_song"
+            },
+            {
+              "id": "bard_hession_the_star_eyed_bride_of_alinor"
+            },
+            {
+              "id": "bard_hession_the_tale_of_syrabane"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Jamie": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_jamie_chim_el_adabal_a_ballad"
+            },
+            {
+              "id": "bard_jamie_hymn_to_kyne"
+            },
+            {
+              "id": "bard_jamie_stagger_sway"
+            },
+            {
+              "id": "bard_jamie_the_coldharbour_compact"
+            },
+            {
+              "id": "bard_jamie_the_planemeld"
+            },
+            {
+              "id": "bard_jamie_three_hearts_as_one"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Joslin": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_joslin_battle_of_glenumbra_moors_f"
+            },
+            {
+              "id": "bard_joslin_ithguleoir_f"
+            },
+            {
+              "id": "bard_joslin_ode_to_queen_ayrenn_f"
+            },
+            {
+              "id": "bard_joslin_over_the_seas_f"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_KhajiitF": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_khajf_a_cats_serenade"
+            },
+            {
+              "id": "bard_khajf_dancing_among_the_flowers_fine"
+            },
+            {
+              "id": "bard_khajf_sweet_moon_sugar_cane"
+            },
+            {
+              "id": "bard_khajf_the_gamblers_art"
+            },
+            {
+              "id": "bard_khajf_the_song_of_khunzar_ri"
+            },
+            {
+              "id": "bard_khajf_val_vijah_va_rhook_baandari"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_KhajiitM": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_khajm_dancing_among_the_flowers_fine"
+            },
+            {
+              "id": "bard_khajm_sweet_moon_sugar_cane"
+            },
+            {
+              "id": "bard_khajm_the_song_of_khunzar_ri"
+            },
+            {
+              "id": "bard_khajm_val_vijah_va_rhook_baandari"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Merthierry": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_merthierry_battle_of_glenumbra_moors"
+            },
+            {
+              "id": "bard_merthierry_ithguleoir"
+            },
+            {
+              "id": "bard_merthierry_ode_to_queen_ayrenn"
+            },
+            {
+              "id": "bard_merthierry_over_the_seas"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Nelos": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_nelos_armiger_marching_song"
+            },
+            {
+              "id": "bard_nelos_brave_little_scrib_song"
+            },
+            {
+              "id": "bard_nelos_red_mountain_drinking_song"
+            },
+            {
+              "id": "bard_nelos_six_are_the_walking_ways"
+            },
+            {
+              "id": "bard_nelos_song_of_the_word"
+            },
+            {
+              "id": "bard_nelos_the_cliff_strider_song"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Poet": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_poetdf_1"
+            },
+            {
+              "id": "bard_poetdf_2"
+            },
+            {
+              "id": "bard_poetdf_3"
+            },
+            {
+              "id": "bard_poetdf_4"
+            },
+            {
+              "id": "bard_poetdf_5"
+            },
+            {
+              "id": "bard_poetdf_6"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Sold": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_sold_a_threnody_to_lost_love_m"
+            },
+            {
+              "id": "bard_sold_frelytte_and_pular_a_love_song_m"
+            },
+            {
+              "id": "bard_sold_nord_war_song_m"
+            },
+            {
+              "id": "bard_sold_old_nord_drinking_song_m"
+            },
+            {
+              "id": "bard_sold_the_pale_man_m"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_Tappius": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "bard_tappius_across_the_niben_bar"
+            },
+            {
+              "id": "bard_tappius_imperial_deception_song"
+            },
+            {
+              "id": "bard_tappius_on_topal_bay"
+            },
+            {
+              "id": "bard_tappius_the_liberation_of_leyawiin"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    }
+  }
+}

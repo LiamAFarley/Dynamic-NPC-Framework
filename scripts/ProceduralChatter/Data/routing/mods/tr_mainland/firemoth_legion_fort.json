@@ -1,0 +1,12 @@
+{
+  "buildings": {
+    "Firemoth Legion Fort, Keep": {"exits": [
+        {"position": [4160, 4288, 15744]},
+        {"position": [3648, 3264, 16384]}
+    ]},
+    "Firemoth Legion Fort, Sacked Keep": {"exits": [
+        {"position": [4160, 4288, 15744]},
+        {"position": [3648, 3264, 16384]}
+    ]}
+  }
+}

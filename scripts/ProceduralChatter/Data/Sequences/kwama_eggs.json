@@ -1,0 +1,53 @@
+{
+  "harvest_kwama_eggs": {
+    "schemaVersion": 1,
+    "tags": ["mine"],
+    "description": "Walk to a nearby kwama egg sac, kneel and gather eggs for about a minute (Daily Chores fixkneel_dc at speed 0.7). Ends cleanly when no egg sac is in reach.",
+    "roles": {
+      "miner": {
+        "required": true
+      }
+    },
+    "targets": {
+      "eggs": {
+        "keys": [ "egg_kwama" ],
+        "area": { "radius": 1500, "zBand": 200 },
+        "visits": { "min": 1, "max": 1 },
+        "reserve": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_eggs",
+        "role": "miner",
+        "action": "moveTo",
+        "target": "eggs.next",
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "gather",
+        "role": "miner",
+        "action": "animate",
+        "animation": "fixkneel_dc",
+        "loops": 13,
+        "mask": 15,
+        "speed": 0.7,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

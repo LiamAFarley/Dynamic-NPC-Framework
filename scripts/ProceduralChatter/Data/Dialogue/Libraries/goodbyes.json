@@ -1,0 +1,104 @@
+{
+  "Goodbyes": {
+    "Goodbye_Gen_01": {
+      "text": "Farewell.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_01"
+    },
+    "Goodbye_Gen_02": {
+      "text": "Goodbye.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_02"
+    },
+    "Goodbye_Gen_03": {
+      "text": "I must go.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_03"
+    },
+    "Goodbye_Gen_04": {
+      "text": "Until next time.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_04"
+    },
+    "Goodbye_Gen_05": {
+      "text": "See you later.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_05"
+    },
+    "Goodbye_Gen_06": {
+      "text": "I'll be seeing you.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_06"
+    },
+    "Goodbye_Gen_07": {
+      "text": "Take care.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_07"
+    },
+    "Goodbye_Gen_08": {
+      "text": "Good day to you.",
+      "type": "Initiator",
+      "id": "Goodbye_Gen_08"
+    },
+    "Goodbye_Resp_01": {
+      "text": "Safe travels.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_01"
+    },
+    "Goodbye_Resp_02": {
+      "text": "Be safe.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_02"
+    },
+    "Goodbye_Resp_03": {
+      "text": "Watch yourself.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_03"
+    },
+    "Goodbye_Resp_04": {
+      "text": "Go with the gods.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_04"
+    },
+    "Goodbye_Resp_05": {
+      "text": "Goodbye.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_05"
+    },
+    "Goodbye_Resp_06": {
+      "text": "Farewell.",
+      "type": "Responder",
+      "id": "Goodbye_Resp_06"
+    },
+    "Goodbye_Both_01": {
+      "text": "Bye.",
+      "type": "Both",
+      "id": "Goodbye_Both_01"
+    },
+    "Goodbye_Both_02": {
+      "text": "See you.",
+      "type": "Both",
+      "id": "Goodbye_Both_02"
+    },
+    "Goodbye_Both_03": {
+      "text": "Later.",
+      "type": "Both",
+      "id": "Goodbye_Both_03"
+    },
+    "Goodbye_Both_04": {
+      "text": "Good luck.",
+      "type": "Both",
+      "id": "Goodbye_Both_04"
+    },
+    "Goodbye_Both_05": {
+      "text": "Gods be with you.",
+      "type": "Both",
+      "id": "Goodbye_Both_05"
+    },
+    "Goodbye_Both_06": {
+      "text": "Peace.",
+      "type": "Both",
+      "id": "Goodbye_Both_06"
+    }
+  }
+}

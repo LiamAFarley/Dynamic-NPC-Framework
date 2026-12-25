@@ -1,0 +1,56 @@
+{
+  "locations": {
+    "sermons_sunday_quiet": {
+      "displayName": "Sermon hours: no ambient dialogue in venues",
+      "description": "Sundays 05:00-14:00 (end-exclusive): ambient conversation is disabled cell-wide in every sermon venue.",
+      "match": {
+        "cells": [
+          "Ald Iuval, Temple",
+          "Ald-ruhn, Temple",
+          "Almas Thirr, Monastery of St. Veloth",
+          "Almas Thirr, Temple",
+          "Anvil, Temple of Dibella Estetica: Auditorium",
+          "Bal Foyen, Temple",
+          "Balmora, Temple",
+          "Ebonheart, Imperial Chapels",
+          "Firewatch, Grand Chapel of Akatosh",
+          "Gnisis, Temple",
+          "Helnim, Chapel of Kynareth",
+          "Hlan Oek, Temple",
+          "Hlerynhul, Chapel of Dibella",
+          "Karthwasten, Imperial Cult Chapel",
+          "Maar Gan, Shrine",
+          "Molag Mar, Temple",
+          "Narsis, Chapel of Zenithar",
+          "Narsis, Eight-Bones Temple",
+          "Narsis, Shrine of the Hidden Saints",
+          "Old Ebonheart, Grand Chapel of Talos",
+          "Ranyon-ruhn, Temple",
+          "Sadrith Mora, Wolverine Hall: Imperial Shrine",
+          "Suran, Suran Temple",
+          "Taurus Hall, Imperial Cult Shrine",
+          "Vivec, High Fane",
+          "Vivec, Hlaalu Temple",
+          "Vos, Vos Chapel"
+        ]
+      },
+      "entries": [
+        {
+          "when": {
+            "days": [
+              "sunday"
+            ],
+            "hours": [
+              "9-14"
+            ]
+          },
+          "systems": {
+            "conversation": {
+              "enabled": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

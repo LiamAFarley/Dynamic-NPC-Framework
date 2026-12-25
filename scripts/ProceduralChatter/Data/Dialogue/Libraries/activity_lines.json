@@ -1,0 +1,792 @@
+{
+  "UniqueSnippets": {
+    "Round_Announce": {
+      "priority": 100,
+      "chunks": {
+        "Announce": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Next round's on me!", "id": "Round_Announce_01" },
+            { "text": "Drinks are on me!", "id": "Round_Announce_02" },
+            { "text": "Another round for the house!", "id": "Round_Announce_03" },
+            { "text": "This one's on me, friends.", "id": "Round_Announce_04" },
+            { "text": "Drinks for everyone, I'm buying!", "id": "Round_Announce_05" },
+            { "text": "Who's thirsty? I'm paying!", "id": "Round_Announce_06" },
+            { "text": "A round for everyone here!", "id": "Round_Announce_07" },
+            { "text": "Raise your cups, it's on me!", "id": "Round_Announce_08" },
+            { "text": "Don't be shy, this one's mine.", "id": "Round_Announce_09" },
+            { "text": "Everyone drinks, I'm paying!", "id": "Round_Announce_10" }
+          ]
+        }
+      }
+    },
+    "Cheer_Grudging": {
+      "priority": 100,
+      "chunks": {
+        "Grudge": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hmph. Fine.", "id": "Cheer_Grudging_01" },
+            { "text": "...Aye. Well enough.", "id": "Cheer_Grudging_02" },
+            { "text": "Fine. I'll drink to it.", "id": "Cheer_Grudging_03", "race": ["dark elf"] },
+            { "text": "Hmph. Why not.", "id": "Cheer_Grudging_04", "race": ["dark elf"] },
+            { "text": "Aye, aye. Pour it.", "id": "Cheer_Grudging_05", "race": ["dark elf"] },
+            { "text": "I suppose that's generous.", "id": "Cheer_Grudging_06", "race": ["dark elf"] },
+            { "text": "Well. I won't refuse.", "id": "Cheer_Grudging_07", "race": ["dark elf"] }
+          ]
+        }
+      }
+    },
+    "Cheer_Extras": {
+      "priority": 100,
+      "chunks": {
+        "Extra": {
+          "speaker": 1,
+          "lines": [
+            { "text": "A rare acceptable outlander.", "id": "Cheer_Outlander_01" },
+            { "text": "Now that's a proper toast.", "id": "Cheer_Toasting_01" },
+            { "text": "Not a bad outlander, that one.", "id": "Cheer_Extras_03", "race": ["dark elf"] },
+            { "text": "Even an outlander can be generous.", "id": "Cheer_Extras_04", "race": ["dark elf"] },
+            { "text": "Hmph. A fair outlander, for once.", "id": "Cheer_Extras_05", "race": ["dark elf"] },
+            { "text": "Well. You're not so bad, outlander.", "id": "Cheer_Extras_06", "race": ["dark elf"] },
+            { "text": "Outlander or not, I'll drink to that.", "id": "Cheer_Extras_07", "race": ["dark elf"] }
+          ]
+        }
+      }
+    },
+    "Cheer_Dunmer": {
+      "priority": 100,
+      "chunks": {
+        "Dunmer": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hah. Outlander.", "id": "genJeer01" },
+            { "text": "N'wah. Pour it, then.", "id": "Cheer_Dunmer_02", "race": ["dark elf"] },
+            { "text": "Outlander coin spends well enough.", "id": "Cheer_Dunmer_03", "race": ["dark elf"] },
+            { "text": "An outlander buying? Imagine that.", "id": "Cheer_Dunmer_04", "race": ["dark elf"] },
+            { "text": "Hmph. Generous, for an outlander.", "id": "Cheer_Dunmer_05", "race": ["dark elf"] },
+            { "text": "Hah. The outlander pays.", "id": "Cheer_Dunmer_06", "race": ["dark elf"] },
+            { "text": "Outlander, pour before I change my mind.", "id": "Cheer_Dunmer_07", "race": ["dark elf"] }
+          ]
+        }
+      }
+    },
+    "Browse_Mutter": {
+      "priority": 100,
+      "chunks": {
+        "Mutter": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hmm.", "id": "Browse_Mutter_01" },
+            { "text": "What's this, then?", "id": "Browse_Mutter_02" },
+            { "text": "Might be worth the coin.", "id": "Browse_Mutter_03" },
+            { "text": "Not bad, not bad at all.", "id": "Browse_Mutter_04" }
+          ]
+        }
+      }
+    },
+    "Buy_Ask": {
+      "priority": 100,
+      "chunks": {
+        "Ask": {
+          "speaker": 1,
+          "lines": [
+            { "text": "I'll take this one.", "id": "Buy_Ask_01" },
+            { "text": "This one, please.", "id": "Buy_Ask_02" },
+            { "text": "I'll have this one.", "id": "Buy_Ask_03" },
+            { "text": "This will do nicely.", "id": "Buy_Ask_04" },
+            { "text": "Here, this one.", "id": "Buy_Ask_05" },
+            { "text": "I'll buy this.", "id": "Buy_Ask_06" },
+            { "text": "This is what I came for.", "id": "Buy_Ask_07" },
+            { "text": "Coin's ready. This one.", "id": "Buy_Ask_08" },
+            { "text": "Yes, this one, thank you.", "id": "Buy_Ask_09" },
+            { "text": "This one will take it.", "id": "Buy_Ask_10", "race": ["khajiit"] },
+            { "text": "I'd like to buy this.", "id": "Buy_Ask_11" },
+            { "text": "This is the one I'd like.", "id": "Buy_Ask_12" },
+            { "text": "I found what I came for. I'll take it.", "id": "Buy_Ask_13" }
+          ]
+        }
+      }
+    },
+    "Merchant_Greet": {
+      "priority": 100,
+      "chunks": {
+        "Greet": {
+          "speaker": 1,
+          "lines": [
+            { "text": "What can I get you?", "id": "Merchant_Greet_01" },
+            { "text": "Have a look.", "id": "Merchant_Greet_02" },
+            { "text": "Welcome. Look all you like.", "id": "Merchant_Greet_03" },
+            { "text": "Anything catch your eye?", "id": "Merchant_Greet_04" },
+            { "text": "Take your time.", "id": "Merchant_Greet_05" },
+            { "text": "What are you after?", "id": "Merchant_Greet_06" },
+            { "text": "Step up, friend.", "id": "Merchant_Greet_07" },
+            { "text": "Welcome, welcome.", "id": "Merchant_Greet_08" },
+            { "text": "Looking for something?", "id": "Merchant_Greet_09" },
+            { "text": "Early customer. What'll it be?", "id": "Merchant_Greet_10", "time": {"min": 5, "max": 11} },
+            { "text": "Evening, friend. What do you need?", "id": "Merchant_Greet_11", "time": {"min": 17, "max": 24} },
+            { "text": "This one has goods. Look.", "id": "Merchant_Greet_12", "race": ["khajiit"] }
+          ]
+        }
+      }
+    },
+    "Merchant_Close": {
+      "priority": 100,
+      "chunks": {
+        "Close": {
+          "speaker": 1,
+          "lines": [
+            { "text": "A fine choice.", "id": "Merchant_Close_01" },
+            { "text": "Here you are.", "id": "Merchant_Close_02" },
+            { "text": "Pleasure doing business.", "id": "Merchant_Close_03" },
+            { "text": "Thank you, friend.", "id": "Merchant_Close_04" },
+            { "text": "Wise purchase.", "id": "Merchant_Close_05" },
+            { "text": "That's yours now.", "id": "Merchant_Close_06" },
+            { "text": "Come back any time.", "id": "Merchant_Close_07" },
+            { "text": "Good choice. Use it well.", "id": "Merchant_Close_08" },
+            { "text": "Sold. Take it.", "id": "Merchant_Close_09" },
+            { "text": "This one thanks you.", "id": "Merchant_Close_10", "race": ["khajiit"] }
+          ]
+        }
+      }
+    },
+    "Sell_Offer": {
+      "priority": 100,
+      "chunks": {
+        "Offer": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Have a look.", "id": "Merchant_Greet_02" },
+            { "text": "I've something to sell.", "id": "Sell_Offer_01" },
+            { "text": "Care to buy this?", "id": "Sell_Offer_02" },
+            { "text": "Interested in this?", "id": "Sell_Offer_03" },
+            { "text": "What will you give me for this?", "id": "Sell_Offer_04" },
+            { "text": "Do you buy these?", "id": "Sell_Offer_05" },
+            { "text": "Look at this, would you?", "id": "Sell_Offer_06" },
+            { "text": "I'll part with this, for coin.", "id": "Sell_Offer_07" },
+            { "text": "Fair price, and it's yours.", "id": "Sell_Offer_08" }
+          ]
+        }
+      }
+    },
+    "Sell_Appraise": {
+      "priority": 100,
+      "chunks": {
+        "Appraise": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hmm.", "id": "Browse_Mutter_01" },
+            { "text": "Might be worth the coin.", "id": "Browse_Mutter_03" },
+            { "text": "Not bad, not bad at all.", "id": "Browse_Mutter_04" },
+            { "text": "Let me see.", "id": "Sell_Appraise_01" },
+            { "text": "Good condition, this.", "id": "Sell_Appraise_02" },
+            { "text": "Decent work.", "id": "Sell_Appraise_03" },
+            { "text": "Worn, but serviceable.", "id": "Sell_Appraise_04" },
+            { "text": "I can sell this.", "id": "Sell_Appraise_05" },
+            { "text": "Where did you come by this?", "id": "Sell_Appraise_06" },
+            { "text": "Hmm. Not my usual stock.", "id": "Sell_Appraise_07" }
+          ]
+        },
+        "Examine": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Might be worth the coin.", "id": "Browse_Mutter_03" },
+            { "text": "Not bad, not bad at all.", "id": "Browse_Mutter_04" },
+            { "text": "Good condition, this.", "id": "Sell_Appraise_02" },
+            { "text": "Decent work.", "id": "Sell_Appraise_03" },
+            { "text": "Worn, but serviceable.", "id": "Sell_Appraise_04" },
+            { "text": "I can sell this.", "id": "Sell_Appraise_05" }
+          ]
+        },
+        "Doubt": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hmm.", "id": "Browse_Mutter_01" },
+            { "text": "Where did you come by this?", "id": "Sell_Appraise_06" },
+            { "text": "Hmm. Not my usual stock.", "id": "Sell_Appraise_07" }
+          ]
+        }
+      }
+    },
+    "Sell_Pay": {
+      "priority": 100,
+      "chunks": {
+        "Pay": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Here you are.", "id": "Merchant_Close_02" },
+            { "text": "Here's your coin.", "id": "Sell_Pay_01" },
+            { "text": "That's what it's worth.", "id": "Sell_Pay_02" },
+            { "text": "Fair price, I think.", "id": "Sell_Pay_03" },
+            { "text": "Count it if you like.", "id": "Sell_Pay_04" },
+            { "text": "Deal.", "id": "Sell_Pay_05" },
+            { "text": "Take your coin.", "id": "Sell_Pay_06" },
+            { "text": "There. We're square.", "id": "Sell_Pay_07" }
+          ]
+        }
+      }
+    },
+    "Seat_Hold": {
+      "priority": 100,
+      "chunks": {
+        "Leave": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Pardon me.", "id": "Seat_Hold_01" },
+            { "text": "I'll be back in a moment.", "id": "Seat_Hold_02" },
+            { "text": "Hold my seat a moment.", "id": "Seat_Hold_03" },
+            { "text": "Won't be long.", "id": "Seat_Hold_04" },
+            { "text": "Excuse me a moment.", "id": "Seat_Hold_05" },
+            { "text": "Back in a moment.", "id": "Seat_Hold_06" },
+            { "text": "Just fetching a drink.", "id": "Seat_Hold_07" }
+          ]
+        }
+      }
+    },
+    "Seat_Return": {
+      "priority": 100,
+      "chunks": {
+        "Return": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Much obliged.", "id": "Seat_Return_01" },
+            { "text": "Back again.", "id": "Seat_Return_02" },
+            { "text": "Thanks for keeping it.", "id": "Seat_Return_03" },
+            { "text": "Ah, there we are.", "id": "Seat_Return_04" },
+            { "text": "Right. Where was I?", "id": "Seat_Return_05" },
+            { "text": "That's better.", "id": "Seat_Return_06" }
+          ]
+        }
+      }
+    },
+    "Toast_Raise": {
+      "priority": 100,
+      "chunks": {
+        "Raise": {
+          "speaker": 1,
+          "lines": [
+            { "text": "To our health!", "id": "Toast_Raise_01" },
+            { "text": "Let's drink to that!", "id": "Toast_Raise_02" },
+            { "text": "Good company, good drink.", "id": "Toast_Raise_03" },
+            { "text": "A toast, friends!", "id": "Toast_Raise_04" },
+            { "text": "Raise your cups!", "id": "Toast_Raise_05" },
+            { "text": "Here's to us!", "id": "Toast_Raise_06" },
+            { "text": "To absent friends, and full cups!", "id": "Toast_Raise_07" },
+            { "text": "Drink deep, friends!", "id": "Toast_Raise_08" },
+            { "text": "Gods keep us all!", "id": "Toast_Raise_09" }
+          ]
+        }
+      }
+    },
+    "Toast_Respond": {
+      "priority": 100,
+      "chunks": {
+        "Respond": {
+          "speaker": 1,
+          "lines": [
+            { "text": "And to yours!", "id": "Toast_Respond_01" },
+            { "text": "Well said!", "id": "Toast_Respond_02" },
+            { "text": "Aye, to us all!", "id": "Toast_Respond_03" },
+            { "text": "May your cup stay full!", "id": "Toast_Respond_04" },
+            { "text": "Long life, friend!", "id": "Toast_Respond_05" },
+            { "text": "Drink deep!", "id": "Toast_Respond_06" },
+            { "text": "To good company!", "id": "Toast_Respond_07" },
+            { "text": "And to the next round!", "id": "Toast_Respond_08" },
+            { "text": "Well met, and well drunk!", "id": "Toast_Respond_09" },
+            { "text": "Khajiit drinks to that.", "id": "Toast_Respond_10", "race": ["khajiit"] },
+            { "text": "Hah! Drink!", "id": "Toast_Respond_11", "race": ["orc"] }
+          ]
+        }
+      }
+    },
+    "Drink_Satisfied": {
+      "priority": 100,
+      "chunks": {
+        "Satisfied": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Ahh.", "id": "Drink_Satisfied_01" },
+            { "text": "That's the stuff.", "id": "Drink_Satisfied_02" },
+            { "text": "Ah, that's better.", "id": "Drink_Satisfied_03" },
+            { "text": "Good stuff.", "id": "Drink_Satisfied_04" },
+            { "text": "Needed that.", "id": "Drink_Satisfied_05" },
+            { "text": "Hits the spot.", "id": "Drink_Satisfied_06" },
+            { "text": "Ah. Well poured.", "id": "Drink_Satisfied_07" },
+            { "text": "That'll do nicely.", "id": "Drink_Satisfied_08" }
+          ]
+        }
+      }
+    },
+    "Shop_Browse": {
+      "priority": 100,
+      "chunks": {
+        "Browse": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Now, what have we here?", "id": "Shop_Browse_01" },
+            { "text": "Hmm, rather fine.", "id": "Shop_Browse_02" },
+            { "text": "I wonder what that costs.", "id": "Shop_Browse_03" },
+            { "text": "Is this one new?", "id": "Shop_Browse_04" },
+            { "text": "I've seen worse.", "id": "Shop_Browse_05" },
+            { "text": "That might do nicely.", "id": "Shop_Browse_06" },
+            { "text": "A little costly, that.", "id": "Shop_Browse_07" },
+            { "text": "Interesting. Very interesting.", "id": "Shop_Browse_08" },
+            { "text": "Well made, this.", "id": "Shop_Browse_09" }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Agree": {
+      "priority": 100,
+      "chunks": {
+        "Agree": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Agreed.", "id": "Shop_Merchant_Agree_01" },
+            { "text": "Done.", "id": "Shop_Merchant_Agree_02" },
+            { "text": "A fair bargain.", "id": "Shop_Merchant_Agree_03" },
+            { "text": "Very well.", "id": "Shop_Merchant_Agree_04" },
+            { "text": "It's a deal.", "id": "Shop_Merchant_Agree_05" },
+            { "text": "That works.", "id": "Shop_Merchant_Agree_06" },
+            { "text": "Settled.", "id": "Shop_Merchant_Agree_07" },
+            { "text": "Fine, fine.", "id": "Shop_Merchant_Agree_08" },
+            { "text": "That's yours now.", "id": "Merchant_Close_06" },
+            { "text": "Sold. Take it.", "id": "Merchant_Close_09" }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Decline": {
+      "priority": 100,
+      "chunks": {
+        "Decline": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Not for me, I'm afraid.", "id": "Shop_Merchant_Decline_01" },
+            { "text": "I've no use for that.", "id": "Shop_Merchant_Decline_02" },
+            { "text": "I already have plenty.", "id": "Shop_Merchant_Decline_03" },
+            { "text": "Too worn. Sorry.", "id": "Shop_Merchant_Decline_04" },
+            { "text": "Not today.", "id": "Shop_Merchant_Decline_05" },
+            { "text": "I can't pay what that's worth.", "id": "Shop_Merchant_Decline_06" },
+            { "text": "No, I'll pass.", "id": "Shop_Merchant_Decline_07" }
+          ]
+        }
+      }
+    },
+    "Shop_Customer_Decline": {
+      "priority": 100,
+      "chunks": {
+        "Decline": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Too costly for me.", "id": "Shop_Customer_Decline_01" },
+            { "text": "Perhaps another time.", "id": "Shop_Customer_Decline_02" },
+            { "text": "Not today, thank you.", "id": "Shop_Customer_Decline_03" },
+            { "text": "Hmm. I'll think on it.", "id": "Shop_Customer_Decline_04" },
+            { "text": "I can find it cheaper.", "id": "Shop_Customer_Decline_05" },
+            { "text": "Never mind.", "id": "Shop_Customer_Decline_06" }
+          ]
+        }
+      }
+    },
+    "Shop_Customer_Thanks": {
+      "priority": 100,
+      "chunks": {
+        "Thanks": {
+          "speaker": 1,
+          "lines": [
+            { "type": "Generic", "pool": "Thanks", "next": "End" },
+            { "text": "Good doing business.", "id": "Shop_Customer_Thanks_01" },
+            { "text": "That's a fair deal.", "id": "Shop_Customer_Thanks_02" },
+            { "text": "Thank you kindly.", "id": "Shop_Customer_Thanks_03" },
+            { "text": "Just what I needed.", "id": "Shop_Customer_Thanks_04" },
+            { "text": "A fair trade.", "id": "Shop_Customer_Thanks_05" },
+            { "text": "Worth the coin.", "id": "Shop_Customer_Thanks_06" },
+            { "text": "That'll do nicely.", "id": "Shop_Customer_Thanks_07" },
+            { "text": "Yes, this will serve.", "id": "Shop_Customer_Thanks_08" }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Show": {
+      "priority": 100,
+      "chunks": {
+        "Show": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01", "class": ["smith", "t_glb_smith", "armorer", "t_glb_armorer"] },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02", "class": ["smith", "t_glb_smith", "armorer", "t_glb_armorer"] },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03", "class": ["smith", "t_glb_smith", "armorer", "t_glb_armorer"] },
+            { "text": "Fine stitching, see?", "id": "Shop_Merchant_Show_04", "class": ["clothier", "t_glb_clothier", "t_glb_tailor"] },
+            { "text": "Soft as it looks.", "id": "Shop_Merchant_Show_05", "class": ["clothier", "t_glb_clothier", "t_glb_tailor"] },
+            { "text": "Made to last.", "id": "Shop_Merchant_Show_06", "class": ["clothier", "t_glb_clothier", "t_glb_tailor"] },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07", "class": ["trader", "trader service", "t_glb_trader", "t_glb_traderservice", "merchant", "pawnbroker", "t_glb_pawnbroker"] },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08", "class": ["trader", "trader service", "t_glb_trader", "t_glb_traderservice", "merchant", "pawnbroker", "t_glb_pawnbroker"] },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09", "class": ["trader", "trader service", "t_glb_trader", "t_glb_traderservice", "merchant", "pawnbroker", "t_glb_pawnbroker"] }
+          ]
+        },
+        "Any": {
+          "speaker": 1,
+          "lines": [
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Potions": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Freshly brewed.", "id": "Shop_Merchant_Show_Potions_01" },
+            { "text": "The seal is still good.", "id": "Shop_Merchant_Show_Potions_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Ingredients": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Picked fresh.", "id": "Shop_Merchant_Show_Ingredients_01" },
+            { "text": "Clean stock, no rot.", "id": "Shop_Merchant_Show_Ingredients_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "AlchemyTools": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Any alchemist would want this.", "id": "Shop_Merchant_Show_AlchemyTools_01" },
+            { "text": "Ground smooth. Easy to clean.", "id": "Shop_Merchant_Show_AlchemyTools_02" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Helmets": {
+          "speaker": 1,
+          "lines": [
+            { "text": "It'll turn a blade.", "id": "Shop_Merchant_Show_Helmets_01" },
+            { "text": "Sits well on the head.", "id": "Shop_Merchant_Show_Helmets_02" },
+            { "text": "A durable piece.", "id": "Shop_Merchant_Show_Durable_01" },
+            { "text": "It'll serve you for years.", "id": "Shop_Merchant_Show_Durable_02" },
+            { "text": "Made to last.", "id": "Shop_Merchant_Show_06" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Cuirasses": {
+          "speaker": 1,
+          "lines": [
+            { "text": "It'll stop a good blow.", "id": "Shop_Merchant_Show_Cuirasses_01" },
+            { "text": "Not as heavy as it looks.", "id": "Shop_Merchant_Show_Cuirasses_02" },
+            { "text": "A durable piece.", "id": "Shop_Merchant_Show_Durable_01" },
+            { "text": "It'll serve you for years.", "id": "Shop_Merchant_Show_Durable_02" },
+            { "text": "Made to last.", "id": "Shop_Merchant_Show_06" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Clothing": {
+          "speaker": 1,
+          "lines": [
+            { "text": "The colour has held well.", "id": "Shop_Merchant_Show_Clothing_01" },
+            { "text": "Cut to wear well.", "id": "Shop_Merchant_Show_Clothing_02" },
+            { "text": "Fine stitching, see?", "id": "Shop_Merchant_Show_04" },
+            { "text": "Soft as it looks.", "id": "Shop_Merchant_Show_05" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Weapons": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Feel the balance.", "id": "Shop_Merchant_Show_Weapons_01" },
+            { "text": "It won't fail you in a fight.", "id": "Shop_Merchant_Show_Weapons_02" },
+            { "text": "A durable piece.", "id": "Shop_Merchant_Show_Durable_01" },
+            { "text": "It'll serve you for years.", "id": "Shop_Merchant_Show_Durable_02" },
+            { "text": "Made to last.", "id": "Shop_Merchant_Show_06" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "RepairTools": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Does the job every time.", "id": "Shop_Merchant_Show_RepairTools_01" },
+            { "text": "These won't bend on you.", "id": "Shop_Merchant_Show_RepairTools_02" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Books": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Hardly a page worn.", "id": "Shop_Merchant_Show_Books_01" },
+            { "text": "The binding is sound.", "id": "Shop_Merchant_Show_Books_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Scrolls": {
+          "speaker": 1,
+          "lines": [
+            { "text": "The ink is still crisp.", "id": "Shop_Merchant_Show_Scrolls_01" },
+            { "text": "Never been used.", "id": "Shop_Merchant_Show_Scrolls_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "SoulGems": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Not a crack in it.", "id": "Shop_Merchant_Show_SoulGems_01" },
+            { "text": "Hold it to the light.", "id": "Shop_Merchant_Show_SoulGems_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "PawnTools": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Fine steel. It won't snap.", "id": "Shop_Merchant_Show_PawnTools_01" },
+            { "text": "Barely used.", "id": "Shop_Merchant_Show_PawnTools_02" },
+            { "text": "Fine craftsmanship.", "id": "Shop_Merchant_Show_Craft_01" },
+            { "text": "Whoever made this knew the work.", "id": "Shop_Merchant_Show_Craft_02" },
+            { "text": "Feel the weight of that.", "id": "Shop_Merchant_Show_01" },
+            { "text": "Solid work, see?", "id": "Shop_Merchant_Show_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Minerals": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Look at the colour in that.", "id": "Shop_Merchant_Show_Minerals_01" },
+            { "text": "Straight out of the mine.", "id": "Shop_Merchant_Show_Minerals_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Provisions": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Fresh today.", "id": "Shop_Merchant_Show_Provisions_01" },
+            { "text": "It'll keep on the road.", "id": "Shop_Merchant_Show_Provisions_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        },
+        "Housewares": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Sturdy. It'll last.", "id": "Shop_Merchant_Show_Housewares_01" },
+            { "text": "Good for any table.", "id": "Shop_Merchant_Show_Housewares_02" },
+            { "text": "It's a popular item.", "id": "Shop_Merchant_Show_Any_01" },
+            { "text": "I sell a lot of these.", "id": "Shop_Merchant_Show_Any_02" },
+            { "text": "Worth every coin.", "id": "Shop_Merchant_Show_Any_03" },
+            { "text": "People come back for these.", "id": "Shop_Merchant_Show_Any_04" },
+            { "text": "I wouldn't stock it if it weren't good.", "id": "Shop_Merchant_Show_Any_05" },
+            { "text": "Not a flaw in it.", "id": "Shop_Merchant_Show_03" },
+            { "text": "A good piece, this.", "id": "Shop_Merchant_Show_07" },
+            { "text": "Look at the quality.", "id": "Shop_Merchant_Show_08" },
+            { "text": "You won't find better.", "id": "Shop_Merchant_Show_09" }
+          ]
+        }
+      }
+    },
+    "Sell_Haggle": {
+      "priority": 100,
+      "chunks": {
+        "Counter": {
+          "speaker": 1,
+          "lines": [
+            { "text": "I'd hoped for a little more.", "id": "Sell_Haggle_01" },
+            { "text": "Surely it's worth a bit more than that.", "id": "Sell_Haggle_02" },
+            { "text": "Add a few coins and it's yours.", "id": "Sell_Haggle_03" }
+          ]
+        },
+        "Grumble": {
+          "speaker": 1,
+          "lines": [
+            { "text": "I'd hoped for a little more.", "id": "Sell_Haggle_01" },
+            { "text": "Surely it's worth a bit more than that.", "id": "Sell_Haggle_02" }
+          ]
+        },
+        "Hold": {
+          "speaker": 1,
+          "lines": [
+            { "text": "That's my best offer.", "id": "Sell_Haggle_04" },
+            { "text": "I can't go higher than that.", "id": "Sell_Haggle_05" },
+            { "text": "The market is thin. That is fair.", "id": "Sell_Haggle_06" }
+          ]
+        }
+      }
+    },
+    "Sell_Agree": {
+      "priority": 100,
+      "chunks": {
+        "Agree": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Agreed.", "id": "Sell_Agree_01" },
+            { "text": "Very well.", "id": "Sell_Agree_02" },
+            { "text": "We have a deal.", "id": "Sell_Agree_03" }
+          ]
+        },
+        "Accept": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Done.", "id": "Sell_Agree_04" },
+            { "text": "Fair enough.", "id": "Sell_Agree_05" },
+            { "text": "It's yours, then.", "id": "Sell_Agree_06" }
+          ]
+        },
+        "Concede": {
+          "speaker": 1,
+          "lines": [
+            { "text": "Done.", "id": "Sell_Agree_04" },
+            { "text": "Fair enough.", "id": "Sell_Agree_05" }
+          ]
+        }
+      }
+    },
+    "Sell_Thanks": {
+      "priority": 100,
+      "chunks": {
+        "Thanks": {
+          "speaker": 1,
+          "lines": [
+            { "text": "My thanks.", "id": "Sell_Thanks_01" },
+            { "text": "A pleasure doing business.", "id": "Sell_Thanks_02" },
+            { "text": "Thank you kindly.", "id": "Shop_Customer_Thanks_03" },
+            { "text": "That's a fair deal.", "id": "Shop_Customer_Thanks_02" },
+            { "text": "A fair trade.", "id": "Shop_Customer_Thanks_05" },
+            { "text": "Good doing business.", "id": "Shop_Customer_Thanks_01" }
+          ]
+        }
+      }
+    }
+  }
+}

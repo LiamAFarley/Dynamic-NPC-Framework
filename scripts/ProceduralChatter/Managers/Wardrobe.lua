@@ -1,0 +1,38 @@
+
+
+
+
+
+local types = require("openmw.types")
+local world = require("openmw.world")
+local ProfileDataLoader = require("scripts.ProceduralChatter.Profiles.ProfileDataLoader")
+
+local Wardrobe = {}
+
+local function give(actor, recordIds)
+    if not actor:isValid() or types.Actor.isDead(actor) then return {} end
+    local inventory = types.Actor.inventory(actor)
+    local made = {}
+    for _, recordId in ipairs(recordIds) do
+        if inventory:countOf(recordId) == 0 then
+            world.createObject(recordId, 1):moveInto(inventory)
+            made[#made + 1] = recordId
+        end
+    end
+    return made
+end
+
+
+function Wardrobe.onQuery(data)
+    local compiled = ProfileDataLoader.getCompiledNpc(data.npc.recordId)
+    if not (compiled and compiled.wardrobe) then return end
+    local made = give(data.npc, compiled.wardrobe)
+    if made[1] then data.npc:sendEvent("PC_Dress", { recordIds = made }) end
+end
+
+
+function Wardrobe.onNightClothes(data)
+    if give(data.npc, data.recordIds)[1] then data.npc:sendEvent("PC_NightClothes", {}) end
+end
+
+return Wardrobe

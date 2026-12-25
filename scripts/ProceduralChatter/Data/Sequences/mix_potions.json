@@ -1,0 +1,381 @@
+{
+  "mix_potions": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "alchemy"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Mixing potions at a table or counter: a beaker is stood down and let go, three bottles are poured into it one after another, and it is picked up and shaken after each.",
+    "roles": {
+      "alchemist": {
+        "required": true
+      }
+    },
+    "props": {
+      "beaker": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_beaker.nif",
+        "bone": "PC Prop 1"
+      },
+      "bottle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_potion_pour_r.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "bottle_b": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_potion_pour_r_b.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "bottle_c": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_potion_pour_r_c.nif",
+        "bone": "Bip01 R Hand"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "alchemist",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "role": "alchemist",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 65,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "beaker"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "bottle"
+          },
+          {
+            "at": 13.65,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "bottle"
+          },
+          {
+            "at": 21.52,
+            "atKey": "cue4",
+            "action": "prop.attach",
+            "ref": "bottle_b"
+          },
+          {
+            "at": 30.22,
+            "atKey": "cue5",
+            "action": "prop.clear",
+            "ref": "bottle_b"
+          },
+          {
+            "at": 38.09,
+            "atKey": "cue6",
+            "action": "prop.attach",
+            "ref": "bottle_c"
+          },
+          {
+            "at": 46.79,
+            "atKey": "cue7",
+            "action": "prop.clear",
+            "ref": "bottle_c"
+          },
+          {
+            "at": 56.66,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "beaker"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcpotiont20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcpotiont22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcpotiont26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcpotiont34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcpotiont36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcpotiont20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcpotiont22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcpotiont26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcpotiont34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcpotiont36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcpotiont20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcpotiont22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcpotiont26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pcpotiont34e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 36,
+              "animation": "pcpotiont36e28",
+              "edge": 28.0,
+              "lean": true
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "stand",
+        "role": "alchemist",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 64,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "beaker"
+          },
+          {
+            "at": 5.722,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "bottle"
+          },
+          {
+            "at": 13.422,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "bottle"
+          },
+          {
+            "at": 21.292,
+            "atKey": "cue4",
+            "action": "prop.attach",
+            "ref": "bottle_b"
+          },
+          {
+            "at": 28.992,
+            "atKey": "cue5",
+            "action": "prop.clear",
+            "ref": "bottle_b"
+          },
+          {
+            "at": 36.862,
+            "atKey": "cue6",
+            "action": "prop.attach",
+            "ref": "bottle_c"
+          },
+          {
+            "at": 44.562,
+            "atKey": "cue7",
+            "action": "prop.clear",
+            "ref": "bottle_c"
+          },
+          {
+            "at": 55.204,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "beaker"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcpotionc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcpotionc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcpotionc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcpotionc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcpotionc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcpotionc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcpotionc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcpotionc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcpotionc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcpotionc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcpotionc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcpotionc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcpotionc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcpotionc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcpotionc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcpotionc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

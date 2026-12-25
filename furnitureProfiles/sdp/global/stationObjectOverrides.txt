@@ -1,0 +1,1 @@
+RecordID	Model	ProfileID	StationType	SlotName	YawBucket90	LocalOffset	FacingYawDeg	Radius	Flags	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes

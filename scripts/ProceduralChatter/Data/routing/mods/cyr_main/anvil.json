@@ -1,0 +1,51 @@
+{
+  "buildings": {
+    "Anvil, Abecean Trading Company Warehouse": {"exits": [
+        {"position": [1088, -626, 162.67]},
+        {"position": [800, 336, 64]}
+    ]},
+    "Anvil, Abecean Trading Company: Lower Floors": {"exits": [
+        {"position": [3816.42, 3965.21, 14105.74]}
+    ]},
+    "Anvil, Caravan Stop": {"exits": [
+        {"position": [-104, 0, 98.26]}
+    ]},
+    "Anvil, Census and Excise Office": {"exits": [
+        {"position": [800.94, 118.77, -157.29]}
+    ]},
+    "Anvil, Census and Excise Office: Coast Guard Barracks": {"exits": [
+        {"position": [640, 576, 97.73]}
+    ]},
+    "Anvil, City Walls": {"exits": [
+        {"position": [11688.09, -18488.18, 992]},
+        {"position": [-12320, 3104, 480]},
+        {"position": [12570.74, -18919.59, 992]},
+        {"position": [16064, -18936.53, 990.15]},
+        {"position": [8609.82, -16851.34, 935.11]},
+        {"position": [12056.42, -18957.74, 994.34]}
+    ]},
+    "Anvil, East Empire Company": {"exits": [
+        {"position": [4264.47, 3522.34, 15841.69]},
+        {"position": [3903.75, 4391.64, 15841.69]}
+    ]},
+    "Anvil, Imperial Astrological Society": {"exits": [
+        {"position": [2304, 933.87, 17569.73]}
+    ]},
+    "Anvil, Pelelius Manor": {"exits": [
+        {"position": [2903.21, 6584.23, 14366.78]}
+    ]},
+    "Anvil, Temple of Dibella Estetica: Sacred Workshops": {"exits": [
+        {"position": [4312, 4440, 12376]}
+    ]},
+    "Anvil, The Anchor's Rest": {"exits": [
+        {"position": [3925.41, 4224.17, 15777.69]}
+    ]},
+    "Anvil, Thimistrel Manor": {"exits": [
+        {"position": [2784, 3113.5, 16000]},
+        {"position": [3808, 3880.81, 16000]}
+    ]},
+    "Anvil, Yard Gate Tenements": {"exits": [
+        {"position": [949.84, 3904, 12323.2]}
+    ]}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "buildings": {
+    "Llothanis, Andoril Manor": {"exits": [
+        {"position": [247.88, -1134.67, 125.58]},
+        {"position": [249.63, -1115.59, 628.01]}
+    ]},
+    "Llothanis, Habeshi's House": {"exits": [
+        {"position": [3764.26, 3995.35, 15085.37]}
+    ]},
+    "Llothanis, The Water's Shadow Tavern": {"exits": [
+        {"position": [3264, 3328, 7744]}
+    ]}
+  }
+}

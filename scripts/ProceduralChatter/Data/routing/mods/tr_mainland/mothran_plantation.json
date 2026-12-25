@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Mothran Plantation, Manor": {"exits": [
+        {"position": [4096, 4352, 15360]},
+        {"position": [4096, 4608, 15360]}
+    ]}
+  }
+}

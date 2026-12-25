@@ -1,0 +1,19 @@
+{
+  "pools": {
+    "captive": {
+      "type": "activities",
+      "entries": {
+        "captive_sit_on_floor": {
+          "id": "captive_sit_on_floor",
+          "sequenceRef": "sit_on_floor",
+          "enabled": true,
+          "frequency": 1.0,
+          "guard": false,
+          "location": "both",
+          "posture": "stand",
+          "timeWindows": { "dawn": true, "morning": true, "afternoon": true, "evening": true }
+        }
+      }
+    }
+  }
+}

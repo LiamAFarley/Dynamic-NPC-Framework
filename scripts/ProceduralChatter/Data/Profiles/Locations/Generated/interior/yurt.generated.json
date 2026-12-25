@@ -1,0 +1,2869 @@
+{
+  "locations": {
+    "interior_08b595a5386a207c": {
+      "displayName": "Tirigan Camp, Vabal-Ajunta's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tirigan camp, vabal-ajunta's yurt"
+        ]
+      }
+    },
+    "interior_0d2ccecb967b46c7": {
+      "displayName": "Erabenimsun Camp, Addut-Lamanu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, addut-lamanu's yurt"
+        ]
+      }
+    },
+    "interior_0fb37e445c68fdf8": {
+      "displayName": "Ernabapalit Camp, Yakasamshi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ernabapalit camp, yakasamshi's yurt"
+        ]
+      }
+    },
+    "interior_0fca36c07e95be02": {
+      "displayName": "Seherbal Camp, Eraitashpi Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "seherbal camp, eraitashpi yurt"
+        ]
+      }
+    },
+    "interior_10efa64777c22475": {
+      "displayName": "Ishanuran Camp, Ashkhan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, ashkhan's yurt"
+        ]
+      }
+    },
+    "interior_17223515c3cf594a": {
+      "displayName": "Mila-Nipal, Manat's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mila-nipal, manat's yurt"
+        ]
+      }
+    },
+    "interior_17b3b4b4399c81bb": {
+      "displayName": "Erabenimsun Camp, Han-Ammu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, han-ammu's yurt"
+        ]
+      }
+    },
+    "interior_1d4c4ca49227ba26": {
+      "displayName": "Uramok Camp, Bazuk gro-Urok's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uramok camp, bazuk gro-urok's yurt"
+        ]
+      }
+    },
+    "interior_1e6a498d38702dc2": {
+      "displayName": "Kaushtababi Camp, Adibael's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kaushtababi camp, adibael's yurt"
+        ]
+      }
+    },
+    "interior_211f8bf01b1b63ba": {
+      "displayName": "Seherbal Camp, Kindapli's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "seherbal camp, kindapli's yurt"
+        ]
+      }
+    },
+    "interior_24a22fd2cef6ab85": {
+      "displayName": "Obainat Camp, Undunbael Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "obainat camp, undunbael yurt"
+        ]
+      }
+    },
+    "interior_31f6e265ad1f7442": {
+      "displayName": "Zainab Camp, Ashur-Dan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, ashur-dan's yurt"
+        ]
+      }
+    },
+    "interior_34e1c12e02898977": {
+      "displayName": "Ahemmusa Camp, Assamma-Idan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, assamma-idan's yurt"
+        ]
+      }
+    },
+    "interior_362bcc8b896a2e0a": {
+      "displayName": "Ahemmusa Camp, Dutadalk's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, dutadalk's yurt"
+        ]
+      }
+    },
+    "interior_3b278b9021fcc0a4": {
+      "displayName": "Inuibbisa, Anmu-Shaddr's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "inuibbisa, anmu-shaddr's yurt"
+        ]
+      }
+    },
+    "interior_3e3961c883327b8f": {
+      "displayName": "Urshilaku Camp, Maeli's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, maeli's yurt"
+        ]
+      }
+    },
+    "interior_3f2711b8876cd1fb": {
+      "displayName": "Ahemmusa Camp, Kausi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, kausi's yurt"
+        ]
+      }
+    },
+    "interior_457e8a5b2063cf55": {
+      "displayName": "Nargozh Camp, Rugdugbash gro-Oshgana's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nargozh camp, rugdugbash gro-oshgana's yurt"
+        ]
+      }
+    },
+    "interior_46df5625c0c8e676": {
+      "displayName": "Urshilaku Camp, Zabamund's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, zabamund's yurt"
+        ]
+      }
+    },
+    "interior_4aaa04b6782af445": {
+      "displayName": "Ahemmusa Camp, Nummu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, nummu's yurt"
+        ]
+      }
+    },
+    "interior_591f15a1fa98d029": {
+      "displayName": "Aidanat Camp, Abassel's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "aidanat camp, abassel's yurt"
+        ]
+      }
+    },
+    "interior_5c34df5e26c73f3f": {
+      "displayName": "Nargozh Camp, Yarok gra-Malash's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nargozh camp, yarok gra-malash's yurt"
+        ]
+      }
+    },
+    "interior_5f28059f9456a5db": {
+      "displayName": "Obainat Camp, Massur-Dan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "obainat camp, massur-dan's yurt"
+        ]
+      }
+    },
+    "interior_62f63612c6755e4e": {
+      "displayName": "Uramok Camp, Durak gro-Bal's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uramok camp, durak gro-bal's yurt"
+        ]
+      }
+    },
+    "interior_6521e6f721182b70": {
+      "displayName": "Erabenimsun Camp, Massarapal's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, massarapal's yurt"
+        ]
+      }
+    },
+    "interior_659d9dec8bd8e07f": {
+      "displayName": "Ahemmusa Camp, Mamaea's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, mamaea's yurt"
+        ]
+      }
+    },
+    "interior_66880e490769d3e1": {
+      "displayName": "Tirigan Camp, Masu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tirigan camp, masu's yurt"
+        ]
+      }
+    },
+    "interior_684129ca3858120a": {
+      "displayName": "Erabenimsun Camp, Salattanat's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, salattanat's yurt"
+        ]
+      }
+    },
+    "interior_6e6e88d9e78a8a57": {
+      "displayName": "Obainat Camp, Nirara's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "obainat camp, nirara's yurt"
+        ]
+      }
+    },
+    "interior_6fb29508be53c4ef": {
+      "displayName": "Sassanibat's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sassanibat's yurt"
+        ]
+      }
+    },
+    "interior_7409716370faeec4": {
+      "displayName": "Zainab Camp, Ashibaal's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, ashibaal's yurt"
+        ]
+      }
+    },
+    "interior_76bb98a796242e6a": {
+      "displayName": "Zainab Camp, Patababi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, patababi's yurt"
+        ]
+      }
+    },
+    "interior_782c68d9100cd194": {
+      "displayName": "Erabenimsun Camp, Ranabi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, ranabi's yurt"
+        ]
+      }
+    },
+    "interior_78401c819da4032f": {
+      "displayName": "Ishanuran Camp, Trehaddi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, trehaddi's yurt"
+        ]
+      }
+    },
+    "interior_7e64b16e63a9deb7": {
+      "displayName": "Urnuridun Camp, Shutatarrit's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urnuridun camp, shutatarrit's yurt"
+        ]
+      }
+    },
+    "interior_7f28273fd6a42e26": {
+      "displayName": "Zainab Camp, Minassour's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, minassour's yurt"
+        ]
+      }
+    },
+    "interior_814ad9a613302ba0": {
+      "displayName": "Erabenimsun Camp, Ainab's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, ainab's yurt"
+        ]
+      }
+    },
+    "interior_82372b464387915a": {
+      "displayName": "Erabenimsun Camp, Ashkhan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, ashkhan's yurt"
+        ]
+      }
+    },
+    "interior_8877c366042582b4": {
+      "displayName": "Zainab Camp, Ababael Timsar-Dadisun's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, ababael timsar-dadisun's yurt"
+        ]
+      }
+    },
+    "interior_90d7afeec93b0aaf": {
+      "displayName": "Urshilaku Camp, Shara's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, shara's yurt"
+        ]
+      }
+    },
+    "interior_914c2085b0cbe5e7": {
+      "displayName": "Urshilaku Camp, Zanummu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, zanummu's yurt"
+        ]
+      }
+    },
+    "interior_93c1cc1b0f0ef23a": {
+      "displayName": "Massahanud Camp, Sargon's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "massahanud camp, sargon's yurt"
+        ]
+      }
+    },
+    "interior_9657d46b54d33319": {
+      "displayName": "Ishanuran Camp, Mimanu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, mimanu's yurt"
+        ]
+      }
+    },
+    "interior_9b215155445b50af": {
+      "displayName": "Urshilaku Camp, Sakiran's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, sakiran's yurt"
+        ]
+      }
+    },
+    "interior_a02eb04bf439cd54": {
+      "displayName": "Obainat Camp, Ulannasun's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "obainat camp, ulannasun's yurt"
+        ]
+      }
+    },
+    "interior_a2f153a6f02716ea": {
+      "displayName": "Erabenimsun Camp, Assemmus' Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, assemmus' yurt"
+        ]
+      }
+    },
+    "interior_ae66493537b02e13": {
+      "displayName": "Ishanuran Camp, Dakin's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, dakin's yurt"
+        ]
+      }
+    },
+    "interior_afaaad64323bc534": {
+      "displayName": "Urshilaku Camp, Ahasour's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, ahasour's yurt"
+        ]
+      }
+    },
+    "interior_bc0222203b8ffeb7": {
+      "displayName": "Nargozh Camp, Chief Narkhagikh gro-Guruzug's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nargozh camp, chief narkhagikh gro-guruzug's yurt"
+        ]
+      }
+    },
+    "interior_bd3caa31afe91a4a": {
+      "displayName": "Uramok Camp, Chief Urok gro-Mogo's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uramok camp, chief urok gro-mogo's yurt"
+        ]
+      }
+    },
+    "interior_c1567a7f57c7c801": {
+      "displayName": "Halaran Camp, Darayn Halaran's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "halaran camp, darayn halaran's yurt"
+        ]
+      }
+    },
+    "interior_c1f948c14b53950a": {
+      "displayName": "Ahemmusa Camp, Addammus's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, addammus's yurt"
+        ]
+      }
+    },
+    "interior_c43819795499d5ea": {
+      "displayName": "Seherbal Camp, Sakunammu's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "seherbal camp, sakunammu's yurt"
+        ]
+      }
+    },
+    "interior_c583fd01dc02db83": {
+      "displayName": "Uramok Camp, Ragmak gro-Magor's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uramok camp, ragmak gro-magor's yurt"
+        ]
+      }
+    },
+    "interior_c86d3633c5d5c06e": {
+      "displayName": "Malawius Camp, Addun's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "malawius camp, addun's yurt"
+        ]
+      }
+    },
+    "interior_c966bd2de0692672": {
+      "displayName": "Zainab Camp, Tussi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, tussi's yurt"
+        ]
+      }
+    },
+    "interior_ce7135438164be09": {
+      "displayName": "Ishanuran Camp, Nirait's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, nirait's yurt"
+        ]
+      }
+    },
+    "interior_d682552339ab53db": {
+      "displayName": "Haimtir, Communal Hut",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "haimtir, communal hut"
+        ]
+      }
+    },
+    "interior_db50846d67b3505c": {
+      "displayName": "Urshilaku Camp, Ashkhan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, ashkhan's yurt"
+        ]
+      }
+    },
+    "interior_ddee8ddffc61afe7": {
+      "displayName": "Halaran Camp, Rolaam Ulvi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "halaran camp, rolaam ulvi's yurt"
+        ]
+      }
+    },
+    "interior_e8a839e3ac586531": {
+      "displayName": "Ishanuran Camp, Raishi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ishanuran camp, raishi's yurt"
+        ]
+      }
+    },
+    "interior_e8ae506883f84ea3": {
+      "displayName": "Erabenimsun Camp, Ashu-Ahhe's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, ashu-ahhe's yurt"
+        ]
+      }
+    },
+    "interior_e915dba8194a0bb8": {
+      "displayName": "Seherbal Camp, Emah-Ral's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "seherbal camp, emah-ral's yurt"
+        ]
+      }
+    },
+    "interior_f6a788e7a2b82a4b": {
+      "displayName": "Zainab Camp, Ashkhan's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "zainab camp, ashkhan's yurt"
+        ]
+      }
+    },
+    "interior_f7e83d827aa0a2ad": {
+      "displayName": "Uramok Camp, Larga gra-Shabak's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uramok camp, larga gra-shabak's yurt"
+        ]
+      }
+    },
+    "interior_fc8a9ce4a6dd2e9a": {
+      "displayName": "Erabenimsun Camp, Wise Woman's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "erabenimsun camp, wise woman's yurt"
+        ]
+      }
+    },
+    "interior_fd4385ab352e2137": {
+      "displayName": "Ahemmusa Camp, Lanabi's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, lanabi's yurt"
+        ]
+      }
+    },
+    "interior_fe80fd9764fcb2e6": {
+      "displayName": "Ahemmusa Camp, Wise Woman's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ahemmusa camp, wise woman's yurt"
+        ]
+      }
+    },
+    "interior_ff5232ddc2eb6da3": {
+      "displayName": "Urshilaku Camp, Shimsun's Yurt",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_yurt"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "urshilaku camp, shimsun's yurt"
+        ]
+      }
+    }
+  },
+  "npcs": {
+    "beden giladren": {
+      "cellEntries": {
+        "mila-nipal, manat's yurt": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

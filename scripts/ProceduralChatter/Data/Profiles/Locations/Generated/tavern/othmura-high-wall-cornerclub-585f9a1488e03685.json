@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_585f9a1488e03685": {
+      "displayName": "Othmura, High Wall Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othmura, high wall cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

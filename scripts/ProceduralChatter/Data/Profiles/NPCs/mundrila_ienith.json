@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "mundrila ienith": {
+      "displayName": "Mundrila Ienith",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (fathusa song folder, ported to bard_song_fathusa): performs in Molag Mar, The Pilgrim's Rest 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Molag Mar, The Pilgrim's Rest",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Molag Mar, The Pilgrim's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_fathusa",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            },
+            "2-5": {
+              "cell": "Molag Mar, The Pilgrim's Rest"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Molag Mar, The Pilgrim's Rest": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

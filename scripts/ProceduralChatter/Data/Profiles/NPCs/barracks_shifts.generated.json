@@ -1,0 +1,2234 @@
+{
+  "npcs": {
+    "bagamul gro-dumul": {
+      "cellEntries": {
+        "gnisis, fort darius": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Bagamul gro-Dumul"
+    },
+    "bogdub gra-gurakh": {
+      "cellEntries": {
+        "gnisis, fort darius": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Bogdub gra-Gurakh"
+    },
+    "pc_m1_calvendrus": {
+      "cellEntries": {
+        "fort heath, general quarters": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Calvendrus Galsalis"
+    },
+    "pc_m1_gnaeustillius": {
+      "cellEntries": {
+        "goldstone, garrison": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Gnaeus Tillius"
+    },
+    "pc_m1_monyca": {
+      "cellEntries": {
+        "fort heath, general quarters": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Monyca"
+    },
+    "pc_m1_nizsha": {
+      "cellEntries": {
+        "fort heath, general quarters": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Nizsha"
+    },
+    "pc_m1_quartahelenius": {
+      "cellEntries": {
+        "goldstone, garrison": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Quarta Helenius"
+    },
+    "pc_m1_roselle": {
+      "cellEntries": {
+        "fort heath, general quarters": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Roselle"
+    },
+    "pc_m1_treluscarpathia": {
+      "cellEntries": {
+        "goldstone, garrison": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Trelus Carpathia"
+    },
+    "sky_ire_kw_eirvada": {
+      "cellEntries": {
+        "karthwasten, red palace: barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Eirvada"
+    },
+    "sky_ire_kw_hurada": {
+      "cellEntries": {
+        "karthwasten, red palace: barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Hurada Half-Hearted"
+    },
+    "tr_m0_q_ralm shishara": {
+      "cellEntries": {
+        "almas thirr, ordinator barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Ralm Shishara"
+    },
+    "tr_m2_flaalsa irano": {
+      "cellEntries": {
+        "akamora, guard tower": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Flaalsa Irano"
+    },
+    "tr_m2_gindas drobar": {
+      "cellEntries": {
+        "akamora, guard tower": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Gindas Drobar"
+    },
+    "tr_m2_imp_guard_cap_s": {
+      "cellEntries": {
+        "windmoth legion fort, towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Guard Captain"
+    },
+    "tr_m2_naleth_llarni": {
+      "cellEntries": {
+        "windmoth legion fort, towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Naleth Llarni"
+    },
+    "tr_m3_faris orothil": {
+      "cellEntries": {
+        "almas thirr, ordinator barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Faris Orothil"
+    },
+    "tr_m3_ilaru daras": {
+      "cellEntries": {
+        "almas thirr, ordinator barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Ilaru Daras"
+    },
+    "tr_m3_nehra llarethi": {
+      "cellEntries": {
+        "darvonis, watch keep": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Nehra Llarethi"
+    },
+    "tr_m3_ralyne noril": {
+      "cellEntries": {
+        "almas thirr, ordinator barracks": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Ralyne Noril"
+    },
+    "tr_m3_savor ildam": {
+      "cellEntries": {
+        "darvonis, watch keep": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "barracks_shift_dummy"
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Savor Ildam"
+    },
+    "tr_m7_augusta vantinius": {
+      "cellEntries": {
+        "hlerynhul, tiger hall": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Augusta Vantinius"
+    },
+    "tr_m7_flortus ancyla": {
+      "cellEntries": {
+        "riverkeep, guard towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Flortus Ancyla"
+    },
+    "tr_m7_iraen": {
+      "cellEntries": {
+        "riverkeep, guard towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Iraen"
+    },
+    "tr_m7_katjuna": {
+      "cellEntries": {
+        "riverkeep, guard towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Katjuna"
+    },
+    "tr_m7_thelsa meran": {
+      "cellEntries": {
+        "riverkeep, guard towers": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Thelsa Meran"
+    },
+    "tr_m7_vedal baryon": {
+      "cellEntries": {
+        "hlerynhul, tiger hall": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Vedal Baryon"
+    },
+    "uloth gra-ushar": {
+      "cellEntries": {
+        "gnisis, fort darius": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "23-2"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift A.",
+      "displayName": "Uloth gra-Ushar"
+    },
+    "yambul gro-bogrol": {
+      "cellEntries": {
+        "gnisis, fort darius": [
+          {
+            "systems": {
+              "activity": {
+                "allowGuard": true,
+                "enabled": true
+              },
+              "sit": {
+                "allowGuard": true
+              }
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_duty"
+            },
+            "post": {
+              "native": true
+            },
+            "systems": {
+              "sit": {
+                "enabled": false
+              },
+              "sleep": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            }
+          },
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "barracks_shift_off"
+            },
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            }
+          },
+          {
+            "systems": {
+              "sleep": {
+                "enabled": true
+              }
+            },
+            "when": {
+              "hours": [
+                "5-8"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "Barracks shift B.",
+      "displayName": "Yambul gro-Bogrol"
+    }
+  },
+  "pools": {
+    "barracks_shift_dummy": {
+      "entries": {
+        "shift_grd_duty_practice_on_dummy": {
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_duty_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "practice_on_dummy",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "barracks_shift_duty": {
+      "entries": {
+        "shift_grd_duty_inspect_weapon": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_duty_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_idle_guard_scan": {
+          "description": "Scan the area, turning the upper body left and right. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_idle_guard_scan",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_guard_scan",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_idle_guard_shade_eyes": {
+          "description": "Shade the eyes with one hand and peer into the distance. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_idle_guard_shade_eyes",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_guard_shade_eyes",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "barracks_shift_off": {
+      "entries": {
+        "shift_grd_off_drink_tankard_table": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_drink_tankard_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_tankard_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_drink_vessel": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_drink_vessel",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_vessel",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_eat_soup": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_eat_soup",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_eat_soup_table": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_eat_soup_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_eat_soup_tankard": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_eat_soup_tankard",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_tankard",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_eating_snack": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_eating_snack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eating_snack",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "shift_grd_off_remove_own_helmet": {
+          "enabled": true,
+          "frequency": 0.9,
+          "group": "duty",
+          "guard": true,
+          "id": "shift_grd_off_remove_own_helmet",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "remove_own_helmet",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    }
+  }
+}

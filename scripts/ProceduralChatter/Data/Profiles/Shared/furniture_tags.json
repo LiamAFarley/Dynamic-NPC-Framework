@@ -1,0 +1,8 @@
+{
+  "tags": {
+    "bar": {
+      "profiles": ["sdp_barstool"],
+      "recordIds": ["furn_de_p_stool_01"]
+    }
+  }
+}

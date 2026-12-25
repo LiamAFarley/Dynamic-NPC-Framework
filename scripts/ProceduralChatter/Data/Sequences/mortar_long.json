@@ -1,0 +1,406 @@
+{
+  "mortar_long": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "alchemy"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "A long turn at mortar and pestle, at a table or counter: the mortar is put down and let go, then three rounds of a small ingredient dropped in (a different one each time) and crushed, and all is put away.",
+    "roles": {
+      "alchemist": {
+        "required": true
+      }
+    },
+    "props": {
+      "mortar": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_mortar.nif",
+        "bone": "PC Prop 1"
+      },
+      "pestle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_pestle_mortar_work_r.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "ingredient": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "meshes": [
+          "meshes/ProceduralChatter/pc_t_ing_comberry_pinchL.nif",
+          "meshes/ProceduralChatter/pc_t_ing_saltrice_pinchL.nif",
+          "meshes/ProceduralChatter/pc_t_ing_heather_pinchL.nif",
+          "meshes/ProceduralChatter/pc_t_ing_stoneflower_pinchL.nif",
+          "meshes/ProceduralChatter/pc_t_ing_scales_pinchL.nif",
+          "meshes/ProceduralChatter/pc_t_ing_bittergreen_pinchL.nif"
+        ],
+        "bone": "Bip01 L Hand"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "alchemist",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "role": "alchemist",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 55,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "mortar"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "pestle"
+          },
+          {
+            "at": 6.45,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 7.65,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 18.7,
+            "atKey": "cue5",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 19.9,
+            "atKey": "cue6",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 30.95,
+            "atKey": "cue7",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 32.15,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 43.2,
+            "atKey": "cue9",
+            "action": "prop.clear",
+            "ref": "pestle"
+          },
+          {
+            "at": 46.6,
+            "atKey": "cue10",
+            "action": "prop.clear",
+            "ref": "mortar"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcmortart20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcmortart22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcmortart26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcmortart34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcmortart36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcmortart20e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcmortart22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcmortart26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcmortart34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcmortart36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcmortart20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcmortart22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcmortart26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pcmortart34e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 36,
+              "animation": "pcmortart36e28",
+              "edge": 28.0,
+              "lean": true
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "stand",
+        "role": "alchemist",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 57,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "mortar"
+          },
+          {
+            "at": 5.891,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "pestle"
+          },
+          {
+            "at": 7.391,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 8.591,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 19.641,
+            "atKey": "cue5",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 20.841,
+            "atKey": "cue6",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 31.891,
+            "atKey": "cue7",
+            "action": "prop.attach",
+            "ref": "ingredient"
+          },
+          {
+            "at": 33.091,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "ingredient"
+          },
+          {
+            "at": 44.141,
+            "atKey": "cue9",
+            "action": "prop.clear",
+            "ref": "pestle"
+          },
+          {
+            "at": 48.483,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "mortar"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcmortarc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcmortarc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcmortarc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcmortarc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcmortarc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcmortarc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcmortarc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcmortarc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcmortarc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcmortarc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcmortarc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcmortarc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcmortarc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcmortarc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcmortarc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcmortarc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

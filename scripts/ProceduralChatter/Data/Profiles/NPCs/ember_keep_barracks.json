@@ -1,0 +1,1989 @@
+{
+  "npcs": {
+    "tr_m1_caccia_artoria": {
+      "displayName": "Caccia Artoria",
+      "description": "Barracks soldier. Wave B: off duty in the barracks 2-8, asleep from 4 or 5, barracks post 8-2.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Guard Barracks",
+      "originCell": "Firewatch, Ember Keep: Guard Barracks",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false,
+              "allowGuard": true
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "5-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-5": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "5-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "5:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 1498.0,
+                      "y": 3820.0,
+                      "z": 12785.4
+                    },
+                    "yaw": 1.309
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Guard Barracks": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "position": [
+            1498.0,
+            3820.0,
+            12785.4
+          ],
+          "yaw": 1.309,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-5"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_frascia_jandacia": {
+      "displayName": "Frascia Jandacia",
+      "description": "Commander of the keep guards. Stands the barracks 8-20 with gear care breaks, covers the Ducal Chambers 20-2 while Hassanda is off duty, then sleeps in her own bed 2-8.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Guard Barracks",
+      "originCell": "Firewatch, Ember Keep: Guard Barracks",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa7a61",
+                "recordId": [
+                  "t_com_furn_bed_05"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "2-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Quarters",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2744.7,
+                      "y": 4337.8,
+                      "z": 13314.0
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Guard Barracks": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "position": [
+            2744.7,
+            4337.8,
+            13314.0
+          ],
+          "yaw": 1.833,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Ducal Chambers": [
+          {
+            "when": {
+              "hours": [
+                "20-2"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-2"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "8-20"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-20"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-20"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_zan'kir": {
+      "displayName": "Zan'kir",
+      "description": "Trains the keep guard detail. Wave A: barracks post 8-20, covers the Imperial Commission 2-8 while Oderius is off duty, off duty in the barracks 20-2.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Guard Barracks",
+      "originCell": "Firewatch, Ember Keep: Guard Barracks",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-2"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Watch",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-20": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 2729.1,
+                      "y": 4444.1,
+                      "z": 12522.9
+                    },
+                    "yaw": 1.833
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Guard Barracks": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "position": [
+            2729.1,
+            4444.1,
+            12522.9
+          ],
+          "yaw": 1.833,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-20"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-20"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "2-8"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-8"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

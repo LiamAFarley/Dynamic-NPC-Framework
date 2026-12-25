@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+ab_furn_deplnbench04	meshes/oaab/u/de_bench_04.nif	ab_furn_deplnbench04	seat_b	0	0	0	4	0	Ossuary short OAAB bench seat-B print from latest playtest; printed seat-C evidence belongs to B because this record is only two slots.	-5	10	ossuary	Ossuary

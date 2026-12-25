@@ -1,0 +1,14 @@
+{
+  "buildings": {
+    "Menaan, Nadras Arvel's House": {"exits": [
+        {"position": [4544, 3328, 15936]}
+    ]},
+    "Menaan, Storage Tower": {"exits": [
+        {"position": [-232, -124, 120]}
+    ]},
+    "Menaan, Vando Manor": {"exits": [
+        {"position": [5440, 4352, 11968]},
+        {"position": [5312, 2048, 11968]}
+    ]}
+  }
+}

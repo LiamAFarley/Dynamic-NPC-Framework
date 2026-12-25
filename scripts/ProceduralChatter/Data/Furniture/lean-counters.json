@@ -1,0 +1,4 @@
+{
+  "match": ["_bar_", "demidbar", "counter"],
+  "exclude": ["barstool", "barrel", "chair", "stool", "bench"]
+}

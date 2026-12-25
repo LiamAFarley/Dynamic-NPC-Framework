@@ -1,0 +1,98 @@
+{
+  "drink_goblet": {
+    "schemaVersion": 1,
+    "tags": ["drink"],
+    "consumes": {
+      "role": "subject",
+      "kinds": [
+        "drink"
+      ]
+    },
+    "posture": "both",
+    "description": "Bounded drink: raises a goblet, six to eight sips (pc_drinklow3) with 7-11 s holds (pc_drinklow3idle) between, then puts it away. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "goblet": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_wood_cup_01.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "transform": {
+          "translation": [
+            6.863634,
+            1.399327,
+            2.505133
+          ],
+          "rotation": [
+            1.876307,
+            3.376571,
+            -155.262139
+          ],
+          "scale": 0.999996
+        }
+      }
+    },
+    "teardown": {
+      "sections": [
+        { "from": "raise", "through": "sips", "to": "put_away" }
+      ]
+    },
+    "steps": [
+      {
+        "id": "raise",
+        "role": "subject",
+        "action": "prop.attach",
+        "ref": "goblet",
+        "timeout": 5,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sips",
+        "role": "subject",
+        "action": "group",
+        "onFailure": "skip",
+        "repeat": {
+          "count": 6,
+          "countMax": 8
+        },
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_drinklow3idle",
+            "mask": 14,
+            "loops": 999,
+            "forceLoop": true,
+            "duration": 7,
+            "durationMax": 11,
+            "keepPlaying": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_drinklow3",
+            "mask": 14,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "put_away",
+        "role": "subject",
+        "action": "prop.clear",
+        "ref": "goblet",
+        "clearStep": "raise",
+        "timeout": 5
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

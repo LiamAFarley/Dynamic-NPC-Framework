@@ -1,0 +1,49 @@
+{
+  "buildings": {
+    "Dragonstar West, Alen: Cooper": {"exits": [
+        {"position": [363.51, -46.14, 72]},
+        {"position": [-50.58, 109.38, 70.62]}
+    ]},
+    "Dragonstar West, Crown Palace: North Wing": {"exits": [
+        {"position": [4176, 4318, 13136]}
+    ]},
+    "Dragonstar West, Crown Palace: Throne Room": {"exits": [
+        {"position": [4744, 5028, 15587.49]},
+        {"position": [4292.16, 3846.18, 15588.72]}
+    ]},
+    "Dragonstar West, Dragon Fountain Inn": {"exits": [
+        {"position": [4525.51, 4086.89, 15562.28]}
+    ]},
+    "Dragonstar West, Geldwyr Manor": {"exits": [
+        {"position": [2978, 4382, 14308]}
+    ]},
+    "Dragonstar West, Guild of Mages": {"exits": [
+        {"position": [4124, 4116, 15519.3]}
+    ]},
+    "Dragonstar West, Lek'Ana's House": {"exits": [
+        {"position": [323, -105, 76]}
+    ]},
+    "Dragonstar West, Nukra-Tikil Tavern": {"exits": [
+        {"position": [3794.21, 3277.42, 15712.55]}
+    ]},
+    "Dragonstar West, Ondel Varus' House": {"exits": [
+        {"position": [4236, 3424, 15716]}
+    ]},
+    "Dragonstar West, Ra-Habi Company Hall": {"exits": [
+        {"position": [288, 327.36, 75.83]}
+    ]},
+    "Dragonstar West, Sarud's House": {"exits": [
+        {"position": [3970, 4388, 12216]}
+    ]},
+    "Dragonstar West, Tamisa: Clothier": {"exits": [
+        {"position": [3717.18, 4230.39, 12426]}
+    ]},
+    "Dragonstar West, Uthariel's House": {"exits": [
+        {"position": [3222, 3548, 15062]},
+        {"position": [3548, 4052, 15060]}
+    ]},
+    "Dragonstar West, Warehouse": {"exits": [
+        {"position": [4207.38, 3482.44, 15691.91]}
+    ]}
+  }
+}

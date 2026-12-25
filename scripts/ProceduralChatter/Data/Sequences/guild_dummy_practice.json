@@ -1,0 +1,378 @@
+{
+  "guild_dummy_practice": {
+    "schemaVersion": 1,
+    "tags": ["training"],
+    "description": "Generic practice-dummy drill: walk to the dummy's approach slot, face it, draw an iron longsword and strike it eight times, then sheathe. Works anywhere a profile defines a `practice_dummy` slot set (selector = the dummy record, offsets relative to the dummy).",
+    "roles": {
+      "trainee": {
+        "required": true
+      }
+    },
+    "targets": {
+      "dummy": {
+        "selector": "practice_dummy",
+        "reserve": true
+      }
+    },
+    "cleanupEquipment": [
+      "iron longsword"
+    ],
+    "inventoryPolicy": "disabled",
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "move",
+        "role": "trainee",
+        "action": "moveTo",
+        "target": "dummy.approach",
+        "timeout": 90
+      },
+      {
+        "id": "face",
+        "role": "trainee",
+        "action": "orient",
+        "target": "dummy.pose",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sword",
+        "role": "trainee",
+        "action": "prop.equip",
+        "recordId": "iron longsword",
+        "count": 1,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "draw",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "weapon",
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "settle",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.8
+      },
+      {
+        "id": "swing1",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "slash start",
+        "stopKey": "slash large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 1.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/light armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest1",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing2",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "chop start",
+        "stopKey": "chop large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 2.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/medium armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest2",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing3",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "thrust start",
+        "stopKey": "thrust large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 3.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/light armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest3",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing4",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "slash start",
+        "stopKey": "slash large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 1.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/medium armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest4",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing5",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "thrust start",
+        "stopKey": "thrust large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 2.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/light armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest5",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing6",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "chop start",
+        "stopKey": "chop large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 3.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/medium armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest6",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing7",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "slash start",
+        "stopKey": "slash large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 1.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/light armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest7",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "swing8",
+        "role": "trainee",
+        "action": "animate",
+        "animation": "weapononehand",
+        "startKey": "chop start",
+        "stopKey": "chop large follow stop",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "speed": 0.75,
+        "loops": 0,
+        "cues": [
+          {
+            "at": 0.3,
+            "action": "sound",
+            "file": "sound/fx/swoosh 2.wav",
+            "options": {
+              "volume": 0.8
+            }
+          },
+          {
+            "at": 0.62,
+            "action": "sound",
+            "file": "sound/fx/medium armor hit.wav",
+            "options": {
+              "volume": 0.7
+            }
+          }
+        ]
+      },
+      {
+        "id": "rest8",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 0.35
+      },
+      {
+        "id": "sheathe",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "none",
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "unsword",
+        "role": "trainee",
+        "action": "prop.unequip",
+        "recordId": "iron longsword",
+        "timeout": 10,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "buildings": {
+    "Sulfurwatch Keep, Extinguished Lighthouse": {"exits": [
+        {"position": [4175.24, 4143.15, 11903.66]}
+    ]},
+    "Sulfurwatch Keep, Interior": {"exits": [
+        {"position": [377.7, -136.24, -23.21]}
+    ]},
+    "Sulfurwatch Keep, Lighthouse": {"exits": [
+        {"position": [4175.24, 4143.15, 11903.66]}
+    ]},
+    "Sulfurwatch Keep, Ruins": {"exits": [
+        {"position": [379, -128, -3]}
+    ]}
+  }
+}

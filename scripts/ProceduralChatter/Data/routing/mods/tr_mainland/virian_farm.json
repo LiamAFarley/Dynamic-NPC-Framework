@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Virian Farm, Farmhouse": {"exits": [
+        {"position": [4288, 4864, 13120]}
+    ]}
+  }
+}

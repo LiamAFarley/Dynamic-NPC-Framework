@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_8365c1477a527936": {
+      "displayName": "Vhul, The Howling Hound",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vhul, the howling hound"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

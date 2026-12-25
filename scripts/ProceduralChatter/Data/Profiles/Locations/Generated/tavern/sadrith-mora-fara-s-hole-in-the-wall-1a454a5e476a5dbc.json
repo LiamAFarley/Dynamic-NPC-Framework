@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1a454a5e476a5dbc": {
+      "displayName": "Sadrith Mora, Fara's Hole in the Wall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, fara's hole in the wall"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

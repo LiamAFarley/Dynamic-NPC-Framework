@@ -1,0 +1,89 @@
+{
+  "check_kitchen_stores": {
+    "schemaVersion": 1,
+    "description": "Bounded stock check: visits a shuffled queue of the cell's sacks and barrels within a small radius, claiming each, stands next to it facing it, reaches toward it and pauses, then walks back.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "browse": {
+        "keys": [
+          "barrel",
+          "sack"
+        ],
+        "area": {
+          "radius": 450
+        },
+        "visits": {
+          "min": 2,
+          "max": 3
+        },
+        "reserve": true
+      }
+    },
+    "steps": [
+      {
+        "id": "stock_check",
+        "role": "subject",
+        "action": "group",
+        "repeat": {
+          "count": 3
+        },
+        "timeout": 60,
+        "onFailure": "skip",
+        "focus": false,
+        "steps": [
+          {
+            "id": "walk_to_stock",
+            "action": "moveTo",
+            "target": "browse.next",
+            "timeout": 45
+          },
+          {
+            "id": "inspect",
+            "action": "parallel",
+            "timeout": 12,
+            "steps": [
+              {
+                "id": "mutter",
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "pick": "cycle",
+                "timeout": 10
+              },
+              {
+                "id": "rummage",
+                "action": "animate",
+                "animation": "loot1",
+                "mask": 14,
+                "timeout": 10
+              }
+            ]
+          },
+          {
+            "id": "pause",
+            "action": "wait",
+            "seconds": 0.5,
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "subject",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

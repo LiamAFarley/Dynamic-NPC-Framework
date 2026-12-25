@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_2e6f18624165f65f": {
+      "displayName": "Ghostgate, Tower of Dusk",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ghostgate, tower of dusk"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

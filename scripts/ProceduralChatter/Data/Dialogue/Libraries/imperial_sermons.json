@@ -1,0 +1,1686 @@
+{
+  "UniqueSnippets": {
+    "sermon_ic_ebonheart": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_023_seg1",
+              "text": "Nine Divines, attend those who stand watch.\n\nGrant clear sight before danger, discipline when fear rises, and strength sufficient to protect without becoming cruel. Let no soldier mistake helplessness for guilt, nor anger for an order."
+            },
+            {
+              "id": "IC_SERMON_023_seg2",
+              "text": "May Stendarr govern judgment, Julianos counsel the mind, Kynareth guide the road, Mara preserve what is defended, Zenithar honor necessary labor, Arkay receive the fallen with dignity, Dibella remind us what peace is for, and Akatosh preserve lawful order."
+            },
+            {
+              "id": "IC_SERMON_023_seg3",
+              "text": "Bring the watch safely to its end, if fate allows. If not, let duty be met without shame."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_024_seg1",
+              "text": "Tiber Septim is remembered among the Nine as founder and patron of the Empire: soldier, conqueror, emperor, and at last the divine hero honored as Talos.\n\nIn the provinces his name is often spoken most warmly by those whose lives are bound to Imperial service: soldiers, settlers, officials, and travelers who measure distance by forts and roads."
+            },
+            {
+              "id": "IC_SERMON_024_seg2",
+              "text": "Yet admiration becomes shallow when it remembers only victory. Founding an Empire is one deed. Keeping many peoples beneath a common law without reducing them all to one people is the longer task."
+            },
+            {
+              "id": "IC_SERMON_024_seg3",
+              "text": "Honor the founder best by preserving what is worth preserving: discipline without brutality, courage without vanity, unity without needless contempt.\n\nLet the Empire be stronger because its citizens can live together, not merely because its armies can march together."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_wolverine_hall": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_008_seg1",
+              "text": "Learning is among the Nine Virtues, but knowledge alone does not make a virtuous person. A fraud may learn law in order to exploit it. A necromancer may study anatomy. A tyrant may know history well enough to repeat its worst successes."
+            },
+            {
+              "id": "IC_SERMON_008_seg2",
+              "text": "Julianos asks more of the mind. Compare evidence. Define your terms. Admit what you do not know. Change a conclusion when better proof requires it. Preserve records so those after you need not rediscover every error at full cost."
+            },
+            {
+              "id": "IC_SERMON_008_seg3",
+              "text": "The learned person has acquired a sharper tool. Therefore the learned person bears a sharper responsibility.\n\nStudy so that judgment improves, not merely so that conversation becomes more impressive."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_018_seg1",
+              "text": "Before the day's labor begins, remember that ordinary work sustains extraordinary things.\n\nThe mason, porter, clerk, smith, farmer, sailor, healer, cook, guard, and cleaner each hold some small part of another person's life in their hands. Do the task well even when no patron watches.\n\nMay Zenithar bless useful skill, honest accounts, fair wages, and agreements faithfully kept. May fatigue not make us careless, nor profit make us false.\n\nLet today's work be worth the time spent upon it."
+            },
+            {
+              "id": "IC_SERMON_028_seg1",
+              "text": "Julianos, patron of learning, guard us from the two errors that most easily imitate wisdom: believing without examination and doubting merely to appear clever.\n\nGive patience for difficult evidence, memory sufficient for what must be retained, and humility when another mind has understood what ours has not.\n\nMay what we learn make our judgment more accurate and our service more useful."
+            },
+            {
+              "id": "IC_SERMON_029_seg1",
+              "text": "For work made with both skill and care:\n\nMay Zenithar bless the hand that knows its craft, and Dibella the eye that knows when usefulness can also become grace.\n\nLet no artisan hide poor workmanship beneath ornament, and no patron despise beauty merely because beauty is difficult to count.\n\nMay what is made here serve well, endure honestly, and give pleasure without deception."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_023_seg1",
+              "text": "Nine Divines, attend those who stand watch.\n\nGrant clear sight before danger, discipline when fear rises, and strength sufficient to protect without becoming cruel. Let no soldier mistake helplessness for guilt, nor anger for an order."
+            },
+            {
+              "id": "IC_SERMON_023_seg2",
+              "text": "May Stendarr govern judgment, Julianos counsel the mind, Kynareth guide the road, Mara preserve what is defended, Zenithar honor necessary labor, Arkay receive the fallen with dignity, Dibella remind us what peace is for, and Akatosh preserve lawful order."
+            },
+            {
+              "id": "IC_SERMON_023_seg3",
+              "text": "Bring the watch safely to its end, if fate allows. If not, let duty be met without shame."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_024_seg1",
+              "text": "Tiber Septim is remembered among the Nine as founder and patron of the Empire: soldier, conqueror, emperor, and at last the divine hero honored as Talos.\n\nIn the provinces his name is often spoken most warmly by those whose lives are bound to Imperial service: soldiers, settlers, officials, and travelers who measure distance by forts and roads."
+            },
+            {
+              "id": "IC_SERMON_024_seg2",
+              "text": "Yet admiration becomes shallow when it remembers only victory. Founding an Empire is one deed. Keeping many peoples beneath a common law without reducing them all to one people is the longer task."
+            },
+            {
+              "id": "IC_SERMON_024_seg3",
+              "text": "Honor the founder best by preserving what is worth preserving: discipline without brutality, courage without vanity, unity without needless contempt.\n\nLet the Empire be stronger because its citizens can live together, not merely because its armies can march together."
+            },
+            {
+              "id": "IC_SERMON_025_seg1",
+              "text": "Talos, founder and patron, remember those who serve far from home.\n\nGrant courage without recklessness, command without vanity, endurance without hardness of heart, and victory where victory is just.\n\nMay those who wear the Empire's colors be worthy of the people who must live beneath them."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_karthwasten": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_taurus_hall": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_023_seg1",
+              "text": "Nine Divines, attend those who stand watch.\n\nGrant clear sight before danger, discipline when fear rises, and strength sufficient to protect without becoming cruel. Let no soldier mistake helplessness for guilt, nor anger for an order."
+            },
+            {
+              "id": "IC_SERMON_023_seg2",
+              "text": "May Stendarr govern judgment, Julianos counsel the mind, Kynareth guide the road, Mara preserve what is defended, Zenithar honor necessary labor, Arkay receive the fallen with dignity, Dibella remind us what peace is for, and Akatosh preserve lawful order."
+            },
+            {
+              "id": "IC_SERMON_023_seg3",
+              "text": "Bring the watch safely to its end, if fate allows. If not, let duty be met without shame."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_024_seg1",
+              "text": "Tiber Septim is remembered among the Nine as founder and patron of the Empire: soldier, conqueror, emperor, and at last the divine hero honored as Talos.\n\nIn the provinces his name is often spoken most warmly by those whose lives are bound to Imperial service: soldiers, settlers, officials, and travelers who measure distance by forts and roads."
+            },
+            {
+              "id": "IC_SERMON_024_seg2",
+              "text": "Yet admiration becomes shallow when it remembers only victory. Founding an Empire is one deed. Keeping many peoples beneath a common law without reducing them all to one people is the longer task."
+            },
+            {
+              "id": "IC_SERMON_024_seg3",
+              "text": "Honor the founder best by preserving what is worth preserving: discipline without brutality, courage without vanity, unity without needless contempt.\n\nLet the Empire be stronger because its citizens can live together, not merely because its armies can march together."
+            },
+            {
+              "id": "IC_SERMON_025_seg1",
+              "text": "Talos, founder and patron, remember those who serve far from home.\n\nGrant courage without recklessness, command without vanity, endurance without hardness of heart, and victory where victory is just.\n\nMay those who wear the Empire's colors be worthy of the people who must live beneath them."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_anvil_auditorium": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_012_seg1",
+              "text": "Beauty is often accused of being frivolous by people who notice it constantly.\n\nA well-made song can steady frightened hearts. A garden can make a harsh street humane. A carved lintel may outlast the person who shaped it and still tell strangers that someone cared how a doorway met the world."
+            },
+            {
+              "id": "IC_SERMON_012_seg2",
+              "text": "Dibella teaches us to perceive and to create. This does not mean worshiping appearance or judging worth by a pleasing face. Beauty without kindness becomes vanity. Desire without regard for another person becomes appetite without reverence."
+            },
+            {
+              "id": "IC_SERMON_012_seg3",
+              "text": "Make something worthy of attention. Learn to notice what another person has made well. Praise skill without envy. Bring grace where utility alone would have been enough.\n\nThere is virtue in leaving the world not only functioning, but more beautiful."
+            },
+            {
+              "id": "IC_SERMON_029_seg1",
+              "text": "For work made with both skill and care:\n\nMay Zenithar bless the hand that knows its craft, and Dibella the eye that knows when usefulness can also become grace.\n\nLet no artisan hide poor workmanship beneath ornament, and no patron despise beauty merely because beauty is difficult to count.\n\nMay what is made here serve well, endure honestly, and give pleasure without deception."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_firewatch_akatosh": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_013_seg1",
+              "text": "Akatosh is invoked where order must outlast the people presently entrusted with it.\n\nA law written only for today's ruler is not much of a law. An oath kept only while convenient is not much of an oath. A record altered whenever memory becomes uncomfortable is not history."
+            },
+            {
+              "id": "IC_SERMON_013_seg2",
+              "text": "Time exposes pretenses. Offices pass to successors. Victories become dates. The powerful discover that monuments survive them more easily than excuses do.\n\nThis is why orderly succession, kept covenants, honest records, and stable institutions are sacred concerns rather than mere clerical habits."
+            },
+            {
+              "id": "IC_SERMON_013_seg3",
+              "text": "Do your work so that the person who follows you inherits something sound. Keep faith with promises after the excitement of making them has gone.\n\nWe are temporary custodians of things meant to endure."
+            },
+            {
+              "id": "IC_SERMON_022_seg1",
+              "text": "Remember Alessia, who lived beneath tyranny and nevertheless imagined law.\n\nThe old covenant teaches that rightful order is not merely the victory of the strongest claimant. Rule carries obligations, and sacred promises bind rulers as surely as subjects. The symbols of covenant endure because power without restraint soon becomes another form of bondage."
+            },
+            {
+              "id": "IC_SERMON_022_seg2",
+              "text": "Akatosh, Dragon of Time, is invoked where succession, endurance, and legitimacy matter. Generations pass through offices that seem permanent. Dynasties rise, flourish, and become history. The covenant asks each age whether it has preserved what was entrusted to it."
+            },
+            {
+              "id": "IC_SERMON_022_seg3",
+              "text": "Let law outlast convenience. Let oath outlast fear. Let memory outlast propaganda.\n\nWhat we inherit in trust, let us not squander before those after us arrive."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_026_seg1",
+              "text": "Before judgment is passed, let every person in authority remember how easily certainty becomes pride.\n\nLet testimony be heard before it is dismissed. Let rank neither condemn nor excuse. Let anger cool enough for facts to remain visible.\n\nStendarr, teach mercy where mercy does not endanger the innocent, and firmness where mercy would only return harm to another door.\n\nMay the sentence serve justice rather than appetite."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_helnim_kynareth": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_011_seg1",
+              "text": "A chapel has walls because people need shelter. Faith does not.\n\nKynareth is remembered in wind, open sky, rain, and the movements of the living world. Those who spend all their days behind stone can begin to think that nature is scenery placed outside a window. Travelers know better."
+            },
+            {
+              "id": "IC_SERMON_011_seg2",
+              "text": "A storm on the Inner Sea, ash driven across the road, a cliff path in hard wind: these things cure a person quickly of believing that the world exists for convenience. We live within powers we do not command."
+            },
+            {
+              "id": "IC_SERMON_011_seg3",
+              "text": "Respect the road. Respect the weather. Take only what you need when traveling through a fragile place, and thank those whose labor makes dangerous country passable.\n\nThe breath in your lungs is ordinary enough to be forgotten and precious enough to end a life when it stops."
+            },
+            {
+              "id": "IC_SERMON_017_seg1",
+              "text": "For those departing by road or water:\n\nMay Kynareth grant fair warning of storm and change. May your guides be honest, your provisions sufficient, and your judgment better than your haste. Do not mistake courage for the refusal to turn back.\n\nMay Mara keep you mindful of those awaiting your return. May Zenithar favor every fair bargain made along the way. May Stendarr place merciful strangers in your path if misfortune finds you.\n\nTravel with attention. Return with gratitude."
+            },
+            {
+              "id": "IC_SERMON_007_seg1",
+              "text": "A merchant's scale can become an altar or an instrument of theft. The difference may be no more than the weight of a clipped coin.\n\nZenithar's lesson is plain: prosperity is honorable when it grows from useful work, fair exchange, and agreements kept."
+            },
+            {
+              "id": "IC_SERMON_007_seg2",
+              "text": "Do not praise cleverness when it is only deception made profitable. Do not excuse false weights because the customer is a stranger. Do not withhold wages because a laborer lacks influence. A contract deliberately twisted against the ignorant may satisfy a clerk and still offend every principle the chapel teaches."
+            },
+            {
+              "id": "IC_SERMON_007_seg3",
+              "text": "Work well. Pay fairly. Keep accounts that need no second set of books. Take pride in skill honestly rewarded.\n\nCoin passes through many hands. Let yours be cleaner for having held it."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_hlerynhul_dibella": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_012_seg1",
+              "text": "Beauty is often accused of being frivolous by people who notice it constantly.\n\nA well-made song can steady frightened hearts. A garden can make a harsh street humane. A carved lintel may outlast the person who shaped it and still tell strangers that someone cared how a doorway met the world."
+            },
+            {
+              "id": "IC_SERMON_012_seg2",
+              "text": "Dibella teaches us to perceive and to create. This does not mean worshiping appearance or judging worth by a pleasing face. Beauty without kindness becomes vanity. Desire without regard for another person becomes appetite without reverence."
+            },
+            {
+              "id": "IC_SERMON_012_seg3",
+              "text": "Make something worthy of attention. Learn to notice what another person has made well. Praise skill without envy. Bring grace where utility alone would have been enough.\n\nThere is virtue in leaving the world not only functioning, but more beautiful."
+            },
+            {
+              "id": "IC_SERMON_029_seg1",
+              "text": "For work made with both skill and care:\n\nMay Zenithar bless the hand that knows its craft, and Dibella the eye that knows when usefulness can also become grace.\n\nLet no artisan hide poor workmanship beneath ornament, and no patron despise beauty merely because beauty is difficult to count.\n\nMay what is made here serve well, endure honestly, and give pleasure without deception."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_narsis_zenithar": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_007_seg1",
+              "text": "A merchant's scale can become an altar or an instrument of theft. The difference may be no more than the weight of a clipped coin.\n\nZenithar's lesson is plain: prosperity is honorable when it grows from useful work, fair exchange, and agreements kept."
+            },
+            {
+              "id": "IC_SERMON_007_seg2",
+              "text": "Do not praise cleverness when it is only deception made profitable. Do not excuse false weights because the customer is a stranger. Do not withhold wages because a laborer lacks influence. A contract deliberately twisted against the ignorant may satisfy a clerk and still offend every principle the chapel teaches."
+            },
+            {
+              "id": "IC_SERMON_007_seg3",
+              "text": "Work well. Pay fairly. Keep accounts that need no second set of books. Take pride in skill honestly rewarded.\n\nCoin passes through many hands. Let yours be cleaner for having held it."
+            },
+            {
+              "id": "IC_SERMON_018_seg1",
+              "text": "Before the day's labor begins, remember that ordinary work sustains extraordinary things.\n\nThe mason, porter, clerk, smith, farmer, sailor, healer, cook, guard, and cleaner each hold some small part of another person's life in their hands. Do the task well even when no patron watches.\n\nMay Zenithar bless useful skill, honest accounts, fair wages, and agreements faithfully kept. May fatigue not make us careless, nor profit make us false.\n\nLet today's work be worth the time spent upon it."
+            },
+            {
+              "id": "IC_SERMON_029_seg1",
+              "text": "For work made with both skill and care:\n\nMay Zenithar bless the hand that knows its craft, and Dibella the eye that knows when usefulness can also become grace.\n\nLet no artisan hide poor workmanship beneath ornament, and no patron despise beauty merely because beauty is difficult to count.\n\nMay what is made here serve well, endure honestly, and give pleasure without deception."
+            },
+            {
+              "id": "IC_SERMON_008_seg1",
+              "text": "Learning is among the Nine Virtues, but knowledge alone does not make a virtuous person. A fraud may learn law in order to exploit it. A necromancer may study anatomy. A tyrant may know history well enough to repeat its worst successes."
+            },
+            {
+              "id": "IC_SERMON_008_seg2",
+              "text": "Julianos asks more of the mind. Compare evidence. Define your terms. Admit what you do not know. Change a conclusion when better proof requires it. Preserve records so those after you need not rediscover every error at full cost."
+            },
+            {
+              "id": "IC_SERMON_008_seg3",
+              "text": "The learned person has acquired a sharper tool. Therefore the learned person bears a sharper responsibility.\n\nStudy so that judgment improves, not merely so that conversation becomes more impressive."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_028_seg1",
+              "text": "Julianos, patron of learning, guard us from the two errors that most easily imitate wisdom: believing without examination and doubting merely to appear clever.\n\nGive patience for difficult evidence, memory sufficient for what must be retained, and humility when another mind has understood what ours has not.\n\nMay what we learn make our judgment more accurate and our service more useful."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_old_ebonheart_talos": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_024_seg1",
+              "text": "Tiber Septim is remembered among the Nine as founder and patron of the Empire: soldier, conqueror, emperor, and at last the divine hero honored as Talos.\n\nIn the provinces his name is often spoken most warmly by those whose lives are bound to Imperial service: soldiers, settlers, officials, and travelers who measure distance by forts and roads."
+            },
+            {
+              "id": "IC_SERMON_024_seg2",
+              "text": "Yet admiration becomes shallow when it remembers only victory. Founding an Empire is one deed. Keeping many peoples beneath a common law without reducing them all to one people is the longer task."
+            },
+            {
+              "id": "IC_SERMON_024_seg3",
+              "text": "Honor the founder best by preserving what is worth preserving: discipline without brutality, courage without vanity, unity without needless contempt.\n\nLet the Empire be stronger because its citizens can live together, not merely because its armies can march together."
+            },
+            {
+              "id": "IC_SERMON_025_seg1",
+              "text": "Talos, founder and patron, remember those who serve far from home.\n\nGrant courage without recklessness, command without vanity, endurance without hardness of heart, and victory where victory is just.\n\nMay those who wear the Empire's colors be worthy of the people who must live beneath them."
+            },
+            {
+              "id": "IC_SERMON_023_seg1",
+              "text": "Nine Divines, attend those who stand watch.\n\nGrant clear sight before danger, discipline when fear rises, and strength sufficient to protect without becoming cruel. Let no soldier mistake helplessness for guilt, nor anger for an order."
+            },
+            {
+              "id": "IC_SERMON_023_seg2",
+              "text": "May Stendarr govern judgment, Julianos counsel the mind, Kynareth guide the road, Mara preserve what is defended, Zenithar honor necessary labor, Arkay receive the fallen with dignity, Dibella remind us what peace is for, and Akatosh preserve lawful order."
+            },
+            {
+              "id": "IC_SERMON_023_seg3",
+              "text": "Bring the watch safely to its end, if fate allows. If not, let duty be met without shame."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_013_seg1",
+              "text": "Akatosh is invoked where order must outlast the people presently entrusted with it.\n\nA law written only for today's ruler is not much of a law. An oath kept only while convenient is not much of an oath. A record altered whenever memory becomes uncomfortable is not history."
+            },
+            {
+              "id": "IC_SERMON_013_seg2",
+              "text": "Time exposes pretenses. Offices pass to successors. Victories become dates. The powerful discover that monuments survive them more easily than excuses do.\n\nThis is why orderly succession, kept covenants, honest records, and stable institutions are sacred concerns rather than mere clerical habits."
+            },
+            {
+              "id": "IC_SERMON_013_seg3",
+              "text": "Do your work so that the person who follows you inherits something sound. Keep faith with promises after the excitement of making them has gone.\n\nWe are temporary custodians of things meant to endure."
+            },
+            {
+              "id": "IC_SERMON_022_seg1",
+              "text": "Remember Alessia, who lived beneath tyranny and nevertheless imagined law.\n\nThe old covenant teaches that rightful order is not merely the victory of the strongest claimant. Rule carries obligations, and sacred promises bind rulers as surely as subjects. The symbols of covenant endure because power without restraint soon becomes another form of bondage."
+            },
+            {
+              "id": "IC_SERMON_022_seg2",
+              "text": "Akatosh, Dragon of Time, is invoked where succession, endurance, and legitimacy matter. Generations pass through offices that seem permanent. Dynasties rise, flourish, and become history. The covenant asks each age whether it has preserved what was entrusted to it."
+            },
+            {
+              "id": "IC_SERMON_022_seg3",
+              "text": "Let law outlast convenience. Let oath outlast fear. Let memory outlast propaganda.\n\nWhat we inherit in trust, let us not squander before those after us arrive."
+            },
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            }
+          ]
+        }
+      }
+    },
+    "sermon_ic_generic": {
+      "priority": 90,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "IC_SERMON_001_seg1",
+              "text": "Brothers, sisters, and travelers beneath the protection of the Nine, hear a simple teaching.\n\nFaith is not proved by the number of candles we light, nor by the richness of the cloth upon an altar. It is proved by what we do when another person stands in need before us. The strong are not made strong for themselves alone. The wealthy are not granted abundance merely to count it. Skill, rank, health, learning, and coin all become duties when we possess more of them than our neighbor."
+            },
+            {
+              "id": "IC_SERMON_001_seg2",
+              "text": "There are many kinds of poverty in this province. A soldier may have a full purse and still be far from home. A laborer may have strong hands and no healer when sickness comes. A widow may have food and no one to carry a message. A stranger may have courage enough to cross half of Tamriel and still know no friendly door in Vvardenfell.\n\nWhen such people come among us, do not ask first what race they are, what House they serve, or whether their prayers sound like ours. Ask what aid can be given without injustice."
+            },
+            {
+              "id": "IC_SERMON_001_seg3",
+              "text": "This is why the Cult maintains shrines, healers, almoners, and houses of refuge. This is why a member gives when able and serves when called. To protect one another is not a lesser form of worship. It is worship made visible.\n\nGo, then, and measure your blessings by the good you can do with them. The Nine require no empty display where a useful act will serve."
+            },
+            {
+              "id": "IC_SERMON_002_seg1",
+              "text": "The Nine Virtues are often spoken together: Humility, Inspiration, Piety, Work, Compassion, Justice, Ambition, Learning, and Civility. Spoken quickly, they can sound like ornaments on a page. Lived properly, they are a rule for every common day."
+            },
+            {
+              "id": "IC_SERMON_002_seg2",
+              "text": "Humility reminds us that no office, bloodline, or victory makes us sufficient unto ourselves. Inspiration asks us to make something better than we found it. Piety orders the heart toward what is greater than appetite. Work gives shape to intention. Compassion keeps strength from becoming cruelty. Justice binds judgment to measure rather than anger."
+            },
+            {
+              "id": "IC_SERMON_002_seg3",
+              "text": "Ambition is not greed when it seeks worthy improvement. Learning protects us from the arrogance of ignorance. Civility makes a crowded Empire possible, for neighbors need not be alike to treat one another with dignity.\n\nChoose the virtue you neglect most easily, and practice it before sunset. Great vows are made rarely. A virtuous life is made every day."
+            },
+            {
+              "id": "IC_SERMON_019_seg1",
+              "text": "For pride that refuses correction: Humility.\n\nFor despair that says nothing better can be made: Inspiration.\n\nFor a life ruled only by appetite: Piety.\n\nFor good intentions never put into practice: Work.\n\nFor strength that forgets suffering: Compassion.\n\nFor anger pretending to be judgment: Justice.\n\nFor fear that refuses worthy effort: Ambition.\n\nFor certainty without understanding: Learning.\n\nFor neighbors made enemies by needless contempt: Civility."
+            },
+            {
+              "id": "IC_SERMON_019_seg2",
+              "text": "May the Nine Virtues govern us more faithfully than convenience does. May we practice them before we speak of possessing them."
+            },
+            {
+              "id": "IC_SERMON_030_seg1",
+              "text": "Before sleep, consider the day without flattering yourself and without inventing sins merely to feel devout.\n\nWhere were you proud when humility would have served? Where did you leave useful work undone? Whose suffering did you notice and choose not to see? Did anger distort justice? Did ambition make another person into an obstacle? Did you refuse to learn because correction was uncomfortable?"
+            },
+            {
+              "id": "IC_SERMON_030_seg2",
+              "text": "Give thanks also for what was done well. Virtue is not strengthened by pretending every effort failed.\n\nRepair tomorrow what can be repaired. Apologize where apology is owed. Continue the good work that has already begun.\n\nThe day is finished. Let honesty, not despair, close it."
+            },
+            {
+              "id": "IC_SERMON_003_seg1",
+              "text": "Many who enter a shrine come with the habits of a market stall. They bring an offering and expect a bargain. They ask for strength before a journey, healing after carelessness, fortune before a wager, and protection after choosing a foolish road.\n\nThe gods are not merchants, and devotion is not a receipt."
+            },
+            {
+              "id": "IC_SERMON_003_seg2",
+              "text": "We pray because gratitude deserves a voice. We keep rites because memory and discipline matter. We seek blessing because mortals are limited, and because the world contains powers greater than ourselves. Yet no wise priest will promise that every prayer purchases the answer desired."
+            },
+            {
+              "id": "IC_SERMON_003_seg3",
+              "text": "If you ask Zenithar for prosperity, work honestly. If you ask Stendarr for mercy, practice mercy. If you ask Julianos for understanding, study. If you ask Mara to preserve a household, be worthy of trust within it.\n\nDo not offer the gods a single coin and then deny them the conduct their virtues require."
+            },
+            {
+              "id": "IC_SERMON_014_seg1",
+              "text": "Ambition is named among our virtues, which surprises those who confuse holiness with passivity.\n\nThere is nothing virtuous in refusing to improve from fear of appearing proud. Learn the craft. Seek the office. Build the business. Complete the expedition. Write the book. Become more capable than you were."
+            },
+            {
+              "id": "IC_SERMON_014_seg2",
+              "text": "But know the boundary. Ambition becomes corruption when every person nearby is reduced to a rung on a ladder. Advancement purchased by fraud, coercion, sabotage, or betrayal is not achievement made bold. It is vice made successful."
+            },
+            {
+              "id": "IC_SERMON_014_seg3",
+              "text": "Rise if you can. Then make the place you reached less cruel for the next person climbing after you.\n\nA virtuous ambition does not merely ask, 'How high can I go?' It asks, 'What can I do from there?'"
+            },
+            {
+              "id": "IC_SERMON_021_seg1",
+              "text": "The Cult names the Emperor Defender of the Faith and teaches that the Empire may serve the Divine Plan in the mortal world.\n\nThat statement is not permission to worship every official, excuse every tax collector, or call every order wise. Institutions are made holy by the purposes they serve, not by the uniforms of those temporarily holding office."
+            },
+            {
+              "id": "IC_SERMON_021_seg2",
+              "text": "A governor who steals from the hungry betrays service. A soldier who abuses the peaceful betrays discipline. A clerk who sells justice betrays law. Loyalty does not become stronger when conscience becomes weaker."
+            },
+            {
+              "id": "IC_SERMON_021_seg3",
+              "text": "Serve the Empire by making its promises true where your own hands can reach: lawful order, safe roads, fair dealing, protection of citizens, and aid to those in need.\n\nAn Empire worthy of devotion must be built again each day by conduct."
+            },
+            {
+              "id": "IC_SERMON_005_seg1",
+              "text": "Civility is easily praised where everyone agrees. Its worth is tested where customs differ.\n\nIn Morrowind you will hear doctrines an Imperial priest does not teach. You will see rites older than our present dynasty. You may be insulted, misunderstood, or merely regarded as one more foreigner who believes the world began at the edge of his own map."
+            },
+            {
+              "id": "IC_SERMON_005_seg2",
+              "text": "Do not answer every offense with another. The law exists for injury; patience exists for irritation. A citizen who cannot pass a Dunmer shrine without mockery is not defending the Nine. He is displaying poor discipline beneath their names."
+            },
+            {
+              "id": "IC_SERMON_005_seg3",
+              "text": "Keep your faith without shame. Defend your neighbor when defense is needed. Speak plainly when doctrine is questioned. But remember that civility is one of our virtues because Empire joins people who are not identical.\n\nPeace among neighbors is not surrender. Often it is the harder victory."
+            },
+            {
+              "id": "IC_SERMON_009_seg1",
+              "text": "Mara is praised in weddings, but her sphere does not begin at the ceremony and end when the guests go home.\n\nLove is easiest to celebrate when it is new. Devotion proves itself later: in meals prepared when no one feels grateful, in patience with an aging parent, in the apology given before pride has finished speaking, in the child taught the same lesson for the tenth time."
+            },
+            {
+              "id": "IC_SERMON_009_seg2",
+              "text": "Not every household remains whole. Death enters homes. Friends part. Children disappoint parents, and parents fail children. There are injuries that affection alone cannot repair. The chapel should never command a person to remain where cruelty makes a home unsafe."
+            },
+            {
+              "id": "IC_SERMON_009_seg3",
+              "text": "But wherever care can be restored, practice it deliberately. Mara's blessing is not merely the feeling that binds people together. It is the labor by which they continue to deserve one another."
+            },
+            {
+              "id": "IC_SERMON_020_seg1",
+              "text": "Mercy offered only to friends is affection. Mercy begins to become a virtue when the person before us is inconvenient, unfamiliar, or unable to repay us.\n\nThe stranger at the door may speak badly, dress strangely, or follow customs we do not understand. None of these things make thirst less real or a wound less painful."
+            },
+            {
+              "id": "IC_SERMON_020_seg2",
+              "text": "Stendarr does not require stupidity. A dangerous person may need restraint. A liar should not be trusted merely because he asks. But caution is not an excuse for delighting in another person's misery."
+            },
+            {
+              "id": "IC_SERMON_020_seg3",
+              "text": "Give food where food will help. Give healing where healing is needed. Give directions honestly. Give the law fairly.\n\nA province becomes less foreign each time strangers discover that decency can cross a boundary before armies do."
+            },
+            {
+              "id": "IC_SERMON_004_seg1",
+              "text": "The Empire is broad enough that a citizen may travel for months and still sleep beneath the Emperor's law. Yet distance is felt in smaller things: bread baked differently, unfamiliar saints upon the walls, a language overheard but not understood, rain where one remembers dry hills, ash where one remembers green fields."
+            },
+            {
+              "id": "IC_SERMON_004_seg2",
+              "text": "The Cult was sent into the provinces for such distances. A chapel cannot make Cyrodiil appear outside its doors. It can do something more useful. It can offer a familiar prayer, a healer who asks no ancestry before treating a wound, a place where a letter may be entrusted, and neighbors who know that a stranger may still be a fellow citizen."
+            },
+            {
+              "id": "IC_SERMON_004_seg3",
+              "text": "Those born in Morrowind are not guests in their own land, and those who came with the Empire are not excused from learning courtesy. Let the chapel be a place where both remember this.\n\nCarry home with you by carrying its virtues, not merely its habits."
+            },
+            {
+              "id": "IC_SERMON_006_seg1",
+              "text": "Justice is not anger wearing a uniform.\n\nWhen we have been wronged, punishment can taste like relief. That is precisely why judgment must be measured. A magistrate who delights in sentence, a guard who enjoys fear, or a creditor who ruins a family for the pleasure of being obeyed has already left justice behind."
+            },
+            {
+              "id": "IC_SERMON_006_seg2",
+              "text": "Stendarr teaches mercy, but mercy is not blindness. The violent must be restrained. The dishonest must answer for theft. The powerful must not purchase exemption from the rules they impose upon others. Yet when correction is enough, cruelty adds nothing holy."
+            },
+            {
+              "id": "IC_SERMON_006_seg3",
+              "text": "Ask not only, 'What does this person deserve?' Ask also, 'What protects the innocent? What repairs the harm? What prevents the wrong from returning?'\n\nJustice should leave the world safer, not merely satisfy the wounded pride of the judge."
+            },
+            {
+              "id": "IC_SERMON_023_seg1",
+              "text": "Nine Divines, attend those who stand watch.\n\nGrant clear sight before danger, discipline when fear rises, and strength sufficient to protect without becoming cruel. Let no soldier mistake helplessness for guilt, nor anger for an order."
+            },
+            {
+              "id": "IC_SERMON_023_seg2",
+              "text": "May Stendarr govern judgment, Julianos counsel the mind, Kynareth guide the road, Mara preserve what is defended, Zenithar honor necessary labor, Arkay receive the fallen with dignity, Dibella remind us what peace is for, and Akatosh preserve lawful order."
+            },
+            {
+              "id": "IC_SERMON_023_seg3",
+              "text": "Bring the watch safely to its end, if fate allows. If not, let duty be met without shame."
+            },
+            {
+              "id": "IC_SERMON_016_seg1",
+              "text": "We gather for one who died far from the place first called home.\n\nDistance changes many customs. It does not diminish a life. The road between here and a remembered doorway may be long, but memory crosses it without ship or silt strider."
+            },
+            {
+              "id": "IC_SERMON_016_seg2",
+              "text": "We entrust the dead to lawful rest and refuse every profanation of the body. We name with gratitude what was given to friends, kin, comrades, and strangers. We also acknowledge what remained unfinished, because death rarely waits for a convenient conclusion."
+            },
+            {
+              "id": "IC_SERMON_016_seg3",
+              "text": "To those who grieve: eat, sleep, speak the name of the dead, and accept help without shame. Mourning is not a failure of faith.\n\nMay Arkay guard the boundary. May Mara comfort those who remain. May the memory of this life be carried with dignity."
+            },
+            {
+              "id": "IC_SERMON_024_seg1",
+              "text": "Tiber Septim is remembered among the Nine as founder and patron of the Empire: soldier, conqueror, emperor, and at last the divine hero honored as Talos.\n\nIn the provinces his name is often spoken most warmly by those whose lives are bound to Imperial service: soldiers, settlers, officials, and travelers who measure distance by forts and roads."
+            },
+            {
+              "id": "IC_SERMON_024_seg2",
+              "text": "Yet admiration becomes shallow when it remembers only victory. Founding an Empire is one deed. Keeping many peoples beneath a common law without reducing them all to one people is the longer task."
+            },
+            {
+              "id": "IC_SERMON_024_seg3",
+              "text": "Honor the founder best by preserving what is worth preserving: discipline without brutality, courage without vanity, unity without needless contempt.\n\nLet the Empire be stronger because its citizens can live together, not merely because its armies can march together."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2957 @@
+{
+  "store_inspect": {
+    "schemaVersion": 1,
+    "tags": ["shopping"],
+    "interruptsSolo": true,
+    "description": "A shopper picks up and looks over one to five wares that are actually on the shelves, mixing kinds, for a varying time each, with their own inspection clips, and puts each back. It never involves the merchant.",
+    "roles": {
+      "buyer": {
+        "required": true
+      }
+    },
+    "props": {
+      "look_potions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_potion_cheap_01.nif",
+          "meshes/m/misc_potion_standard_01.nif",
+          "meshes/m/misc_potion_quality_01.nif",
+          "meshes/m/misc_potion_exclusive_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_potion_cheap_01.nif": {
+            "translation": [
+              6.753579,
+              2.053971,
+              -12.633198
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_standard_01.nif": {
+            "translation": [
+              6.775797,
+              2.061062,
+              -10.286617
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_quality_01.nif": {
+            "translation": [
+              6.770265,
+              2.045166,
+              -8.820201
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/m/misc_potion_exclusive_01.nif": {
+            "translation": [
+              6.767985,
+              2.042885,
+              -12.0944
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_potion_cheap_01.nif",
+              "rule": "top",
+              "type": "Potion",
+              "centre": [
+                0.0115,
+                0.014,
+                0.2428
+              ],
+              "size": [
+                7.8499,
+                7.84,
+                16.4179
+              ]
+            }
+          ]
+        }
+      },
+      "look_ingredients": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_saltrice_01.nif",
+          "meshes/n/ingred_comberry_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_saltrice_01.nif": {
+            "translation": [
+              4.5623,
+              2.2842,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/n/ingred_comberry_01.nif": {
+            "translation": [
+              4.5615,
+              1.2918,
+              0.1152
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_saltrice_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                -0.0
+              ],
+              "size": [
+                2.221,
+                10.1815,
+                0.9963
+              ]
+            }
+          ]
+        }
+      },
+      "look_alchemy_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_mortarpestle_a_01.nif",
+          "meshes/m/misc_mortarpestle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_mortarpestle_a_01.nif": {
+            "translation": [
+              4.3392,
+              0.6965,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_mortarpestle_01.nif": {
+            "translation": [
+              4.334,
+              0.6597,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_mortarpestle_a_01.nif",
+              "rule": "rest",
+              "type": "Apparatus",
+              "centre": [
+                0.2001,
+                -0.0777,
+                5.9407
+              ],
+              "size": [
+                11.0545,
+                10.0638,
+                5.5113
+              ]
+            }
+          ]
+        }
+      },
+      "look_clothing": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/c/c_m_shirt_gnd_common01.nif",
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif",
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif",
+          "meshes/c/c_common_wool01shirtgnd.nif",
+          "meshes/c/c_m_pants_gnd_common01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/c/c_m_shirt_gnd_common01.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif": {
+            "translation": [
+              2.3669,
+              13.8241,
+              -3.3609
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif": {
+            "translation": [
+              3.0625,
+              13.755,
+              -3.337
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_common_wool01shirtgnd.nif": {
+            "translation": [
+              3.0368,
+              13.7575,
+              -3.3378
+            ],
+            "rotation": [
+              -88.0285,
+              6.6874,
+              -95.4494
+            ]
+          },
+          "meshes/c/c_m_pants_gnd_common01.nif": {
+            "translation": [
+              2.8361,
+              13.192,
+              1.6261
+            ],
+            "rotation": [
+              73.6525,
+              83.0294,
+              68.0876
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "worldScale": {
+          "basis": [
+            -6.471,
+            2.596,
+            95.4177
+          ],
+          "keep": [
+            "x"
+          ]
+        },
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/c/c_m_shirt_gnd_common01.nif",
+              "rule": "rest",
+              "type": "Clothing",
+              "centre": [
+                0.0,
+                0.0,
+                3.4263
+              ],
+              "size": [
+                9.9472,
+                13.4892,
+                3.4522
+              ]
+            }
+          ]
+        }
+      },
+      "look_helmets": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_helm_01.nif",
+          "meshes/a/a_steel_helmet.nif",
+          "meshes/a/a_helm_silver.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_helm_01.nif": {
+            "translation": [
+              8.6026,
+              7.8782,
+              -1.2207
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_steel_helmet.nif": {
+            "translation": [
+              4.969,
+              10.1807,
+              0.2829
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          },
+          "meshes/a/a_helm_silver.nif": {
+            "translation": [
+              4.8794,
+              6.9795,
+              0.1371
+            ],
+            "rotation": [
+              -90.0002,
+              112.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_helm_01.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0754,
+                3.4451,
+                -0.15
+              ],
+              "size": [
+                7.0351,
+                11.3182,
+                8.7481
+              ]
+            }
+          ]
+        }
+      },
+      "look_cuirasses": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/a/a_iron_cuirass_gnd.nif",
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif",
+          "meshes/a/a_bonemold_cuirass_gnd.nif"
+        ],
+        "meshTransforms": {
+          "meshes/a/a_iron_cuirass_gnd.nif": {
+            "translation": [
+              11.9868,
+              12.8675,
+              -3.0304
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_nordicmail_m_cuirass_gnd.nif": {
+            "translation": [
+              11.2139,
+              12.935,
+              -2.9765
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          },
+          "meshes/a/a_bonemold_cuirass_gnd.nif": {
+            "translation": [
+              10.1145,
+              13.0442,
+              -3.0142
+            ],
+            "rotation": [
+              91.971,
+              6.6872,
+              -95.4493
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/a/a_iron_cuirass_gnd.nif",
+              "rule": "rest",
+              "type": "Armor",
+              "centre": [
+                0.0,
+                0.5939,
+                5.5472
+              ],
+              "size": [
+                12.3645,
+                17.8206,
+                5.8281
+              ]
+            }
+          ]
+        }
+      },
+      "look_weapons": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/w/w_iron_dagger.nif",
+          "meshes/w/w_silver_dagger.nif",
+          "meshes/w/w_dagger_chitin.nif"
+        ],
+        "meshTransforms": {
+          "meshes/w/w_iron_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_silver_dagger.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/w/w_dagger_chitin.nif": {
+            "translation": [
+              4.5907,
+              2.486,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/w/w_iron_dagger.nif",
+              "rule": "origin",
+              "type": "Weapon"
+            }
+          ]
+        }
+      },
+      "look_books": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_octavo_01.nif",
+          "meshes/m/text_octavo_03.nif",
+          "meshes/m/text_octavo_06.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_octavo_01.nif": {
+            "translation": [
+              9.168,
+              8.5471,
+              5.1471
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_03.nif": {
+            "translation": [
+              9.5853,
+              8.1551,
+              1.1441
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          },
+          "meshes/m/text_octavo_06.nif": {
+            "translation": [
+              9.3643,
+              8.9368,
+              4.8419
+            ],
+            "rotation": [
+              21.6027,
+              -98.1407,
+              -43.2109
+            ],
+            "scale": 0.5
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_octavo_01.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                0.1108,
+                -0.0033,
+                0.0
+              ],
+              "size": [
+                18.5061,
+                16.1001,
+                3.0081
+              ]
+            }
+          ]
+        }
+      },
+      "look_scrolls": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/text_scroll_02.nif",
+          "meshes/m/text_paper_roll_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/text_scroll_02.nif": {
+            "translation": [
+              4.3687,
+              0.9065,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/text_paper_roll_01.nif": {
+            "translation": [
+              4.4139,
+              1.2285,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/text_scroll_02.nif",
+              "rule": "rest",
+              "type": "Book",
+              "centre": [
+                -0.0128,
+                0.0043,
+                3.2389
+              ],
+              "size": [
+                17.8987,
+                6.9681,
+                3.2394
+              ]
+            }
+          ]
+        }
+      },
+      "look_enchanting": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_soulgem_petty.nif",
+          "meshes/m/misc_soulgem_lesser.nif",
+          "meshes/m/misc_soulgem_common.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_soulgem_petty.nif": {
+            "translation": [
+              4.6114,
+              2.6338,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_lesser.nif": {
+            "translation": [
+              4.6999,
+              3.2635,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/misc_soulgem_common.nif": {
+            "translation": [
+              4.7109,
+              3.3416,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_soulgem_petty.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                1.6636,
+                5.846,
+                1.7492
+              ]
+            }
+          ]
+        }
+      },
+      "look_pawnbroker": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/pick_apprentice_01.nif",
+          "meshes/m/probe_apprentice_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/pick_apprentice_01.nif": {
+            "translation": [
+              4.4242,
+              1.3016,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/probe_apprentice_01.nif": {
+            "translation": [
+              4.4293,
+              1.3381,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/pick_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Lockpick",
+              "centre": [
+                0.0,
+                0.0,
+                0.3846
+              ],
+              "size": [
+                0.6751,
+                11.0008,
+                0.3886
+              ]
+            },
+            {
+              "from": "meshes/m/probe_apprentice_01.nif",
+              "rule": "rest",
+              "type": "Probe",
+              "centre": [
+                -0.0016,
+                -0.0066,
+                0.3846
+              ],
+              "size": [
+                1.7559,
+                10.1553,
+                0.4254
+              ]
+            }
+          ]
+        }
+      },
+      "look_repair_tools": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_hammer10.nif",
+          "meshes/m/repair_journeyman_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_hammer10.nif": {
+            "translation": [
+              4.257,
+              0.2597,
+              0.0154
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          },
+          "meshes/m/repair_journeyman_01.nif": {
+            "translation": [
+              4.1182,
+              -0.7517,
+              0.0588
+            ],
+            "rotation": [
+              -89.9998,
+              -52.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_hammer10.nif",
+              "rule": "rest",
+              "type": "Repair",
+              "centre": [
+                0.0005,
+                0.0257,
+                1.8764
+              ],
+              "size": [
+                7.0,
+                17.4296,
+                3.2253
+              ]
+            }
+          ]
+        }
+      },
+      "look_provisions": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_bread_01.nif",
+          "meshes/n/ingred_scuttle_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_bread_01.nif": {
+            "translation": [
+              4.7892,
+              3.8991,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_scuttle_01.nif": {
+            "translation": [
+              4.3106,
+              0.4935,
+              -0.0001
+            ],
+            "rotation": [
+              -89.9999,
+              -40.0,
+              -8.0002
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_bread_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                12.99,
+                4.8741,
+                3.427
+              ]
+            }
+          ]
+        }
+      },
+      "look_general": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_com_wood_cup_01.nif",
+          "meshes/m/misc_com_wood_bowl_01.nif",
+          "meshes/m/misc_redware_cup.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_com_wood_cup_01.nif": {
+            "translation": [
+              5.2028,
+              6.8414,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_com_wood_bowl_01.nif": {
+            "translation": [
+              4.6524,
+              2.9253,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/m/misc_redware_cup.nif": {
+            "translation": [
+              4.9791,
+              5.2503,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_com_wood_cup_01.nif",
+              "rule": "rest",
+              "type": "Miscellaneous",
+              "centre": [
+                -0.1408,
+                0.0,
+                0.0
+              ],
+              "size": [
+                4.529,
+                4.4645,
+                6.5982
+              ]
+            }
+          ]
+        }
+      },
+      "look_minerals": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/n/ingred_rawebony_01.nif",
+          "meshes/n/ingred_diamond_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/n/ingred_rawebony_01.nif": {
+            "translation": [
+              4.5522,
+              2.2126,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          },
+          "meshes/n/ingred_diamond_01.nif": {
+            "translation": [
+              4.5814,
+              2.4202,
+              -0.0001
+            ],
+            "rotation": [
+              -90.0002,
+              -130.0,
+              -7.9998
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/n/ingred_rawebony_01.nif",
+              "rule": "rest",
+              "type": "Ingredient",
+              "centre": [
+                -0.0,
+                -0.0,
+                0.0
+              ],
+              "size": [
+                3.1658,
+                4.5235,
+                1.524
+              ]
+            }
+          ]
+        }
+      },
+      "look_boots": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_iron_boot_inspect.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "transform": {
+          "translation": [
+            -1.786,
+            0.1289,
+            -14.638
+          ],
+          "rotation": [
+            15.2956,
+            -13.8003,
+            5.1412
+          ]
+        }
+      },
+      "look_drinks": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshes": [
+          "meshes/m/misc_com_bottle_01.nif",
+          "meshes/n/potion_local_brew_01.nif",
+          "meshes/n/potion_comberry_brandy_01.nif",
+          "meshes/n/potion_cyro_whiskey_01.nif"
+        ],
+        "meshTransforms": {
+          "meshes/m/misc_com_bottle_01.nif": {
+            "translation": [
+              6.7683,
+              2.0432,
+              -11.6423
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_local_brew_01.nif": {
+            "translation": [
+              6.770998,
+              2.045899,
+              -7.767702
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_comberry_brandy_01.nif": {
+            "translation": [
+              6.770098,
+              2.044999,
+              -9.059801
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          },
+          "meshes/n/potion_cyro_whiskey_01.nif": {
+            "translation": [
+              6.773517,
+              2.04842,
+              -4.148304
+            ],
+            "rotation": [
+              -0.04,
+              -0.0398,
+              -89.8422
+            ]
+          }
+        },
+        "meshFromTarget": "look",
+        "boundsFit": {
+          "refs": [
+            {
+              "from": "meshes/m/misc_com_bottle_01.nif",
+              "rule": "top",
+              "type": "Miscellaneous",
+              "centre": [
+                -0.0,
+                -0.0,
+                -0.0
+              ],
+              "size": [
+                5.8316,
+                5.8243,
+                15.6698
+              ]
+            },
+            {
+              "from": "meshes/n/potion_local_brew_01.nif",
+              "rule": "top",
+              "type": "Potion",
+              "centre": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "size": [
+                8.0326,
+                8.0225,
+                11.7952
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "targets": {
+      "look": {
+        "kinds": [
+          {
+            "kind": "potions",
+            "keysFrom": "store_browse_buy.stock_potions"
+          },
+          {
+            "kind": "ingredients",
+            "keysFrom": "store_browse_buy.stock_ingredients"
+          },
+          {
+            "kind": "alchemy_tools",
+            "keysFrom": "store_browse_buy.stock_alchemy_tools"
+          },
+          {
+            "kind": "clothing",
+            "keysFrom": "store_browse_buy.stock_clothing"
+          },
+          {
+            "kind": "helmets",
+            "keysFrom": "store_browse_buy.stock_helmets"
+          },
+          {
+            "kind": "cuirasses",
+            "keysFrom": "store_browse_buy.stock_cuirasses"
+          },
+          {
+            "kind": "boots",
+            "keys": [
+              {
+                "type": "Armor",
+                "subtype": "Boots"
+              }
+            ]
+          },
+          {
+            "kind": "weapons",
+            "keysFrom": "store_browse_buy.stock_weapons"
+          },
+          {
+            "kind": "books",
+            "keysFrom": "store_browse_buy.stock_books"
+          },
+          {
+            "kind": "scrolls",
+            "keysFrom": "store_browse_buy.stock_scrolls"
+          },
+          {
+            "kind": "enchanting",
+            "keysFrom": "store_browse_buy.stock_enchanting"
+          },
+          {
+            "kind": "pawnbroker",
+            "keysFrom": "store_browse_buy.stock_pawnbroker"
+          },
+          {
+            "kind": "repair_tools",
+            "keysFrom": "store_browse_buy.stock_repair_tools"
+          },
+          {
+            "kind": "provisions",
+            "keysFrom": "store_browse_buy.stock_provisions"
+          },
+          {
+            "kind": "drinks",
+            "keysFrom": "store_browse_buy.stock_drinks"
+          },
+          {
+            "kind": "general",
+            "keysFrom": "store_browse_buy.stock_general"
+          },
+          {
+            "kind": "minerals",
+            "keysFrom": "store_browse_buy.stock_minerals"
+          }
+        ],
+        "forSale": {
+          "minOwned": 3
+        },
+        "area": {
+          "radius": 1400,
+          "zBand": 115
+        },
+        "visits": {
+          "min": 5,
+          "max": 5
+        },
+        "reserve": true
+      }
+    },
+    "steps": [
+      {
+        "id": "look1",
+        "role": "buyer",
+        "action": "moveTo",
+        "target": "look.next",
+        "timeout": 30,
+        "onFailure": "walk_back",
+        "closeUp": true,
+        "arriveDistance": 36
+      },
+      {
+        "id": "sort1",
+        "action": "branch",
+        "onFailure": "walk_back",
+        "choose": {
+          "type": "target",
+          "target": "look",
+          "branches": [
+            {
+              "kind": "potions",
+              "next": "peek1_reach_potions"
+            },
+            {
+              "kind": "ingredients",
+              "next": "peek1_reach_ingredients"
+            },
+            {
+              "kind": "alchemy_tools",
+              "next": "peek1_reach_alchemy_tools"
+            },
+            {
+              "kind": "clothing",
+              "next": "peek1_reach_clothing"
+            },
+            {
+              "kind": "helmets",
+              "next": "peek1_reach_helmets"
+            },
+            {
+              "kind": "cuirasses",
+              "next": "peek1_reach_cuirasses"
+            },
+            {
+              "kind": "boots",
+              "next": "peek1_reach_boots"
+            },
+            {
+              "kind": "weapons",
+              "next": "peek1_reach_weapons"
+            },
+            {
+              "kind": "books",
+              "next": "peek1_reach_books"
+            },
+            {
+              "kind": "scrolls",
+              "next": "peek1_reach_scrolls"
+            },
+            {
+              "kind": "enchanting",
+              "next": "peek1_reach_enchanting"
+            },
+            {
+              "kind": "pawnbroker",
+              "next": "peek1_reach_pawnbroker"
+            },
+            {
+              "kind": "repair_tools",
+              "next": "peek1_reach_repair_tools"
+            },
+            {
+              "kind": "provisions",
+              "next": "peek1_reach_provisions"
+            },
+            {
+              "kind": "drinks",
+              "next": "peek1_reach_drinks"
+            },
+            {
+              "kind": "general",
+              "next": "peek1_reach_general"
+            },
+            {
+              "kind": "minerals",
+              "next": "peek1_reach_minerals"
+            },
+            {
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "more2",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 3,
+              "next": "look2"
+            },
+            {
+              "weight": 1,
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "look2",
+        "role": "buyer",
+        "action": "moveTo",
+        "target": "look.next",
+        "timeout": 30,
+        "onFailure": "walk_back",
+        "closeUp": true,
+        "arriveDistance": 36
+      },
+      {
+        "id": "sort2",
+        "action": "branch",
+        "onFailure": "walk_back",
+        "choose": {
+          "type": "target",
+          "target": "look",
+          "branches": [
+            {
+              "kind": "potions",
+              "next": "peek2_reach_potions"
+            },
+            {
+              "kind": "ingredients",
+              "next": "peek2_reach_ingredients"
+            },
+            {
+              "kind": "alchemy_tools",
+              "next": "peek2_reach_alchemy_tools"
+            },
+            {
+              "kind": "clothing",
+              "next": "peek2_reach_clothing"
+            },
+            {
+              "kind": "helmets",
+              "next": "peek2_reach_helmets"
+            },
+            {
+              "kind": "cuirasses",
+              "next": "peek2_reach_cuirasses"
+            },
+            {
+              "kind": "boots",
+              "next": "peek2_reach_boots"
+            },
+            {
+              "kind": "weapons",
+              "next": "peek2_reach_weapons"
+            },
+            {
+              "kind": "books",
+              "next": "peek2_reach_books"
+            },
+            {
+              "kind": "scrolls",
+              "next": "peek2_reach_scrolls"
+            },
+            {
+              "kind": "enchanting",
+              "next": "peek2_reach_enchanting"
+            },
+            {
+              "kind": "pawnbroker",
+              "next": "peek2_reach_pawnbroker"
+            },
+            {
+              "kind": "repair_tools",
+              "next": "peek2_reach_repair_tools"
+            },
+            {
+              "kind": "provisions",
+              "next": "peek2_reach_provisions"
+            },
+            {
+              "kind": "drinks",
+              "next": "peek2_reach_drinks"
+            },
+            {
+              "kind": "general",
+              "next": "peek2_reach_general"
+            },
+            {
+              "kind": "minerals",
+              "next": "peek2_reach_minerals"
+            },
+            {
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "more3",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 3,
+              "next": "look3"
+            },
+            {
+              "weight": 2,
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "look3",
+        "role": "buyer",
+        "action": "moveTo",
+        "target": "look.next",
+        "timeout": 30,
+        "onFailure": "walk_back",
+        "closeUp": true,
+        "arriveDistance": 36
+      },
+      {
+        "id": "sort3",
+        "action": "branch",
+        "onFailure": "walk_back",
+        "choose": {
+          "type": "target",
+          "target": "look",
+          "branches": [
+            {
+              "kind": "potions",
+              "next": "peek3_reach_potions"
+            },
+            {
+              "kind": "ingredients",
+              "next": "peek3_reach_ingredients"
+            },
+            {
+              "kind": "alchemy_tools",
+              "next": "peek3_reach_alchemy_tools"
+            },
+            {
+              "kind": "clothing",
+              "next": "peek3_reach_clothing"
+            },
+            {
+              "kind": "helmets",
+              "next": "peek3_reach_helmets"
+            },
+            {
+              "kind": "cuirasses",
+              "next": "peek3_reach_cuirasses"
+            },
+            {
+              "kind": "boots",
+              "next": "peek3_reach_boots"
+            },
+            {
+              "kind": "weapons",
+              "next": "peek3_reach_weapons"
+            },
+            {
+              "kind": "books",
+              "next": "peek3_reach_books"
+            },
+            {
+              "kind": "scrolls",
+              "next": "peek3_reach_scrolls"
+            },
+            {
+              "kind": "enchanting",
+              "next": "peek3_reach_enchanting"
+            },
+            {
+              "kind": "pawnbroker",
+              "next": "peek3_reach_pawnbroker"
+            },
+            {
+              "kind": "repair_tools",
+              "next": "peek3_reach_repair_tools"
+            },
+            {
+              "kind": "provisions",
+              "next": "peek3_reach_provisions"
+            },
+            {
+              "kind": "drinks",
+              "next": "peek3_reach_drinks"
+            },
+            {
+              "kind": "general",
+              "next": "peek3_reach_general"
+            },
+            {
+              "kind": "minerals",
+              "next": "peek3_reach_minerals"
+            },
+            {
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "more4",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 9,
+              "next": "look4"
+            },
+            {
+              "weight": 11,
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "look4",
+        "role": "buyer",
+        "action": "moveTo",
+        "target": "look.next",
+        "timeout": 30,
+        "onFailure": "walk_back",
+        "closeUp": true,
+        "arriveDistance": 36
+      },
+      {
+        "id": "sort4",
+        "action": "branch",
+        "onFailure": "walk_back",
+        "choose": {
+          "type": "target",
+          "target": "look",
+          "branches": [
+            {
+              "kind": "potions",
+              "next": "peek4_reach_potions"
+            },
+            {
+              "kind": "ingredients",
+              "next": "peek4_reach_ingredients"
+            },
+            {
+              "kind": "alchemy_tools",
+              "next": "peek4_reach_alchemy_tools"
+            },
+            {
+              "kind": "clothing",
+              "next": "peek4_reach_clothing"
+            },
+            {
+              "kind": "helmets",
+              "next": "peek4_reach_helmets"
+            },
+            {
+              "kind": "cuirasses",
+              "next": "peek4_reach_cuirasses"
+            },
+            {
+              "kind": "boots",
+              "next": "peek4_reach_boots"
+            },
+            {
+              "kind": "weapons",
+              "next": "peek4_reach_weapons"
+            },
+            {
+              "kind": "books",
+              "next": "peek4_reach_books"
+            },
+            {
+              "kind": "scrolls",
+              "next": "peek4_reach_scrolls"
+            },
+            {
+              "kind": "enchanting",
+              "next": "peek4_reach_enchanting"
+            },
+            {
+              "kind": "pawnbroker",
+              "next": "peek4_reach_pawnbroker"
+            },
+            {
+              "kind": "repair_tools",
+              "next": "peek4_reach_repair_tools"
+            },
+            {
+              "kind": "provisions",
+              "next": "peek4_reach_provisions"
+            },
+            {
+              "kind": "drinks",
+              "next": "peek4_reach_drinks"
+            },
+            {
+              "kind": "general",
+              "next": "peek4_reach_general"
+            },
+            {
+              "kind": "minerals",
+              "next": "peek4_reach_minerals"
+            },
+            {
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "more5",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 7,
+              "next": "look5"
+            },
+            {
+              "weight": 13,
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "id": "look5",
+        "role": "buyer",
+        "action": "moveTo",
+        "target": "look.next",
+        "timeout": 30,
+        "onFailure": "walk_back",
+        "closeUp": true,
+        "arriveDistance": 36
+      },
+      {
+        "id": "sort5",
+        "action": "branch",
+        "onFailure": "walk_back",
+        "choose": {
+          "type": "target",
+          "target": "look",
+          "branches": [
+            {
+              "kind": "potions",
+              "next": "peek5_reach_potions"
+            },
+            {
+              "kind": "ingredients",
+              "next": "peek5_reach_ingredients"
+            },
+            {
+              "kind": "alchemy_tools",
+              "next": "peek5_reach_alchemy_tools"
+            },
+            {
+              "kind": "clothing",
+              "next": "peek5_reach_clothing"
+            },
+            {
+              "kind": "helmets",
+              "next": "peek5_reach_helmets"
+            },
+            {
+              "kind": "cuirasses",
+              "next": "peek5_reach_cuirasses"
+            },
+            {
+              "kind": "boots",
+              "next": "peek5_reach_boots"
+            },
+            {
+              "kind": "weapons",
+              "next": "peek5_reach_weapons"
+            },
+            {
+              "kind": "books",
+              "next": "peek5_reach_books"
+            },
+            {
+              "kind": "scrolls",
+              "next": "peek5_reach_scrolls"
+            },
+            {
+              "kind": "enchanting",
+              "next": "peek5_reach_enchanting"
+            },
+            {
+              "kind": "pawnbroker",
+              "next": "peek5_reach_pawnbroker"
+            },
+            {
+              "kind": "repair_tools",
+              "next": "peek5_reach_repair_tools"
+            },
+            {
+              "kind": "provisions",
+              "next": "peek5_reach_provisions"
+            },
+            {
+              "kind": "drinks",
+              "next": "peek5_reach_drinks"
+            },
+            {
+              "kind": "general",
+              "next": "peek5_reach_general"
+            },
+            {
+              "kind": "minerals",
+              "next": "peek5_reach_minerals"
+            },
+            {
+              "next": "walk_back"
+            }
+          ]
+        }
+      },
+      {
+        "template": "inspect"
+      },
+      {
+        "id": "walk_back",
+        "role": "buyer",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "inventoryPolicy": "disabled",
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "stepTemplates": {
+      "inspect": {
+        "steps": [
+          {
+            "id": "peek1_reach_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.reach}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more2"
+          },
+          {
+            "id": "peek1_take_{key}",
+            "role": "buyer",
+            "action": "object.disable",
+            "target": "look.pose",
+            "hold": "run",
+            "timeout": 5,
+            "onFailure": "more2"
+          },
+          {
+            "id": "peek1_lift_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLift}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek1_put_{key}",
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "look_{key}",
+                "atKey": "attach",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "peek1_pick_{key}",
+            "role": "buyer",
+            "action": "branch",
+            "choose": {
+              "type": "condition",
+              "branches": [
+                {
+                  "condition": {
+                    "beast": true
+                  },
+                  "next": "peek1_beast_{key}"
+                },
+                {
+                  "next": "peek1_look_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "peek1_beast_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.beastPeek}",
+            "mask": "{row.mask}",
+            "loops": 99,
+            "finishLoop": true,
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek1_lower_{key}",
+            "next": "peek1_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek1_look_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peek}",
+            "mask": "{row.peekMask}",
+            "speed": "{row.peekSpeed}",
+            "loops": "{row.peekLoops}",
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek1_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek1_lower_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLower}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek1_put_{key}",
+            "cues": "{row.putCues}"
+          },
+          {
+            "id": "peek1_put_{key}",
+            "role": "buyer",
+            "action": "object.enable",
+            "target": "look.pose",
+            "timeout": 5,
+            "onFailure": "peek1_back_{key}"
+          },
+          {
+            "id": "peek1_back_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.back}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more2",
+            "next": "more2"
+          },
+          {
+            "id": "peek2_reach_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.reach}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more3"
+          },
+          {
+            "id": "peek2_take_{key}",
+            "role": "buyer",
+            "action": "object.disable",
+            "target": "look.pose",
+            "hold": "run",
+            "timeout": 5,
+            "onFailure": "more3"
+          },
+          {
+            "id": "peek2_lift_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLift}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek2_put_{key}",
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "look_{key}",
+                "atKey": "attach",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "peek2_pick_{key}",
+            "role": "buyer",
+            "action": "branch",
+            "choose": {
+              "type": "condition",
+              "branches": [
+                {
+                  "condition": {
+                    "beast": true
+                  },
+                  "next": "peek2_beast_{key}"
+                },
+                {
+                  "next": "peek2_look_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "peek2_beast_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.beastPeek}",
+            "mask": "{row.mask}",
+            "loops": 99,
+            "finishLoop": true,
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek2_lower_{key}",
+            "next": "peek2_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek2_look_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peek}",
+            "mask": "{row.peekMask}",
+            "speed": "{row.peekSpeed}",
+            "loops": "{row.peekLoops}",
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek2_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek2_lower_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLower}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek2_put_{key}",
+            "cues": "{row.putCues}"
+          },
+          {
+            "id": "peek2_put_{key}",
+            "role": "buyer",
+            "action": "object.enable",
+            "target": "look.pose",
+            "timeout": 5,
+            "onFailure": "peek2_back_{key}"
+          },
+          {
+            "id": "peek2_back_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.back}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more3",
+            "next": "more3"
+          },
+          {
+            "id": "peek3_reach_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.reach}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more4"
+          },
+          {
+            "id": "peek3_take_{key}",
+            "role": "buyer",
+            "action": "object.disable",
+            "target": "look.pose",
+            "hold": "run",
+            "timeout": 5,
+            "onFailure": "more4"
+          },
+          {
+            "id": "peek3_lift_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLift}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek3_put_{key}",
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "look_{key}",
+                "atKey": "attach",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "peek3_pick_{key}",
+            "role": "buyer",
+            "action": "branch",
+            "choose": {
+              "type": "condition",
+              "branches": [
+                {
+                  "condition": {
+                    "beast": true
+                  },
+                  "next": "peek3_beast_{key}"
+                },
+                {
+                  "next": "peek3_look_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "peek3_beast_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.beastPeek}",
+            "mask": "{row.mask}",
+            "loops": 99,
+            "finishLoop": true,
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek3_lower_{key}",
+            "next": "peek3_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek3_look_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peek}",
+            "mask": "{row.peekMask}",
+            "speed": "{row.peekSpeed}",
+            "loops": "{row.peekLoops}",
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek3_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek3_lower_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLower}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek3_put_{key}",
+            "cues": "{row.putCues}"
+          },
+          {
+            "id": "peek3_put_{key}",
+            "role": "buyer",
+            "action": "object.enable",
+            "target": "look.pose",
+            "timeout": 5,
+            "onFailure": "peek3_back_{key}"
+          },
+          {
+            "id": "peek3_back_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.back}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more4",
+            "next": "more4"
+          },
+          {
+            "id": "peek4_reach_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.reach}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more5"
+          },
+          {
+            "id": "peek4_take_{key}",
+            "role": "buyer",
+            "action": "object.disable",
+            "target": "look.pose",
+            "hold": "run",
+            "timeout": 5,
+            "onFailure": "more5"
+          },
+          {
+            "id": "peek4_lift_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLift}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek4_put_{key}",
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "look_{key}",
+                "atKey": "attach",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "peek4_pick_{key}",
+            "role": "buyer",
+            "action": "branch",
+            "choose": {
+              "type": "condition",
+              "branches": [
+                {
+                  "condition": {
+                    "beast": true
+                  },
+                  "next": "peek4_beast_{key}"
+                },
+                {
+                  "next": "peek4_look_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "peek4_beast_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.beastPeek}",
+            "mask": "{row.mask}",
+            "loops": 99,
+            "finishLoop": true,
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek4_lower_{key}",
+            "next": "peek4_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek4_look_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peek}",
+            "mask": "{row.peekMask}",
+            "speed": "{row.peekSpeed}",
+            "loops": "{row.peekLoops}",
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek4_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek4_lower_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLower}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek4_put_{key}",
+            "cues": "{row.putCues}"
+          },
+          {
+            "id": "peek4_put_{key}",
+            "role": "buyer",
+            "action": "object.enable",
+            "target": "look.pose",
+            "timeout": 5,
+            "onFailure": "peek4_back_{key}"
+          },
+          {
+            "id": "peek4_back_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.back}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "more5",
+            "next": "more5"
+          },
+          {
+            "id": "peek5_reach_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.reach}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "walk_back"
+          },
+          {
+            "id": "peek5_take_{key}",
+            "role": "buyer",
+            "action": "object.disable",
+            "target": "look.pose",
+            "hold": "run",
+            "timeout": 5,
+            "onFailure": "walk_back"
+          },
+          {
+            "id": "peek5_lift_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLift}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek5_put_{key}",
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "look_{key}",
+                "atKey": "attach",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "peek5_pick_{key}",
+            "role": "buyer",
+            "action": "branch",
+            "choose": {
+              "type": "condition",
+              "branches": [
+                {
+                  "condition": {
+                    "beast": true
+                  },
+                  "next": "peek5_beast_{key}"
+                },
+                {
+                  "next": "peek5_look_{key}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "peek5_beast_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.beastPeek}",
+            "mask": "{row.mask}",
+            "loops": 99,
+            "finishLoop": true,
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek5_lower_{key}",
+            "next": "peek5_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek5_look_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peek}",
+            "mask": "{row.peekMask}",
+            "speed": "{row.peekSpeed}",
+            "loops": "{row.peekLoops}",
+            "duration": "{row.peekDuration}",
+            "durationMax": "{row.peekDurationMax}",
+            "timeout": 20,
+            "onFailure": "peek5_lower_{key}",
+            "cues": "{row.peekCues}"
+          },
+          {
+            "id": "peek5_lower_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.peekLower}",
+            "mask": "{row.peekLiftMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "peek5_put_{key}",
+            "cues": "{row.putCues}"
+          },
+          {
+            "id": "peek5_put_{key}",
+            "role": "buyer",
+            "action": "object.enable",
+            "target": "look.pose",
+            "timeout": 5,
+            "onFailure": "peek5_back_{key}"
+          },
+          {
+            "id": "peek5_back_{key}",
+            "role": "buyer",
+            "action": "animate",
+            "animation": "{row.back}",
+            "mask": "{row.reachMask}",
+            "loops": 0,
+            "timeout": 15,
+            "onFailure": "walk_back",
+            "next": "walk_back"
+          }
+        ],
+        "rows": [
+          {
+            "key": "potions",
+            "pose": "pc_inspect_bottle_r",
+            "mask": 14,
+            "peek": "pc_inspect_bottle_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_potions",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_bottle_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_bottle_r_lift",
+            "peekLower": "pc_inspect_bottle_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "ingredients",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_ingredients",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "alchemy_tools",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_alchemy_tools",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "clothing",
+            "pose": "pc_inspect_two",
+            "mask": 14,
+            "peek": "pc_inspect_two_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_clothing",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_two_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_two_lift",
+            "peekLower": "pc_inspect_two_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "helmets",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_helmets",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "cuirasses",
+            "pose": "pc_inspect_two",
+            "mask": 14,
+            "peek": "pc_inspect_two_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_cuirasses",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_two_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_two_lift",
+            "peekLower": "pc_inspect_two_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "boots",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_boots",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "weapons",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_weapons",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "books",
+            "pose": "pc_inspect_book_r",
+            "mask": 14,
+            "peek": "pc_inspect_book_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_books",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_book_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_book_r_lift",
+            "peekLower": "pc_inspect_book_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "scrolls",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_scrolls",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "enchanting",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_gem_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 4.2,
+            "peekDurationMax": 4.4,
+            "peekLoops": 0,
+            "peekCues": [
+              {
+                "at": 1.0,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_enchanting",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "pawnbroker",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_pawnbroker",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "repair_tools",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_repair_tools",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "provisions",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_provisions",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "drinks",
+            "pose": "pc_inspect_bottle_r",
+            "mask": 14,
+            "peek": "pc_inspect_bottle_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_drinks",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_bottle_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_bottle_r_lift",
+            "peekLower": "pc_inspect_bottle_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "general",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_one_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 1.5,
+            "peekDurationMax": 3,
+            "peekLoops": 99,
+            "peekCues": [
+              {
+                "at": 0.6,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_general",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          },
+          {
+            "key": "minerals",
+            "pose": "pc_inspect_one_r",
+            "mask": 14,
+            "peek": "pc_inspect_gem_r_inspect",
+            "peekMask": 14,
+            "peekSpeed": 1,
+            "peekDuration": 4.2,
+            "peekDurationMax": 4.4,
+            "peekLoops": 0,
+            "peekCues": [
+              {
+                "at": 1.0,
+                "action": "speak",
+                "snippet": "Browse_Mutter",
+                "chunk": "Mutter",
+                "chance": 40
+              }
+            ],
+            "putCues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "look_minerals",
+                "atKey": "release"
+              }
+            ],
+            "beastPeek": "pc_inspect_one_r_inspect",
+            "reach": "pc_grab_r_reach",
+            "back": "pc_grab_r_back",
+            "reachMask": 14,
+            "peekLift": "pc_inspect_one_r_lift",
+            "peekLower": "pc_inspect_one_r_lower",
+            "peekLiftMask": 14
+          }
+        ]
+      }
+    }
+  }
+}

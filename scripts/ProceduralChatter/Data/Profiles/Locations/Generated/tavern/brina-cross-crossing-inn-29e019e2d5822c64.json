@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_29e019e2d5822c64": {
+      "displayName": "Brina Cross, Crossing Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "brina cross, crossing inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

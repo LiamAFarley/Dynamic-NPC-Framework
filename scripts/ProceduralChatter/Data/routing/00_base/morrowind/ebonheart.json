@@ -1,0 +1,22 @@
+{
+  "buildings": {
+    "Ebonheart, East Empire South Warehouse": {"exits": [
+        {"position": [-369.34, -4220.94, 128]},
+        {"position": [2196.87, 1340.89, -32]},
+        {"position": [-2547.14, 1686.73, -32]}
+    ]},
+    "Ebonheart, Grand Council Chambers": {"exits": [
+        {"position": [640, 128, 0]}
+    ]},
+    "Ebonheart, Hawkmoth Legion Garrison": {"exits": [
+        {"position": [1024, 2672, -288]},
+        {"position": [1536, 2928, 352]}
+    ]},
+    "Ebonheart, Hawkmoth Towers": {"exits": [
+        {"position": [1193.99, 3271.52, -128]},
+        {"position": [-1850.37, 3857.9, 480]},
+        {"position": [-1911.02, -211.84, 480]},
+        {"position": [1358.38, -248.21, 32]}
+    ]}
+  }
+}

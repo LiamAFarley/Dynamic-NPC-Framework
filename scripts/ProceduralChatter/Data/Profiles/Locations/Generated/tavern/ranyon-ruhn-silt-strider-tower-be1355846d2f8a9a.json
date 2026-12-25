@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_be1355846d2f8a9a": {
+      "displayName": "Ranyon-ruhn, Silt Strider Tower",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ranyon-ruhn, silt strider tower"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "Flows": {
+    "FullExchange": [
+      "Greeting",
+      "SmallTalk",
+      "GenericRumors",
+      "Goodbye"
+    ],
+    "RumorExchange": [
+      "Greeting",
+      "GenericRumors",
+      "GenericRumors",
+      "Goodbye"
+    ]
+  }
+}

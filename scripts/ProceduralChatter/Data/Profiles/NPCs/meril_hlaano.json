@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "meril hlaano": {
+      "displayName": "Meril Hlaano",
+      "inheritsLocationProfiles": true,
+      "description": "Bard test subject: performs in the Eight Plates 14:00-02:00. Shared bard behaviour (set-window system disables + the pre/post-set eating windows) comes from _bard_common via inheritsNpcProfiles; this file carries the venue schedule and the routine policy only. nelos song folders are male so they match this actor.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Eight Plates",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Balmora, Eight Plates",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Eight Plates"
+            },
+            "2-5": {
+              "cell": "Balmora, Eight Plates"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Balmora, Eight Plates": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

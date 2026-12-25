@@ -1,0 +1,3962 @@
+{
+  "locations": {
+    "interior_05efc5439018ea4b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Irva Sedrethi: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, irva sedrethi: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0a9519128e642435": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sailen, Llonise Fovalith: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sailen, llonise fovalith: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0fbdee712defbbb5": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Helnim, Falkoth: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_thieves_guild__obj_pick_chest_lock"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_knife_table__obj_knife_game"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "helnim, falkoth: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0ff6056a44a2b754": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Caldera, Falanaamo: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "caldera, falanaamo: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_175d47a4c815eccb": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Sard-Hand Accoutrements",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, sard-hand accoutrements"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_19e346ae40fffbbc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Telyn Vedrith: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, telyn vedrith: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_1daff9117570c1c0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Deecran: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, deecran: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_211ff1b6f4e21857": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Orto Rumaria: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, orto rumaria: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2aeffb908e182a9f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Arvud, Mels Berano: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvud, mels berano: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3403fd18b81659e1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Agrippina Herennia: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, agrippina herennia: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_372a1991a91feb45": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Tailors and Dyers Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, tailors and dyers hall"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_4bccf6274a8eaff3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Barthel Moret: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, barthel moret: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_51c3621f84eae4c2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, St. Olms Canal South-One",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, st. olms canal south-one"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_528249b1e28e004a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Suran, Verara Rendo: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "suran, verara rendo: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6509844d4118b5fb": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Alt Bosara, Favana Selethi: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "alt bosara, favana selethi: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_68557c09bd1f989a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gah Sadrith, Marin Tabas: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gah sadrith, marin tabas: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6e91d9e9a8245fd2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Unsolyo: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, unsolyo: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6fa9d06b91131c4f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Adlan Fine Garments",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, adlan fine garments"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7b67e49c7782258b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald-ruhn, Bevene Releth: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, bevene releth: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7c2b8c97f24fc105": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Tailors and Dyers Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, tailors and dyers hall"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7f44968d2a5f95c8": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Llothanis, Merlador: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, merlador: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_814777f250d43b05": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald-ruhn, Bivale Teneran: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, bivale teneran: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_867abbe893e382a8": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Necrom, Ieme Rethri: Temple Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, ieme rethri: temple outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_8e2b405000f44747": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Shali Erethi: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, shali erethi: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_96584ec04ae2a3b2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Armun Pass Outpost, Bala Dralor: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "armun pass outpost, bala dralor: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a01c19a0cfd3a0ab": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Edrys Nethalen: Fine Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, edrys nethalen: fine clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a0a04a1e8d58afd9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, St. Olms Tailors and Dyers Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, st. olms tailors and dyers hall"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b2c0128263165e30": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Othmura, Irvar Dundras: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othmura, irvar dundras: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b71b00c8c346b795": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Imeric Geordaine: Tailor",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, imeric geordaine: tailor"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b788c0c374add21c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Yaguz gro-Dhaluk: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, yaguz gro-dhaluk: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_be62e17942c9655a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, Milie Hastien: Fine Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, milie hastien: fine clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c95d624a6694c7ec": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Ulvini Balen: Fine Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, ulvini balen: fine clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_caa9d4cbd0dda6ab": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Herges Carillien: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, herges carillien: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_da00d6ff3ab83bf3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlerynhul, Myron Rothalen: Fine Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlerynhul, myron rothalen: fine outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e0d11f5959bdd35d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Mournhold, Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mournhold, clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e1338a6870caeff7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Calbin Ragis: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, calbin ragis: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ee84ccd8d6b0031a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Mora, Elegnan: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel mora, elegnan: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f2f81dea3a26d87b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, Clagius Clanler: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, clagius clanler: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f51b5c8a707d4547": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tilmeth, Workshop",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tilmeth, workshop"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f8a1f7f5ce07c281": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar West, Tamisa: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, tamisa: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fb8a89c0e0590103": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlerynhul, Linriah: Clothier",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlerynhul, linriah: clothier"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

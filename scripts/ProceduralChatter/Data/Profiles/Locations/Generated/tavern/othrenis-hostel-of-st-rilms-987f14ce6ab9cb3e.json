@@ -1,0 +1,14 @@
+{
+  "locations": {
+    "general_tavern_987f14ce6ab9cb3e": {
+      "displayName": "Othrenis, Hostel of St. Rilms",
+      "entries": [],
+      "match": {
+        "cells": [
+          "othrenis, hostel of st. rilms"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

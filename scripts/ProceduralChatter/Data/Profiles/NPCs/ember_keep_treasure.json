@@ -1,0 +1,1552 @@
+{
+  "npcs": {
+    "tr_m1_eseld veranon": {
+      "displayName": "Eseld Veranon",
+      "description": "Treasury clerk. Counts valuables in the morning and keeps the ledger at his desk in the afternoon; the rest of his day is coin counts, letters and reading.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "originCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "count_valuables",
+                  "note_taking",
+                  "count_coins_at_chest",
+                  "count_coins_short_at_chest",
+                  "consult_note",
+                  "seal_letter",
+                  "write_notes",
+                  "read_book",
+                  "drink_goblet",
+                  "eat_soup"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "count_valuables",
+                  "note_taking",
+                  "count_coins_at_chest",
+                  "count_coins_short_at_chest",
+                  "consult_note",
+                  "seal_letter",
+                  "write_notes",
+                  "read_book",
+                  "drink_goblet",
+                  "eat_soup"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa7d5b",
+                "recordId": [
+                  "active_com_bed_03"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7d3d",
+                  "TR_Mainland.esm:0xa7d46"
+                ],
+                "recordId": [
+                  "furn_com_rm_barstool",
+                  "furn_com_rm_chair_03"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Counting",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "count_valuables"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4184.0,
+                      "y": 3808.0,
+                      "z": 3764.8
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Ledger",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Treasury work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Treasure Chamber": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "position": [
+            4184.0,
+            3808.0,
+            3764.8
+          ],
+          "yaw": 0.175,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Treasure Chamber": [
+          {
+            "when": {
+              "hours": [
+                "12-13",
+                "17-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-13",
+                "16-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-13",
+                "16-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_herdonia_varan": {
+      "displayName": "Herdonia Varan",
+      "description": "Legion knight on the treasure chamber. Stays inside the vault around the clock; guards do not unlock doors, so she has no barracks bunk.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "originCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4158.0,
+                      "y": 4562.0,
+                      "z": 3778.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Treasure Chamber": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "position": [
+            4158.0,
+            4562.0,
+            3778.0
+          ],
+          "yaw": 3.142,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Treasure Chamber": [
+          {
+            "when": {
+              "hours": [
+                "0-24"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "read_book",
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "0-24"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_omtaba": {
+      "displayName": "Omtaba",
+      "description": "Legion watch on the treasure. Stays inside the vault around the clock; guards do not unlock doors, so he has no barracks bunk.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "originCell": "Firewatch, Ember Keep: Treasure Chamber",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false,
+              "allowGuard": true
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "0-24": {
+              "cell": "Firewatch, Ember Keep: Treasure Chamber",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 3482.0,
+                      "y": 4012.0,
+                      "z": 3746.0
+                    },
+                    "yaw": 1.745
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Treasure Chamber": {
+          "cell": "Firewatch, Ember Keep: Treasure Chamber",
+          "position": [
+            3482.0,
+            4012.0,
+            3746.0
+          ],
+          "yaw": 1.745,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Treasure Chamber": [
+          {
+            "when": {
+              "hours": [
+                "0-24"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "read_book",
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "0-24"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

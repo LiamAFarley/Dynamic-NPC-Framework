@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_ef2ac5fea3911870": {
+      "displayName": "Tel Mothrivra, The Glass Goblet",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel mothrivra, the glass goblet"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

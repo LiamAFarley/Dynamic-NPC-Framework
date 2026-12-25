@@ -1,0 +1,2274 @@
+{
+  "npcs": {
+    "king hlaalu helseth": {
+      "displayName": "King Hlaalu Helseth",
+      "description": "Holds court on the throne from 9 to 18; evenings, nights and mornings in their own chambers.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Mournhold, Royal Palace Throne Room",
+      "originCell": "Mournhold, Royal Palace Throne Room",
+      "entries": [
+        {
+          "interactionSlots": {
+            "throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "recordId": [
+                  "furn_throne_01"
+                ]
+              }
+            },
+            "own_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "recordId": [
+                  "active_de_r_bed_06"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_role_noble"
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-18"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "allowWalk": false
+            },
+            "sequence": {
+              "lead": {
+                "allow": [
+                  "consult_note",
+                  "read_book",
+                  "study_with_note",
+                  "seal_letter",
+                  "inspect_gem"
+                ]
+              },
+              "participate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "22-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Mournhold, Royal Palace Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Mournhold, Royal Palace: Helseth's Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "tr_m7_fethas hlaalu": {
+      "displayName": "Duke Fethas Hlaalu",
+      "description": "Holds court on the throne from 9 to 18; evenings, nights and mornings in their own chambers.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Riverkeep, Great Hall",
+      "originCell": "Riverkeep, Great Hall",
+      "entries": [
+        {
+          "interactionSlots": {
+            "throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "recordId": [
+                  "t_imp_furn_throne_01"
+                ]
+              }
+            },
+            "own_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "recordId": [
+                  "t_de_furn_bed_11"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_role_noble"
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-18"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "allowWalk": false
+            },
+            "sequence": {
+              "lead": {
+                "allow": [
+                  "consult_note",
+                  "read_book",
+                  "study_with_note",
+                  "seal_letter",
+                  "inspect_gem"
+                ]
+              },
+              "participate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "22-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Riverkeep, Ducal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Riverkeep, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Riverkeep, Ducal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sky_qre_dsw_alaktol": {
+      "displayName": "Prince Alak'tol",
+      "description": "Holds court on the throne from 9 to 18; evenings, nights and mornings in their own chambers.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Dragonstar West, Crown Palace: Throne Room",
+      "originCell": "Dragonstar West, Crown Palace: Throne Room",
+      "entries": [
+        {
+          "interactionSlots": {
+            "throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ]
+              }
+            },
+            "own_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "recordId": [
+                  "t_nor_furnr_beddouble_06"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_role_noble"
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-18"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "allowWalk": false
+            },
+            "sequence": {
+              "lead": {
+                "allow": [
+                  "consult_note",
+                  "read_book",
+                  "study_with_note",
+                  "seal_letter",
+                  "inspect_gem"
+                ]
+              },
+              "participate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "22-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Dragonstar West, Crown Palace: North Wing",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Dragonstar West, Crown Palace: Throne Room",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Dragonstar West, Crown Palace: North Wing",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "pc_m1_millonaconomorus": {
+      "displayName": "Queen Millona Conomorus",
+      "description": "Holds court on the throne from 9 to 18; evenings, nights and mornings in their own chambers.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Goldstone, Great Hall",
+      "originCell": "Goldstone, Great Hall",
+      "entries": [
+        {
+          "interactionSlots": {
+            "throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "recordId": [
+                  "t_imp_furn_throneanvil01"
+                ]
+              }
+            },
+            "own_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "recordId": [
+                  "t_com_furn_bed_15a"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_role_noble"
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-18"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "allowWalk": false
+            },
+            "sequence": {
+              "lead": {
+                "allow": [
+                  "consult_note",
+                  "read_book",
+                  "study_with_note",
+                  "seal_letter",
+                  "inspect_gem"
+                ]
+              },
+              "participate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "22-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Goldstone, Royal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "pc_m1_akaterinaqueen": {
+      "displayName": "Queen Akaterina Hadrach",
+      "description": "Holds court on the throne from 9 to 18; evenings, nights and mornings in their own chambers.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Goldstone, Great Hall",
+      "originCell": "Goldstone, Great Hall",
+      "entries": [
+        {
+          "interactionSlots": {
+            "throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "recordId": [
+                  "t_imp_furn_throneanvil02"
+                ]
+              }
+            },
+            "own_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "recordId": [
+                  "active_com_bed_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_role_noble"
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-18"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "allowWalk": false
+            },
+            "sequence": {
+              "lead": {
+                "allow": [
+                  "consult_note",
+                  "read_book",
+                  "study_with_note",
+                  "seal_letter",
+                  "inspect_gem"
+                ]
+              },
+              "participate": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "22-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Goldstone, Royal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-18": {
+              "cell": "Goldstone, Great Hall",
+              "tag": "Throne",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ]
+            },
+            "18-22": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-7": {
+              "cell": "Goldstone, Royal Chambers",
+              "tag": "Sleep",
+              "graceDuration": 1,
+              "travelDuration": 1.5,
+              "segments": [
+                {
+                  "at": "22:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "own_bed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

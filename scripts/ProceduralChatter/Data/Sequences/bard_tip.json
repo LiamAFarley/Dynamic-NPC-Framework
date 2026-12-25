@@ -1,0 +1,119 @@
+{
+  "bard_tip_approach": {
+    "schemaVersion": 1,
+    "description": "Single-role audience approach during a song. The manager supplies the bard stage target and hands the ready patron to bard_tip in place.",
+    "priority": 10,
+    "roles": { "tipper": { "required": true } },
+    "targets": { "stage": { "source": "nativeOrigin", "reserve": false } },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "steps": [
+      { "id": "to_stage", "role": "tipper", "action": "moveTo", "target": "stage.approach", "arriveDistance": 150, "timeout": 90, "onFailure": "abort" },
+      { "id": "await_tip", "role": "tipper", "action": "wait", "seconds": 3600, "timeout": 3605 },
+      { "id": "done", "action": "release", "timeout": 5 }
+    ]
+  },
+  "bard_tip": {
+    "schemaVersion": 1,
+    "description": "Bard tip intermission (routinePolicy.intermission): a patron (required role, chance- and cooldown-gated) walks to the performer's stage and gives coins (gold prop on Bip01 R Hand; cosmetic only - sequences never touch inventory), the bard receives them and thanks the tipper, then the standard teardown returns the patron to their anchor. If no tipper can be cast the intermission is skipped and the routine continues.",
+    "priority": 10,
+    "roles": {
+      "bard": {
+        "required": true
+      },
+      "tipper": {
+        "required": true,
+        "resolve": {
+          "maxDistance": 1500,
+          "sameCell": true,
+          "excludeService": "publican",
+          "chance": 0.35,
+          "cooldownGameHours": 6,
+          "cooldownKey": "bard_tip"
+        }
+      }
+    },
+    "targets": {
+      "stage": {
+        "source": "nativeOrigin",
+        "role": "bard",
+        "slot": "pose",
+        "reserve": false
+      }
+    },
+    "visit": {
+      "definition": "bard_tip_approach",
+      "host": "bard",
+      "visitor": "tipper",
+      "target": "stage",
+      "slot": "approach",
+      "step": "to_stage"
+    },
+    "props": {
+      "coins": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_gold_prop.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onParticipantMissing": "dropParticipant"
+    },
+    "steps": [
+      {
+        "id": "to_stage",
+        "role": "tipper",
+        "action": "moveTo",
+        "target": "stage.approach",
+        "arriveDistance": 150,
+        "timeout": 90,
+        "onFailure": "abort"
+      },
+      {
+        "id": "give_coins",
+        "role": "tipper",
+        "action": "animate",
+        "animation": "give01",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.0, "action": "speak", "snippet": "Bard_Tip_Give", "chunk": "Give" },
+          { "at": 0.9, "action": "prop.attach", "ref": "coins" },
+          { "at": 2.067, "action": "prop.clear", "ref": "coins" }
+        ]
+      },
+      {
+        "id": "recv_coins",
+        "role": "bard",
+        "action": "animate",
+        "animation": "give02",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.734, "action": "prop.attach", "ref": "coins" },
+          { "at": 2.034, "action": "prop.clear", "ref": "coins" }
+        ]
+      },
+      {
+        "id": "thanks",
+        "role": "bard",
+        "action": "speak",
+        "snippet": "Bard_Thanks",
+        "chunk": "Thanks",
+        "timeout": 20,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

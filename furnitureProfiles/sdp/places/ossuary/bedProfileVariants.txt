@@ -1,0 +1,7 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_bottom	0	14.778,7.444,151	-90						Ossuary yaw-0 bottom bunk from 2026-05-29 top/bottom calibration exports; replaces older runtime-evidence family that left actors unsafe or standing during calibration.	ossuary	Ossuary
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_top	0	4.778,7.444,231	-90						Ossuary yaw-0 top bunk from latest 2026-05-29 print; keeps the top slot above the lower slot without using a stand-on-bunk fallback.	ossuary	Ossuary
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_bottom	180	-0.222,7.444,150	-90						Ossuary yaw-180 bottom bunk from 2026-05-29 calibration export; yaw-180 top remains pending direct top-slot evidence.	ossuary	Ossuary
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_top	180	19.778,4.444,233	-90						Ossuary yaw-180 top bunk direct 2026-05-29 print; replaces the provisional mirrored family row without adding unsafe stand-on-bunk behavior.	ossuary	Ossuary

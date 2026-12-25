@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_da4a85a291efc3dc": {
+      "displayName": "Bal Foyen, Golden Moons Club",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, golden moons club"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

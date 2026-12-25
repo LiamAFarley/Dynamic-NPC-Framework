@@ -1,0 +1,341 @@
+{
+  "locations": {
+    "vivec_fighters_guild": {
+      "displayName": "Vivec, Guild of Fighters",
+      "match": {
+        "cells": [
+          "Vivec, Guild of Fighters"
+        ]
+      },
+      "interactionSlots": {
+        "guild_spar_mat": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_de_practice_mat",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "swordA": {
+              "offset": {
+                "x": -48.09,
+                "y": -42.21,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "swordB": {
+              "offset": {
+                "x": 48.09,
+                "y": 42.21,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "fightA": {
+              "offset": {
+                "x": -58.5,
+                "y": -51.35,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxA": {
+              "offset": {
+                "x": -16.9,
+                "y": -14.8,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxB": {
+              "offset": {
+                "x": 16.9,
+                "y": 14.8,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "fightB": {
+              "offset": {
+                "x": 58.5,
+                "y": 51.35,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "fighterA",
+            "fighterB"
+          ],
+          "tags": [
+            "spar"
+          ]
+        },
+        "practice_dummy": {
+          "selector": {
+            "recordId": "furn_practice_dummy",
+            "maxDistance": 2048,
+            "excludeNear": [
+              { "x": 40.83, "y": -319.98, "z": -441.27, "radius": 24 },
+              { "x": -290.39, "y": -318.05, "z": -441.27, "radius": 24 }
+            ]
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": -2.9,
+                "y": -73.8,
+                "z": -70.15
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": -2.9,
+                "y": -73.8,
+                "z": -70.15
+              },
+              "yawOffset": 0.072,
+              "posture": "stand",
+              "yawFromObject": false,
+              "lerpSeconds": 0.5
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "trainee"
+          ],
+          "tags": [
+            "practice_dummy"
+          ]
+        }
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": {
+              "guild_spar": {
+                "id": "guild_spar",
+                "sequenceRef": "guild_spar",
+                "description": "Sparring with a nearby guild member on the practice mat: swords, staffs or bare fists.",
+                "meets": "work",
+                "meetsAll": true,
+                "standUp": true,
+                "frequency": 1.1,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_dummy_practice": {
+                "id": "guild_dummy_practice",
+                "sequenceRef": "guild_dummy_practice",
+                "description": "Strikes the practice dummy.",
+                "meets": "work",
+                "standUp": true,
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_smith_sword": {
+                "id": "guild_smith_sword",
+                "sequenceRef": "smith_sword",
+                "description": "The guild's smith hammers a blade at the anvil by the forge.",
+                "meets": "work",
+                "class": ["smith"],
+                "residentOnly": true,
+                "guard": false,
+                "standUp": true,
+                "frequency": 0.42,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_smith_cuirass": {
+                "id": "guild_smith_cuirass",
+                "sequenceRef": "smith_cuirass",
+                "description": "The guild's smith beats out a cuirass at the anvil.",
+                "meets": "work",
+                "class": ["smith"],
+                "residentOnly": true,
+                "guard": false,
+                "standUp": true,
+                "frequency": 0.3,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_forge_heat_sword": {
+                "id": "guild_forge_heat_sword",
+                "sequenceRef": "forge_heat_sword",
+                "description": "The guild's smith heats a blade in the forge.",
+                "meets": "work",
+                "class": ["smith"],
+                "residentOnly": true,
+                "guard": false,
+                "standUp": true,
+                "frequency": 0.18,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_forge_bellows": {
+                "id": "guild_forge_bellows",
+                "sequenceRef": "forge_bellows",
+                "description": "The guild's smith works the bellows.",
+                "meets": "work",
+                "class": ["smith"],
+                "residentOnly": true,
+                "guard": false,
+                "standUp": true,
+                "frequency": 0.18,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_forge_poker": {
+                "id": "guild_forge_poker",
+                "sequenceRef": "forge_poker",
+                "description": "The guild's smith stirs the coals.",
+                "meets": "work",
+                "class": ["smith"],
+                "residentOnly": true,
+                "guard": false,
+                "standUp": true,
+                "frequency": 0.12,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_head_write_letter": {
+                "id": "guild_head_write_letter",
+                "sequenceRef": "write_letter",
+                "description": "The guild head writes a letter.",
+                "meets": "work",
+                "minRank": 10,
+                "residentOnly": true,
+                "guard": false,
+                "frequency": 1.0,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_head_seal_letter": {
+                "id": "guild_head_seal_letter",
+                "sequenceRef": "seal_letter",
+                "description": "The guild head seals a letter.",
+                "meets": "work",
+                "minRank": 10,
+                "residentOnly": true,
+                "guard": false,
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_head_stamp_paper": {
+                "id": "guild_head_stamp_paper",
+                "sequenceRef": "stamp_paper",
+                "description": "The guild head stamps a paper.",
+                "meets": "work",
+                "minRank": 10,
+                "residentOnly": true,
+                "guard": false,
+                "frequency": 0.4,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_head_read_book": {
+                "id": "guild_head_read_book",
+                "sequenceRef": "read_book",
+                "description": "The guild head reads.",
+                "meets": "work",
+                "minRank": 10,
+                "residentOnly": true,
+                "guard": false,
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

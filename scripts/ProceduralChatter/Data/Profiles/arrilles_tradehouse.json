@@ -1,0 +1,282 @@
+{
+  "locations": {
+    "arrilles_tradehouse": {
+      "displayName": "Seyda Neen, Arrille's Tradehouse",
+      "keeper": "arrille",
+      "match": {
+        "cells": [
+          "Seyda Neen, Arrille's Tradehouse"
+        ]
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "arrilles_patron"
+          }
+        }
+      ],
+      "browseTargets": {
+        "shopBrowse": {
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "visits": {
+            "min": 2,
+            "max": 3
+          }
+        }
+      },
+      "interactionSlots": {
+        "arrille_bookshelf": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_com_rm_bookshelf_02",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": 0,
+                "y": -128,
+                "z": -90
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": 0,
+                "y": -56,
+                "z": -90
+              },
+              "yawFromObject": true,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "reader"
+          ],
+          "tags": [
+            "bookshelf"
+          ]
+        },
+        "arrille_counter": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_com_rm_bar_04",
+            "formId": "Morrowind.esm:0x50f68",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": 121,
+                "y": 168,
+                "z": -30
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": 121,
+                "y": 88,
+                "z": -30
+              },
+              "yawFromObject": true,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 2,
+          "roles": [
+            "buyer"
+          ],
+          "tags": [
+            "market_counter"
+          ]
+        },
+        "arrille_counter_merchant": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_com_rm_bar_04",
+            "formId": "Morrowind.esm:0x50f68",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": -60,
+                "y": 180,
+                "z": -30
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": -60,
+                "y": 113,
+                "z": -30
+              },
+              "yawFromObject": true,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "merchant"
+          ],
+          "tags": [
+            "market_counter_merchant"
+          ]
+        },
+        "arrille_pulpit_stool": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_com_rm_barstool",
+            "formId": "Morrowind.esm:0x50f62",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "pose": {
+              "posture": "sit"
+            }
+          },
+          "capacity": 1,
+          "tags": [
+            "pulpit"
+          ]
+        }
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        },
+        "evening": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "arrilles_patron"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "arrilles_patron"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pools": {
+    "arrilles_patron": {
+      "type": "activities",
+      "entries": {
+        "tavern_round_have_drink": {
+          "id": "tavern_round_have_drink",
+          "sequenceRef": "tavern_round_have_drink",
+          "description": "Patrons order rounds from the publican. Weighted below the visitor scenes so the tavern round cannot monopolise the only publican and starve shopping.",
+          "standUp": true,
+          "frequency": 0.5,
+          "group": "order",
+          "posture": "both",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "tavern_round_have_food": {
+          "id": "tavern_round_have_food",
+          "sequenceRef": "tavern_round_have_food",
+          "description": "Patrons buy food from the publican and eat it at their table; once per meal window. Weighted like the round so neither order crowds out the visitor scenes.",
+          "standUp": true,
+          "frequency": 0.5,
+          "group": "order",
+          "posture": "sit",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "dawn": true,
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        },
+        "tavern_round_have_meal": {
+          "id": "tavern_round_have_meal",
+          "sequenceRef": "tavern_round_have_meal",
+          "description": "Patrons buy food and a tankard from the publican and have both at their table, from lunch; once per meal window. Weighted like the food order.",
+          "standUp": true,
+          "frequency": 0.5,
+          "group": "order",
+          "posture": "sit",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      }
+    }
+  }
+}

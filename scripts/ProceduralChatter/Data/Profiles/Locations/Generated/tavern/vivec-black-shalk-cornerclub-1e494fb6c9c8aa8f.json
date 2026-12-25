@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1e494fb6c9c8aa8f": {
+      "displayName": "Vivec, Black Shalk Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, black shalk cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_ac201827e2c44a73": {
+      "displayName": "Akamora, The Laughing Goblin",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, the laughing goblin"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

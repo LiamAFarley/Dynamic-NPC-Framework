@@ -1,0 +1,83 @@
+{
+  "pools": {
+    "general_tavern_meals": {
+      "entries": {
+        "tavern_round_have_food": {
+          "enabled": true,
+          "excludeService": "publican",
+          "frequency": 0.75,
+          "group": "order",
+          "id": "tavern_round_have_food",
+          "location": "interior",
+          "posture": "sit",
+          "sequenceRef": "tavern_round_have_food",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "general_tavern_ordering": {
+      "entries": {
+        "tavern_round_have_drink": {
+          "enabled": true,
+          "excludeService": "publican",
+          "frequency": 0.75,
+          "group": "order",
+          "id": "tavern_round_have_drink",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "tavern_round_have_drink",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "tavern_round_have_food": {
+          "enabled": true,
+          "excludeService": "publican",
+          "frequency": 0.75,
+          "group": "order",
+          "id": "tavern_round_have_food",
+          "location": "interior",
+          "posture": "sit",
+          "sequenceRef": "tavern_round_have_food",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "tavern_round_have_meal": {
+          "enabled": true,
+          "excludeService": "publican",
+          "frequency": 0.75,
+          "group": "order",
+          "id": "tavern_round_have_meal",
+          "location": "interior",
+          "posture": "sit",
+          "sequenceRef": "tavern_round_have_meal",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "general_tavern_social": {
+      "entries": {},
+      "type": "activities"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "knife_game": {
+    "unaware": true,
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "knife"
+    ],
+    "description": "The knife game at a bar counter, from the held lean: the right hand goes to the hip and draws an iron dagger, the left hand is planted, the gaps between the fingers are stabbed in rounds with a rest between, and the dagger goes back to the hip before the hand returns to the lean (pc_knife_game_h<top>_fromlean / play / rest / _tolean, one per even lean height 52-82). The lean spot and its height come from the start (Managers/LeanGlobal); with none in reach it is not offered. Tables are left out.",
+    "roles": {
+      "player": {
+        "required": true
+      }
+    },
+    "props": {
+      "knife": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_iron_dagger_game_close_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_form",
+        "role": "player",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "lean",
+              "next": "knife"
+            }
+          ]
+        }
+      },
+      {
+        "id": "knife",
+        "role": "player",
+        "action": "animate",
+        "lean": {
+          "pieces": [
+            "play",
+            {
+              "loop": "rest",
+              "loops": 1,
+              "loopsMax": 2
+            },
+            {
+              "loop": "play",
+              "loops": 2,
+              "loopsMax": 4
+            },
+            {
+              "loop": "rest",
+              "loops": 1,
+              "loopsMax": 2
+            },
+            "play"
+          ]
+        },
+        "mask": 15,
+        "timeout": 50,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 1.25,
+            "atKey": "attach_knife",
+            "action": "prop.attach",
+            "ref": "knife"
+          },
+          {
+            "at": 1.25,
+            "atKey": "release_knife",
+            "action": "prop.clear",
+            "ref": "knife"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pc_knife_game_h52"
+            },
+            {
+              "fit": 54,
+              "animation": "pc_knife_game_h54"
+            },
+            {
+              "fit": 56,
+              "animation": "pc_knife_game_h56"
+            },
+            {
+              "fit": 58,
+              "animation": "pc_knife_game_h58"
+            },
+            {
+              "fit": 60,
+              "animation": "pc_knife_game_h60"
+            },
+            {
+              "fit": 62,
+              "animation": "pc_knife_game_h62"
+            },
+            {
+              "fit": 64,
+              "animation": "pc_knife_game_h64"
+            },
+            {
+              "fit": 66,
+              "animation": "pc_knife_game_h66"
+            },
+            {
+              "fit": 68,
+              "animation": "pc_knife_game_h68"
+            },
+            {
+              "fit": 70,
+              "animation": "pc_knife_game_h70"
+            },
+            {
+              "fit": 72,
+              "animation": "pc_knife_game_h72"
+            },
+            {
+              "fit": 74,
+              "animation": "pc_knife_game_h74"
+            },
+            {
+              "fit": 76,
+              "animation": "pc_knife_game_h76"
+            },
+            {
+              "fit": 78,
+              "animation": "pc_knife_game_h78"
+            },
+            {
+              "fit": 80,
+              "animation": "pc_knife_game_h80"
+            },
+            {
+              "fit": 82,
+              "animation": "pc_knife_game_h82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

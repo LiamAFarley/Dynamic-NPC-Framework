@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Pelagiad, Fort Pelagiad": {"exits": [
+        {"position": [900.03, -59.73, 224.15]}
+    ]},
+    "Pelagiad, North Wall": {"exits": [
+        {"position": [-452, 388, -1568]}
+    ]}
+  }
+}

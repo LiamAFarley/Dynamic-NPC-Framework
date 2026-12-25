@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Shipal-Sharai, Cervo Cantaber: Master Arbalest": {"exits": [
+        {"position": [-384, 256, -128]}
+    ]},
+    "Shipal-Sharai, Legion Post": {"exits": [
+        {"position": [3090.18, 4245.7, 14250.35]},
+        {"position": [3730.18, 4373.7, 14506.35]}
+    ]}
+  }
+}

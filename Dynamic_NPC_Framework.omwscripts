@@ -1,0 +1,7 @@
+GLOBAL:scripts/ProceduralChatter/Core/global.lua
+PLAYER:scripts/ProceduralChatter/Core/player.lua
+NPC:scripts/ProceduralChatter/Core/npc.lua
+PLAYER:scripts/ProceduralChatter/Core/ui_controller.lua
+PLAYER:scripts/ProceduralChatter/Managers/CompanionDialogueManager.lua
+GLOBAL:scripts/ProceduralChatter/Managers/PropManager_Global.lua
+PLAYER:scripts/ProceduralChatter/Core/ui/schedule_browser.lua

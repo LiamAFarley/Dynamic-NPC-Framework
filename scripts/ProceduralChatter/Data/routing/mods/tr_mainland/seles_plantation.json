@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Seles Plantation, Farmhouse": {"exits": [
+        {"position": [4224, 4160, 15680]}
+    ]}
+  }
+}

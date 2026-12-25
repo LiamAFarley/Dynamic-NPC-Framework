@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d1c2d03ade6ae844": {
+      "displayName": "Othrenis, Zebba's Pate Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othrenis, zebba's pate cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

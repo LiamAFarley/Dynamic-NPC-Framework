@@ -1,0 +1,22 @@
+{
+  "buildings": {
+    "Helnim, Fort Servas": {"exits": [
+        {"position": [3968, 4032, 15712]}
+    ]},
+    "Helnim, Gate Towers": {"exits": [
+        {"position": [4332.8, 3887.64, 14735.43]}
+    ]},
+    "Helnim, Guild of Fighters": {"exits": [
+        {"position": [4795.65, 3907.59, 15712.27]}
+    ]},
+    "Helnim, Imperial Archaeological Society": {"exits": [
+        {"position": [4448, 2472, 15106.71]}
+    ]},
+    "Helnim, Prison Tower": {"exits": [
+        {"position": [3904.13, 3759, 14176.35]}
+    ]},
+    "Helnim, Zafirbel Bay Company": {"exits": [
+        {"position": [1280, -103.32, 354.9]}
+    ]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_14dc75713e374fd1": {
+      "displayName": "Port Telvannis, The Avenue: Subterranean Balconies",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, the avenue: subterranean balconies"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

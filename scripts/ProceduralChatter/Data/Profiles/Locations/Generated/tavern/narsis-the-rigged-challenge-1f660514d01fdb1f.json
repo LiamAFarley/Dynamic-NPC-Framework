@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1f660514d01fdb1f": {
+      "displayName": "Narsis, The Rigged Challenge",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the rigged challenge"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

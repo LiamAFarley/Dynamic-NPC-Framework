@@ -1,0 +1,93 @@
+{
+  "polish_helmet": {
+    "schemaVersion": 1,
+    "tags": ["gear"],
+    "posture": "both",
+    "description": "Polish a steel or an iron helmet with a cloth, standing or seated (Daily Chores helmpolish_dc / helmpolishiron_dc at speed 0.8, two extra loops, about 58 s).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "helm_steel": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolish.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "helm_iron": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolishIron.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmCloth.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_helmet",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "polish_steel" },
+            { "weight": 1, "next": "polish_iron" }
+          ]
+        }
+      },
+      {
+        "id": "polish_steel",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolish_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.0, "action": "prop.attach", "ref": "helm_steel" },
+          { "at": 1.0, "action": "prop.attach", "ref": "cloth" }
+        ]
+      },
+      {
+        "id": "polish_iron",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolishiron_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.0, "action": "prop.attach", "ref": "helm_iron" },
+          { "at": 1.0, "action": "prop.attach", "ref": "cloth" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

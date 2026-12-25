@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b8094385cc5d1776": {
+      "displayName": "Dragonstar East, Shadowkey Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar east, shadowkey tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

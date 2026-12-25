@@ -1,0 +1,423 @@
+{
+  "practice_on_dummy": {
+    "schemaVersion": 1,
+    "tags": [
+      "training"
+    ],
+    "description": "Walk to a nearby training dummy (furn_practice_dummy), draw the actor's own melee weapon (the held one, else the most valuable one carried, else fists) and drill it: slash, chop and thrust with large, medium and small follow-throughs and short rests, then sheathe. The clip follows the weapon as in Daily Chores: spar1h_dc one-handed, spar2h_dc two-handed close, spar2w_dc staves and spears, sparfist_dc fists. Works on any dummy without an authored slot; ends cleanly when none is in reach.",
+    "roles": {
+      "trainee": {
+        "required": true
+      }
+    },
+    "targets": {
+      "dummy": {
+        "keys": [
+          "practice_dummy"
+        ],
+        "area": {
+          "radius": 2000,
+          "zBand": 200
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_dummy",
+        "role": "trainee",
+        "action": "moveTo",
+        "target": "dummy.next",
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "draw",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "weapon",
+        "timeout": 4,
+        "onFailure": "skip",
+        "equipBest": true
+      },
+      {
+        "id": "settle",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 1.4
+      },
+      {
+        "id": "drill",
+        "role": "trainee",
+        "action": "group",
+        "repeat": {
+          "count": 3
+        },
+        "timeout": 60,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "startKey": "slash start",
+            "stopKey": "slash large stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.85,
+                "action": "sound",
+                "file": "sound/fx/swoosh 1.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.0
+          },
+          {
+            "action": "animate",
+            "startKey": "chop start",
+            "stopKey": "chop swing",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "animate",
+            "startKey": "chop medium start",
+            "stopKey": "chop medium stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "sound",
+                "file": "sound/fx/swoosh 2.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.2
+          },
+          {
+            "action": "animate",
+            "startKey": "thrust start",
+            "stopKey": "thrust swing",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "animate",
+            "startKey": "thrust small start",
+            "stopKey": "thrust small stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "sound",
+                "file": "sound/fx/swoosh 3.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.6
+          }
+        ]
+      },
+      {
+        "id": "sheathe",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "none",
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "practice_on_mat": {
+    "schemaVersion": 1,
+    "tags": [
+      "training"
+    ],
+    "description": "A solo weapon drill on a practice mat (furn_de_practice_mat): stand on its middle, draw the actor's own melee weapon and go through the same swings as practice_on_dummy, then sheathe. For rooms with a mat and no dummy.",
+    "roles": {
+      "trainee": {
+        "required": true
+      }
+    },
+    "targets": {
+      "mat": {
+        "keys": [
+          "practice_mat"
+        ],
+        "area": {
+          "radius": 2000,
+          "zBand": 200
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        },
+        "reserve": true,
+        "stand": {
+          "offset": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "yawOffset": 0,
+          "lerpSeconds": 0.6,
+          "maxShift": 40
+        }
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_mat",
+        "role": "trainee",
+        "action": "moveTo",
+        "target": "mat.next",
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "square_up",
+        "role": "trainee",
+        "action": "pose",
+        "target": "mat.pose",
+        "posture": "stand",
+        "timeout": 6,
+        "onFailure": "skip"
+      },
+      {
+        "id": "draw",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "weapon",
+        "timeout": 4,
+        "onFailure": "skip",
+        "equipBest": true
+      },
+      {
+        "id": "settle",
+        "role": "trainee",
+        "action": "wait",
+        "seconds": 1.4
+      },
+      {
+        "id": "drill",
+        "role": "trainee",
+        "action": "group",
+        "repeat": {
+          "count": 3
+        },
+        "timeout": 60,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "startKey": "slash start",
+            "stopKey": "slash large stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.85,
+                "action": "sound",
+                "file": "sound/fx/swoosh 1.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.0
+          },
+          {
+            "action": "animate",
+            "startKey": "chop start",
+            "stopKey": "chop swing",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "animate",
+            "startKey": "chop medium start",
+            "stopKey": "chop medium stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "sound",
+                "file": "sound/fx/swoosh 2.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.2
+          },
+          {
+            "action": "animate",
+            "startKey": "thrust start",
+            "stopKey": "thrust swing",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "animate",
+            "startKey": "thrust small start",
+            "stopKey": "thrust small stop",
+            "mask": 15,
+            "speed": 0.95,
+            "loops": 0,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "sound",
+                "file": "sound/fx/swoosh 3.wav",
+                "options": {
+                  "volume": 0.4
+                }
+              }
+            ],
+            "weaponVariants": {
+              "oneHand": "spar1h_dc",
+              "twoClose": "spar2h_dc",
+              "twoWide": "spar2w_dc",
+              "none": "sparfist_dc"
+            }
+          },
+          {
+            "action": "wait",
+            "seconds": 1.6
+          }
+        ]
+      },
+      {
+        "id": "sheathe",
+        "role": "trainee",
+        "action": "stance",
+        "stance": "none",
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

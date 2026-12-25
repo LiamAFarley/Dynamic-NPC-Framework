@@ -1,0 +1,55 @@
+{
+  "locations": {
+    "general_tavern_aa822fc461af17e4": {
+      "displayName": "Tel Muthada, The Note In Your Eye",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel muthada, the note in your eye"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  },
+  "npcs": {
+    "tr_m2_q_18_guard": {
+      "cellEntries": {
+        "tel muthada, the note in your eye": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                },
+                "participate": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

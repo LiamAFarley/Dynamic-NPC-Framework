@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "joslin": {
+      "displayName": "Joslin",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (joslin song folder, ported to bard_song_joslin): performs in Ebonheart, Six Fishes 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ebonheart, Six Fishes",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Ebonheart, Six Fishes",
+              "tag": "Performance",
+              "routine": "bard_song_joslin",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ebonheart, Six Fishes"
+            },
+            "2-5": {
+              "cell": "Ebonheart, Six Fishes"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Ebonheart, Six Fishes": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

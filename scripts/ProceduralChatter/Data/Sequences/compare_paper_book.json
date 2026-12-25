@@ -1,0 +1,175 @@
+{
+  "compare_paper_book": {
+    "schemaVersion": 1,
+    "tags": [
+      "desk"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Comparing a paper with a book at a table: both are laid down and let go, then read against each other, a finger following a line on one and then the other, twice.",
+    "roles": {
+      "reader": {
+        "required": true
+      }
+    },
+    "props": {
+      "octavo": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_octavo.nif",
+        "bone": "PC Prop 1"
+      },
+      "sheet": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_sheet.nif",
+        "bone": "PC Prop 2"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "sit_do",
+        "role": "reader",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 51,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "octavo"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "sheet"
+          },
+          {
+            "at": 38.7,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "sheet"
+          },
+          {
+            "at": 42.1,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "octavo"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pccomparet20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccomparet22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccomparet26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccomparet34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccomparet36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccomparet20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccomparet22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccomparet26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccomparet34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccomparet36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccomparet20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pccomparet22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pccomparet26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pccomparet34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccomparet36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

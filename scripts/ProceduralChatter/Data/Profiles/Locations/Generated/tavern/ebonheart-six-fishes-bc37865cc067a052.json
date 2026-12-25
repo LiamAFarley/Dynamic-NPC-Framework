@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_bc37865cc067a052": {
+      "displayName": "Ebonheart, Six Fishes",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ebonheart, six fishes"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

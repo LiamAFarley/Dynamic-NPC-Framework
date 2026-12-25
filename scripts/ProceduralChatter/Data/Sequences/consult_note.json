@@ -1,0 +1,90 @@
+{
+  "consult_note": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "description": "Bounded consult: lifts a note, consults it and lowers it again. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_book_support_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "note": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_note_consult_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "consult",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_consult_note_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "book",
+                "persist": true
+              },
+              {
+                "at": 0.25,
+                "action": "prop.attach",
+                "ref": "note",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_consult_note_consult",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_consult_note_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1,
+                "action": "prop.clear",
+                "ref": "note"
+              },
+              {
+                "at": 1.1,
+                "action": "prop.clear",
+                "ref": "book"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

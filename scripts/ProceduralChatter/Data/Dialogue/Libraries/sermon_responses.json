@@ -1,0 +1,176 @@
+{
+  "UniqueSnippets": {
+    "Sermon_Responses_Tribunal": {
+      "priority": 100,
+      "chunks": {
+        "Responses": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "So it is spoken.",
+              "id": "Sermon_Amen_Tribunal_01"
+            },
+            {
+              "text": "Almsivi watch over us.",
+              "id": "Sermon_Amen_Tribunal_02"
+            },
+            {
+              "text": "By the mercy of Almalexia.",
+              "id": "Sermon_Amen_Tribunal_03"
+            },
+            {
+              "text": "We have heard, and we will remember.",
+              "id": "Sermon_Amen_Tribunal_04"
+            },
+            {
+              "text": "Blessed are the Three.",
+              "id": "Sermon_Amen_Tribunal_05"
+            },
+            {
+              "text": "So be it.",
+              "id": "Sermon_Amen_Tribunal_06"
+            }
+          ]
+        }
+      }
+    },
+    "Sermon_Responses_Imperial": {
+      "priority": 100,
+      "chunks": {
+        "Responses": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "So it is written.",
+              "id": "Sermon_Amen_Imperial_01"
+            },
+            {
+              "text": "The Nine keep us all.",
+              "id": "Sermon_Amen_Imperial_02"
+            },
+            {
+              "text": "By the grace of the Nine.",
+              "id": "Sermon_Amen_Imperial_03"
+            },
+            {
+              "text": "We have heard the word.",
+              "id": "Sermon_Amen_Imperial_04"
+            },
+            {
+              "text": "May the Nine bless this house.",
+              "id": "Sermon_Amen_Imperial_05"
+            },
+            {
+              "text": "So it is.",
+              "id": "Sermon_Amen_Imperial_06"
+            }
+          ]
+        }
+      }
+    },
+    "Sermon_Closing_Tribunal": {
+      "priority": 100,
+      "chunks": {
+        "Closings": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Go in the light of the Three.",
+              "id": "Sermon_Closing_Tribunal_01"
+            },
+            {
+              "text": "The Three watch over you. Walk in their shadow.",
+              "id": "Sermon_Closing_Tribunal_02"
+            }
+          ]
+        }
+      }
+    },
+    "Sermon_Closing_Imperial": {
+      "priority": 100,
+      "chunks": {
+        "Closings": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Go with the blessing of the Nine.",
+              "id": "Sermon_Closing_Imperial_01"
+            },
+            {
+              "text": "The Nine keep you, and keep you well.",
+              "id": "Sermon_Closing_Imperial_02"
+            }
+          ]
+        }
+      }
+    },
+    "Sermon_Open": {
+      "priority": 100,
+      "chunks": {
+        "Open": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Be welcome, and be still.",
+              "id": "Sermon_Open_01"
+            },
+            {
+              "text": "Gather close and listen.",
+              "id": "Sermon_Open_02"
+            },
+            {
+              "text": "Let us begin.",
+              "id": "Sermon_Open_03"
+            },
+            {
+              "text": "Quiet now. Hear the words.",
+              "id": "Sermon_Open_04"
+            },
+            {
+              "text": "Settle yourselves.",
+              "id": "Sermon_Open_05"
+            },
+            {
+              "text": "Hearts open, then.",
+              "id": "Sermon_Open_06"
+            }
+          ]
+        }
+      }
+    },
+    "Sermon_Dismiss": {
+      "priority": 100,
+      "chunks": {
+        "Dismiss": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Go in peace.",
+              "id": "Sermon_Dismiss_01"
+            },
+            {
+              "text": "The words are spoken. Go well.",
+              "id": "Sermon_Dismiss_02"
+            },
+            {
+              "text": "Be at peace.",
+              "id": "Sermon_Dismiss_03"
+            },
+            {
+              "text": "We are done. Walk gently.",
+              "id": "Sermon_Dismiss_04"
+            },
+            {
+              "text": "Go, and remember.",
+              "id": "Sermon_Dismiss_05"
+            },
+            {
+              "text": "Rise. Go well.",
+              "id": "Sermon_Dismiss_06"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

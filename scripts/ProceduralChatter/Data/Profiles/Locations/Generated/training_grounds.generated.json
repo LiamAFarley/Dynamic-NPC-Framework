@@ -1,0 +1,772 @@
+{
+  "pools": {
+    "sparring_guild": {
+      "type": "activities",
+      "entries": {
+        "guild_spar": {
+          "id": "guild_spar",
+          "sequenceRef": "guild_spar",
+          "class": [
+            "acrobat",
+            "agent",
+            "archer",
+            "assassin",
+            "assassin service",
+            "barbarian",
+            "battlemage",
+            "battlemage service",
+            "buoyant armiger",
+            "champion",
+            "crusader",
+            "drillmaster",
+            "drillmaster service",
+            "enforcer",
+            "guard",
+            "knight",
+            "master-at-arms",
+            "monk",
+            "monk service",
+            "nightblade",
+            "ordinator",
+            "ordinator guard",
+            "rogue",
+            "scout",
+            "sharpshooter",
+            "smith",
+            "smuggler",
+            "spellsword",
+            "t_glb_scout",
+            "thief",
+            "thief service",
+            "trainer service",
+            "warrior",
+            "witchhunter"
+          ],
+          "meets": "work",
+          "meetsAll": true,
+          "standUp": true,
+          "frequency": 1.1,
+          "posture": "stand",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      }
+    },
+    "sparring_barracks": {
+      "type": "activities",
+      "entries": {
+        "guild_spar": {
+          "id": "guild_spar",
+          "sequenceRef": "guild_spar",
+          "class": [
+            "acrobat",
+            "agent",
+            "archer",
+            "assassin",
+            "assassin service",
+            "barbarian",
+            "battlemage",
+            "battlemage service",
+            "buoyant armiger",
+            "champion",
+            "crusader",
+            "drillmaster",
+            "drillmaster service",
+            "enforcer",
+            "guard",
+            "knight",
+            "master-at-arms",
+            "monk",
+            "monk service",
+            "nightblade",
+            "ordinator",
+            "ordinator guard",
+            "rogue",
+            "scout",
+            "sharpshooter",
+            "smith",
+            "smuggler",
+            "spellsword",
+            "t_glb_scout",
+            "thief",
+            "thief service",
+            "trainer service",
+            "warrior",
+            "witchhunter"
+          ],
+          "meets": "work",
+          "meetsAll": true,
+          "standUp": true,
+          "frequency": 0.5,
+          "posture": "stand",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      }
+    },
+    "guard_yard": {
+      "type": "activities",
+      "entries": {
+        "yard_drill": {
+          "id": "yard_drill",
+          "sequenceRef": "practice_on_dummy",
+          "guard": true,
+          "meets": "work",
+          "standUp": true,
+          "frequency": 0.4,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true
+          }
+        }
+      }
+    }
+  },
+  "locations": {
+    "sparring_guilds": {
+      "match": {
+        "cells": [
+          "Akamora, Guild of Fighters",
+          "Almas Thirr, Guild of Fighters",
+          "Anvil, Guild of Fighters",
+          "Bal Foyen, Guild of Fighters",
+          "Firewatch, Guild of Fighters",
+          "Karthwasten, Guild of Fighters",
+          "Narsis, Guild of Fighters",
+          "Old Ebonheart, Guild of Fighters: Basement"
+        ]
+      },
+      "order": 1,
+      "interactionSlots": {
+        "guild_spar_mat": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_de_practice_mat",
+            "includeNear": [
+              {
+                "x": 3920,
+                "y": 4256,
+                "z": 12929.582,
+                "radius": 10
+              },
+              {
+                "x": 3920,
+                "y": 4096,
+                "z": 12929.582,
+                "radius": 10
+              },
+              {
+                "x": 3920,
+                "y": 3936,
+                "z": 12929.582,
+                "radius": 10
+              },
+              {
+                "x": 4421.243,
+                "y": 4269.248,
+                "z": 15232,
+                "radius": 10
+              },
+              {
+                "x": 1650,
+                "y": -74,
+                "z": 0,
+                "radius": 10
+              },
+              {
+                "x": 1650,
+                "y": -300,
+                "z": 0,
+                "radius": 10
+              },
+              {
+                "x": 2349.498,
+                "y": 4164.782,
+                "z": 14979.812,
+                "radius": 10
+              },
+              {
+                "x": 4173.479,
+                "y": 3811.568,
+                "z": 15969.582,
+                "radius": 10
+              },
+              {
+                "x": 5312.784,
+                "y": 4311.982,
+                "z": 15873.656,
+                "radius": 10
+              },
+              {
+                "x": 5313.074,
+                "y": 4471.932,
+                "z": 15872,
+                "radius": 10
+              },
+              {
+                "x": -80.888,
+                "y": 784.428,
+                "z": -121.418,
+                "radius": 10
+              },
+              {
+                "x": -80.656,
+                "y": 1042.532,
+                "z": -121.418,
+                "radius": 10
+              },
+              {
+                "x": 3776.694,
+                "y": 4607.298,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 3776.898,
+                "y": 4445.92,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 3776.828,
+                "y": 4285.104,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 4031.282,
+                "y": 4285.336,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 4032.206,
+                "y": 4446.623,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 3776.723,
+                "y": 4123.112,
+                "z": 12224,
+                "radius": 10
+              },
+              {
+                "x": 4032.03,
+                "y": 4123.814,
+                "z": 12224,
+                "radius": 10
+              }
+            ],
+            "maxDistance": 2048
+          },
+          "slots": {
+            "swordA": {
+              "offset": {
+                "x": -48.1,
+                "y": -42.19,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "swordB": {
+              "offset": {
+                "x": 48.1,
+                "y": 42.19,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "fightA": {
+              "offset": {
+                "x": -47.2,
+                "y": -41.4,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "fightB": {
+              "offset": {
+                "x": 47.2,
+                "y": 41.4,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxA": {
+              "offset": {
+                "x": -16.9,
+                "y": -14.8,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxB": {
+              "offset": {
+                "x": 16.9,
+                "y": 14.8,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "fighterA",
+            "fighterB"
+          ],
+          "tags": [
+            "spar"
+          ]
+        }
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "sparring_guild"
+          }
+        }
+      ]
+    },
+    "sparring_barracks": {
+      "match": {
+        "cells": [
+          "Akamora, Guard Tower",
+          "Almas Thirr, Ordinator Barracks",
+          "Anvil, Temple of Dibella Estetica: Guard Quarters",
+          "Dragonstar East, Guard Barracks",
+          "Dragonstar, Imperial Legion Quarters",
+          "Fort Frostmoth, Armory",
+          "Fort Heath, General Quarters",
+          "Fort Telodrach, East Tower",
+          "Gnisis, Barracks",
+          "Karthwasten, Guard Barracks",
+          "Karthwasten, Guard Barracks: Training Room",
+          "Marog, Western Guard Tower",
+          "Narsis, Arena",
+          "Supai Caravanserai, Guard Tower",
+          "Vivec, Arena Fighters Training"
+        ]
+      },
+      "order": 1,
+      "interactionSlots": {
+        "guild_spar_mat": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_de_practice_mat",
+            "includeNear": [
+              {
+                "x": -592,
+                "y": -418,
+                "z": 1024,
+                "radius": 10
+              },
+              {
+                "x": -592,
+                "y": -257,
+                "z": 1024,
+                "radius": 10
+              },
+              {
+                "x": -592,
+                "y": -96,
+                "z": 1024,
+                "radius": 10
+              },
+              {
+                "x": 818.166,
+                "y": -42.7,
+                "z": -320.001,
+                "radius": 10
+              },
+              {
+                "x": 818.156,
+                "y": 264.256,
+                "z": -320.001,
+                "radius": 10
+              },
+              {
+                "x": 4568.837,
+                "y": 3770.57,
+                "z": 11710.257,
+                "radius": 10
+              },
+              {
+                "x": 4572.628,
+                "y": 3595.115,
+                "z": 11710.257,
+                "radius": 10
+              },
+              {
+                "x": 3752,
+                "y": 3554,
+                "z": 15868,
+                "radius": 10
+              },
+              {
+                "x": 3752,
+                "y": 3780,
+                "z": 15867.393,
+                "radius": 10
+              },
+              {
+                "x": 3608,
+                "y": 3780,
+                "z": 15867.393,
+                "radius": 10
+              },
+              {
+                "x": 4255.144,
+                "y": 4229.116,
+                "z": 15842.215,
+                "radius": 10
+              },
+              {
+                "x": 137.291,
+                "y": 434.671,
+                "z": -125.152,
+                "radius": 10
+              },
+              {
+                "x": 4098.708,
+                "y": 5264.973,
+                "z": 13312,
+                "radius": 10
+              },
+              {
+                "x": 4098.708,
+                "y": 5103.327,
+                "z": 13312,
+                "radius": 10
+              },
+              {
+                "x": 3844,
+                "y": 5264.973,
+                "z": 13312,
+                "radius": 10
+              },
+              {
+                "x": 3844,
+                "y": 5103.327,
+                "z": 13312,
+                "radius": 10
+              },
+              {
+                "x": 3713.64,
+                "y": 4999.89,
+                "z": 13567.95,
+                "radius": 10
+              },
+              {
+                "x": 3712.041,
+                "y": 5369.01,
+                "z": 13567.95,
+                "radius": 10
+              },
+              {
+                "x": 3712.041,
+                "y": 5530.656,
+                "z": 13567.95,
+                "radius": 10
+              },
+              {
+                "x": 3637.918,
+                "y": 5229.389,
+                "z": 16225.065,
+                "radius": 10
+              },
+              {
+                "x": 762.924,
+                "y": -1035.373,
+                "z": -384.009,
+                "radius": 10
+              },
+              {
+                "x": 762.846,
+                "y": -778.65,
+                "z": -383.874,
+                "radius": 10
+              },
+              {
+                "x": 576,
+                "y": -960,
+                "z": 0,
+                "radius": 10
+              },
+              {
+                "x": 708.511,
+                "y": -691.478,
+                "z": -31.802,
+                "radius": 10
+              },
+              {
+                "x": 708.511,
+                "y": -886.063,
+                "z": -31.802,
+                "radius": 10
+              },
+              {
+                "x": 462.599,
+                "y": -1031.804,
+                "z": -31.802,
+                "radius": 10
+              },
+              {
+                "x": 462.212,
+                "y": -740.168,
+                "z": -31.802,
+                "radius": 10
+              },
+              {
+                "x": 3328,
+                "y": 2718.963,
+                "z": 13409.582,
+                "radius": 10
+              },
+              {
+                "x": 2858.893,
+                "y": 3865.964,
+                "z": 14760,
+                "radius": 10
+              },
+              {
+                "x": 3346.759,
+                "y": 3870.525,
+                "z": 14758.582,
+                "radius": 10
+              },
+              {
+                "x": 4486.471,
+                "y": 4681.905,
+                "z": 12672.366,
+                "radius": 10
+              },
+              {
+                "x": -528.866,
+                "y": -722.391,
+                "z": 128.0,
+                "radius": 10
+              }
+            ],
+            "maxDistance": 2048
+          },
+          "slots": {
+            "swordA": {
+              "offset": {
+                "x": -48.1,
+                "y": -42.19,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "swordB": {
+              "offset": {
+                "x": 48.1,
+                "y": 42.19,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "fightA": {
+              "offset": {
+                "x": -47.2,
+                "y": -41.4,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "fightB": {
+              "offset": {
+                "x": 47.2,
+                "y": 41.4,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxA": {
+              "offset": {
+                "x": -16.9,
+                "y": -14.8,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxB": {
+              "offset": {
+                "x": 16.9,
+                "y": 14.8,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "fighterA",
+            "fighterB"
+          ],
+          "tags": [
+            "spar"
+          ]
+        }
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "sparring_barracks"
+          }
+        }
+      ]
+    },
+    "guard_yards": {
+      "match": {
+        "gridCells": [
+          {
+            "x": -116,
+            "y": -53
+          },
+          {
+            "x": -114,
+            "y": 12
+          },
+          {
+            "x": -113,
+            "y": 13
+          },
+          {
+            "x": -105,
+            "y": 4
+          },
+          {
+            "x": -104,
+            "y": 4
+          },
+          {
+            "x": -104,
+            "y": 5
+          },
+          {
+            "x": -103,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": -52
+          },
+          {
+            "x": 6,
+            "y": -18
+          },
+          {
+            "x": 7,
+            "y": -52
+          },
+          {
+            "x": 17,
+            "y": 15
+          },
+          {
+            "x": 18,
+            "y": 3
+          },
+          {
+            "x": 18,
+            "y": 15
+          },
+          {
+            "x": 22,
+            "y": -8
+          },
+          {
+            "x": 23,
+            "y": -8
+          },
+          {
+            "x": 25,
+            "y": 1
+          },
+          {
+            "x": 35,
+            "y": -7
+          },
+          {
+            "x": 37,
+            "y": -17
+          }
+        ]
+      },
+      "entries": [
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "patch",
+            "add": {
+              "eating_snack": {
+                "guard": false
+              }
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "guard_yard"
+          }
+        }
+      ]
+    }
+  }
+}

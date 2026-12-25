@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_a796763697cd5956": {
+      "displayName": "Sadrith Mora, Gateway Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, gateway inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

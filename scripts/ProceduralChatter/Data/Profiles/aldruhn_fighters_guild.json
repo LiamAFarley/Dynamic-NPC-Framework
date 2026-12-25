@@ -1,0 +1,170 @@
+{
+  "locations": {
+    "aldruhn_fighters_guild": {
+      "displayName": "Ald-ruhn, Guild of Fighters",
+      "match": {
+        "cells": [
+          "Ald-ruhn, Guild of Fighters"
+        ]
+      },
+      "interactionSlots": {
+        "guild_spar_mat": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "furn_de_practice_mat",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "swordA": {
+              "offset": {
+                "x": -48.1,
+                "y": -42.19,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "swordB": {
+              "offset": {
+                "x": 48.1,
+                "y": 42.19,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6,
+              "reachScale": 0.72
+            },
+            "fightA": {
+              "offset": {
+                "x": -47.2,
+                "y": -41.4,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxA": {
+              "offset": {
+                "x": -16.9,
+                "y": -14.8,
+                "z": 0
+              },
+              "yawOffset": 0.85,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "boxB": {
+              "offset": {
+                "x": 16.9,
+                "y": 14.8,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            },
+            "fightB": {
+              "offset": {
+                "x": 47.2,
+                "y": 41.4,
+                "z": 0
+              },
+              "yawOffset": -2.29,
+              "posture": "stand",
+              "lerpSeconds": 0.6
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "fighterA",
+            "fighterB"
+          ],
+          "tags": [
+            "spar"
+          ]
+        },
+        "practice_dummy": {
+          "selector": {
+            "recordId": "furn_practice_dummy",
+            "maxDistance": 2048
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": -2.9,
+                "y": -73.8,
+                "z": -70.15
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": -2.9,
+                "y": -73.8,
+                "z": -70.15
+              },
+              "yawOffset": 0.072,
+              "posture": "stand",
+              "yawFromObject": false,
+              "lerpSeconds": 0.5
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "trainee"
+          ],
+          "tags": [
+            "practice_dummy"
+          ]
+        }
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": {
+              "guild_spar": {
+                "id": "guild_spar",
+                "sequenceRef": "guild_spar",
+                "description": "Sparring with a nearby guild member on the practice mat: swords, staffs or bare fists.",
+                "meets": "work",
+                "meetsAll": true,
+                "standUp": true,
+                "frequency": 1.1,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "guild_dummy_practice": {
+                "id": "guild_dummy_practice",
+                "sequenceRef": "guild_dummy_practice",
+                "description": "Strikes the practice dummy.",
+                "meets": "work",
+                "standUp": true,
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": false,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

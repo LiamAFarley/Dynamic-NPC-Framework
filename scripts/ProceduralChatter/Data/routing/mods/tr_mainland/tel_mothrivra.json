@@ -1,0 +1,19 @@
+{
+  "buildings": {
+    "Tel Mothrivra, Feduro Daranith's House": {"exits": [
+        {"position": [4223.75, 3582.1, 15872]}
+    ]},
+    "Tel Mothrivra, Guard Barracks": {"exits": [
+        {"position": [4096, 3712, 14976]}
+    ]},
+    "Tel Mothrivra, Prison": {"exits": [
+        {"position": [4092, 3328, 15232]}
+    ]},
+    "Tel Mothrivra, Slave Holding": {"exits": [
+        {"position": [4096, 3776, 15680]}
+    ]},
+    "Tel Mothrivra, Storage Tower": {"exits": [
+        {"position": [4032, 3712, 14912]}
+    ]}
+  }
+}

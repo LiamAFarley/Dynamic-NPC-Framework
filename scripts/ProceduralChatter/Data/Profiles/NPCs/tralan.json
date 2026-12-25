@@ -1,0 +1,23 @@
+{
+  "npcs": {
+    "tralan": {
+      "displayName": "Tralan",
+      "inheritsLocationProfiles": true,
+      "description": "Only Tralan drills on the Ald-ruhn Guild of Fighters practice dummy (others got stuck leaving his room afterwards).",
+      "cellEntries": {
+        "Ald-ruhn, Guild of Fighters": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "guild_dummy_practice": {
+                  "enabled": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

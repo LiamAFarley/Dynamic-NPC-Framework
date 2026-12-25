@@ -1,0 +1,67 @@
+{
+  "duchess_bedtime": {
+    "schemaVersion": 1,
+    "description": "Duchess Jandacia gets ready for bed: walks to her dresser, plays the fixkneel_dc (5 s) and undresses. The outfit stays off after the run (keepAfterRun) so she sleeps undressed; duchess_morning dresses her again. The 23:15 sleep segment then takes her to duchess_bed. It is the spin-up to bed: a Wait ending 23:00-24:00 with the player in her chambers plays it first; past midnight, or elsewhere, it is skipped and she is undressed at once and put to bed.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "targets": {
+      "dresser": {
+        "position": {
+          "x": -149.71839904785,
+          "y": -133.33688354492,
+          "z": 129.10000610352
+        },
+        "yaw": -1.565252661705,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      }
+    },
+    "steps": [
+      {
+        "id": "to_dresser",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "dresser.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "at_dresser",
+        "role": "subject",
+        "action": "pose",
+        "target": "dresser.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dresser_idle",
+        "role": "subject",
+        "action": "animate",
+        "animation": "fixkneel_dc",
+        "duration": 5,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "undress",
+        "role": "subject",
+        "action": "prop.unequip",
+        "recordId": "@outfit",
+        "keepAfterRun": true,
+        "timeout": 5,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

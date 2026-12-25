@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_0c2cdd85a141cda6": {
+      "displayName": "Necrom, Pilgrim's Respite",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, pilgrim's respite"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Armun Pass Outpost, Guard Tower": {"exits": [
+        {"position": [0, 192, 26.15]},
+        {"position": [-256, 960, 282.15]}
+    ]}
+  }
+}

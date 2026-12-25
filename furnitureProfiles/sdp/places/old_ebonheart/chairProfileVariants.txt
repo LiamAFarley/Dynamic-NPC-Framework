@@ -1,0 +1,5 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_imp_furnr_chair_02	meshes/tr/f/tr_furn_com_chair_02.nif	t_imp_furnr_chair_02	default	90	0	2	-40	-180	Old Ebonheart Guild of Fighters yaw-90 TR Imperial chair correction from intentional Ken print; matches tightened base depth.			old_ebonheart	Old Ebonheart
+t_imp_furnr_chair_05	meshes/tr/f/tr_furn_com_chair_05.nif	t_imp_furnr_chair_05	default	270	0	0	-40	-180	Old Ebonheart Guild of Fighters yaw-270 TR Imperial chair fallback print promoted as explicit profile variant.			old_ebonheart	Old Ebonheart

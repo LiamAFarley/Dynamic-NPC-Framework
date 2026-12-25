@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_8fdfa7de1693d704": {
+      "displayName": "Othrenis, The Wilting Fern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othrenis, the wilting fern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

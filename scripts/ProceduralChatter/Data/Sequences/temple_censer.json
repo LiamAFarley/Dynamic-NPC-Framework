@@ -1,0 +1,146 @@
+{
+  "swing_censer": {
+    "schemaVersion": 1,
+    "tags": ["worship"],
+    "description": "A priest walks to a free shrine or altar on this floor within about 1000 units and faces it (the shrine rule of pray_at_shrine; with none free in reach, in place), lifts a censer, swings it on its chain, offers it towards the shrine, swings again, offers once more and lowers it (pc_censer_lift, pc_censer_hold, pc_censer_offer, pc_censer_lower; upper body).",
+    "roles": {
+      "priest": {
+        "required": true
+      }
+    },
+    "targets": {
+      "shrine": {
+        "keys": [
+          {
+            "type": "Activator",
+            "scriptContains": [
+              "shrine",
+              "t_scobj_statue",
+              "tr_m3-649_",
+              "tr_m7_ns_ic_zenitharaltar_sc",
+              "vof_duntempshrnmw",
+              "vof_impfthshrnmw",
+              "vof_impfthshrncyrgen",
+              "vof_daequestmw"
+            ],
+            "excludeScripts": [
+              "tr_m3_hh_gm_glassshrine_scr",
+              "tr_m3_hal_felmsshrineact_sc",
+              "tr_m4_tt_triolithshrine",
+              "tr_m3-512_act_shrine",
+              "tr_m2_q_a9_5_shrinescript",
+              "tr_m3_kha_inactiveshrine_sc",
+              "tr_m3_oe_moraelynshrine_scp"
+            ]
+          }
+        ],
+        "area": { "radius": 1000, "zBand": 160 },
+        "visits": { "min": 1, "max": 1 },
+        "reserve": true
+      }
+    },
+    "props": {
+      "censer": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_censer_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_shrine",
+        "role": "priest",
+        "action": "moveTo",
+        "target": "shrine.next",
+        "timeout": 45,
+        "onFailure": "skip"
+      },
+      {
+        "id": "lift",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_lift",
+        "mask": 14,
+        "keepPlaying": true,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.25, "action": "prop.attach", "ref": "censer", "persist": true }
+        ]
+      },
+      {
+        "id": "swing",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_hold",
+        "loops": 999,
+        "mask": 14,
+        "duration": 6,
+        "durationMax": 12,
+        "finishLoop": true,
+        "keepPlaying": true,
+        "timeout": 25,
+        "onFailure": "skip"
+      },
+      {
+        "id": "offer",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_offer",
+        "mask": 14,
+        "keepPlaying": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "swing_on",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_hold",
+        "loops": 999,
+        "mask": 14,
+        "duration": 3,
+        "durationMax": 9,
+        "finishLoop": true,
+        "keepPlaying": true,
+        "timeout": 20,
+        "onFailure": "skip"
+      },
+      {
+        "id": "offer_again",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_offer",
+        "mask": 14,
+        "keepPlaying": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "lower",
+        "role": "priest",
+        "action": "animate",
+        "animation": "pc_censer_lower",
+        "mask": 14,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.25, "action": "prop.clear", "ref": "censer" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

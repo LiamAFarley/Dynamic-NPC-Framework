@@ -1,0 +1,9 @@
+{
+  "npcs": {
+    "sharn gra-muzgob": {
+      "displayName": "Sharn gra-Muzgob",
+      "inheritsLocationProfiles": true,
+      "description": "Healer of the Balmora Mages Guild. Flagged essential for one main-quest errand that needs no scripting with her, so she sleeps, sits and talks in the hall like any other member; this profile only declares her."
+    }
+  }
+}

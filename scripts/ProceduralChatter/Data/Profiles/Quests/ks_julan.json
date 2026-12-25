@@ -1,0 +1,3 @@
+{"npcs": {
+"ks_julan": {"displayName": "Julan Kaushibael", "entries": [{"systems": {"schedule": {"enabled": false}}}], "questConditions": [{"any": [{"quest": "ks_julanmet", "stageMin": 0, "stageMax": 39}, {"quest": "ks_julangone", "stageMin": 10, "stageMax": 109}], "entries": [{"systems": {"schedule": {"enabled": false}, "sit": {"enabled": false}, "sleep": {"enabled": false}, "activity": {"enabled": false}, "conversation": {"enabled": false, "allowWalk": false, "allowInitiate": false}, "sequence": {"enabled": false, "lead": false, "participate": false}}}]}]}
+}}

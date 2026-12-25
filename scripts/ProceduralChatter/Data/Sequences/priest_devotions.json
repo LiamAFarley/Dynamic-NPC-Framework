@@ -1,0 +1,341 @@
+{
+  "priest_devotions": {
+    "warmup": {
+      "minutes": 15
+    },
+    "teardown": "quick",
+    "audience": {
+      "layout": "nave",
+      "capacity": 2,
+      "roles": [
+        "attendee"
+      ],
+      "attendeeRole": "attendee",
+      "open": true,
+      "seatedIdles": [
+        {
+          "animation": "prayer1",
+          "mask": 14,
+          "duration": 12,
+          "weight": 3
+        },
+        {
+          "animation": "prayer1_dc",
+          "mask": 14,
+          "duration": 10,
+          "weight": 2
+        },
+        {
+          "animation": "sdpaudiencesitnod",
+          "mask": 14,
+          "duration": 6,
+          "weight": 2
+        },
+        {
+          "animation": "sdpaudiencesitidle3",
+          "mask": 14,
+          "duration": 10,
+          "weight": 2
+        },
+        {
+          "animation": "sdppreachattentive",
+          "mask": 14,
+          "duration": 8,
+          "weight": 1
+        }
+      ]
+    },
+    "schemaVersion": 1,
+    "description": "Daily devotions for a priest at his own post, no speech. One form per cycle run, chosen by weight: preaching from a held book or reading it (book preach clips only), or, with the book put away, a clasped-hands prayer or a formal address. Open audience of two on the venue's nave layout; seated attendees rotate prayer and listening idles.",
+    "roles": {
+      "preacher": {
+        "required": true
+      }
+    },
+    "targets": {
+      "pulpit": {
+        "source": "nativeOrigin",
+        "slot": "pose",
+        "reserve": false
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "dropParticipant"
+    },
+    "steps": [
+      {
+        "id": "go_pulpit",
+        "role": "preacher",
+        "action": "moveTo",
+        "target": "pulpit.approach",
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "stand",
+        "role": "preacher",
+        "action": "pose",
+        "target": "pulpit.pose",
+        "posture": "stand",
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "pick_form",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 4,
+              "next": "form_preach_book"
+            },
+            {
+              "weight": 3,
+              "next": "form_read_book"
+            },
+            {
+              "weight": 3,
+              "next": "form_pray"
+            },
+            {
+              "weight": 2,
+              "next": "form_address"
+            }
+          ]
+        }
+      },
+      {
+        "id": "form_preach_book",
+        "role": "preacher",
+        "action": "group",
+        "timeout": 119,
+        "onFailure": "skip",
+        "next": "done",
+        "steps": [
+          {
+            "action": "prop.equip",
+            "recordId": "am_book",
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookidle",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 6,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 20,
+            "timeout": 28
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookturn",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 4,
+            "timeout": 12
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbooktalkleft",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 10,
+            "timeout": 18
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbooktalkright",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 10,
+            "timeout": 18
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookidle",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 6,
+            "timeout": 14
+          }
+        ]
+      },
+      {
+        "id": "form_read_book",
+        "role": "preacher",
+        "action": "group",
+        "timeout": 73,
+        "onFailure": "skip",
+        "next": "done",
+        "steps": [
+          {
+            "action": "prop.equip",
+            "recordId": "am_book",
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookidle",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 18,
+            "timeout": 26
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookturn",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 4,
+            "timeout": 12
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachbookidle",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 12,
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "id": "form_pray",
+        "role": "preacher",
+        "action": "group",
+        "timeout": 81,
+        "onFailure": "skip",
+        "next": "done",
+        "steps": [
+          {
+            "action": "prop.unequip",
+            "recordId": "am_book",
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "prayer1",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 18,
+            "timeout": 26
+          },
+          {
+            "action": "animate",
+            "animation": "prayer1_dc",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 14,
+            "timeout": 22
+          },
+          {
+            "action": "animate",
+            "animation": "prayer1",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 10,
+            "timeout": 18
+          }
+        ]
+      },
+      {
+        "id": "form_address",
+        "role": "preacher",
+        "action": "group",
+        "timeout": 111,
+        "onFailure": "skip",
+        "next": "done",
+        "steps": [
+          {
+            "action": "prop.unequip",
+            "recordId": "am_book",
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachaddressidle",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 6,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachformal01",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 8,
+            "timeout": 16
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachaddressspeak",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 12,
+            "timeout": 20
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachaddressturn",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 4,
+            "timeout": 12
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachaddressspeakright",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 10,
+            "timeout": 18
+          },
+          {
+            "action": "animate",
+            "animation": "sdppreachformal02",
+            "mask": 14,
+            "forceLoop": true,
+            "loops": 999,
+            "duration": 8,
+            "timeout": 16
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

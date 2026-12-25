@@ -1,0 +1,440 @@
+{
+  "UniqueSnippets": {
+    "BardSongs_ptr_male_bard_colby_west": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_across_the_niben_bar"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_imperial_deception_song"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_liberation_of_leyawiin"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_may_disaster_turn_away"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_on_topal_bay"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_alessandro_piccinini_chiaccona"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_cesare_negri_il_spagnoletto"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_cesare_negri_la_cortesia"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_diego_pisador_pavana_muy_llana"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_luis_milan_pavana_la_bella_franceschina"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_robert_ballard_entree_de_luth"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_robert_ballard_entree_de_luth_ii"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_tielman_susato_pavane_bittre_reue_mille_regres"
+            },
+            {
+              "id": "ptr_bard_cyrodiil_free_valderrabano_soneto_del_primer_grado"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_female_bard_malukah": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_cyrodiil_eso_playlist_chim_el_adabal"
+            },
+            {
+              "id": "ptr_bard_generic_eso_from_dread_daedra_save_us_female_malukah"
+            },
+            {
+              "id": "ptr_bard_generic_eso_from_dread_daedra_save_us_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_playlist_the_plane_meld"
+            },
+            {
+              "id": "ptr_bard_generic_eso_red_diamond_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_sway_as_we_kiss_female_malukah"
+            },
+            {
+              "id": "ptr_bard_generic_eso_sway_as_we_kiss_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_the_planemeld_lute"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_the_ebonheart_pact_female_malukah"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_female_malukah"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_ode_to_the_queen_female_malukah"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_over_the_seas_and_far_away_female_malukah"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_three_hearts_as_one"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_female_malukah"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_malukah"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_female_bard_kari_wahlgren": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_generic_eso_from_dread_daedra_save_us_female"
+            },
+            {
+              "id": "ptr_bard_generic_eso_sway_as_we_kiss_female"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_the_ebonheart_pact_female"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_ode_to_the_queen_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_over_the_seas_and_far_away_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_female"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_anonymous_est_ce_mars"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_hans_judenkunig_paduana_alla_venetiana"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_john_sturt_ballet"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_male_bard_crispin_freeman": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_generic_eso_from_dread_daedra_save_us_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_from_dread_daedra_save_us_male"
+            },
+            {
+              "id": "ptr_bard_generic_eso_playlist_stagger_and_sway"
+            },
+            {
+              "id": "ptr_bard_generic_eso_playlist_the_coldharbour_compact"
+            },
+            {
+              "id": "ptr_bard_generic_eso_red_diamond_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_red_diamond_male"
+            },
+            {
+              "id": "ptr_bard_generic_eso_sway_as_we_kiss_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_sway_as_we_kiss_male"
+            },
+            {
+              "id": "ptr_bard_generic_eso_the_planemeld_lute"
+            },
+            {
+              "id": "ptr_bard_generic_eso_the_planemeld_male"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_the_ebonheart_pact_male"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_male"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_battle_of_glenumbra_moors"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_ithguleoir"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_ode_to_queen_ayrenn"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_over_the_seas"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_male"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_male_bard_gideon_emery": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_armiger_marching_song"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_red_mountain_drinking_song"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_six_are_the_walking_ways"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_elias_mertel_praeludium_ccvii"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xli"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xxxi"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_female_bard_cindy_robinson": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_brave_little_scrib_song"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_song_of_the_word"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_the_cliff_strider_song"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_elias_mertel_praeludium_ccvii"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xli"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xxxi"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_female_bard_baraka_may": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_house_telvanni_song"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_song_of_fate"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_the_spotted_towers"
+            },
+            {
+              "id": "ptr_bard_morrowind_eso_playlist_the_waiting_door"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_elias_mertel_praeludium_ccvii"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xli"
+            },
+            {
+              "id": "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xxxi"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_male_bard_river_vitae": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_ode_to_the_queen_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_over_the_seas_and_far_away_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_a_threnody_to_lost_love"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_frelytte_and_pular"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_nord_war_song"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_old_nord_drinking_song"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_the_pale_man_comes"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_anonymous_est_ce_mars"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_hans_judenkunig_paduana_alla_venetiana"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_john_sturt_ballet"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_female_bard_anna_graves": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_ode_to_the_queen_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_over_the_seas_and_far_away_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_hail_to_ancient_spirits"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_reach_hunting_hymn"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_reach_witch_chant"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_red_eagles_song"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_anonymous_est_ce_mars"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_hans_judenkunig_paduana_alla_venetiana"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_john_sturt_ballet"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    },
+    "BardSongs_ptr_male_bard_jim_cummings": {
+      "chunks": {
+        "Songs": {
+          "lines": [
+            {
+              "id": "ptr_bard_skyrim_eso_mourning_the_dead_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_ode_to_the_queen_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_over_the_seas_and_far_away_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_hymn_to_kyne"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_playlist_three_hearts_as_one"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_to_freedom_high_rock_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_eso_warrior_goddess_lute"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_anonymous_est_ce_mars"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_hans_judenkunig_paduana_alla_venetiana"
+            },
+            {
+              "id": "ptr_bard_skyrim_free_john_sturt_ballet"
+            }
+          ],
+          "speaker": 1
+        }
+      },
+      "priority": 60
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "scheduled_seated_pose": {
+    "schemaVersion": 1,
+    "description": "Approach a schedule mark, lerp to the block's precise seat pose, and hold its authored animation.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "mark": {
+        "source": "currentPosition",
+        "reserve": false
+      },
+      "seat": {
+        "source": "routinePose",
+        "posture": "seated",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      }
+    },
+    "steps": [
+      {
+        "id": "approach",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "mark.approach",
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sit",
+        "role": "subject",
+        "action": "pose",
+        "target": "seat.pose",
+        "posture": "seated",
+        "timeout": 8
+      },
+      {
+        "id": "hold_sit",
+        "role": "subject",
+        "action": "animate",
+        "animation": "$routine",
+        "mask": 15,
+        "forceLoop": true,
+        "duration": 60,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90
+      }
+    ]
+  }
+}

@@ -1,0 +1,5923 @@
+{
+  "npcs": {
+    "tr_m1_achane locher": {
+      "displayName": "Achane Locher",
+      "description": "Legion battlemage. Wave B: off duty in the barracks 2-8, asleep from 4 or 5, High Halls post 8-2.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Guard Barracks",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "4-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -730.4,
+                      "y": 2432.9,
+                      "z": -121.2
+                    },
+                    "yaw": 4.625
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -730.4,
+            2432.9,
+            -121.2
+          ],
+          "yaw": 4.625,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_amelina_cornelia": {
+      "displayName": "Amelina Cornelia",
+      "description": "Legion knight. Wave A: High Halls post 2-20, off duty in the barracks 20-2, asleep around midnight until 2.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Guard Barracks",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-2"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Guard Barracks",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1142.4,
+                      "y": 2063.8,
+                      "z": 163.4
+                    },
+                    "yaw": 0.785
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -1142.4,
+            2063.8,
+            163.4
+          ],
+          "yaw": 0.785,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_grala": {
+      "displayName": "Grala gra-Gurakh",
+      "description": "Challenger waiting in the High Halls to be met, 6-21 with gear care breaks. Sleeps in the second slot of a barracks bunk 22-6.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: High Halls",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-6"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "6-21": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "6:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1018.7,
+                      "y": 2429.0,
+                      "z": -91.4
+                    },
+                    "yaw": 2.3
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "21-23": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -1018.7,
+            2429.0,
+            -91.4
+          ],
+          "yaw": 2.3,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "21-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "21-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "21-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "6-21"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "6-21"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_herconius_jandaci": {
+      "displayName": "Herconius Jandacia",
+      "description": "Heir to the palace. Brews at his workbench, reads in the afternoon and evening. His College trip is deferred.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: High Halls",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "alchemy_grind",
+                  "block_reading",
+                  "grind_mortar",
+                  "pour_potion",
+                  "grind_reagents",
+                  "take_spell_notes",
+                  "study_with_note",
+                  "read_book",
+                  "consult_note",
+                  "drink_goblet",
+                  "write_letter",
+                  "eat_soup"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "alchemy_grind",
+                  "block_reading",
+                  "grind_mortar",
+                  "pour_potion",
+                  "grind_reagents",
+                  "take_spell_notes",
+                  "study_with_note",
+                  "read_book",
+                  "consult_note",
+                  "drink_goblet",
+                  "write_letter",
+                  "eat_soup"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa286f",
+                "recordId": [
+                  "active_com_bed_06"
+                ]
+              }
+            },
+            "ek_reading_seat": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa27c1",
+                "recordId": [
+                  "t_imp_furnr_chair_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:15-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -230.3,
+                      "y": 2214.0,
+                      "z": -354.6
+                    },
+                    "yaw": 3.84
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-20": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-22": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "20:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -230.3,
+            2214.0,
+            -354.6
+          ],
+          "yaw": 3.84,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "16-20",
+                "22-23:15"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-10",
+                "16-20",
+                "22-23:15"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-10",
+                "16-20",
+                "22-23:15"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_lysvid": {
+      "displayName": "Lysvid",
+      "description": "East Empire Company envoy. Receives petitioners at his post, reads on the bench at midday, conducts company business in the Great Hall 19-22.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: High Halls",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "block_reading",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "block_reading",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa286f",
+                "recordId": [
+                  "active_com_bed_06"
+                ]
+              }
+            },
+            "ek_bench": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa275a",
+                "recordId": [
+                  "t_imp_furnr_bench_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-19": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Audiences",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": -1008.0,
+                      "y": 2852.0,
+                      "z": -124.0
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Company business",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -1008.0,
+            2852.0,
+            -124.0
+          ],
+          "yaw": 3.665,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Great Hall": [
+          {
+            "when": {
+              "hours": [
+                "19-22"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "19-22"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "13-14",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-12",
+                "13-19",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "13-14",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-12",
+                "14-19"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_pontius_golius": {
+      "displayName": "Pontius Golius",
+      "description": "Household steward who offers armor training. Tends armor at his post early, then drafts contracts at his desk and tallies the household standing; sleeps 22-7 in the second slot of a servants' bunk.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Servants' Quarters",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "sermon_ic_firewatch_akatosh",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet",
+                  "polish_helm"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "sermon_ic_firewatch_akatosh",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet",
+                  "polish_helm"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa7bb8",
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa2782",
+                  "TR_Mainland.esm:0xa2781"
+                ],
+                "recordId": [
+                  "t_imp_furnr_chair_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:15-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Servants' Quarters",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Sunday service",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "sermon_ic_firewatch_akatosh",
+                    "role": "attendee"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "7-8": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "where": {
+                    "position": {
+                      "x": -958.8,
+                      "y": 2770.9,
+                      "z": -737.1
+                    },
+                    "yaw": 3.665
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-14": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Contracts",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Household",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:15": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -958.8,
+            2770.9,
+            -737.1
+          ],
+          "yaw": 3.665,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "13-14",
+                "17-23:15"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-12",
+                "13-14",
+                "16-23:15"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-12",
+                "13-14",
+                "16-23:15"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_solnof": {
+      "displayName": "Solnof",
+      "description": "Scribe of the High Halls. Copies at her desk morning and afternoon.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: High Halls",
+      "originCell": "Firewatch, Ember Keep: High Halls",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa2873",
+                "recordId": [
+                  "active_com_bed_02"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa2769",
+                "recordId": [
+                  "t_imp_furnr_chair_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:30-7"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "7-9": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Copying",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23:30": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-7": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -1340.1,
+            2233.4,
+            -96.4
+          ],
+          "yaw": 0.262,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: High Halls": [
+          {
+            "when": {
+              "hours": [
+                "11-13",
+                "16-23:30"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-13",
+                "16-23:30"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "7-9",
+                "11-13",
+                "16-23:30"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

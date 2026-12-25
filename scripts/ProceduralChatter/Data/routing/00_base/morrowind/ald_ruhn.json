@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Ald-ruhn, Guard Tower 1": {"exits": [
+        {"position": [640, 64, -256]}
+    ]},
+    "Ald-ruhn, Guard Tower 2": {"exits": [
+        {"position": [640, 64, -256]}
+    ]}
+  }
+}

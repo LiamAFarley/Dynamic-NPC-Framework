@@ -1,0 +1,18 @@
+{
+  "buildings": {
+    "Arvud, Bazaar": {"exits": [
+        {"position": [0, 320, 0]}
+    ]},
+    "Arvud, Eastern Guard Tower": {"exits": [
+        {"position": [6272, 3328, 15552]},
+        {"position": [5504, 3328, 15296]}
+    ]},
+    "Arvud, Uvayn Manor": {"exits": [
+        {"position": [4736, 2176, 14784]},
+        {"position": [4096, 1280, 14528]}
+    ]},
+    "Arvud, Western Guard Tower": {"exits": [
+        {"position": [0, -1472, -704]}
+    ]}
+  }
+}

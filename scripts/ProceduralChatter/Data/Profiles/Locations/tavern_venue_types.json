@@ -1,0 +1,29 @@
+{
+  "locations": {
+    "tavern_venue_types": {
+      "displayName": "Taverns without a generated tavern profile",
+      "match": {
+        "cells": [
+          "Ald-ruhn, The Rat in the Pot",
+          "Almas Thirr, Lower Waistworks",
+          "Almas Thirr, Upper Waistworks",
+          "Bal Foyen, Council Club",
+          "Balmora, Council Club",
+          "Balmora, Eight Plates",
+          "Dagon Fel, The End of the World",
+          "Darvonis, The Windbreak Hostel",
+          "Gnisis, Madach Tradehouse",
+          "Khuul, Thongar's Tradehouse",
+          "Molag Mar, Waistworks",
+          "Old Ebonheart, The Empress Katariah",
+          "Sadrith Mora, Dirty Muriel's Cornerclub",
+          "Sadrith Mora, Gateway Inn: North Wing",
+          "Seyda Neen, Arrille's Tradehouse",
+          "Suran, Suran Tradehouse",
+          "Tel Aruhn, Plot and Plaster"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

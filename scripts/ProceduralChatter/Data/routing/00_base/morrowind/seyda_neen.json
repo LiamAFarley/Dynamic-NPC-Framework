@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Seyda Neen, Arrille's Tradehouse": {"exits": [
+        {"position": [-272.39, 110.49, 240]}
+    ]},
+    "Seyda Neen, Lighthouse": {"exits": [
+        {"position": [-64, -200, -664]}
+    ]}
+  }
+}

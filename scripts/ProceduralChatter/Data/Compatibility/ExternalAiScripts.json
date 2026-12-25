@@ -1,0 +1,11 @@
+{
+  "_comment": "Known external control scripts that take over NPC movement. Used by ExternalAiMonitor to detect non-hostile external Travel/control-script takeover.",
+  "externalControlScripts": [
+    "am_control",
+    "sdp_control",
+    "mca_control",
+    "gvac_control",
+    "bard_control",
+    "animated_morrowind_control"
+  ]
+}

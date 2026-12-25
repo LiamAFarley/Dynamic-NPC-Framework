@@ -1,0 +1,55 @@
+{
+  "locations": {
+    "general_tavern_73720d5abed1d4e6": {
+      "displayName": "Old Ebonheart, The Salty Futtocks",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, the salty futtocks"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  },
+  "npcs": {
+    "tr_m3_enix caripus": {
+      "cellEntries": {
+        "old ebonheart, the salty futtocks": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                },
+                "participate": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

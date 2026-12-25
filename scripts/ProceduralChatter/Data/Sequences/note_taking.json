@@ -1,0 +1,84 @@
+{
+  "note_taking": {
+    "schemaVersion": 1,
+    "description": "Write notes in a book with a quill, standing or in the scheduled seat, until the schedule block ends (Daily Chores spellnote_dc).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "posture": "both",
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellBook.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellQuill.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_quill",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 3,
+        "mask": 14,
+        "forceLoop": true,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_quill",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "quill",
+        "clearStep": "take_quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

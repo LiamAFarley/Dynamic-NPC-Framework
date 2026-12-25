@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Ald Iuval, Abandoned Guard Tower": {"exits": [
+        {"position": [4544, 3968, 15744]}
+    ]},
+    "Ald Iuval, Guard Tower": {"exits": [
+        {"position": [4160, 4480, 15936]}
+    ]},
+    "Ald Iuval, Kogotel": {"exits": [
+        {"position": [2880, 4768, 10432]}
+    ]}
+  }
+}

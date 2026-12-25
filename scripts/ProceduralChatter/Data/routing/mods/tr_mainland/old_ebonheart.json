@@ -1,0 +1,29 @@
+{
+  "buildings": {
+    "Old Ebonheart, Customs": {"exits": [
+        {"position": [0, -128, 0]}
+    ]},
+    "Old Ebonheart, Eastern Watch Barracks": {"exits": [
+        {"position": [3580.94, 4284.07, 15136.23]},
+        {"position": [3580.94, 4540.28, 15649.22]}
+    ]},
+    "Old Ebonheart, Harbor Offices": {"exits": [
+        {"position": [0, -128, 0]}
+    ]},
+    "Old Ebonheart, Imperial Guard Command Post": {"exits": [
+        {"position": [-128, 960, 0]}
+    ]},
+    "Old Ebonheart, Jyrrlund Grey-Wind's House": {"exits": [
+        {"position": [-16, 232, 104]}
+    ]},
+    "Old Ebonheart, Otrebus Delagia's House": {"exits": [
+        {"position": [122.92, -865.5, 97.74]}
+    ]},
+    "Old Ebonheart, Vendicci Manor": {"exits": [
+        {"position": [3136, 1792, 5888]}
+    ]},
+    "Old Ebonheart, Western Watch Barracks": {"exits": [
+        {"position": [3648, 6488.01, 13504]}
+    ]}
+  }
+}

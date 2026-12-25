@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_e914e7d930ecf9be": {
+      "displayName": "Karthwasten, Ruby Drake Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, ruby drake inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

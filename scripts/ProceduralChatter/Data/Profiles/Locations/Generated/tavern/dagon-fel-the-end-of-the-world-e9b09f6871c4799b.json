@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_e9b09f6871c4799b": {
+      "displayName": "Dagon Fel, The End of the World",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "fryfnhild",
+      "match": {
+        "cells": [
+          "dagon fel, the end of the world"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

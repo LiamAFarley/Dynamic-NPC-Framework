@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_9caba270f3d7e830": {
+      "displayName": "Balmora, Lucky Lockup",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, lucky lockup"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

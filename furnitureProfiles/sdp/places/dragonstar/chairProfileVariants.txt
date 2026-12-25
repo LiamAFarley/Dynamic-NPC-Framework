@@ -1,0 +1,5 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_nor_furnm_stool_01	meshes/sky/f/sky_furn_n_m_stool_01.nif	t_nor_furnm_stool_01	default	0	2	2	-1	0	Dragonstar Shadowkey Tavern Anbod table stool correction; scoped to slight negative object yaw so the base stool remains unchanged.	-20	-5	dragonstar	Dragonstar
+t_nor_furnm_bench_01	meshes/sky/f/sky_furn_n_m_bench_01.nif	t_nor_furnm_bench_01	default	0	15	15	0	-45	Dragonstar Shadowkey Tavern short Nord bench yaw-0 table-facing correction from Swims print; narrowed to slight negative object yaw.	-12	-4	dragonstar	Dragonstar

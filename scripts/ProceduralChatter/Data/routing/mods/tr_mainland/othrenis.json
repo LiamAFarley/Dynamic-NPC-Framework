@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Othrenis, Othren Manor": {"exits": [
+        {"position": [4032, 3963.54, 15552]}
+    ]},
+    "Othrenis, Watchtower": {"exits": [
+        {"position": [4, -64, 0]}
+    ]}
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "locations": {
+    "seyda_neen_docks": {
+      "match": {
+        "cells": [
+          "Seyda Neen"
+        ]
+      },
+      "interactionSlots": {
+        "seyda_neen_fishing_spot": {
+          "selector": {
+            "type": [
+              "Static"
+            ],
+            "recordId": "ex_de_docks_end",
+            "formId": "Morrowind.esm:0x4e6e2",
+            "maxDistance": 4096
+          },
+          "slots": {
+            "approach": {
+              "offset": {
+                "x": 96,
+                "y": 0,
+                "z": 0
+              }
+            },
+            "pose": {
+              "offset": {
+                "x": 0,
+                "y": -20,
+                "z": -8
+              },
+              "yaw": -2.57,
+              "posture": "seated",
+              "lerpSeconds": 1.2
+            }
+          },
+          "capacity": 1,
+          "roles": [
+            "fisher"
+          ],
+          "tags": [
+            "fishing_spot"
+          ]
+        }
+      }
+    }
+  }
+}

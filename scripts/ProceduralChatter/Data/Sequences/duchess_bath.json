@@ -1,0 +1,204 @@
+{
+  "duchess_bath": {
+    "schemaVersion": 1,
+    "description": "Duchess Jandacia bathes: undresses at her undressing spot (armor and clothing off, loot1), walks to the bath and cycles the wash animations until the schedule block ends. The teardown phase (from exit_bath) always runs before the next block takes her: she lerps out of the bath (bath_exit), walks back to the undressing spot, loot1, and dresses again. A block end or Wait inside the block's smooth window plays the teardown live; past it she is placed at the dressing spot and dressed there. Other cut-short runs (combat, takeover) give the outfit back in place through PC_SequenceCleanup.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "undress": {
+        "position": {
+          "x": -111.11190032959,
+          "y": 358.8410949707,
+          "z": 129
+        },
+        "yaw": 1.5162975788116,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      },
+      "bath": {
+        "position": {
+          "x": -424.15582275391,
+          "y": 526.01043701172,
+          "z": 131.59420776367
+        },
+        "yaw": 2.9999253749847,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      },
+      "bath_exit": {
+        "position": {
+          "x": -332.53784179688,
+          "y": 521.73461914062,
+          "z": 204.11123657227
+        },
+        "yaw": 1.5698308944702,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      }
+    },
+    "allowConversation": false,
+    "teardown": {
+      "from": "exit_bath"
+    },
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_undress",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "undress.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "at_undress",
+        "role": "subject",
+        "action": "pose",
+        "target": "undress.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "undress",
+        "role": "subject",
+        "action": "prop.unequip",
+        "recordId": "@outfit",
+        "timeout": 5,
+        "onFailure": "skip"
+      },
+      {
+        "id": "undress_loot",
+        "role": "subject",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "to_bath",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "bath.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "enter_bath",
+        "role": "subject",
+        "action": "pose",
+        "target": "bath.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "wash",
+        "role": "subject",
+        "action": "group",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "wash1l",
+            "loops": 2,
+            "mask": 15,
+            "forceLoop": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "wash2r",
+            "loops": 2,
+            "mask": 15,
+            "forceLoop": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "wash3",
+            "loops": 1,
+            "mask": 15,
+            "forceLoop": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "wash1r",
+            "loops": 2,
+            "mask": 15,
+            "forceLoop": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "wash2l",
+            "loops": 2,
+            "mask": 15,
+            "forceLoop": true,
+            "timeout": 14
+          }
+        ],
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "onFailure": "skip"
+      },
+      {
+        "id": "exit_bath",
+        "role": "subject",
+        "action": "pose",
+        "target": "bath_exit.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "to_dress",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "undress.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "at_dress",
+        "role": "subject",
+        "action": "pose",
+        "target": "undress.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dress_loot",
+        "role": "subject",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dress",
+        "role": "subject",
+        "action": "prop.equip",
+        "recordId": "@outfit",
+        "timeout": 5,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

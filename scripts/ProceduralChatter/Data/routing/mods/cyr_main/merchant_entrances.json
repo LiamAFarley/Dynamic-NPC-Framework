@@ -1,0 +1,91 @@
+{
+  "buildings": {
+    "Anvil, Abecean Trading Company: Lower Floors": {"entrances": [
+        {"position": [3816.42, 3965.21, 14105.74]}
+    ]},
+    "Anvil, All Flags Inn": {"entrances": [
+        {"position": [4248, 4160, 15777.69]}
+    ]},
+    "Anvil, Bathhouse": {"entrances": [
+        {"position": [-120, 0, 97.73]}
+    ]},
+    "Anvil, Beacon Company": {"entrances": [
+        {"position": [4000, 4120, 16099.64]}
+    ]},
+    "Anvil, Caravan Stop": {"entrances": [
+        {"position": [-104, 0, 98.26]}
+    ]},
+    "Anvil, East Empire Company": {"entrances": [
+        {"position": [4264.47, 3522.34, 15841.69]}
+    ]},
+    "Anvil, Imperial Astrological Society": {"entrances": [
+        {"position": [2304, 933.87, 17569.73]}
+    ]},
+    "Anvil, Royal Haafingar Company": {"entrances": [
+        {"position": [5024, 2928, 16593.73]}
+    ]},
+    "Anvil, Saint Amiel Officers' Club": {"entrances": [
+        {"position": [1128, 0, 93.83]}
+    ]},
+    "Anvil, Shipworks": {"entrances": [
+        {"position": [2512, 1152, 13793.74]}
+    ]},
+    "Anvil, Southpoint Trading Company": {"entrances": [
+        {"position": [2568, 3838.7, 15608.71]}
+    ]},
+    "Anvil, The Abecette": {"entrances": [
+        {"position": [4032, 3866.73, 15778.26]}
+    ]},
+    "Anvil, The Anchor's Rest": {"entrances": [
+        {"position": [3930.49, 4480.17, 16289.69]}
+    ]},
+    "Brina Cross, Mandilaron Sundries": {"entrances": [
+        {"position": [5360, 11552, 15203]}
+    ]},
+    "Brina Cross, The Standard Issue Smithy": {"entrances": [
+        {"position": [4737.24, 4827.59, 13667.89]}
+    ]},
+    "Charach, Abecean Trading Company: Tower": {"entrances": [
+        {"position": [4224, 3936, 14592]}
+    ]},
+    "Charach, Guardhouse": {"entrances": [
+        {"position": [4032, 4984.05, 15651.23]}
+    ]},
+    "Charach, Plaza Taverna": {"entrances": [
+        {"position": [4648, 4096, 15776]}
+    ]},
+    "Charach, Sunset Hotel": {"entrances": [
+        {"position": [2752, -1734.25, 354.82]}
+    ]},
+    "Duskwatch Keep, Interior": {"entrances": [
+        {"position": [5312, 4352, 13888]}
+    ]},
+    "Fort Heath, Armory": {"entrances": [
+        {"position": [4541.98, 4097.87, 9060.32]}
+    ]},
+    "Fort Heath, Chapel Tower": {"entrances": [
+        {"position": [4411.44, 4096.51, 9378.52]}
+    ]},
+    "Fort Heath, General Quarters": {"entrances": [
+        {"position": [4096.31, 4035.58, 12899.78]}
+    ]},
+    "Fort Telodrach, Auxiliary Tower": {"entrances": [
+        {"position": [512, 128, 320]}
+    ]},
+    "Fort Telodrach, Barracks": {"entrances": [
+        {"position": [3935.9, 3467.3, 12941.42]}
+    ]},
+    "Fort Telodrach, East Tower": {"entrances": [
+        {"position": [4288, 5056, 15584]}
+    ]},
+    "Goldstone, Garrison": {"entrances": [
+        {"position": [3136, 5120, 12864]}
+    ]},
+    "Salthearth, Guest Quarters": {"entrances": [
+        {"position": [4128, 4088.62, 15776.49]}
+    ]},
+    "Thresvy, The Blind Watchtower": {"entrances": [
+        {"position": [3832, 4304, 15120]}
+    ]}
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "UniqueSnippets": {
+    "Tavern_Round_Order": {
+      "priority": 100,
+      "chunks": {
+        "Order": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Another round, please.",
+              "id": "Tavern_Round_Order_01"
+            },
+            {
+              "text": "One for me, if you would.",
+              "id": "Tavern_Round_Order_02"
+            },
+            {
+              "text": "Same again, please.",
+              "id": "Tavern_Round_Order_03"
+            },
+            {
+              "text": "Pour me something, friend.",
+              "id": "Tavern_Round_Order_04"
+            },
+            {
+              "text": "A drink for a thirsty traveler.",
+              "id": "Tavern_Round_Order_05"
+            },
+            {
+              "text": "Here's coin. Fill me up.",
+              "id": "Tavern_Round_Order_06"
+            },
+            {
+              "text": "Whatever you're pouring.",
+              "id": "Tavern_Round_Order_07"
+            },
+            {
+              "text": "My throat's dry. Pour me one.",
+              "id": "Tavern_Round_Order_08"
+            },
+            {
+              "text": "A drink, if you please.",
+              "id": "Tavern_Round_Order_09"
+            },
+            {
+              "text": "This one would have a drink.",
+              "id": "Tavern_Round_Order_10",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Khajiit will pay for a drink.",
+              "id": "Tavern_Round_Order_11",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Drink. Here is coin.",
+              "id": "Tavern_Round_Order_12",
+              "race": [
+                "orc"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Tavern_Round_Serve": {
+      "priority": 100,
+      "chunks": {
+        "Serve": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Here you go.",
+              "id": "Tavern_Round_Serve_01"
+            },
+            {
+              "text": "There you are.",
+              "id": "Tavern_Round_Serve_02"
+            },
+            {
+              "text": "Fresh poured.",
+              "id": "Tavern_Round_Serve_03"
+            },
+            {
+              "text": "Enjoy it.",
+              "id": "Tavern_Round_Serve_04"
+            },
+            {
+              "text": "Drink up, friend.",
+              "id": "Tavern_Round_Serve_05"
+            },
+            {
+              "text": "Thank you. Here you are.",
+              "id": "Tavern_Round_Serve_06"
+            },
+            {
+              "text": "That's yours.",
+              "id": "Tavern_Round_Serve_07"
+            },
+            {
+              "text": "Careful, it's full.",
+              "id": "Tavern_Round_Serve_08"
+            },
+            {
+              "text": "Right away. Here you go.",
+              "id": "Tavern_Round_Serve_09"
+            },
+            {
+              "text": "This one has poured it for you.",
+              "id": "Tavern_Round_Serve_10",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Here. Drink.",
+              "id": "Tavern_Round_Serve_11",
+              "race": [
+                "orc"
+              ]
+            },
+            {
+              "text": "Early start? Here you go.",
+              "id": "Tavern_Round_Serve_13",
+              "time": {
+                "min": 5,
+                "max": 11
+              }
+            },
+            {
+              "text": "Late one. Here you go.",
+              "id": "Tavern_Round_Serve_14",
+              "time": {
+                "min": 20,
+                "max": 24
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Tavern_Round_FoodOrder": {
+      "priority": 100,
+      "chunks": {
+        "Order": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Something to eat, please.",
+              "id": "Tavern_Round_FoodOrder_01"
+            },
+            {
+              "text": "I'd like a bite to eat.",
+              "id": "Tavern_Round_FoodOrder_02"
+            },
+            {
+              "text": "Some food, if you would.",
+              "id": "Tavern_Round_FoodOrder_03"
+            },
+            {
+              "text": "I could do with some food.",
+              "id": "Tavern_Round_FoodOrder_04"
+            },
+            {
+              "text": "Here's coin. Something to eat.",
+              "id": "Tavern_Round_FoodOrder_05"
+            },
+            {
+              "text": "This one is hungry. Something to eat.",
+              "id": "Tavern_Round_FoodOrder_06",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Food. Here is coin.",
+              "id": "Tavern_Round_FoodOrder_07",
+              "race": [
+                "orc"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Tavern_Round_FoodServe": {
+      "priority": 100,
+      "chunks": {
+        "Serve": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Here you are. Eat up.",
+              "id": "Tavern_Round_FoodServe_01"
+            },
+            {
+              "text": "There you go.",
+              "id": "Tavern_Round_FoodServe_02"
+            },
+            {
+              "text": "Enjoy your food.",
+              "id": "Tavern_Round_FoodServe_03"
+            },
+            {
+              "text": "Eat well, friend.",
+              "id": "Tavern_Round_FoodServe_04"
+            },
+            {
+              "text": "Right away. Here's your food.",
+              "id": "Tavern_Round_FoodServe_05"
+            },
+            {
+              "text": "This one has brought you something to eat.",
+              "id": "Tavern_Round_FoodServe_06",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Here. Eat.",
+              "id": "Tavern_Round_FoodServe_07",
+              "race": [
+                "orc"
+              ]
+            },
+            {
+              "text": "Something to start the day. Here you go.",
+              "id": "Tavern_Round_FoodServe_08",
+              "time": {
+                "min": 5,
+                "max": 11
+              }
+            },
+            {
+              "text": "Late supper. Here you go.",
+              "id": "Tavern_Round_FoodServe_09",
+              "time": {
+                "min": 20,
+                "max": 24
+              }
+            }
+          ]
+        }
+      }
+    },
+    "Tavern_Round_MealOrder": {
+      "priority": 100,
+      "chunks": {
+        "Order": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Food and a drink, please.",
+              "id": "Tavern_Round_MealOrder_01"
+            },
+            {
+              "text": "Something to eat, and a drink with it.",
+              "id": "Tavern_Round_MealOrder_02"
+            },
+            {
+              "text": "A bite to eat and something to wash it down.",
+              "id": "Tavern_Round_MealOrder_03"
+            },
+            {
+              "text": "Here's coin. Food and a drink.",
+              "id": "Tavern_Round_MealOrder_04"
+            },
+            {
+              "text": "I'll have food and a drink.",
+              "id": "Tavern_Round_MealOrder_05"
+            },
+            {
+              "text": "This one would eat and drink.",
+              "id": "Tavern_Round_MealOrder_06",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Food. Drink. Here is coin.",
+              "id": "Tavern_Round_MealOrder_07",
+              "race": [
+                "orc"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Tavern_Round_MealServe": {
+      "priority": 100,
+      "chunks": {
+        "Serve": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Here's your food, and your drink.",
+              "id": "Tavern_Round_MealServe_01"
+            },
+            {
+              "text": "Food and drink. There you are.",
+              "id": "Tavern_Round_MealServe_02"
+            },
+            {
+              "text": "Eat and drink well.",
+              "id": "Tavern_Round_MealServe_03"
+            },
+            {
+              "text": "Thank you. Here's your food and drink.",
+              "id": "Tavern_Round_MealServe_04"
+            },
+            {
+              "text": "Here you are. Enjoy your meal.",
+              "id": "Tavern_Round_MealServe_05"
+            },
+            {
+              "text": "This one brings food and drink for you.",
+              "id": "Tavern_Round_MealServe_06",
+              "race": [
+                "khajiit"
+              ]
+            },
+            {
+              "text": "Here. Eat. Drink.",
+              "id": "Tavern_Round_MealServe_07",
+              "race": [
+                "orc"
+              ]
+            },
+            {
+              "text": "A late meal. Here you go.",
+              "id": "Tavern_Round_MealServe_08",
+              "time": {
+                "min": 20,
+                "max": 24
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_imp_furnm_chair01green	meshes/pc/f/pc_f_com_m_chair_green.nif	t_imp_furnm_chair01green	default	0	0	-10	-40	-180	Anvil All Flags Inn yaw-0 green PC chair correction from 3.3.6 export			anvil	Anvil
+t_imp_furnm_chair01green	meshes/pc/f/pc_f_com_m_chair_green.nif	t_imp_furnm_chair01green	default	90	0	-7	-35	-180	Anvil All Flags Inn yaw-90 green PC chair correction from 3.3.6 export			anvil	Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	180	0	2	9	182	Anvil visible-model common backed chair positive-yaw print refreshed from 2026-05-27 10:59 export; manual/table context is calibration evidence and render/collision mismatch remains diagnostic.	155	175	anvil	Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	90	0	15	7	180	Anvil visible-model common backed chair yaw-90 table-facing print from 2026-05-27 11:00; scoped away from broad common-model yaw-90 rows.	75	85	anvil	Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	270	-5	2	11	165	Anvil visible-model yaw-270 table-tight print refreshed from latest export; override context is calibration evidence, while clearance remains a separate gate.	-105	-98	anvil	Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	0	-15	3	7	175	Anvil visible-model common backed chair objectYaw about -17 print; narrow row avoids broad chair spillover.	-25	-10	anvil	Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	90	0	15	7	180	Anvil visible-model common backed chair objectYaw about 68 print; narrowed after Census Office split.	66	72	anvil	Anvil
+t_imp_furnr_barstool_01	meshes/pc/f/pc_furn_com_r_barstl.nif	t_imp_furnr_barstool_01	default	0	0	0	1	0	Anvil rich barstool yaw-0 variant from 2026-05-30 clean fallback print.			anvil	Anvil

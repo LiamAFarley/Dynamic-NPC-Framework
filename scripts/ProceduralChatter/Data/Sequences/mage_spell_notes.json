@@ -1,0 +1,108 @@
+{
+  "study_spell_notes": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "tableForm": "write_book_table",
+    "description": "Write spell notes in a book with a quill and test the spell between lines, standing or seated (Daily Chores spellnote_dc at speed 0.5, one extra loop, about 64 s). Restoration, mysticism or alteration: the school's cast flare and sound play once per loop.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellBook.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellQuill.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_school",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "notes_restoration" },
+            { "weight": 1, "next": "notes_mysticism" },
+            { "weight": 1, "next": "notes_alteration" }
+          ]
+        }
+      },
+      {
+        "id": "notes_restoration",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 1,
+        "mask": 14,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 80,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.6, "action": "prop.attach", "ref": "book" },
+          { "at": 1.6, "action": "prop.attach", "ref": "quill" },
+          { "at": 11.6, "every": 28.0, "action": "vfx", "static": "VFX_RestorationCast", "particle": "vfx_bluecloud.tga", "file": "sound/fx/magic/restc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "notes_mysticism",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 1,
+        "mask": 14,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 80,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.6, "action": "prop.attach", "ref": "book" },
+          { "at": 1.6, "action": "prop.attach", "ref": "quill" },
+          { "at": 11.6, "every": 28.0, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "notes_alteration",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 1,
+        "mask": 14,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 80,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.6, "action": "prop.attach", "ref": "book" },
+          { "at": 1.6, "action": "prop.attach", "ref": "quill" },
+          { "at": 11.6, "every": 28.0, "action": "vfx", "static": "VFX_AlterationCast", "particle": "vfx_map43.tga", "file": "sound/fx/magic/altrc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

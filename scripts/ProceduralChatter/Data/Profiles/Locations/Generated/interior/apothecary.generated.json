@@ -1,0 +1,5047 @@
+{
+  "locations": {
+    "interior_036a9685ed40a5a9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sadrith Mora, Pierlette Rostorard: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, pierlette rostorard: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_03a300d936d99350": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Belvin Uvalas: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, belvin uvalas: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_04b47d0969fed20f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Auderic Romaud: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, auderic romaud: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_083c4a0902c760f5": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Darvonis, Gols Vandus: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis, gols vandus: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0857b6ca59a65fcf": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Fauler's Philters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, fauler's philters"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0a6187f13f406fcc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Rianard Bauvrise: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, rianard bauvrise: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0caa8058aab98da0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Galran Darvu: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, galran darvu: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_1f36c36f5d4edd22": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Shipal-Sharai, Rugalmil: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "shipal-sharai, rugalmil: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2dfed9c6b5b20b3e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Hlaalu Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, hlaalu alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2f2e1da4c353aaa5": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Llothanis, Drolan Omothan: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, drolan omothan: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_308004315ab12ebb": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Arvud, Atriban Deras: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvud, atriban deras: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_4c2f9b84ace1b611": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Bespoke Perfumes, Potions, and Elixirs",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, bespoke perfumes, potions, and elixirs"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_50bb6c684ad2b948": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlerynhul, Dithisi Andral: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlerynhul, dithisi andral: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_5290e06143dc52fa": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Arvs-Nalor",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvs-nalor"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_57af6ecebd38f903": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Necrom, Leranen Othril: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, leranen othril: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_5aa133c824cdb2b9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald Marak, Dirisa Sendu: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald marak, dirisa sendu: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_60477e3fee5d4d1e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Aurane Frernis: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, aurane frernis: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_633f60219115a6c6": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ranyon-ruhn, Irele Nathryon: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ranyon-ruhn, irele nathryon: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_683ffd9fe861c84b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Mournhold, Magic Shop",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mournhold, magic shop"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6f7d3d3c0985191a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gah Sadrith, Ferin Gathi: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gah sadrith, ferin gathi: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_76599d2589a0c28d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Dunwora: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, dunwora: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_79b7af5d2d3ffb2c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Suran, Ibarnadad Assirnarari: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "suran, ibarnadad assirnarari: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7dbd9aaaac8ff396": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Muthada, Brenne Smitte: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel muthada, brenne smitte: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7df78dc0342bbf60": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Telvanni Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, telvanni apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_91e87f340353cc02": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Mist-Eyes: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, mist-eyes: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_93cc623f3ae581b3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, Nalcarya of White Haven: Fine Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, nalcarya of white haven: fine alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_95ffd48ac716803a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Nanaav, Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanaav, apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_9a881b9b9f238494": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Git",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "git"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_9bc23b0dc5f2de5b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ranyon-ruhn, Nevusa Lakasyn: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ranyon-ruhn, nevusa lakasyn: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a1b30cb71f028d0e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hoota's Cabin",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hoota's cabin"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a29cc99f9cafd1ad": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Geniette Winvale: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, geniette winvale: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a7bf9ae5035bd55b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Nevusa Falen: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, nevusa falen: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ade5f87182bf9940": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Kassad: Herbalist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, kassad: herbalist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b3975433c6694ee1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Molkobal",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "molkobal"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b5466d751cc2ce01": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Selyn, Daynas Indosi: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "selyn, daynas indosi: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b5e96283b1e7f444": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Omaynis, Aro Helseri: Trader",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "omaynis, aro helseri: trader"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b9e8d8d4b64a9b0d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Gilan, Drithnil Virith: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel gilan, drithnil virith: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c36ed265106a1ee9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Domican Vitresius: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, domican vitresius: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c76551c2808198b4": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar West, Balgor, Rilgor and Velgor: Alchemists",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, balgor, rilgor and velgor: alchemists"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c83464fb3b8a4b23": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Tabica: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, tabica: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c84ff617c002f1f7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sadrith Mora, Thervul Serethi: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, thervul serethi: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ca41ed7a08d85bdc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Mora, Jolda: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel mora, jolda: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_cd4dec1fa6f6e3bc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, J'Rasha: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, j'rasha: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_d5517fabec1d6cf9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Aruhn, Bildren Areleth: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel aruhn, bildren areleth: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_d83c1e696b1c8387": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Andilu Drothan: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, andilu drothan: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_dd05bf74e459cd84": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Molag Mar, Vasesius Viciulus: Trader",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "molag mar, vasesius viciulus: trader"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_defc6697133e09d6": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Gali Therinyth: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, gali therinyth: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_dfd19e3eba360307": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Llothanis, Midean's Healing Shop",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, midean's healing shop"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e48855775973b4b2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vhul, Falas Othril: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vhul, falas othril: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e56f4145724c8896": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Irusa Sanys: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, irusa sanys: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ea4aba3d25ba2546": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Helnim, Cyertil: Apothecary and Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "helnim, cyertil: apothecary and healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ee5c01ecf0f516cb": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Torio Tulanus: Apothecary",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, torio tulanus: apothecary"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fdb0a807b4ae2e7a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Telvanni Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, telvanni alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fdf4dcf48585bed9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sadrith Mora, Anis Seloth: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, anis seloth: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fe6899da09213875": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald-ruhn, Cienne Sintieve: Alchemist",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, cienne sintieve: alchemist"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fe83213dd5d03b5e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Muthada, Thelasa Reram: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel muthada, thelasa reram: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fea899d59942d342": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Aimrah, Salaru Andalen: Healer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "aimrah, salaru andalen: healer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "npcs": {
+    "tr_m4_gavros_falas_dead": {
+      "cellEntries": {
+        "molkobal": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

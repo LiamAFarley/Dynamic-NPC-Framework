@@ -1,0 +1,87 @@
+{
+  "eat_soup": {
+    "schemaVersion": 1,
+    "tags": ["food"],
+    "consumes": {
+      "role": "subject",
+      "exterior": true,
+      "kinds": [
+        "meal"
+      ]
+    },
+    "posture": "both",
+    "tableForm": "eat_soup_table",
+    "description": "Bounded meal: bowl in the left hand, spoon in the right, 30-45 s of spoonfuls ending on a loop boundary, then both put away. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "bowl": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_eat_bowl.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "spoon": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_eat_spoon.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "eat_soup",
+        "role": "subject",
+        "action": "animate",
+        "animation": "pc_eat_soup",
+        "loops": 999,
+        "duration": 30,
+        "durationMax": 45,
+        "finishLoop": true,
+        "mask": 14,
+        "timeout": 60,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.8,
+            "action": "prop.attach",
+            "ref": "bowl",
+            "persist": true
+          },
+          {
+            "at": 0.8,
+            "action": "prop.attach",
+            "ref": "spoon",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "put_bowl",
+        "role": "subject",
+        "action": "prop.clear",
+        "ref": "bowl",
+        "clearStep": "eat_soup",
+        "timeout": 5
+      },
+      {
+        "id": "put_spoon",
+        "role": "subject",
+        "action": "prop.clear",
+        "ref": "spoon",
+        "clearStep": "eat_soup",
+        "timeout": 5
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

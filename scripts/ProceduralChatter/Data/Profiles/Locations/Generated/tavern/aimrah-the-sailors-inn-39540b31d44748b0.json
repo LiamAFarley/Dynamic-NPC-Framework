@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_39540b31d44748b0": {
+      "displayName": "Aimrah, The Sailors' Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "aimrah, the sailors' inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

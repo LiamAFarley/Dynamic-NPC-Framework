@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Gnaar Mok, Arenim Manor": {"exits": [
+        {"position": [3840, 4480, 8704]}
+    ]},
+    "Gnaar Mok, Druegh-jigger's Rest": {"exits": [
+        {"position": [3958.13, 3861.89, 14563.44]}
+    ]}
+  }
+}

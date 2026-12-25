@@ -1,0 +1,67 @@
+{
+  "buildings": {
+    "Dragonstar East, Arena": {"entrances": [
+        {"position": [4853.99, 5296.7, 15778.46]}
+    ]},
+    "Dragonstar East, Shadowkey Tavern": {"entrances": [
+        {"position": [4340, 4604, 12113.49]}
+    ]},
+    "Dragonstar East, Ulfkeld's Smithy": {"entrances": [
+        {"position": [4483.78, 4045.38, 12290.76]}
+    ]},
+    "Dragonstar East, Yael: Trader": {"entrances": [
+        {"position": [112, 252, 75.55]}
+    ]},
+    "Dragonstar West, Balgor, Rilgor and Velgor: Alchemists": {"entrances": [
+        {"position": [350, -811, 11.49]}
+    ]},
+    "Dragonstar West, Dragon Fountain Inn": {"entrances": [
+        {"position": [3794.97, 4099.37, 15562.28]}
+    ]},
+    "Dragonstar West, Guild of Mages": {"entrances": [
+        {"position": [3706, 4220, 15834]}
+    ]},
+    "Dragonstar West, Nukra-Tikil Tavern": {"entrances": [
+        {"position": [3794.21, 3277.42, 15712.55]}
+    ]},
+    "Dragonstar West, Tamisa: Clothier": {"entrances": [
+        {"position": [3717.18, 4230.39, 12426]}
+    ]},
+    "Karthwasten, Guild of Mages": {"entrances": [
+        {"position": [4112, 3744, 15459.49]}
+    ]},
+    "Karthwasten, Hall of the Boar Snout Clan": {"entrances": [
+        {"position": [4686.97, 4069.73, 15435.25]}
+    ]},
+    "Karthwasten, Jauffre Layancel's House": {"entrances": [
+        {"position": [-876, 469, 68]}
+    ]},
+    "Karthwasten, Jolnor: Trader": {"entrances": [
+        {"position": [188, 152, 11.49]}
+    ]},
+    "Karthwasten, Rianard Bauvrise: Alchemist": {"entrances": [
+        {"position": [3862.03, 3854.84, 15947.17]}
+    ]},
+    "Karthwasten, Ruby Drake Inn": {"entrances": [
+        {"position": [-843.27, 453.51, 75.49]}
+    ]},
+    "Karthwasten, Tabica: Healer": {"entrances": [
+        {"position": [4419.13, 4906.17, 16267.53]}
+    ]},
+    "Karthwasten, The Dancing Saber": {"entrances": [
+        {"position": [4176.24, 3412.03, 13386.55]}
+    ]},
+    "Karthwasten, The Droopy Mare": {"entrances": [
+        {"position": [120.4, -560.53, 75]}
+    ]},
+    "Karthwasten, Tivela Tyravel: Pawnbroker": {"entrances": [
+        {"position": [526.37, -415.28, 75.49]}
+    ]},
+    "Karthwasten, Vancor: Fine Colovian Smithing": {"entrances": [
+        {"position": [4026.92, 3991.71, 15692.13]}
+    ]},
+    "Merduibh, Rhuma's Tradehouse": {"entrances": [
+        {"position": [94, 371, 22.69]}
+    ]}
+  }
+}

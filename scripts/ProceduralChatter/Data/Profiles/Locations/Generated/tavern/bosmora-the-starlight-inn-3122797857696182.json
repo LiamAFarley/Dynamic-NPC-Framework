@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_3122797857696182": {
+      "displayName": "Bosmora, The Starlight Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bosmora, the starlight inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

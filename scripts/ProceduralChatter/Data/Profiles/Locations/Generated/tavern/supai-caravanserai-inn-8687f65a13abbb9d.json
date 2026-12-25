@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_8687f65a13abbb9d": {
+      "displayName": "Supai Caravanserai, Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "supai caravanserai, inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

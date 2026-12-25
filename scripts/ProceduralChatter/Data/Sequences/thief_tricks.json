@@ -1,0 +1,209 @@
+{
+  "coin_tricks": {
+    "schemaVersion": 1,
+    "tags": ["coins"],
+    "posture": "both",
+    "avoidSurface": true,
+    "description": "Roll a coin across the knuckles, standing or seated (Daily Chores cointrick_dc; Khajiit races play cointrick_dck; speed 0.6, two extra loops, about 51 s).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "coin": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_ThiefCoin.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_hands",
+        "action": "branch",
+        "choose": {
+          "type": "condition",
+          "branches": [
+            { "condition": { "race": ["khajiit", "t_els_cathay", "t_els_cathay-raht", "t_els_ohmes-raht", "t_els_suthay", "t_els_dagi-raht", "t_els_tojay"] }, "next": "trick_khajiit" },
+            { "next": "trick" }
+          ]
+        }
+      },
+      {
+        "id": "trick",
+        "role": "worker",
+        "action": "animate",
+        "animation": "cointrick_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.6,
+        "forceLoop": true,
+        "timeout": 65,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.0, "action": "prop.attach", "ref": "coin" }
+        ]
+      },
+      {
+        "id": "trick_khajiit",
+        "role": "worker",
+        "action": "animate",
+        "animation": "cointrick_dck",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.6,
+        "forceLoop": true,
+        "timeout": 65,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.0, "action": "prop.attach", "ref": "coin" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "count_coin_stack": {
+    "schemaVersion": 1,
+    "tags": ["coins"],
+    "posture": "both",
+    "tableForm": "count_coins_purse",
+    "description": "Count a small stack of coins in the left hand, standing or seated (Daily Chores coincount_dc; Khajiit races play coincount_dck; speed 0.6, two extra loops, about 57 s).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "stack": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_ThiefStack.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_hands",
+        "action": "branch",
+        "choose": {
+          "type": "condition",
+          "branches": [
+            { "condition": { "race": ["khajiit", "t_els_cathay", "t_els_cathay-raht", "t_els_ohmes-raht", "t_els_suthay", "t_els_dagi-raht", "t_els_tojay"] }, "next": "count_khajiit" },
+            { "next": "count" }
+          ]
+        }
+      },
+      {
+        "id": "count",
+        "role": "worker",
+        "action": "animate",
+        "animation": "coincount_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.6,
+        "forceLoop": true,
+        "timeout": 70,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.33, "action": "prop.attach", "ref": "stack" }
+        ]
+      },
+      {
+        "id": "count_khajiit",
+        "role": "worker",
+        "action": "animate",
+        "animation": "coincount_dck",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.6,
+        "forceLoop": true,
+        "timeout": 70,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.33, "action": "prop.attach", "ref": "stack" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "dagger_trick": {
+    "schemaVersion": 1,
+    "tags": ["knife"],
+    "posture": "both",
+    "tableForm": "stab_knife_table",
+    "avoidSurface": true,
+    "description": "Flip and spin a dagger in the right hand, standing or seated (Daily Chores daggertrick_dc at speed 0.5, one extra loop, about 55 s). The knife sound plays on the clip's play_vfx beats.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "dagger": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_ThiefDagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "trick",
+        "role": "worker",
+        "action": "animate",
+        "animation": "daggertrick_dc",
+        "loops": 1,
+        "mask": 10,
+        "speed": 0.5,
+        "forceLoop": true,
+        "timeout": 70,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.2, "action": "prop.attach", "ref": "dagger" },
+          { "at": 2.64, "action": "sound", "file": "sound/CamonnaKnife.wav", "options": { "volume": 0.4 } },
+          { "at": 16.3, "every": 23.0, "action": "sound", "file": "sound/CamonnaKnife.wav", "options": { "volume": 0.4 } },
+          { "at": 19.3, "every": 23.0, "action": "sound", "file": "sound/CamonnaKnife.wav", "options": { "volume": 0.4 } },
+          { "at": 22.26, "every": 23.0, "action": "sound", "file": "sound/CamonnaKnife.wav", "options": { "volume": 0.4 } },
+          { "at": 51.92, "action": "sound", "file": "sound/CamonnaKnife.wav", "options": { "volume": 0.4 } }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

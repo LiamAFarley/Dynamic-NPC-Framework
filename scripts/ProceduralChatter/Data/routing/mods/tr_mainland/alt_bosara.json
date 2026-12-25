@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Alt Bosara, Barracks": {"exits": [
+        {"position": [4245.68, 4591.11, 14461.36]}
+    ]},
+    "Alt Bosara, Tel Vaerin": {"exits": [
+        {"position": [3940.9, 3903.71, 16554.21]}
+    ]}
+  }
+}

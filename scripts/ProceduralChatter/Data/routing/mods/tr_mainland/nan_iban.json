@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Nan Iban, Guard Tower": {"exits": [
+        {"position": [3199.77, 4877.01, 13249.14]}
+    ]},
+    "Nan Iban, Rendays Manor": {"exits": [
+        {"position": [3253, 3904, 15360]}
+    ]}
+  }
+}

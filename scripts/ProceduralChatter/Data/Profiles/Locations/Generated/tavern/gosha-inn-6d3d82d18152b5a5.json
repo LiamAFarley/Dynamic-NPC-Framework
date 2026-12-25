@@ -1,0 +1,55 @@
+{
+  "locations": {
+    "general_tavern_6d3d82d18152b5a5": {
+      "displayName": "Gosha Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gosha inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  },
+  "npcs": {
+    "pc_m1_d_murdcross_ass": {
+      "cellEntries": {
+        "gosha inn": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                },
+                "participate": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

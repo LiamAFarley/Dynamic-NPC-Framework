@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_56dae1d5a11fb51f": {
+      "displayName": "Balmora, South Wall Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "phane rielle",
+      "match": {
+        "cells": [
+          "balmora, south wall cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

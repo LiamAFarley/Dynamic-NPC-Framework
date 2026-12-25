@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "bm_bathmar": {
+      "displayName": "Bathmar Bold-Lute",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (bathmar song folder, ported to bard_song_bathmar): performs in Solstheim, Thirsk 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Solstheim, Thirsk",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Solstheim, Thirsk",
+              "tag": "Performance",
+              "routine": "bard_song_bathmar",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Solstheim, Thirsk"
+            },
+            "2-5": {
+              "cell": "Solstheim, Thirsk"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Solstheim, Thirsk": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

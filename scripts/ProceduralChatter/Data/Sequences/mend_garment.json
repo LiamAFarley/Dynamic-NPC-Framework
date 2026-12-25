@@ -1,0 +1,97 @@
+{
+  "mend_garment": {
+    "schemaVersion": 1,
+    "tags": ["sewing"],
+    "posture": "both",
+    "description": "Bounded mending from a seat the actor already occupies: mask 14 keeps the sit on the legs while they lift a garment and needle, sew two loops of six stitches and put both away.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "garment": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_mend_shirt_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "needle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_mend_needle_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "mend",
+        "role": "subject",
+        "action": "group",
+        "timeout": 45,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_mend_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.21,
+                "action": "prop.attach",
+                "ref": "garment",
+                "persist": true
+              },
+              {
+                "at": 0.38,
+                "action": "prop.attach",
+                "ref": "needle",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mend_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 6
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mend_work",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 18
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mend_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 2.38,
+                "action": "prop.clear",
+                "ref": "needle"
+              },
+              {
+                "at": 2.54,
+                "action": "prop.clear",
+                "ref": "garment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

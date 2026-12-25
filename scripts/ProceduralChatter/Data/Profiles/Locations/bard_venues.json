@@ -1,0 +1,487 @@
+{
+  "locations": {
+    "bard_balmora_lucky_lockup": {
+      "displayName": "Balmora, Lucky Lockup",
+      "match": {
+        "cells": [
+          "Balmora, Lucky Lockup"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "furn_de_p_chair_01",
+            "includeNear": [
+              {
+                "x": 48.34,
+                "y": 1344.76,
+                "z": -437.29,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 30.43,
+              "y": 1331.68,
+              "z": -438.34
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_balmora_south_wall_cornerclub": {
+      "displayName": "Balmora, South Wall Cornerclub",
+      "match": {
+        "cells": [
+          "Balmora, South Wall Cornerclub"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "furn_de_p_stool_02",
+            "includeNear": [
+              {
+                "x": 833.3,
+                "y": 830.07,
+                "z": -231.28,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 817.0,
+              "y": 834.81,
+              "z": -219.02
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_dragonstar_west_dragon_fountain_inn": {
+      "displayName": "Dragonstar West, Dragon Fountain Inn",
+      "match": {
+        "cells": [
+          "Dragonstar West, Dragon Fountain Inn"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "t_nor_furnm_bench_01",
+            "includeNear": [
+              {
+                "x": 4411.64,
+                "y": 3270.79,
+                "z": 15220.96,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 4450.43,
+              "y": 3278.3,
+              "z": 15235.01
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_mavandes_caravanserai_inn": {
+      "displayName": "Mavandes Caravanserai, Inn",
+      "match": {
+        "cells": [
+          "Mavandes Caravanserai, Inn"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "t_de_furnm_chair_01",
+            "includeNear": [
+              {
+                "x": 495.68,
+                "y": 43.37,
+                "z": -86.51,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 490.33,
+              "y": 19.89,
+              "z": -90.38
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_narsis_backwater_cornerclub": {
+      "displayName": "Narsis, Backwater Cornerclub",
+      "match": {
+        "cells": [
+          "Narsis, Backwater Cornerclub"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "furn_de_p_stool_01",
+            "includeNear": [
+              {
+                "x": 2504.77,
+                "y": 2248.95,
+                "z": 13915.58,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "t_de_music_lyre_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 2504.54,
+              "y": 2248.36,
+              "z": 13943.19
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_ald_marak_elval_tradehouse": {
+      "displayName": "Ald Marak, Elval Tradehouse",
+      "match": {
+        "cells": [
+          "Ald Marak, Elval Tradehouse"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "furn_de_p_chair_01",
+            "includeNear": [
+              {
+                "x": 3865.49,
+                "y": 3721.13,
+                "z": 12324.0,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 3889.51,
+              "y": 3707.58,
+              "z": 12315.7
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_arvud_lucky_shalaasa_caravanserai": {
+      "displayName": "Arvud, Lucky Shalaasa's Caravanserai",
+      "match": {
+        "cells": [
+          "Arvud, Lucky Shalaasa's Caravanserai"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedFormIds": [
+                "TR_Mainland.esm:0xd126d",
+                "TR_Mainland.esm:0xd126e",
+                "TR_Mainland.esm:0xd126f"
+              ]
+            }
+          }
+        }
+      ],
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "furn_de_p_stool_02",
+            "includeNear": [
+              {
+                "x": 592.43,
+                "y": -2113.26,
+                "z": -69.93,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 581.33,
+              "y": -2131.6,
+              "z": -61.13
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_narsis_the_fortuna": {
+      "displayName": "Narsis, The Fortuna",
+      "match": {
+        "cells": [
+          "Narsis, The Fortuna"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "t_de_furnr_stool_02",
+            "includeNear": [
+              {
+                "x": 161.28,
+                "y": 2084.9,
+                "z": -94.48,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 168.72,
+              "y": 2076.83,
+              "z": -72.15
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_narsis_the_rigged_challenge": {
+      "displayName": "Narsis, The Rigged Challenge",
+      "match": {
+        "cells": [
+          "Narsis, The Rigged Challenge"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "t_de_furnp_bench_02",
+            "includeNear": [
+              {
+                "x": -524.52,
+                "y": -69.83,
+                "z": -104.11,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": -568.0,
+              "y": -82.64,
+              "z": -87.56
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    },
+    "bard_shipal_sharai_sapphire_slouch_cornerclub": {
+      "displayName": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+      "match": {
+        "cells": [
+          "Shipal-Sharai, Sapphire Slouch Cornerclub"
+        ]
+      },
+      "interactionSlots": {
+        "bard_seat": {
+          "selector": {
+            "recordId": "t_de_furnp_bench_02",
+            "includeNear": [
+              {
+                "x": 3425.16,
+                "y": 3980.62,
+                "z": 12759.89,
+                "radius": 12
+              }
+            ],
+            "maxDistance": 4096
+          }
+        }
+      },
+      "browseTargets": {
+        "bard_instrument": {
+          "keys": [
+            {
+              "recordId": "misc_de_lute_01",
+              "type": "Miscellaneous"
+            }
+          ],
+          "area": {
+            "position": {
+              "x": 3468.5,
+              "y": 3985.75,
+              "z": 12770.38
+            },
+            "radius": 16,
+            "zBand": 24
+          },
+          "visits": {
+            "min": 1,
+            "max": 1
+          }
+        }
+      }
+    }
+  }
+}

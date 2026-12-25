@@ -1,0 +1,282 @@
+{
+  "stab_knife_table": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "knife"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "A knife driven into a table or counter: drawn, raised and stabbed in, left standing there while the hand rests (standing: leant on one hand, then on both once the knife is in), then pulled out and put away.",
+    "roles": {
+      "rogue": {
+        "required": true
+      }
+    },
+    "props": {
+      "dagger": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_dagger.nif",
+        "bone": "PC Prop 1"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "rogue",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "role": "rogue",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 20,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "dagger"
+          },
+          {
+            "at": 11.19,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "dagger"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcstabt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcstabt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcstabt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcstabt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcstabt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcstabt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcstabt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcstabt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcstabt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcstabt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcstabt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcstabt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcstabt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcstabt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcstabt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "stand",
+        "role": "rogue",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 20,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "dagger"
+          },
+          {
+            "at": 10.84,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "dagger"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcstabc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcstabc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcstabc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcstabc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcstabc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcstabc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcstabc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcstabc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcstabc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcstabc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcstabc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcstabc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcstabc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcstabc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcstabc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcstabc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

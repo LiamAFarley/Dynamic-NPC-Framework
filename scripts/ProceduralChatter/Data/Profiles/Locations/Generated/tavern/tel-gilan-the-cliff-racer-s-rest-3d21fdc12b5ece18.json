@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_3d21fdc12b5ece18": {
+      "displayName": "Tel Gilan, The Cliff Racer's Rest",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel gilan, the cliff racer's rest"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

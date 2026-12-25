@@ -1,0 +1,83 @@
+{
+  "alchemy_grind": {
+    "schemaVersion": 1,
+    "description": "Grind ingredients with mortar and pestle in place until the schedule block ends (Daily Chores alchemyidle1_dc).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "mortar": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Mortar.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "pestle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Pestle.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_mortar",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "mortar",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_pestle",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "pestle",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "alchemyidle1_dc",
+        "loops": 10,
+        "mask": 14,
+        "forceLoop": true,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_pestle",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "pestle",
+        "clearStep": "take_pestle",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_mortar",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "mortar",
+        "clearStep": "take_mortar",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

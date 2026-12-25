@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Ministry of Doctrine, Ordinator Barracks": {"exits": [
+        {"position": [4608, 3772, 11392]}
+    ]}
+  }
+}

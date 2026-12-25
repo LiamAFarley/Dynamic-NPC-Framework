@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "chirranirr": {
+      "displayName": "Chirranirr",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (khajf song folder, ported to bard_song_khajf): performs in Balmora, South Wall Cornerclub 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, South Wall Cornerclub",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Balmora, South Wall Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_khajf",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, South Wall Cornerclub"
+            },
+            "2-5": {
+              "cell": "Balmora, South Wall Cornerclub"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Balmora, South Wall Cornerclub": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "Voices": {
+  "zip": "Dynamic_NPC_Framework_Voices_1.zip",
+  "number": 1,
+  "sha1": "130f81a9c3cf02d45dcbc7b8baef03aeda46256f",
+  "files": 54510,
+  "megabytes": 2643
+ },
+ "Animations_and_Meshes": {
+  "zip": "Dynamic_NPC_Framework_Animations_and_Meshes_1.zip",
+  "number": 1,
+  "sha1": "a348191f3dd80f9b5ae74173a1d5110a55752f86",
+  "files": 924,
+  "megabytes": 99
+ },
+ "Songs_and_Extra_Voices": {
+  "zip": "Dynamic_NPC_Framework_Songs_and_Extra_Voices_1.zip",
+  "number": 1,
+  "sha1": "d28ee030b825c641e7dc319c811cff8e9139ec89",
+  "files": 4360,
+  "megabytes": 274
+ }
+}

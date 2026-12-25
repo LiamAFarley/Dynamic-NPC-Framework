@@ -1,0 +1,9 @@
+{
+  "buildings": {
+    "Pyr-Ilu Lookout": {"exits": [
+        {"position": [4320, 3648, 15136]},
+        {"position": [3680, 3776, 15392]},
+        {"position": [4192, 4288, 15648]}
+    ]}
+  }
+}

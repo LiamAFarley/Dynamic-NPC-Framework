@@ -1,0 +1,16 @@
+{
+  "buildings": {
+    "Riverkeep, Great Hall": {"exits": [
+        {"position": [2880, 3072, 14400]},
+        {"position": [1984, 3968, 14400]},
+        {"position": [2624, 3072, 14400]}
+    ]},
+    "Riverkeep, Guard Towers": {"exits": [
+        {"position": [4224, 4224, 15680]},
+        {"position": [2176, 4224, 15680]}
+    ]},
+    "Riverkeep, Keep: Top": {"exits": [
+        {"position": [4416, 4096, 12224]}
+    ]}
+  }
+}

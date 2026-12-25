@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Bodrum, Northern Watchtower": {"exits": [
+        {"position": [4032.15, 3966.64, 15682.88]}
+    ]},
+    "Bodrum, Southern Watchtower": {"exits": [
+        {"position": [3648, 3520, 12608]}
+    ]}
+  }
+}

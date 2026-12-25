@@ -1,0 +1,1189 @@
+{
+  "UniqueSnippets": {
+    "Shop_Buyer_Request": {
+      "priority": 100,
+      "chunks": {
+        "Potions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Potions_01",
+              "text": "I've been meaning to buy some potions. What's on your shelf?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Potions_02",
+              "text": "I could use a potion for the road."
+            },
+            {
+              "id": "Shop_Buyer_Request_Potions_03",
+              "text": "What potions are you selling today?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Potions_04",
+              "text": "Have you a potion I could take with me?"
+            }
+          ]
+        },
+        "Ingredients": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Ingredients_01",
+              "text": "Have you any ingredients for brewing?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Ingredients_02",
+              "text": "I need to restock my alchemy pouch."
+            },
+            {
+              "id": "Shop_Buyer_Request_Ingredients_03",
+              "text": "What ingredients have you brought in?"
+            }
+          ]
+        },
+        "AlchemyTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_AlchemyTools_01",
+              "text": "Have you a mortar I could work with?"
+            },
+            {
+              "id": "Shop_Buyer_Request_AlchemyTools_02",
+              "text": "I need some gear to mix my own potions."
+            },
+            {
+              "id": "Shop_Buyer_Request_AlchemyTools_03",
+              "text": "What have you for grinding ingredients?"
+            }
+          ]
+        },
+        "Helmets": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Helmets_01",
+              "text": "Do you have a strong helmet for me?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Helmets_02",
+              "text": "I need a new helm. What have you got?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Helmets_03",
+              "text": "I'd like a helmet that can take a knock."
+            },
+            {
+              "id": "Shop_Buyer_Request_Helmets_04",
+              "text": "May I see one of your helms?"
+            }
+          ]
+        },
+        "Cuirasses": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Cuirasses_01",
+              "text": "I'm after a cuirass. What have you got?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Cuirasses_02",
+              "text": "Have you a breastplate I could look at?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Cuirasses_03",
+              "text": "I've worn through my old armor. Let me see what you have."
+            }
+          ]
+        },
+        "Clothing": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Clothing_01",
+              "text": "What have you in the way of everyday clothes?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Clothing_02",
+              "text": "I'd like something fresh to wear."
+            },
+            {
+              "id": "Shop_Buyer_Request_Clothing_03",
+              "text": "Have you anything plain for traveling?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Clothing_04",
+              "text": "Let me see some of your cloth goods."
+            }
+          ]
+        },
+        "Weapons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Weapons_01",
+              "text": "Have you a dagger for the road?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Weapons_02",
+              "text": "I need a little blade I can carry on my belt."
+            },
+            {
+              "id": "Shop_Buyer_Request_Weapons_03",
+              "text": "May I see one of your knives?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Weapons_04",
+              "text": "What short blades have you got?"
+            }
+          ]
+        },
+        "RepairTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_RepairTools_01",
+              "text": "Have you tools for mending armor?"
+            },
+            {
+              "id": "Shop_Buyer_Request_RepairTools_02",
+              "text": "I need a hammer for repairs on the road."
+            },
+            {
+              "id": "Shop_Buyer_Request_RepairTools_03",
+              "text": "May I see what you carry for upkeep?"
+            }
+          ]
+        },
+        "Books": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Books_01",
+              "text": "Have you a book I could take with me?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Books_02",
+              "text": "I've some quiet evenings ahead. What books have you got?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Books_03",
+              "text": "Would you show me one of your books?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Books_04",
+              "text": "I'm looking for a little reading."
+            }
+          ]
+        },
+        "Scrolls": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Scrolls_01",
+              "text": "Have you any scrolls for sale?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Scrolls_02",
+              "text": "May I see one of your scrolls?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Scrolls_03",
+              "text": "What have you got on parchment?"
+            }
+          ]
+        },
+        "SoulGems": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_SoulGems_01",
+              "text": "Have you a soul gem for sale?"
+            },
+            {
+              "id": "Shop_Buyer_Request_SoulGems_02",
+              "text": "I need a gem for enchanting."
+            },
+            {
+              "id": "Shop_Buyer_Request_SoulGems_03",
+              "text": "What soul gems do you have in stock?"
+            },
+            {
+              "id": "Shop_Buyer_Request_SoulGems_04",
+              "text": "Could I look at one of your soul gems?"
+            }
+          ]
+        },
+        "PawnTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_PawnTools_01",
+              "text": "Have you any small tools about?"
+            },
+            {
+              "id": "Shop_Buyer_Request_PawnTools_02",
+              "text": "I'm looking for something for a lock."
+            },
+            {
+              "id": "Shop_Buyer_Request_PawnTools_03",
+              "text": "What have you in the way of picks and probes?"
+            }
+          ]
+        },
+        "Minerals": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Minerals_01",
+              "text": "Have you any stone or ore to sell?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Minerals_02",
+              "text": "I'd like a closer look at your minerals."
+            },
+            {
+              "id": "Shop_Buyer_Request_Minerals_03",
+              "text": "What stones do you have on hand?"
+            }
+          ]
+        },
+        "Provisions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Provisions_01",
+              "text": "Have you something to take on the road?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Provisions_02",
+              "text": "I could use some provisions before I leave."
+            },
+            {
+              "id": "Shop_Buyer_Request_Provisions_03",
+              "text": "What have you for a traveler?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Provisions_04",
+              "text": "I'm stocking up for the journey."
+            }
+          ]
+        },
+        "Housewares": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Buyer_Request_Housewares_01",
+              "text": "What have you in the way of tableware?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Housewares_02",
+              "text": "Have you something for my cupboard?"
+            },
+            {
+              "id": "Shop_Buyer_Request_Housewares_03",
+              "text": "May I see one of your household goods?"
+            }
+          ]
+        },
+        "Any": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Stock_Request_01",
+              "text": "What have you for sale today?"
+            },
+            {
+              "id": "Shop_Stock_Request_02",
+              "text": "Could you show me something you have in stock?"
+            },
+            {
+              "id": "Shop_Stock_Request_05",
+              "text": "I've coin to spend if you have something suitable."
+            },
+            {
+              "id": "Shop_Stock_Request_03",
+              "text": "May I see what you recommend?"
+            },
+            {
+              "id": "Shop_Stock_Request_04",
+              "text": "I'm picking up a few things before I leave."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Reply": {
+      "priority": 100,
+      "chunks": {
+        "Potions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Potions_01",
+              "text": "Start with this one."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Potions_02",
+              "text": "Here, have a look at the bottle."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Potions_03",
+              "text": "I've got this one on hand."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Ingredients": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Ingredients_01",
+              "text": "Have a look at this."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Ingredients_02",
+              "text": "This is what I have on hand."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "AlchemyTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_AlchemyTools_01",
+              "text": "Try the weight of this."
+            },
+            {
+              "id": "Shop_Merchant_Reply_AlchemyTools_02",
+              "text": "See how it sits in your hands."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Helmets": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Helmets_01",
+              "text": "Try this for weight."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Helmets_02",
+              "text": "Here, see how this one sits."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Helmets_03",
+              "text": "Have a look at the rim."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Cuirasses": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Cuirasses_01",
+              "text": "Mind the weight as you take it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Cuirasses_02",
+              "text": "Take it by the sides."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Cuirasses_03",
+              "text": "Here, have a proper look at it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Clothing": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Clothing_01",
+              "text": "Here, feel the cloth."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Clothing_02",
+              "text": "Have a look at the stitching."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Clothing_03",
+              "text": "This one's ready to take with you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Weapons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Weapons_01",
+              "text": "Here, grip it by the hilt."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Weapons_02",
+              "text": "Mind the edge."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Weapons_03",
+              "text": "Take it and see how it balances."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "RepairTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_RepairTools_01",
+              "text": "Here. See how it feels in your hand."
+            },
+            {
+              "id": "Shop_Merchant_Reply_RepairTools_02",
+              "text": "Take it by the handle."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Books": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Books_01",
+              "text": "Here, look at the binding."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Books_02",
+              "text": "See what you make of this one."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Books_03",
+              "text": "Take it in both hands."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Scrolls": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Scrolls_01",
+              "text": "Here, this roll is for sale."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Scrolls_02",
+              "text": "Unroll it and see what you think."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "SoulGems": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_SoulGems_01",
+              "text": "Here, hold it to the light."
+            },
+            {
+              "id": "Shop_Merchant_Reply_SoulGems_02",
+              "text": "Take a closer look at this one."
+            },
+            {
+              "id": "Shop_Merchant_Reply_SoulGems_03",
+              "text": "It's smaller than it looks on the shelf."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "PawnTools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_PawnTools_01",
+              "text": "Take it by the thicker end."
+            },
+            {
+              "id": "Shop_Merchant_Reply_PawnTools_02",
+              "text": "Here, look over the tip."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Minerals": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Minerals_01",
+              "text": "Take this one and see."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Minerals_02",
+              "text": "You'll see it better in the light."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Provisions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Provisions_01",
+              "text": "Here you go. Take a look."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Provisions_02",
+              "text": "This should do for the road."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Provisions_03",
+              "text": "I've got this ready to go."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Housewares": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Housewares_01",
+              "text": "Here, feel the weight of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Housewares_02",
+              "text": "Take it and see whether it suits you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            }
+          ]
+        },
+        "Any": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Reply_Any_01",
+              "text": "Here. See what you make of it."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_02",
+              "text": "This might suit you."
+            },
+            {
+              "id": "Shop_Merchant_Reply_Any_03",
+              "text": "Have a look for yourself."
+            },
+            {
+              "id": "Merchant_Close_02",
+              "text": "Here you are."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Offer": {
+      "priority": 100,
+      "chunks": {
+        "Potions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Potions_01",
+              "text": "These potions came in this morning. Care to look?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Potions_02",
+              "text": "I've a fresh batch of potions in. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Potions_03",
+              "text": "A few new potions arrived today. Have a look."
+            }
+          ]
+        },
+        "Ingredients": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Ingredients_01",
+              "text": "Fresh ingredients came in today. Want a look?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Ingredients_02",
+              "text": "I've some good reagents just in. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Ingredients_03",
+              "text": "These came off a caravan this morning. Any use to you?"
+            }
+          ]
+        },
+        "Tools": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Tools_01",
+              "text": "I've some new tools in. Any need?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Tools_02",
+              "text": "These tools arrived this week. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Tools_03",
+              "text": "Fresh tools came in this week. Want a look?"
+            }
+          ]
+        },
+        "Armor": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Armor_01",
+              "text": "New armor just arrived. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Armor_02",
+              "text": "Just got this one in. Solid make."
+            },
+            {
+              "id": "Shop_Merchant_Offer_Armor_03",
+              "text": "This came in this week. Care to look it over?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Armor_04",
+              "text": "I've a good piece in. Want to see it?"
+            }
+          ]
+        },
+        "Clothing": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Clothing_01",
+              "text": "This came in today. Would it suit you?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Clothing_02",
+              "text": "New cloth just arrived. Care to see?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Clothing_03",
+              "text": "I've some fresh clothes in. Interested?"
+            }
+          ]
+        },
+        "Weapons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Weapons_01",
+              "text": "I received this blade yesterday. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Weapons_02",
+              "text": "New stock came in. Want to feel the balance?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Weapons_03",
+              "text": "Here's one just in. Good steel."
+            }
+          ]
+        },
+        "Books": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Books_01",
+              "text": "This book came in yesterday. Have you read it?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Books_02",
+              "text": "A new volume just arrived. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Books_03",
+              "text": "I've a few new books in. Care to look?"
+            }
+          ]
+        },
+        "Scrolls": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Scrolls_01",
+              "text": "New scrolls came in this week. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Scrolls_02",
+              "text": "I've a scroll here you might like."
+            },
+            {
+              "id": "Shop_Merchant_Offer_Scrolls_03",
+              "text": "These just arrived. Want one?"
+            }
+          ]
+        },
+        "Gems": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Gems_01",
+              "text": "Here's a good gem, just in."
+            },
+            {
+              "id": "Shop_Merchant_Offer_Gems_02",
+              "text": "New gems came in. Care to see?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Gems_03",
+              "text": "I've some good stones just in. Want a look?"
+            }
+          ]
+        },
+        "Provisions": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Provisions_01",
+              "text": "Fresh food came in this morning. Hungry?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Provisions_02",
+              "text": "I've some new provisions in. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Provisions_03",
+              "text": "Just arrived today. Good for the road."
+            }
+          ]
+        },
+        "Any": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Offer_Any_01",
+              "text": "I received this today. Are you interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_02",
+              "text": "Something new came in. Care to see it?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_03",
+              "text": "I've just had this arrive. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_04",
+              "text": "Have a look at this. It came in yesterday."
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_05",
+              "text": "Someone sold me this yesterday. Any use to you?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_06",
+              "text": "I took this in just this morning. Interested?"
+            },
+            {
+              "id": "Shop_Merchant_Offer_Any_07",
+              "text": "This came in this week. Any use to you?"
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Customer_Accept": {
+      "priority": 100,
+      "chunks": {
+        "Accept": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Customer_Accept_01",
+              "text": "I'll take it."
+            },
+            {
+              "id": "Shop_Customer_Accept_02",
+              "text": "Yes, that'll do."
+            },
+            {
+              "id": "Shop_Customer_Accept_03",
+              "text": "Good, I'll have it."
+            },
+            {
+              "id": "Shop_Customer_Accept_04",
+              "text": "That's just what I needed."
+            },
+            {
+              "id": "Shop_Customer_Accept_05",
+              "text": "All right. How much?"
+            },
+            {
+              "id": "Shop_Customer_Accept_06",
+              "text": "I'll buy it."
+            },
+            {
+              "id": "Shop_Customer_Thanks_06",
+              "text": "Worth the coin."
+            },
+            {
+              "id": "Shop_Customer_Thanks_07",
+              "text": "That'll do nicely."
+            },
+            {
+              "id": "Shop_Customer_Thanks_08",
+              "text": "Yes, this will serve."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_NoStock": {
+      "priority": 100,
+      "chunks": {
+        "NoStock": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_NoStock_01",
+              "text": "I've none left, I'm afraid."
+            },
+            {
+              "id": "Shop_Merchant_NoStock_02",
+              "text": "Sold the last one yesterday."
+            },
+            {
+              "id": "Shop_Merchant_NoStock_03",
+              "text": "Nothing like that in at the moment."
+            },
+            {
+              "id": "Shop_Merchant_NoStock_04",
+              "text": "Sorry, I'm out."
+            },
+            {
+              "id": "Shop_Merchant_NoStock_05",
+              "text": "Not today. Try me next week."
+            },
+            {
+              "id": "Shop_Merchant_NoStock_06",
+              "text": "I can't help you there."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Merchant_Refuse": {
+      "priority": 100,
+      "chunks": {
+        "Refuse": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Shop_Merchant_Refuse_01",
+              "text": "Not that one. It's spoken for."
+            },
+            {
+              "id": "Shop_Merchant_Refuse_02",
+              "text": "Sorry, that one's already promised."
+            },
+            {
+              "id": "Shop_Merchant_Refuse_03",
+              "text": "I can't sell that one."
+            },
+            {
+              "id": "Shop_Merchant_Refuse_04",
+              "text": "That one's not for sale."
+            },
+            {
+              "id": "Shop_Merchant_Refuse_05",
+              "text": "Someone's coming back for that."
+            },
+            {
+              "id": "Shop_Merchant_Refuse_06",
+              "text": "Put that back, please. It's reserved."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Pay_Over": {
+      "priority": 100,
+      "chunks": {
+        "Pay": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Merchant_Close_02",
+              "text": "Here you are."
+            },
+            {
+              "id": "Tavern_Round_Serve_01",
+              "text": "Here you go."
+            },
+            {
+              "id": "Tavern_Round_Serve_02",
+              "text": "There you are."
+            },
+            {
+              "id": "Sell_Pay_01",
+              "text": "Here's your coin."
+            },
+            {
+              "id": "Sell_Pay_04",
+              "text": "Count it if you like."
+            },
+            {
+              "id": "Sell_Pay_06",
+              "text": "Take your coin."
+            },
+            {
+              "id": "Sell_Pay_07",
+              "text": "There. We're square."
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Pay_Thanks": {
+      "priority": 100,
+      "chunks": {
+        "Thanks": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Merchant_Close_04",
+              "text": "Thank you, friend."
+            },
+            {
+              "id": "Merchant_Close_03",
+              "text": "Pleasure doing business."
+            },
+            {
+              "id": "Merchant_Close_01",
+              "text": "A fine choice."
+            },
+            {
+              "id": "Merchant_Close_05",
+              "text": "Wise purchase."
+            },
+            {
+              "id": "Merchant_Close_07",
+              "text": "Come back any time."
+            },
+            {
+              "id": "Merchant_Close_08",
+              "text": "Good choice. Use it well."
+            },
+            {
+              "id": "Merchant_Close_10",
+              "text": "This one thanks you.",
+              "race": [
+                "khajiit"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Shop_Acknowledge": {
+      "priority": 100,
+      "chunks": {
+        "Ack": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "Sell_Agree_02",
+              "text": "Very well."
+            },
+            {
+              "id": "genNeutral01",
+              "text": "I see."
+            },
+            {
+              "id": "genNeutral07",
+              "text": "Okay."
+            },
+            {
+              "id": "genNeutral04",
+              "text": "Fair enough."
+            },
+            {
+              "id": "genNeutral06",
+              "text": "If you say so."
+            },
+            {
+              "id": "genDismissive01",
+              "text": "Hmph."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

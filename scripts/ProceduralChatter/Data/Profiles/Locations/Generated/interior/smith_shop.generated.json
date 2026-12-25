@@ -1,0 +1,7377 @@
+{
+  "locations": {
+    "interior_0216376e492edcf7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Voltandus' Fine Smithing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, voltandus' fine smithing"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_04f327daaa8b67ee": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Anmoleth: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, anmoleth: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_0a88783c4da7e598": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, The Valiant Huntsman",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the valiant huntsman"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_124bf5fffc092a88": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Marog, Ulmo Veran: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "marog, ulmo veran: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_16ae17f80c17b06c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Shipal-Sharai, Cervo Cantaber: Master Arbalest",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "shipal-sharai, cervo cantaber: master arbalest"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_1e123a4a37512b5c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sailen, Fothas Bradyn: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sailen, fothas bradyn: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2199ac3dfee4e693": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Hlaalu Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, hlaalu weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_25e21d6c79226303": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlersis, Hides, Chains, Plates & Blades",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlersis, hides, chains, plates & blades"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_297c3d1574ed88dc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Skaal village, Snedbrir the Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "skaal village, snedbrir the smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_29e313c0ba4dc3cd": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, The Perfect Quarrel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, the perfect quarrel"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2c7d17f3a328b6d6": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Redoran Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, redoran smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2d74c8419eab4b0c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Alt Bosara, Atherios Adirion: Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "alt bosara, atherios adirion: weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_2fa4f432131b7ea1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Eurilon: Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, eurilon: weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_32d5f1b23af44531": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Othrenis, Idryn Vorethi: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othrenis, idryn vorethi: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_34c720123d735d6f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Llothanis, Erick's Smithy",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, erick's smithy"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_365412dbbc8a75ee": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Yandaran, Kauramus Besseral: Bonesmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "yandaran, kauramus besseral: bonesmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3c3b28f56187375b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Llothanis, Llivlo Indalen: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, llivlo indalen: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3c81acf3646f4481": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald-ruhn, Tuveso Beleth: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, tuveso beleth: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3ecf473476bf2a89": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Caldera, Hodlismod: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "caldera, hodlismod: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3f091517dab45195": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, Meldor: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, meldor: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_4b7f35ed300b0ee3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Alusaron: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, alusaron: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_4cc3f060168fadb1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Pelagiad, Uulernil : Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "pelagiad, uulernil : armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_53b0a8e3839a4c69": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Feldil Vulunith: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, feldil vulunith: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_594efe690e114f7f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar East, Ulfkeld's Smithy",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar east, ulfkeld's smithy"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_59b32e047f4e3f50": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Rahula: Master Fletcher",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, rahula: master fletcher"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_63f92731bfd49e72": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Darvonis, Ruthrisa Velothren: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis, ruthrisa velothren: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6a0763162216fa57": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gorne, Master Dreugh-Jigger",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gorne, master dreugh-jigger"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6b185ad481a9308f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Varon, Brelyno Doves: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "varon, brelyno doves: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6ec3cec93dc8b60c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Omaynis, Neresa Brenos: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "omaynis, neresa brenos: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_6f3db4d3dff87faf": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Ulveni Salavel: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, ulveni salavel: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_774fa9cb6c506590": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Suran, Ranosa Gilvayn: Outfitter",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "suran, ranosa gilvayn: outfitter"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7ee0729dd71afb0d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Braynas & Alvenu Llaren: Smiths",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, braynas & alvenu llaren: smiths"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_8164a475cd1ac02c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald Iuval, Llareu Bethones: Bonesmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald iuval, llareu bethones: bonesmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_8736c219a9fe86ab": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Iela Free-Bear's Exotic Weapons",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, iela free-bear's exotic weapons"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_89116043d53d09df": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vhul, Anise Drinith: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vhul, anise drinith: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_8fee3f26fcaf3d70": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Molag Mar, Saetring the Nord: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "molag mar, saetring the nord: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_90b8d49b2cafae1b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Aruhn, Aryne Telnim: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel aruhn, aryne telnim: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_90bc80c4865f8885": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Dralas Vando: Trader",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, dralas vando: trader"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_90f4f2c02cbb168d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Mournhold, Armory",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mournhold, armory"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_9176aa0022930a58": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Deram Drelas: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, deram drelas: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_93d0429282feecd4": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Arnulf: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, arnulf: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_968a0f79d445e70d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Branora, Galen Berer: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel branora, galen berer: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_977167ce0783c0b8": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Chatal Mendor: Fine Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, chatal mendor: fine armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_999ee3688489e4d1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlan Oek, Tiralos Uval: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlan oek, tiralos uval: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_99e9d364b6992ba9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Nanaav, Bonesmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanaav, bonesmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_9aba7cf4a92319bc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Riverkeep, Smithy",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "riverkeep, smithy"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_9b136506f7baea79": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Volenfaryon, Assemmus Leddas' Hut",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "volenfaryon, assemmus leddas' hut"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a2d4bc9b5e640ef3": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Borgush gro-Ulius: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, borgush gro-ulius: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a47e63061d56a47f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Sendal Tithres: Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, sendal tithres: weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a53b74cb54e85b15": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Suran, Garothmuk gro-Muzgub: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "suran, garothmuk gro-muzgub: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a62521a541fd247e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Vancor: Fine Colovian Smithing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, vancor: fine colovian smithing"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a8971f4a950fff65": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Iron-Grip's Weapons",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, iron-grip's weapons"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b3af6fcb476446db": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Menaan, Orzuk gro-Gum: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "menaan, orzuk gro-gum: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b489d30355c71ab2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ebon Tower, Legion: Smithy",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ebon tower, legion: smithy"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ba068db64858a395": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Ulran Teryon: Fine Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, ulran teryon: fine weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_be103e8b96bea5e0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Arvud, Nappaahtu: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvud, nappaahtu: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c31922f86175f46f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthgad, Bjornir: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthgad, bjornir: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c602fb4e5612caf0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Nanaav, Weaponsmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanaav, weaponsmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_cb317067fa87104b": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Yessu Zeddashpalit: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, yessu zeddashpalit: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_cc3b0e6cf74ab09d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Evos, Blacksmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "evos, blacksmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_cc8c5e3807e2a05e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Raven Rock, Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "raven rock, smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ce13d3c3865c27b7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ruari, Tareesh: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ruari, tareesh: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_d94a503477b46a49": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Mora, Radras: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel mora, radras: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e1f8569fb5e4d0bc": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Brina Cross, The Standard Issue Smithy",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "brina cross, the standard issue smithy"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e81c7bc95d8f6525": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Grodna: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, grodna: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ebd58de8cb17f65d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Rotarius Fine Smithing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, rotarius fine smithing"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ee540f2b119552e2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Feldryn Tero: Bonesmith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, feldryn tero: bonesmith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f3d8c688e6b464d9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Damola Protia: Smith",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, damola protia: smith"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f9db78f84ad3d458": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Yrgjol Steelfist's Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "yrgjol steelfist's shack"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fb953206fe2a0f3a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, The Razor Hole",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, the razor hole"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_fdb246ae18815810": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tel Ouada, Llerar Arantamo: Armorer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_mending_shop"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_shop_upkeep"
+          },
+          "when": {
+            "hours": [
+              "20-8"
+            ]
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel ouada, llerar arantamo: armorer"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_store"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

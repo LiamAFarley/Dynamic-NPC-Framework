@@ -1,0 +1,652 @@
+{
+  "locations": {
+    "ember_keep": {
+      "displayName": "Firewatch, Ember Keep",
+      "match": {
+        "cells": [
+          "Firewatch, Ember Keep: Cathnoquey Mission",
+          "Firewatch, Ember Keep: Ducal Chambers",
+          "Firewatch, Ember Keep: Great Hall",
+          "Firewatch, Ember Keep: Guard Barracks",
+          "Firewatch, Ember Keep: High Halls",
+          "Firewatch, Ember Keep: Imperial Commission",
+          "Firewatch, Ember Keep: Kitchens",
+          "Firewatch, Ember Keep: Servants' Quarters",
+          "Firewatch, Ember Keep: Treasure Chamber",
+          "Firewatch, Ember Keep: Wizard's Tower"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "t_imp_furnr_barstool_01"
+              ],
+              "deniedFormIds": [
+                "TR_Mainland.esm:0xa7821",
+                "TR_Mainland.esm:0xa78aa"
+              ]
+            }
+          }
+        },
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": {
+              "read_book": {
+                "id": "read_book",
+                "sequenceRef": "read_book",
+                "description": "Reads a book for 20 s, standing or from the seat the actor already occupies.",
+                "frequency": 1.0,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "study_with_note": {
+                "id": "study_with_note",
+                "sequenceRef": "study_with_note",
+                "description": "Reads a book, points at a passage and compares a note against it, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "consult_note": {
+                "id": "consult_note",
+                "sequenceRef": "consult_note",
+                "description": "Lifts a note and consults it, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "drink_goblet": {
+                "id": "drink_goblet",
+                "sequenceRef": "drink_goblet",
+                "description": "Sips from a goblet, standing or at the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "drink_tankard": {
+                "id": "drink_tankard",
+                "sequenceRef": "drink_tankard",
+                "description": "Sips from a tankard standing.",
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "clean_tankard": {
+                "id": "clean_tankard",
+                "sequenceRef": "clean_tankard",
+                "description": "Scrubs a tankard with a cloth standing in place.",
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "mend_garment": {
+                "id": "mend_garment",
+                "sequenceRef": "mend_garment",
+                "description": "Sews a garment from the seat the actor already occupies.",
+                "frequency": 0.7,
+                "posture": "sit",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "sweep_and_wander": {
+                "id": "sweep_and_wander",
+                "sequenceRef": "sweep_and_wander",
+                "description": "Sweeps in place, wanders a little, sweeps again and returns to where the run began.",
+                "frequency": 0.8,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "eating_snack": {
+                "id": "eating_snack",
+                "sequenceRef": "eating_snack",
+                "description": "Eats a bite of food, standing or from the occupied seat: the existing snack activity.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "eat_soup": {
+                "id": "eat_soup",
+                "sequenceRef": "eat_soup",
+                "description": "Eats a bowl of soup, standing or from the occupied seat.",
+                "frequency": 0.7,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "cut_bread_table": {
+                "id": "cut_bread_table",
+                "sequenceRef": "cut_bread_table",
+                "description": "Cuts food at the table or counter ahead, fitted to its height, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "kitchen_prep_session": {
+                "id": "kitchen_prep_session",
+                "sequenceRef": "kitchen_prep_session",
+                "description": "Chops meat at the island, then stirs the cauldron.",
+                "frequency": 1.0,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "stir_cauldron": {
+                "id": "stir_cauldron",
+                "sequenceRef": "stir_cauldron",
+                "description": "Stirs the kitchen cauldron with a ladle.",
+                "frequency": 0.8,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "stir_held_pot": {
+                "id": "stir_held_pot",
+                "sequenceRef": "stir_held_pot",
+                "description": "Stirs a held saucepan with a ladle wherever the actor stands.",
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "count_coins_at_chest": {
+                "id": "count_coins_at_chest",
+                "sequenceRef": "count_coins_at_chest",
+                "description": "Counts a stack of coins over the nearest treasure chest.",
+                "frequency": 0.8,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "count_coins_short_at_chest": {
+                "id": "count_coins_short_at_chest",
+                "sequenceRef": "count_coins_short_at_chest",
+                "description": "Counts a short stack of coins over the nearest treasure chest.",
+                "frequency": 0.6,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "seal_letter": {
+                "id": "seal_letter",
+                "sequenceRef": "seal_letter",
+                "description": "Presses a seal into the wax of a letter, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "inspect_helm": {
+                "id": "inspect_helm",
+                "sequenceRef": "inspect_helm",
+                "description": "Inspects a helmet, standing or from the occupied seat.",
+                "frequency": 0.4,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true,
+                  "night": true
+                }
+              },
+              "gear_care": {
+                "id": "gear_care",
+                "sequenceRef": "gear_care",
+                "description": "Checks a weapon and then polishes a helm, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true,
+                  "night": true
+                }
+              },
+              "polish_helm": {
+                "id": "polish_helm",
+                "sequenceRef": "polish_helm",
+                "description": "Polishes a helm with a cloth, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true,
+                  "night": true
+                }
+              },
+              "inspect_weapon": {
+                "id": "inspect_weapon",
+                "sequenceRef": "inspect_weapon",
+                "description": "Inspects a blade with a cloth, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "dawn": true,
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true,
+                  "night": true
+                }
+              },
+              "write_notes": {
+                "id": "write_notes",
+                "sequenceRef": "write_notes",
+                "description": "Writes in a book with a quill standing.",
+                "frequency": 0.6,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "read_scripture": {
+                "id": "read_scripture",
+                "sequenceRef": "read_scripture",
+                "description": "Reads from a scripture book, points at a passage and reads on, standing or from the occupied seat.",
+                "frequency": 1.0,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "grind_mortar": {
+                "id": "grind_mortar",
+                "sequenceRef": "grind_mortar",
+                "description": "Crushes berries in a mortar with a pestle, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "pour_potion": {
+                "id": "pour_potion",
+                "sequenceRef": "pour_potion",
+                "description": "Pours a potion into a beaker, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "grind_reagents": {
+                "id": "grind_reagents",
+                "sequenceRef": "grind_reagents",
+                "description": "Grinds reagents with a mortar and pestle standing.",
+                "frequency": 0.6,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "take_spell_notes": {
+                "id": "take_spell_notes",
+                "sequenceRef": "take_spell_notes",
+                "description": "Takes spell notes in a spell book, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              },
+              "write_letter": {
+                "id": "write_letter",
+                "sequenceRef": "write_letter",
+                "description": "Writes a letter and seals it, standing or from the occupied seat.",
+                "frequency": 0.6,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true,
+                "timeWindows": {
+                  "morning": true,
+                  "afternoon": true,
+                  "evening": true
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "ember_keep_great_hall_chapel": {
+      "displayName": "Firewatch, Ember Keep: Great Hall chapel",
+      "match": {
+        "cells": [
+          "Firewatch, Ember Keep: Great Hall"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                8584.0,
+                1672.0,
+                2120.0
+              ],
+              "sit": [
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    1984.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    1984.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    1984.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    1984.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    2064.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    2064.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    2064.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    2064.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    1904.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8480.0,
+                    1904.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    1904.0,
+                    2129.7
+                  ],
+                  "slot": 1
+                },
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    8704.0,
+                    1904.0,
+                    2129.7
+                  ],
+                  "slot": 2
+                }
+              ],
+              "kneel": [],
+              "stand": []
+            }
+          }
+        }
+      ]
+    },
+    "ember_keep_guard_barracks": {
+      "displayName": "Firewatch, Ember Keep: Guard Barracks",
+      "match": {
+        "cells": [
+          "Firewatch, Ember Keep: Guard Barracks"
+        ]
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": {
+              "inspect_weapon": {
+                "id": "inspect_weapon",
+                "sequenceRef": "inspect_weapon",
+                "description": "Inspects a blade with a cloth, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true
+              },
+              "polish_helm": {
+                "id": "polish_helm",
+                "sequenceRef": "polish_helm",
+                "description": "Polishes a helm with a cloth, standing or from the occupied seat.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true
+              },
+              "drink_tankard": {
+                "id": "drink_tankard",
+                "sequenceRef": "drink_tankard",
+                "description": "Sips from a tankard standing.",
+                "frequency": 0.5,
+                "posture": "stand",
+                "location": "interior",
+                "enabled": true
+              },
+              "eating_snack": {
+                "id": "eating_snack",
+                "sequenceRef": "eating_snack",
+                "description": "Eats a bite of food, standing or from the occupied seat: the existing snack activity.",
+                "frequency": 0.8,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true
+              },
+              "eat_soup": {
+                "id": "eat_soup",
+                "sequenceRef": "eat_soup",
+                "description": "Eats a bowl of soup, standing or from the occupied seat.",
+                "frequency": 0.7,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true
+              },
+              "read_book": {
+                "id": "read_book",
+                "sequenceRef": "read_book",
+                "description": "Reads a book for 20 s, standing or from the seat the actor already occupies.",
+                "frequency": 1.0,
+                "posture": "both",
+                "location": "interior",
+                "enabled": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d5396454eade1c3b": {
+      "displayName": "Vhul, Watchers Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vhul, watchers cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,761 @@
+{
+  "pools": {
+    "outdoor_smith_anvil": {
+      "type": "activities",
+      "entries": {
+        "outdoor_smith_smith_sword": {
+          "id": "outdoor_smith_smith_sword",
+          "sequenceRef": "smith_sword",
+          "frequency": 0.35,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_smith_cuirass": {
+          "id": "outdoor_smith_smith_cuirass",
+          "sequenceRef": "smith_cuirass",
+          "frequency": 0.25,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_inspect_weapon": {
+          "id": "outdoor_smith_inspect_weapon",
+          "sequenceRef": "inspect_weapon",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_polish_helmet": {
+          "id": "outdoor_smith_polish_helmet",
+          "sequenceRef": "polish_helmet",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_eating_snack": {
+          "id": "outdoor_smith_eating_snack",
+          "sequenceRef": "eating_snack",
+          "frequency": 0.4,
+          "posture": "both",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        },
+        "outdoor_smith_eat_soup": {
+          "id": "outdoor_smith_eat_soup",
+          "sequenceRef": "eat_soup",
+          "frequency": 0.3,
+          "posture": "both",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      }
+    },
+    "outdoor_smith_forge": {
+      "type": "activities",
+      "entries": {
+        "outdoor_smith_smith_sword": {
+          "id": "outdoor_smith_smith_sword",
+          "sequenceRef": "smith_sword",
+          "frequency": 0.35,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_smith_cuirass": {
+          "id": "outdoor_smith_smith_cuirass",
+          "sequenceRef": "smith_cuirass",
+          "frequency": 0.25,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_forge_heat_sword": {
+          "id": "outdoor_smith_forge_heat_sword",
+          "sequenceRef": "forge_heat_sword",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_forge_bellows": {
+          "id": "outdoor_smith_forge_bellows",
+          "sequenceRef": "forge_bellows",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_forge_poker": {
+          "id": "outdoor_smith_forge_poker",
+          "sequenceRef": "forge_poker",
+          "frequency": 0.1,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_inspect_weapon": {
+          "id": "outdoor_smith_inspect_weapon",
+          "sequenceRef": "inspect_weapon",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_polish_helmet": {
+          "id": "outdoor_smith_polish_helmet",
+          "sequenceRef": "polish_helmet",
+          "frequency": 0.15,
+          "posture": "stand",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "standUp": true,
+          "meets": "work"
+        },
+        "outdoor_smith_eating_snack": {
+          "id": "outdoor_smith_eating_snack",
+          "sequenceRef": "eating_snack",
+          "frequency": 0.4,
+          "posture": "both",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        },
+        "outdoor_smith_eat_soup": {
+          "id": "outdoor_smith_eat_soup",
+          "sequenceRef": "eat_soup",
+          "frequency": 0.3,
+          "posture": "both",
+          "location": "exterior",
+          "enabled": true,
+          "timeWindows": {
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      }
+    }
+  },
+  "npcs": {
+    "manicky": {
+      "displayName": "Manicky",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 18, 4": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "anruin": {
+      "displayName": "Anruin",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 17, 4": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dandera selaro": {
+      "displayName": "Dandera Selaro",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -2, 6": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "brynjolfr": {
+      "displayName": "Brynjolfr",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -19, 23": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_olje": {
+      "displayName": "Olje",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 0, -16": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m3_fothras_vorom": {
+      "displayName": "Fothras Vorom",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 9, -22": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_marcella": {
+      "displayName": "Marcella",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 12, 27": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_di'niah": {
+      "displayName": "Di'niah",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 17, 15": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m2_farvil madryen": {
+      "displayName": "Farvil Madryen",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 25, 1": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m2_ridar": {
+      "displayName": "Ridar",
+      "description": "Trades outdoors beside an anvil and a forge: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: 27, -5": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_forge"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sky_qre_dse1_lurohk": {
+      "displayName": "Lurohk gra-Nagazh",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -113, 12": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sky_xre_kw_iuleus": {
+      "displayName": "Iuleus Vancor",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -104, 5": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pc_m1_agrusbalgrius": {
+      "displayName": "Agrus Balgrius",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -120, -55": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pc_m1_worrina": {
+      "displayName": "Worrina Nine-Fingers",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -116, -55": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pc_m1_gulazugralurnakh": {
+      "displayName": "Gulazu gra-Lurnakh",
+      "description": "Trades outdoors beside an anvil: works there between customers.",
+      "worksOutdoors": true,
+      "cellEntries": {
+        "Exterior: -115, -53": [
+          {
+            "activities": {
+              "mode": "replace",
+              "pool": "outdoor_smith_anvil"
+            }
+          },
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "smith_sword",
+                    "smith_cuirass",
+                    "inspect_weapon",
+                    "polish_helmet",
+                    "eating_snack",
+                    "eat_soup"
+                  ]
+                },
+                "participate": {
+                  "allow": []
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

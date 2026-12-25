@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Pamuni Tunnel": {"exits": [
+        {"position": [-78.94, 3.6, -32.82]}
+    ]}
+  }
+}

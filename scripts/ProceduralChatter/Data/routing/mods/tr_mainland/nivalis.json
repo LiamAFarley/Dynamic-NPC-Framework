@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Nivalis, Icebreaker Keep": {"exits": [
+        {"position": [4352, 4160, 13376]}
+    ]},
+    "Nivalis, Icebreaker Keep: Curtain Wall": {"exits": [
+        {"position": [1952, 6208, 15392]}
+    ]},
+    "Nivalis, Icebreaker Keep: Mages Guild Outpost": {"exits": [
+        {"position": [3904, 3296, 14592]}
+    ]}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "npcs": {
+    "firewatch_blank": {
+      "displayName": "Ember Keep blank (shared blacklist)",
+      "description": "Shared blank for Ember Keep NPCs, inherited via \"inheritsNpcProfiles\": [\"firewatch_blank\"]. Turns every PC subsystem off: activity, sit, sleep, conversation (no walk, no initiate), schedule, and sequence (lead/participate off). Owner entries apply after this template, so replacing an NPC's inheritsNpcProfiles line with real entries overwrites the blank for that NPC.",
+      "entries": [
+        {
+          "systems": {
+            "activity": {
+              "enabled": false
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "schedule": {
+              "enabled": false
+            },
+            "sequence": {
+              "enabled": false,
+              "lead": false,
+              "participate": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

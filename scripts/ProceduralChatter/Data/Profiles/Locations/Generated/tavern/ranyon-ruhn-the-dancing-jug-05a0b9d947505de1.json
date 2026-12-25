@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_05a0b9d947505de1": {
+      "displayName": "Ranyon-ruhn, The Dancing Jug",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ranyon-ruhn, the dancing jug"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

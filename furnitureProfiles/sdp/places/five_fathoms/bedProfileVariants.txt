@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_com_furn_bunk_02	meshes/pc/f/pc_furn_com_bunk_02.nif	t_com_furn_bunk_02	sleep_bottom	180	7.783,-41.975,7	-90						Five Fathoms PC bunk bottom slot retained after explicit top/bottom split.	five_fathoms	Five Fathoms

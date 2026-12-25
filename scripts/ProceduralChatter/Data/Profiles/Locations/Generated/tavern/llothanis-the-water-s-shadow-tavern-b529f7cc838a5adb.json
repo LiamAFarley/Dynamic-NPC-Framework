@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b529f7cc838a5adb": {
+      "displayName": "Llothanis, The Water's Shadow Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "llothanis, the water's shadow tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

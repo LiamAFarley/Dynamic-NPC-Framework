@@ -1,0 +1,4796 @@
+{
+  "pools": {
+    "interior_class_alchemist": {
+      "entries": {
+        "cls_alchemist_compare_paper_book": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_alchemist_compare_paper_book",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "compare_paper_book",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_grind_mortar": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_alchemist_grind_mortar",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "grind_mortar",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_grind_reagents": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.35,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_alchemist_grind_reagents",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "grind_reagents",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_mix_potions": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_alchemist_mix_potions",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mix_potions",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_mortar_long": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_alchemist_mortar_long",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mortar_long",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_pour_potion": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.21,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_alchemist_pour_potion",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "pour_potion",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_alchemist_study_parchment": {
+          "class": [
+            "alchemist",
+            "alchemist service",
+            "apothecary",
+            "apothecary service",
+            "t_glb_apothecaryservice",
+            "healer",
+            "healer service",
+            "t_glb_healer",
+            "wise woman",
+            "wise woman service"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_alchemist_study_parchment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_parchment",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_cook": {
+      "entries": {
+        "cls_cook_cut_bread_table": {
+          "class": [
+            "t_glb_cook",
+            "t_glb_baker"
+          ],
+          "enabled": true,
+          "frequency": 0.32,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_cook_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "cut_bread_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_cook_stir_pot_counter": {
+          "class": [
+            "t_glb_cook",
+            "t_glb_baker"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_cook_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_cook_stir_pot_ingredients": {
+          "class": [
+            "t_glb_cook",
+            "t_glb_baker"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_cook_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_ingredients",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_enchanter": {
+      "entries": {
+        "cls_enchanter_enchant_item": {
+          "class": [
+            "enchanter",
+            "enchanter service"
+          ],
+          "enabled": true,
+          "frequency": 1.0,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_enchanter_enchant_item",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "enchant_item",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_enchanter_soul_gem_float": {
+          "class": [
+            "enchanter",
+            "enchanter service"
+          ],
+          "enabled": true,
+          "frequency": 1.2,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_enchanter_soul_gem_float",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "soul_gem_float",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_enchanter_study_spell_notes": {
+          "class": [
+            "enchanter",
+            "enchanter service"
+          ],
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_enchanter_study_spell_notes",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_spell_notes",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_household__house": {
+      "entries": {
+        "cls_household_clean_with_sponge": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "cls_household_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_household_sweep_and_wander": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "cls_household_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_mage": {
+      "entries": {
+        "cls_mage_consult_note": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_consult_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "consult_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_enchant_item": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_enchant_item",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "enchant_item",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_grind_mortar": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_grind_mortar",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "grind_mortar",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_grind_reagents": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.075,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_grind_reagents",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "grind_reagents",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_mix_potions": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_mix_potions",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mix_potions",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_mortar_long": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_mortar_long",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mortar_long",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_pour_potion": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.045,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_pour_potion",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "pour_potion",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_read_book": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_read_book",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "read_book",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_seal_letter": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.14,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "seal_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_stamp_paper": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "stamp_paper",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_study_spell_notes": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 1.2,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_mage_study_spell_notes",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_spell_notes",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_study_with_note": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_study_with_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "study_with_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_write_book_table": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_book_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_mage_write_letter": {
+          "class": [
+            "mage",
+            "mage service",
+            "sorcerer",
+            "sorcerer service",
+            "battlemage",
+            "battlemage service",
+            "nightblade",
+            "nightblade service",
+            "spellsword",
+            "witch",
+            "warlock",
+            "shaman",
+            "necromancer",
+            "witchhunter",
+            "mabrigash"
+          ],
+          "enabled": true,
+          "frequency": 0.14,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_mage_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_noble": {
+      "entries": {
+        "cls_noble_consult_note": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_consult_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "consult_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_count_coin_stack": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_count_coin_stack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_count_coins_purse": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.08,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_count_coins_purse",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_inspect_gem": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_inspect_gem",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_gem",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_inspect_item": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.08,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_inspect_item",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_item",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_read_book": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_read_book",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "read_book",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_seal_letter": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "seal_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_stamp_paper": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "stamp_paper",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_study_with_note": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_study_with_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "study_with_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_write_book_table": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_book_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_noble_write_letter": {
+          "class": [
+            "noble"
+          ],
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_noble_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_pilgrim__house": {
+      "entries": {
+        "cls_pilgrim_clean_with_sponge": {
+          "class": [
+            "pilgrim"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "cls_pilgrim_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_pilgrim_sweep_and_wander": {
+          "class": [
+            "pilgrim"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "cls_pilgrim_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_pilgrim__obj_pray_at_shrine": {
+      "entries": {
+        "cls_pilgrim_pray_at_shrine": {
+          "class": [
+            "pilgrim"
+          ],
+          "enabled": true,
+          "frequency": 1.6,
+          "group": "devotion",
+          "guard": false,
+          "id": "cls_pilgrim_pray_at_shrine",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "pray_at_shrine",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_priest": {
+      "entries": {
+        "cls_priest_read_scripture": {
+          "class": [
+            "priest",
+            "priest service",
+            "t_glb_priest",
+            "monk",
+            "monk service"
+          ],
+          "enabled": true,
+          "frequency": 1.2,
+          "group": "devotion",
+          "guard": false,
+          "id": "cls_priest_read_scripture",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "read_scripture",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_priest__obj_pray_at_shrine": {
+      "entries": {
+        "cls_priest_pray_at_shrine": {
+          "class": [
+            "priest",
+            "priest service",
+            "t_glb_priest",
+            "monk",
+            "monk service"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "devotion",
+          "guard": false,
+          "id": "cls_priest_pray_at_shrine",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "pray_at_shrine",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_rogue": {
+      "entries": {
+        "cls_rogue_coin_tricks": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_coin_tricks",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "coin_tricks",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_count_coin_stack": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.18,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_count_coin_stack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_count_coins_purse": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_count_coins_purse",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_dagger_trick": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_dagger_trick",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "dagger_trick",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_inspect_gem": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.18,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_inspect_gem",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_gem",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_inspect_item": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_inspect_item",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_item",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_rogue_stab_knife_table": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_rogue_stab_knife_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "stab_knife_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_scholar": {
+      "entries": {
+        "cls_scholar_compare_paper_book": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.32,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_compare_paper_book",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "compare_paper_book",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_consult_note": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_consult_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "consult_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_read_book": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_read_book",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "read_book",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_seal_letter": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.21,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "seal_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_stamp_paper": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.09,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "stamp_paper",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_study_parchment": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.48,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_study_parchment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_parchment",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_study_with_note": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_study_with_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "study_with_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_write_book_table": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.09,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_book_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_scholar_write_letter": {
+          "class": [
+            "savant",
+            "savant service",
+            "t_glb_savant",
+            "t_glb_scribe",
+            "bookseller",
+            "t_glb_bookseller",
+            "t_glb_barrister",
+            "journalist",
+            "t_glb_astrologer",
+            "t_glb_naturalist",
+            "guild guide"
+          ],
+          "enabled": true,
+          "frequency": 0.21,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_scholar_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_smith": {
+      "entries": {
+        "cls_smith_inspect_boot": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_smith_inspect_boot",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "inspect_boot",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_smith_inspect_weapon": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_smith_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_smith__helm": {
+      "entries": {
+        "cls_smith_helm_care": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_smith_helm_care",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "helm_care",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_trader": {
+      "entries": {
+        "cls_trader_compare_paper_book": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_compare_paper_book",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "compare_paper_book",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_count_coin_stack": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_count_coin_stack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_count_coins_purse": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_count_coins_purse",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_inspect_gem": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_inspect_gem",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_gem",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_inspect_item": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_inspect_item",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_item",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_seal_letter": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.14,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "seal_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_stamp_paper": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "stamp_paper",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_study_parchment": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_study_parchment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_parchment",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_write_book_table": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.06,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_book_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_trader_write_letter": {
+          "class": [
+            "trader",
+            "trader service",
+            "t_glb_trader",
+            "t_glb_traderservice",
+            "merchant",
+            "pawnbroker",
+            "clothier",
+            "t_glb_jeweler",
+            "t_glb_banker",
+            "t_glb_broker"
+          ],
+          "enabled": true,
+          "frequency": 0.14,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_trader_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "write_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_trainee__mat__obj_practice_on_mat": {
+      "entries": {
+        "cls_trainee_practice_on_mat": {
+          "class": [
+            "warrior",
+            "knight",
+            "crusader",
+            "barbarian",
+            "archer",
+            "scout",
+            "t_glb_scout",
+            "master-at-arms",
+            "drillmaster",
+            "drillmaster service",
+            "champion",
+            "buoyant armiger",
+            "sharpshooter",
+            "enforcer",
+            "spellsword",
+            "battlemage",
+            "battlemage service",
+            "noble",
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "training",
+          "guard": false,
+          "id": "cls_trainee_practice_on_mat",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "practice_on_mat",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_trainee__obj_practice_on_dummy": {
+      "entries": {
+        "cls_trainee_practice_on_dummy": {
+          "class": [
+            "warrior",
+            "knight",
+            "crusader",
+            "barbarian",
+            "archer",
+            "scout",
+            "t_glb_scout",
+            "master-at-arms",
+            "drillmaster",
+            "drillmaster service",
+            "champion",
+            "buoyant armiger",
+            "sharpshooter",
+            "enforcer",
+            "spellsword",
+            "battlemage",
+            "battlemage service",
+            "noble",
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "training",
+          "guard": false,
+          "id": "cls_trainee_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "practice_on_dummy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_warrior": {
+      "entries": {
+        "cls_warrior_inspect_weapon": {
+          "class": [
+            "warrior",
+            "knight",
+            "crusader",
+            "barbarian",
+            "archer",
+            "scout",
+            "t_glb_scout",
+            "master-at-arms",
+            "drillmaster",
+            "drillmaster service",
+            "champion",
+            "buoyant armiger",
+            "sharpshooter",
+            "enforcer",
+            "spellsword",
+            "battlemage",
+            "battlemage service"
+          ],
+          "enabled": true,
+          "frequency": 0.7,
+          "group": "quiet",
+          "guard": false,
+          "id": "cls_warrior_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "cls_warrior_remove_own_helmet": {
+          "class": [
+            "warrior",
+            "knight",
+            "crusader",
+            "barbarian",
+            "archer",
+            "scout",
+            "t_glb_scout",
+            "master-at-arms",
+            "drillmaster",
+            "drillmaster service",
+            "champion",
+            "buoyant armiger",
+            "sharpshooter",
+            "enforcer",
+            "spellsword",
+            "battlemage",
+            "battlemage service"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_warrior_remove_own_helmet",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "remove_own_helmet",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_class_warrior__helm": {
+      "entries": {
+        "cls_warrior_remove_own_helmet": {
+          "class": [
+            "warrior",
+            "knight",
+            "crusader",
+            "barbarian",
+            "archer",
+            "scout",
+            "t_glb_scout",
+            "master-at-arms",
+            "drillmaster",
+            "drillmaster service",
+            "champion",
+            "buoyant armiger",
+            "sharpshooter",
+            "enforcer",
+            "spellsword",
+            "battlemage",
+            "battlemage service"
+          ],
+          "enabled": true,
+          "frequency": 1.0,
+          "group": "craft",
+          "guard": false,
+          "id": "cls_warrior_remove_own_helmet",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "remove_own_helmet",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_generic": {
+      "entries": {
+        "eating_snack": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "meal",
+          "guard": false,
+          "id": "eating_snack",
+          "location": "both",
+          "posture": "both",
+          "sequenceRef": "eating_snack",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "gen_drink_tankard_table": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_drink_tankard_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_tankard_table",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "gen_drink_vessel": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_drink_vessel",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_vessel",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "gen_eat_meal": {
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_meal",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_meal",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "gen_eat_meat_fork": {
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_meat_fork",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_meat_fork",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "gen_eat_meat_fork_tankard": {
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_meat_fork_tankard",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_meat_fork_tankard",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "gen_eat_plate": {
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_plate",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_plate",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "gen_eat_soup": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_soup",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          }
+        },
+        "gen_eat_soup_table": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_soup_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          }
+        },
+        "gen_eat_soup_tankard": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "meal",
+          "guard": false,
+          "id": "gen_eat_soup_tankard",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_tankard",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_guard_duty": {
+      "entries": {
+        "grd_duty_inspect_weapon": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_duty_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "idle_guard_scan": {
+          "description": "Scan the area, turning the upper body left and right. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "duty",
+          "guard": true,
+          "id": "idle_guard_scan",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_guard_scan",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "morning": true,
+            "night": true
+          }
+        },
+        "idle_guard_shade_eyes": {
+          "description": "Shade the eyes with one hand and peer into the distance. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "duty",
+          "guard": true,
+          "id": "idle_guard_shade_eyes",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_guard_shade_eyes",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "morning": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_guard_duty__obj_practice_on_dummy": {
+      "entries": {
+        "grd_duty_practice_on_dummy": {
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_duty_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "practice_on_dummy",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "morning": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_guard_off": {
+      "entries": {
+        "grd_off_drink_tankard_table": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_drink_tankard_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_tankard_table",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_drink_vessel": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_drink_vessel",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "drink_vessel",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_eat_soup": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_eat_soup",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_eat_soup_table": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_eat_soup_table",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_table",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_eat_soup_tankard": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_eat_soup_tankard",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eat_soup_tankard",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_eating_snack": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_eating_snack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "eating_snack",
+          "timeWindows": {
+            "evening": true
+          }
+        },
+        "grd_off_remove_own_helmet": {
+          "enabled": true,
+          "frequency": 0.9,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_remove_own_helmet",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "remove_own_helmet",
+          "timeWindows": {
+            "evening": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_idles": {
+      "entries": {
+        "idle_beggar_plead": {
+          "class": [
+            "pauper",
+            "t_glb_pauper"
+          ],
+          "description": "Hunch and hold out a cupped hand, pleading. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_beggar_plead",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_beggar_plead"
+        },
+        "idle_beggar_shiver": {
+          "class": [
+            "pauper",
+            "t_glb_pauper"
+          ],
+          "description": "Hunch, shiver and hug the arms against the cold. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_beggar_shiver",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_beggar_shiver"
+        },
+        "idle_bored_sigh": {
+          "description": "Sigh, shrug and look down, bored. One of 3 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_bored_sigh",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_bored_sigh"
+        },
+        "idle_cold_hands": {
+          "description": "Blow into cupped hands and rub them together. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_cold_hands",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_cold_hands"
+        },
+        "idle_cough": {
+          "description": "Cough into a fist. One of 2 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_cough",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_cough"
+        },
+        "idle_noble_cuffs": {
+          "class": [
+            "noble"
+          ],
+          "description": "Adjust the cuffs of both sleeves. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_noble_cuffs",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_noble_cuffs"
+        },
+        "idle_noble_nails": {
+          "class": [
+            "noble"
+          ],
+          "description": "Look over the fingernails of one hand. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_noble_nails",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_noble_nails"
+        },
+        "idle_noble_ring": {
+          "class": [
+            "noble"
+          ],
+          "description": "Hold a hand out and admire a ring. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_noble_ring",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_noble_ring"
+        },
+        "idle_over_shoulder": {
+          "description": "Glance over a shoulder, then face forward again. One of 5 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_over_shoulder",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_over_shoulder"
+        },
+        "idle_rub_neck": {
+          "description": "Rub the back of the neck tiredly. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_rub_neck",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_rub_neck"
+        },
+        "idle_scratch_arm": {
+          "description": "Scratch a forearm, then let the arms hang. One of 3 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_scratch_arm",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_scratch_arm"
+        },
+        "idle_scratch_head": {
+          "description": "Scratch the back of the head with one hand. One of 3 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_scratch_head",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_scratch_head"
+        },
+        "idle_stroke_chin": {
+          "description": "Stroke the chin thoughtfully and nod. One of 3 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_stroke_chin",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_stroke_chin"
+        },
+        "idle_yawn": {
+          "description": "Yawn and cover the mouth with one hand. One of 1 variants at random (xpc_idle_pool).",
+          "enabled": true,
+          "frequency": 0.1,
+          "group": "idle",
+          "guard": false,
+          "id": "idle_yawn",
+          "location": "both",
+          "posture": "stand",
+          "sequenceRef": "idle_yawn"
+        },
+        "lean_at_counter": {
+          "enabled": true,
+          "frequency": 0.12,
+          "fromStanding": true,
+          "guard": false,
+          "id": "lean_at_counter",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "lean_at_counter"
+        },
+        "take_a_seat": {
+          "enabled": true,
+          "frequency": 0.2,
+          "fromStanding": true,
+          "guard": false,
+          "id": "take_a_seat",
+          "location": "interior",
+          "posture": "sit",
+          "sequenceRef": "take_a_seat"
+        }
+      },
+      "type": "activities"
+    },
+    "interior_role_bar_helper": {
+      "entries": {
+        "role_helper_clean_tankard": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "chore",
+          "guard": false,
+          "id": "role_helper_clean_tankard",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "clean_tankard"
+        },
+        "role_helper_clean_with_sponge": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "chore",
+          "guard": false,
+          "id": "role_helper_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true
+        },
+        "role_helper_cut_bread_table": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "craft",
+          "guard": false,
+          "id": "role_helper_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "cut_bread_table"
+        },
+        "role_helper_polish_tankard": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "chore",
+          "guard": false,
+          "id": "role_helper_polish_tankard",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "polish_tankard"
+        },
+        "role_helper_stir_pot_counter": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "craft",
+          "guard": false,
+          "id": "role_helper_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_counter"
+        },
+        "role_helper_stir_pot_ingredients": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "craft",
+          "guard": false,
+          "id": "role_helper_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_ingredients"
+        },
+        "role_helper_sweep_and_wander": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "chore",
+          "guard": false,
+          "id": "role_helper_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true
+        }
+      },
+      "type": "activities"
+    },
+    "interior_role_bar_helper__obj_wipe_counter": {
+      "entries": {
+        "role_helper_wipe_counter": {
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "chore",
+          "guard": false,
+          "id": "role_helper_wipe_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "wipe_counter"
+        }
+      },
+      "type": "activities"
+    },
+    "interior_role_noble": {
+      "entries": {
+        "role_noble_consult_note": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_consult_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "consult_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_count_coin_stack": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_count_coin_stack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_count_coins_purse": {
+          "enabled": true,
+          "frequency": 0.08,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_count_coins_purse",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_inspect_gem": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_inspect_gem",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_gem",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_inspect_item": {
+          "enabled": true,
+          "frequency": 0.08,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_inspect_item",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_item",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_read_book": {
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_read_book",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "read_book",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_seal_letter": {
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "seal_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_stamp_paper": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "stamp_paper",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_study_with_note": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_study_with_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "study_with_note",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_write_book_table": {
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_book_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_noble_write_letter": {
+          "enabled": true,
+          "frequency": 0.28,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_noble_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_letter",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_role_relieved_publican": {
+      "entries": {
+        "role_relieved_clean_with_sponge": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "chore",
+          "guard": false,
+          "id": "role_relieved_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "clean_with_sponge"
+        },
+        "role_relieved_compare_paper_book": {
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_compare_paper_book",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "compare_paper_book"
+        },
+        "role_relieved_consult_note": {
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_consult_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "consult_note"
+        },
+        "role_relieved_count_coin_stack": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_count_coin_stack",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack"
+        },
+        "role_relieved_count_coins_purse": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_count_coins_purse",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse"
+        },
+        "role_relieved_inspect_gem": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_inspect_gem",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_gem"
+        },
+        "role_relieved_inspect_item": {
+          "enabled": true,
+          "frequency": 0.16,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_inspect_item",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "inspect_item"
+        },
+        "role_relieved_read_book": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_read_book",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "read_book"
+        },
+        "role_relieved_seal_letter": {
+          "enabled": true,
+          "frequency": 0.175,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_seal_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "seal_letter"
+        },
+        "role_relieved_stamp_paper": {
+          "enabled": true,
+          "frequency": 0.075,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_stamp_paper",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "stamp_paper"
+        },
+        "role_relieved_study_parchment": {
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_study_parchment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "study_parchment"
+        },
+        "role_relieved_study_with_note": {
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_study_with_note",
+          "location": "interior",
+          "posture": "both",
+          "sequenceRef": "study_with_note"
+        },
+        "role_relieved_sweep_and_wander": {
+          "enabled": true,
+          "frequency": 0.25,
+          "group": "chore",
+          "guard": false,
+          "id": "role_relieved_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "sweep_and_wander"
+        },
+        "role_relieved_write_book_table": {
+          "enabled": true,
+          "frequency": 0.075,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_write_book_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_book_table"
+        },
+        "role_relieved_write_letter": {
+          "enabled": true,
+          "frequency": 0.175,
+          "group": "quiet",
+          "guard": false,
+          "id": "role_relieved_write_letter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "write_letter"
+        }
+      },
+      "type": "activities"
+    },
+    "interior_role_servant": {
+      "entries": {
+        "role_servant_clean_with_sponge": {
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "chore",
+          "guard": false,
+          "id": "role_servant_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_cut_bread_table": {
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "craft",
+          "guard": false,
+          "id": "role_servant_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "cut_bread_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_mend_garment": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "chore",
+          "guard": false,
+          "id": "role_servant_mend_garment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mend_garment",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_sew_at_seat": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "chore",
+          "guard": false,
+          "id": "role_servant_sew_at_seat",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "sew_at_seat",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_stir_pot_counter": {
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "role_servant_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_stir_pot_ingredients": {
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "role_servant_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_ingredients",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "role_servant_sweep_and_wander": {
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "chore",
+          "guard": false,
+          "id": "role_servant_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_bookish__obj_fetch_book_to_seat": {
+      "entries": {
+        "ven_bookish_fetch_book_to_seat": {
+          "enabled": true,
+          "excludeService": true,
+          "frequency": 1.0,
+          "group": "quiet",
+          "guard": false,
+          "id": "ven_bookish_fetch_book_to_seat",
+          "location": "interior",
+          "posture": "sit",
+          "sequenceRef": "fetch_book_to_seat",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_devotion__obj_pray_at_shrine": {
+      "entries": {
+        "ven_devotion_pray_at_shrine": {
+          "enabled": true,
+          "frequency": 0.35,
+          "group": "devotion",
+          "guard": false,
+          "id": "ven_devotion_pray_at_shrine",
+          "location": "interior",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "pray_at_shrine",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_egg_mine__obj_harvest_kwama_eggs": {
+      "entries": {
+        "ven_egg_mine_harvest_kwama_eggs": {
+          "class": [
+            "miner",
+            "t_glb_miner",
+            "ab_eggminer",
+            "slave"
+          ],
+          "enabled": true,
+          "frequency": 1.6,
+          "group": "place",
+          "guard": false,
+          "id": "ven_egg_mine_harvest_kwama_eggs",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "harvest_kwama_eggs",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_fighters_guild": {
+      "entries": {
+        "ven_fighters_guild_inspect_weapon": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.7,
+          "group": "quiet",
+          "guard": false,
+          "id": "ven_fighters_guild_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_fighters_guild__obj_practice_on_dummy": {
+      "entries": {
+        "ven_fighters_guild_practice_on_dummy": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "training",
+          "guard": false,
+          "id": "ven_fighters_guild_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "practice_on_dummy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_home": {
+      "entries": {
+        "ven_home_clean_with_sponge": {
+          "class": [
+            "slave"
+          ],
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_home_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_home_mend_garment": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_home_mend_garment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mend_garment",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_home_sew_at_seat": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_home_sew_at_seat",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "sew_at_seat",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_home_sweep_and_wander": {
+          "class": [
+            "slave"
+          ],
+          "enabled": true,
+          "frequency": 0.5,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_home_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_home_cooking": {
+      "entries": {
+        "ven_home_cooking_cut_bread_table": {
+          "enabled": true,
+          "excludeClass": [
+            "noble"
+          ],
+          "frequency": 0.2,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_home_cooking_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "cut_bread_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_home_cooking_stir_pot_counter": {
+          "enabled": true,
+          "excludeClass": [
+            "noble"
+          ],
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_home_cooking_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_home_cooking_stir_pot_ingredients": {
+          "enabled": true,
+          "excludeClass": [
+            "noble"
+          ],
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_home_cooking_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_ingredients",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_knife_table__obj_knife_game": {
+      "entries": {
+        "ven_knife_table_knife_game": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "faction": [
+            "thieves guild",
+            "t_cyr_thievesguild",
+            "t_sky_thievesguild",
+            "camonna tong"
+          ],
+          "frequency": 0.5,
+          "group": "place",
+          "guard": false,
+          "id": "ven_knife_table_knife_game",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "knife_game",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_manor_cooking": {
+      "entries": {
+        "ven_manor_cooking_cut_bread_table": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_manor_cooking_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "cut_bread_table",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_manor_cooking_stir_pot_counter": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_manor_cooking_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_manor_cooking_stir_pot_ingredients": {
+          "class": [
+            "commoner",
+            "t_glb_commoner",
+            "pauper",
+            "t_glb_pauper",
+            "farmer",
+            "caretaker",
+            "t_glb_cook",
+            "t_glb_baker",
+            "herder",
+            "hunter",
+            "t_glb_fisherman",
+            "t_glb_dockworker",
+            "gardener",
+            "t_glb_ratcatcher",
+            "t_mw_catcatcher",
+            "t_glb_potter",
+            "t_glb_carpenter",
+            "t_glb_fletcher",
+            "t_glb_artist",
+            "t_glb_sailor"
+          ],
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "craft",
+          "guard": false,
+          "id": "ven_manor_cooking_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "stir_pot_ingredients",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_mending_shop": {
+      "entries": {
+        "ven_mending_shop_mend_garment": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_mending_shop_mend_garment",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "mend_garment",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_mending_shop_sew_at_seat": {
+          "enabled": true,
+          "frequency": 0.24,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_mending_shop_sew_at_seat",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "residentOnly": true,
+          "sequenceRef": "sew_at_seat",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_mine__obj_mine_ore_vein": {
+      "entries": {
+        "ven_mine_mine_ore_vein": {
+          "class": [
+            "miner",
+            "t_glb_miner",
+            "ab_eggminer",
+            "slave"
+          ],
+          "enabled": true,
+          "frequency": 1.6,
+          "group": "place",
+          "guard": false,
+          "id": "ven_mine_mine_ore_vein",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "mine_ore_vein",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_morag_tong": {
+      "entries": {
+        "ven_morag_tong_inspect_weapon": {
+          "class": [
+            "agent",
+            "assassin",
+            "assassin service",
+            "monk",
+            "monk service"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "quiet",
+          "guard": false,
+          "id": "ven_morag_tong_inspect_weapon",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "inspect_weapon",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_morag_tong__obj_practice_on_dummy": {
+      "entries": {
+        "ven_morag_tong_practice_on_dummy": {
+          "class": [
+            "agent",
+            "assassin",
+            "assassin service",
+            "monk",
+            "monk service"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "training",
+          "guard": false,
+          "id": "ven_morag_tong_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "practice_on_dummy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_shop_upkeep": {
+      "entries": {
+        "ven_shop_upkeep_clean_with_sponge": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_shop_upkeep_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true
+        },
+        "ven_shop_upkeep_sweep_and_wander": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "chore",
+          "guard": false,
+          "id": "ven_shop_upkeep_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_slave_quarters": {
+      "entries": {
+        "ven_slave_quarters_sit_on_floor": {
+          "class": [
+            "slave"
+          ],
+          "enabled": true,
+          "frequency": 1.0,
+          "group": "place",
+          "guard": false,
+          "id": "ven_slave_quarters_sit_on_floor",
+          "location": "interior",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sit_on_floor",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_smithy__obj_forge_bellows": {
+      "entries": {
+        "ven_smithy_forge_bellows": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.18,
+          "group": "place",
+          "guard": false,
+          "id": "ven_smithy_forge_bellows",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "forge_bellows",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_smithy__obj_forge_heat_sword": {
+      "entries": {
+        "ven_smithy_forge_heat_sword": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.18,
+          "group": "place",
+          "guard": false,
+          "id": "ven_smithy_forge_heat_sword",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "forge_heat_sword",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_smithy__obj_forge_poker": {
+      "entries": {
+        "ven_smithy_forge_poker": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.12,
+          "group": "place",
+          "guard": false,
+          "id": "ven_smithy_forge_poker",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "forge_poker",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_smithy__obj_smith_cuirass": {
+      "entries": {
+        "ven_smithy_smith_cuirass": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "place",
+          "guard": false,
+          "id": "ven_smithy_smith_cuirass",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "smith_cuirass",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_smithy__obj_smith_sword": {
+      "entries": {
+        "ven_smithy_smith_sword": {
+          "class": [
+            "smith"
+          ],
+          "enabled": true,
+          "frequency": 0.42,
+          "group": "place",
+          "guard": false,
+          "id": "ven_smithy_smith_sword",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "smith_sword",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_tavern": {
+      "entries": {
+        "ven_tavern_clean_tankard": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_clean_tankard",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "clean_tankard",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "ven_tavern_clean_with_sponge": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_clean_with_sponge",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "clean_with_sponge",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_tavern_count_coin_stack": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_count_coin_stack",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "count_coin_stack",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "ven_tavern_count_coins_purse": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_count_coins_purse",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "count_coins_purse",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "ven_tavern_cut_bread_table": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.2,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_cut_bread_table",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "cut_bread_table",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_tavern_polish_tankard": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_polish_tankard",
+          "location": "interior",
+          "meets": "work",
+          "posture": "both",
+          "sequenceRef": "polish_tankard",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        },
+        "ven_tavern_stir_pot_counter": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_stir_pot_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "stir_pot_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_tavern_stir_pot_ingredients": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.15,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_stir_pot_ingredients",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "stir_pot_ingredients",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "ven_tavern_sweep_and_wander": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_sweep_and_wander",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "sweep_and_wander",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_tavern__obj_wipe_counter": {
+      "entries": {
+        "ven_tavern_wipe_counter": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_wipe_counter",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "sequenceRef": "wipe_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_temple": {
+      "entries": {
+        "ven_temple_swing_censer": {
+          "class": [
+            "priest",
+            "priest service",
+            "t_glb_priest"
+          ],
+          "enabled": true,
+          "frequency": 0.6,
+          "group": "devotion",
+          "guard": false,
+          "id": "ven_temple_swing_censer",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "swing_censer",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_temple_devotions__obj_pray_at_shrine": {
+      "entries": {
+        "ven_temple_devotions_pray_at_shrine": {
+          "enabled": true,
+          "frequency": 1.6,
+          "group": "devotion",
+          "guard": false,
+          "id": "ven_temple_devotions_pray_at_shrine",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "pray_at_shrine",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_thieves_guild__obj_pick_chest_lock": {
+      "entries": {
+        "ven_thieves_guild_pick_chest_lock": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "place",
+          "guard": false,
+          "id": "ven_thieves_guild_pick_chest_lock",
+          "location": "interior",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "pick_chest_lock",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_thieves_guild__obj_practice_on_dummy": {
+      "entries": {
+        "ven_thieves_guild_practice_on_dummy": {
+          "class": [
+            "thief",
+            "thief service",
+            "rogue",
+            "agent",
+            "assassin",
+            "assassin service",
+            "acrobat",
+            "smuggler",
+            "enforcer"
+          ],
+          "enabled": true,
+          "frequency": 0.8,
+          "group": "training",
+          "guard": false,
+          "id": "ven_thieves_guild_practice_on_dummy",
+          "location": "interior",
+          "meets": "work",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "practice_on_dummy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_venue_yurt": {
+      "entries": {
+        "ven_yurt_sit_on_floor": {
+          "enabled": true,
+          "frequency": 1.2,
+          "group": "place",
+          "guard": false,
+          "id": "ven_yurt_sit_on_floor",
+          "location": "interior",
+          "posture": "stand",
+          "residentOnly": true,
+          "sequenceRef": "sit_on_floor",
+          "timeWindows": {
+            "afternoon": true,
+            "dawn": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_visitor_market": {
+      "entries": {
+        "vis_market_market_browse_buy": {
+          "enabled": true,
+          "frequency": 0.54,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_market_market_browse_buy",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "market_browse_buy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_market_market_counter_buy": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_market_market_counter_buy",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "market_counter_buy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_market_market_inspect": {
+          "enabled": true,
+          "frequency": 0.45,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_market_market_inspect",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "market_inspect",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_market_market_request_handoff": {
+          "enabled": true,
+          "frequency": 0.45,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_market_market_request_handoff",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "market_request_handoff",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_visitor_store": {
+      "entries": {
+        "vis_store_store_browse_buy": {
+          "enabled": true,
+          "frequency": 0.54,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_store_store_browse_buy",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "store_browse_buy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_store_store_counter_buy": {
+          "enabled": true,
+          "frequency": 0.36,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_store_store_counter_buy",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "store_counter_buy",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_store_store_inspect": {
+          "enabled": true,
+          "frequency": 0.45,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_store_store_inspect",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "store_inspect",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        },
+        "vis_store_store_request_handoff": {
+          "enabled": true,
+          "frequency": 0.45,
+          "group": "shop",
+          "guard": false,
+          "id": "vis_store_store_request_handoff",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "store_request_handoff",
+          "standUp": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "morning": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_visitor_temple__obj_pray_at_shrine": {
+      "entries": {
+        "vis_temple_pray_at_shrine": {
+          "enabled": true,
+          "frequency": 1.4,
+          "group": "devotion",
+          "guard": false,
+          "id": "vis_temple_pray_at_shrine",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "pray_at_shrine",
+          "standUp": true
+        }
+      },
+      "type": "activities"
+    }
+  },
+  "visitors": {
+    "any": {
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_idles"
+          }
+        }
+      ]
+    },
+    "evening": {
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ]
+    },
+    "service": {
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": {}
+          }
+        }
+      ]
+    },
+    "shelter": {
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        }
+      ]
+    },
+    "shop": {
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_visitor_store"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "systems": {
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

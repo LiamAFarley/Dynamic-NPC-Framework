@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_62eedf6bdd3f7c93": {
+      "displayName": "Ald-ruhn, Ald Skar Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, ald skar inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

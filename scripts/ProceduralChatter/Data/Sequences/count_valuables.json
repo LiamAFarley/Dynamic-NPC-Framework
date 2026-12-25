@@ -1,0 +1,60 @@
+{
+  "count_valuables": {
+    "schemaVersion": 1,
+    "excludeBeast": true,
+    "description": "Inspect a gem in hand until the schedule block ends (Daily Chores jewelcheck_dc).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "gem": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_JewelDiamond.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_gem",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "gem",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "jewelcheck_dc",
+        "loops": 4,
+        "mask": 6,
+        "forceLoop": true,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_gem",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "gem",
+        "clearStep": "take_gem",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

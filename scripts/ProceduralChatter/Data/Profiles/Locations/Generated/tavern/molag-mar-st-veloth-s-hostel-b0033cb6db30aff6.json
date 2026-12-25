@@ -1,0 +1,14 @@
+{
+  "locations": {
+    "general_tavern_b0033cb6db30aff6": {
+      "displayName": "Molag Mar, St. Veloth's Hostel",
+      "entries": [],
+      "match": {
+        "cells": [
+          "molag mar, st. veloth's hostel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

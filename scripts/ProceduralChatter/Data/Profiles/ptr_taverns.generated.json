@@ -1,0 +1,37 @@
+{
+  "locations": {
+    "Anvil, The Anchor's Rest": {
+      "type": "tavern"
+    },
+    "Dragonstar West, Dragon Fountain Inn": {
+      "type": "tavern"
+    },
+    "Aimrah, The Sailors' Inn": {
+      "type": "tavern"
+    },
+    "Arvud, Lucky Shalaasa's Caravanserai": {
+      "type": "tavern"
+    },
+    "Narsis, The Rigged Challenge": {
+      "type": "tavern"
+    },
+    "Narsis, The Fortuna": {
+      "type": "tavern"
+    },
+    "Narsis, Fighting Chance": {
+      "type": "tavern"
+    },
+    "Shipal-Sharai, Sapphire Slouch Cornerclub": {
+      "type": "tavern"
+    },
+    "Ald Marak, Elval Tradehouse": {
+      "type": "tavern"
+    },
+    "Narsis, The Last Drop": {
+      "type": "tavern"
+    },
+    "Septim's Gate Pass, Scent of Niben": {
+      "type": "tavern"
+    }
+  }
+}

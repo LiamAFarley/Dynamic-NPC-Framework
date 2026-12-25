@@ -1,0 +1,55 @@
+{
+  "duchess_reading": {
+    "schemaVersion": 1,
+    "posture": "both",
+    "description": "Duchess Jandacia reads in her chambers: book in hand, masked red1 over the ordinary seated loop, until the schedule block ends.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "cleanupEquipment": [
+      "am_book"
+    ],
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "book_up",
+        "role": "subject",
+        "action": "prop.equip",
+        "recordId": "am_book",
+        "count": 1,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "read",
+        "role": "subject",
+        "action": "animate",
+        "animation": "reading1",
+        "loops": 5,
+        "mask": 14,
+        "forceLoop": true,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "book_down",
+        "role": "subject",
+        "action": "prop.unequip",
+        "recordId": "am_book",
+        "count": 1,
+        "timeout": 10,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

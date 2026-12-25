@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_35891665b56e1457": {
+      "displayName": "Charach, Old Seawater Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, old seawater inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

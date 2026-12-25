@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d9d49f2e6e4c6679": {
+      "displayName": "Anvil, All Flags Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, all flags inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

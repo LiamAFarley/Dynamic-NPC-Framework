@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_2b4b4dcb58ec2eea": {
+      "displayName": "Nivalis, The Black Ogre Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nivalis, the black ogre tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

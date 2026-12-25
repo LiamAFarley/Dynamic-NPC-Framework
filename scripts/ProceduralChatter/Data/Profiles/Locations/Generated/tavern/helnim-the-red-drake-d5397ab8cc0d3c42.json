@@ -1,0 +1,55 @@
+{
+  "locations": {
+    "general_tavern_d5397ab8cc0d3c42": {
+      "displayName": "Helnim, The Red Drake",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "helnim, the red drake"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  },
+  "npcs": {
+    "tr_m2_temis lorthus_d": {
+      "cellEntries": {
+        "helnim, the red drake": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                },
+                "participate": {
+                  "deny": [
+                    "tavern_round_have_drink",
+                    "tavern_round_have_food",
+                    "tavern_round_have_meal"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_cb380934bf44c23d": {
+      "displayName": "Sailen, The Toiling Guar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sailen, the toiling guar"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

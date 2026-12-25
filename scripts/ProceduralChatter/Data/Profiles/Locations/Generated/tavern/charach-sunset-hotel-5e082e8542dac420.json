@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_5e082e8542dac420": {
+      "displayName": "Charach, Sunset Hotel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, sunset hotel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

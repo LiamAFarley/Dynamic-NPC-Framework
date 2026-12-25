@@ -1,0 +1,25 @@
+{
+  "npcs": {
+    "tr_m7_salira proculla": {
+      "displayName": "Salira Proculla",
+      "description": "Narsis, Foreign Quarter. Native to a second-floor patio (grid 7,-52, z 2863) with no navmesh path to the street, so a schedule walk from it can never reach a door. Schedule off (no generated schedule) until a profile can route her through an interior; conversation, activity and sitting stay on for the patio; sleep and sequences stay off.",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "sequence": {
+              "enabled": false,
+              "lead": false,
+              "participate": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

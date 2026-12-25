@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_7d9b4add5767e7d4": {
+      "displayName": "Nan Iban, The Emerald Haven Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nan iban, the emerald haven inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

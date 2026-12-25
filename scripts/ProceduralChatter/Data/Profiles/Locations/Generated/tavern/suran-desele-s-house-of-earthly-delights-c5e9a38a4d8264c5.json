@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_c5e9a38a4d8264c5": {
+      "displayName": "Suran, Desele's House of Earthly Delights",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "helviane desele",
+      "match": {
+        "cells": [
+          "suran, desele's house of earthly delights"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

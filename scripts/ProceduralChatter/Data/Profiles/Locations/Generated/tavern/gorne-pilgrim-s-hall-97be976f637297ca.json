@@ -1,0 +1,21 @@
+{
+  "locations": {
+    "general_tavern_97be976f637297ca": {
+      "displayName": "Gorne, Pilgrim's Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_meals"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gorne, pilgrim's hall"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

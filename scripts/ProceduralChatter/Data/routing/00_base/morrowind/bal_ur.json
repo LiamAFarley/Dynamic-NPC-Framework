@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Bal Ur, Shrine": {"exits": [
+        {"position": [1840, 3324, -92]}
+    ]}
+  }
+}

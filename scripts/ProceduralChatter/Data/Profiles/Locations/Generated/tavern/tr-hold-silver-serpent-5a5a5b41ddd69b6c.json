@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_5a5a5b41ddd69b6c": {
+      "displayName": "TR_HOLD_Silver Serpent",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tr_hold_silver serpent"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

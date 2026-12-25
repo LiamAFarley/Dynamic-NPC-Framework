@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_2b6be4e74b7172ab": {
+      "displayName": "The Grey Lodge",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "the grey lodge"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

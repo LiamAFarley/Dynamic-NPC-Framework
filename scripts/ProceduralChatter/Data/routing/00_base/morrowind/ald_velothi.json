@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Ald Velothi, Outpost": {"exits": [
+        {"position": [768, -672, 32]},
+        {"position": [0, -160, 32]}
+    ]}
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "inspect_cuirass": {
+    "schemaVersion": 1,
+    "tags": [
+      "gear"
+    ],
+    "posture": "both",
+    "description": "Bounded cuirass inspection: lifts a cuirass with both hands, turns it over for two passes and puts it away. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "cuirass": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_iron_cuirass_inspect.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "cuirass",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_inspect_cuirass_reach",
+            "mask": 14,
+            "loops": 0,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_cuirass_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "cuirass",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_cuirass_inspect",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 16
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_cuirass_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "cuirass"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_cuirass_back",
+            "mask": 14,
+            "loops": 0,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "inspect_helm": {
+    "schemaVersion": 1,
+    "tags": [
+      "gear"
+    ],
+    "posture": "both",
+    "description": "Bounded helmet inspection: lifts a helmet in the right hand, turns it over for two passes and puts it away. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "helm": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "meshes": [
+          "meshes/a/a_iron_helm_01.nif",
+          "meshes/dailytasks/AM_HelmPolish.nif",
+          "meshes/dailytasks/AM_HelmPolishIron.nif"
+        ],
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshTransforms": {
+          "meshes/a/a_iron_helm_01.nif": {
+            "translation": [
+              -0.727455,
+              7.259027,
+              2.027649
+            ],
+            "rotation": [
+              -18.067708,
+              -49.431367,
+              -67.254755
+            ],
+            "scale": 1.000002
+          }
+        }
+      }
+    },
+    "steps": [
+      {
+        "id": "helm",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_reach",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_lift",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "helm",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_inspect",
+            "loops": 1,
+            "mask": 10,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_lower",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "helm"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_back",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "inspect_boot": {
+    "schemaVersion": 1,
+    "tags": [
+      "gear"
+    ],
+    "posture": "both",
+    "description": "Bounded boot inspection: lifts an iron boot in the right hand, turns it over for two passes and puts it away (pc_inspect_boot_r). No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "boot": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_iron_boot_inspect.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "boot",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_inspect_boot_r_reach",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_boot_r_lift",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "boot",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_boot_r_inspect",
+            "loops": 1,
+            "mask": 10,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_boot_r_lower",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "boot"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_boot_r_back",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

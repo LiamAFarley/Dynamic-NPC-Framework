@@ -1,0 +1,551 @@
+{
+ "meshes/a/a_almindoril_helmet.nif": {
+  "mesh": "meshes/a/a_almindoril_helmet.nif"
+ },
+ "meshes/a/a_bonemold_armun_an_helm.nif": {
+  "mesh": "meshes/a/a_bonemold_armun_an_helm.nif"
+ },
+ "meshes/a/a_bonemold_chuzei_helmet.nif": {
+  "mesh": "meshes/ProceduralChatter/pc_b_helm_bonemold_chuzei_helmet.nif"
+ },
+ "meshes/a/a_bonemold_gah_julan_h.nif": {
+  "mesh": "meshes/a/a_bonemold_gah_julan_h.nif"
+ },
+ "meshes/a/a_bonemold_helmet.nif": {
+  "mesh": "meshes/a/a_bonemold_helmet.nif"
+ },
+ "meshes/a/a_cephalopod_helm.nif": {
+  "mesh": "meshes/a/a_cephalopod_helm.nif"
+ },
+ "meshes/a/a_daedric_fountain_h.nif": {
+  "mesh": "meshes/a/a_daedric_fountain_h.nif"
+ },
+ "meshes/a/a_daedric_god_h.nif": {
+  "mesh": "meshes/a/a_daedric_god_h.nif"
+ },
+ "meshes/a/a_daedric_terrifying_h.nif": {
+  "mesh": "meshes/a/a_daedric_terrifying_h.nif"
+ },
+ "meshes/a/a_darkbrotherhood_helmet.nif": {
+  "mesh": "meshes/a/a_darkbrotherhood_helmet.nif"
+ },
+ "meshes/a/a_dustadept_helm.nif": {
+  "mesh": "meshes/a/a_dustadept_helm.nif"
+ },
+ "meshes/a/a_dwemer_helmet.nif": {
+  "mesh": "meshes/a/a_dwemer_helmet.nif"
+ },
+ "meshes/a/a_ebony_helmet.nif": {
+  "mesh": "meshes/a/a_ebony_helmet.nif"
+ },
+ "meshes/a/a_goldarmor_f_h.nif": {
+  "mesh": "meshes/a/a_goldarmor_f_h.nif"
+ },
+ "meshes/a/a_helsethguard_helm.nif": {
+  "mesh": "meshes/a/a_helsethguard_helm.nif"
+ },
+ "meshes/a/a_indoril_m_helmet.nif": {
+  "mesh": "meshes/a/a_indoril_m_helmet.nif"
+ },
+ "meshes/a/a_iron_helm_01.nif": {
+  "mesh": "meshes/a/a_iron_helm_01.nif"
+ },
+ "meshes/a/a_m_chitin_helmet.nif": {
+  "mesh": "meshes/a/a_m_chitin_helmet.nif"
+ },
+ "meshes/a/a_masque_clavicus_vile.nif": {
+  "mesh": "meshes/a/a_masque_clavicus_vile.nif"
+ },
+ "meshes/a/a_molecrab_helm.nif": {
+  "mesh": "meshes/a/a_molecrab_helm.nif"
+ },
+ "meshes/a/a_moragtong_helm.nif": {
+  "mesh": "meshes/a/a_moragtong_helm.nif"
+ },
+ "meshes/a/a_netch_boiled_helm.nif": {
+  "mesh": "meshes/a/a_netch_boiled_helm.nif"
+ },
+ "meshes/a/a_nordiciron_helm.nif": {
+  "mesh": "meshes/a/a_nordiciron_helm.nif"
+ },
+ "meshes/a/a_orcish_helmet.nif": {
+  "mesh": "meshes/a/a_orcish_helmet.nif"
+ },
+ "meshes/a/a_redoranmaster_h.nif": {
+  "mesh": "meshes/a/a_redoranmaster_h.nif"
+ },
+ "meshes/a/a_steel_helmet.nif": {
+  "mesh": "meshes/a/a_steel_helmet.nif"
+ },
+ "meshes/a/a_watchmanshelm.nif": {
+  "mesh": "meshes/a/a_watchmanshelm.nif"
+ },
+ "meshes/a/ba/ba_helmet.nif": {
+  "mesh": "meshes/a/ba/ba_helmet.nif"
+ },
+ "meshes/frummyonda/dwemer_miter_b.nif": {
+  "mesh": "meshes/frummyonda/dwemer_miter_b.nif"
+ },
+ "meshes/hf/a/hf_a_iron_helm_1.nif": {
+  "mesh": "meshes/hf/a/hf_a_iron_helm_1.nif"
+ },
+ "meshes/hf/a/hf_a_lamellar_helm.nif": {
+  "mesh": "meshes/hf/a/hf_a_lamellar_helm.nif"
+ },
+ "meshes/hf/a/hf_a_rourken_helm.nif": {
+  "mesh": "meshes/hf/a/hf_a_rourken_helm.nif"
+ },
+ "meshes/hf/a/hf_a_steel_helm_gnd_1.nif": {
+  "mesh": "meshes/hf/a/hf_a_steel_helm_1.nif"
+ },
+ "meshes/hr/a/hr_a_adamant_helm.nif": {
+  "mesh": "meshes/hr/a/hr_a_adamant_helm.nif"
+ },
+ "meshes/hr/a/hr_mithril_helm.nif": {
+  "mesh": "meshes/hr/a/hr_mithril_helm.nif"
+ },
+ "meshes/hr/a/hr_mithril_helm_knight.nif": {
+  "mesh": "meshes/hr/a/hr_mithril_helm_knight.nif"
+ },
+ "meshes/oaab/a/a_dust_helm_gnd.nif": {
+  "mesh": "meshes/oaab/a/a_dust_helm_gnd.nif",
+  "offset": [
+   0.0,
+   3.1,
+   -8.4
+  ]
+ },
+ "meshes/oaab/a/a_steel_helm_gnd.nif": {
+  "mesh": "meshes/oaab/a/a_steel_helm_gnd.nif",
+  "offset": [
+   -0.0,
+   0.1,
+   -8.1
+  ]
+ },
+ "meshes/oaab/a/bug_bl_helm_01.nif": {
+  "mesh": "meshes/oaab/a/bug_bl_helm_01.nif"
+ },
+ "meshes/oaab/a/bug_gr_helm_01.nif": {
+  "mesh": "meshes/oaab/a/bug_gr_helm_01.nif"
+ },
+ "meshes/oaab/a/chitinhelmscout_g.nif": {
+  "mesh": "meshes/oaab/a/chitinhelmscout.nif"
+ },
+ "meshes/oaab/a/chitinhlahelm01_g.nif": {
+  "mesh": "meshes/oaab/a/chitinhlahelm01_g.nif",
+  "offset": [
+   -0.2,
+   1.8,
+   -2.4
+  ]
+ },
+ "meshes/oaab/a/chitinredhelm01_g.nif": {
+  "mesh": "meshes/oaab/a/chitinredhelm01.nif"
+ },
+ "meshes/oaab/a/chitintelhelm01_g.nif": {
+  "mesh": "meshes/oaab/a/chitintelhelm01_g.nif",
+  "offset": [
+   0.0,
+   3.3,
+   -3.2
+  ]
+ },
+ "meshes/oaab/a/daehelmazura.nif": {
+  "mesh": "meshes/oaab/a/daehelmazura.nif"
+ },
+ "meshes/oaab/a/daehelmdagon.nif": {
+  "mesh": "meshes/oaab/a/daehelmdagon.nif"
+ },
+ "meshes/oaab/a/daehelmmolag.nif": {
+  "mesh": "meshes/oaab/a/daehelmmolag.nif"
+ },
+ "meshes/oaab/a/daehelmsheog.nif": {
+  "mesh": "meshes/oaab/a/daehelmsheog.nif"
+ },
+ "meshes/oaab/a/de_iron_helm.nif": {
+  "mesh": "meshes/oaab/a/de_iron_helm.nif"
+ },
+ "meshes/oaab/a/dreughhelmclose.nif": {
+  "mesh": "meshes/oaab/a/dreughhelmclose.nif"
+ },
+ "meshes/oaab/a/glasshelmclosegnd.nif": {
+  "mesh": "meshes/oaab/a/glasshelmclose.nif"
+ },
+ "meshes/oaab/a/irondehelmthug_g.nif": {
+  "mesh": "meshes/oaab/a/irondehelmthug.nif"
+ },
+ "meshes/oaab/a/lightbonem_hr.nif": {
+  "mesh": "meshes/oaab/a/lightbonem_hd.nif"
+ },
+ "meshes/oaab/a/miner_mask_gnd.nif": {
+  "mesh": "meshes/oaab/a/miner_mask.nif"
+ },
+ "meshes/oaab/a/moragtonghelm01_g.nif": {
+  "mesh": "meshes/oaab/a/moragtonghelm01.nif"
+ },
+ "meshes/oaab/a/moragtonghelm02_g.nif": {
+  "mesh": "meshes/oaab/a/moragtonghelm02_g.nif",
+  "offset": [
+   1.0,
+   1.6,
+   -0.3
+  ]
+ },
+ "meshes/oaab/a/moragtonghelm03_g.nif": {
+  "mesh": "meshes/oaab/a/moragtonghelm03.nif"
+ },
+ "meshes/oaab/a/moragtonghelm04_g.nif": {
+  "mesh": "meshes/oaab/a/moragtonghelm04.nif"
+ },
+ "meshes/pc/a/pc_a_cololam_helm.nif": {
+  "mesh": "meshes/pc/a/pc_a_cololam_helm.nif"
+ },
+ "meshes/pc/a/pc_a_cololam_helm_f.nif": {
+  "mesh": "meshes/pc/a/pc_a_cololam_helm_f.nif"
+ },
+ "meshes/pc/a/pc_a_cololam_helm_m.nif": {
+  "mesh": "meshes/pc/a/pc_a_cololam_helm_m.nif"
+ },
+ "meshes/pc/a/pc_a_colostl_02_h1g.nif": {
+  "mesh": "meshes/pc/a/pc_a_colostl_02_h1g.nif",
+  "offset": [
+   -0.0,
+   -1.6,
+   -17.6
+  ]
+ },
+ "meshes/pc/a/pc_a_colostl_02_h2g.nif": {
+  "mesh": "meshes/pc/a/pc_a_colostl_02_h2g.nif",
+  "offset": [
+   -0.0,
+   -1.9,
+   -12.6
+  ]
+ },
+ "meshes/pc/a/pc_a_colostl_03_hg.nif": {
+  "mesh": "meshes/pc/a/pc_a_colostl_03_hg.nif",
+  "offset": [
+   -0.0,
+   0.1,
+   -12.0
+  ]
+ },
+ "meshes/pc/a/pc_a_dae_helm_hd.nif": {
+  "mesh": "meshes/pc/a/pc_a_dae_helm_hd.nif"
+ },
+ "meshes/pc/a/pc_a_dreugh_helm_c.nif": {
+  "mesh": "meshes/pc/a/pc_a_dreugh_helm_c.nif"
+ },
+ "meshes/pc/a/pc_a_imp_mnauthelm_01.nif": {
+  "mesh": "meshes/pc/a/pc_a_imp_mnauthelm_01.nif"
+ },
+ "meshes/pc/a/pc_a_impebon_helm_02b.nif": {
+  "mesh": "meshes/pc/a/pc_a_impebon_helm_02b.nif"
+ },
+ "meshes/pc/a/pc_a_impebon_helm_03b.nif": {
+  "mesh": "meshes/pc/a/pc_a_impebon_helm_03b.nif"
+ },
+ "meshes/pc/a/pc_a_mananaut_helm.nif": {
+  "mesh": "meshes/pc/a/pc_a_mananaut_helm.nif"
+ },
+ "meshes/pc/a/pc_a_mothherder_helmet.nif": {
+  "mesh": "meshes/pc/a/pc_a_mothherder_helmet.nif"
+ },
+ "meshes/pc/a/pc_a_n_bronze_helm.nif": {
+  "mesh": "meshes/pc/a/pc_a_n_bronze_helm.nif"
+ },
+ "meshes/pc/a/pc_a_silver_mask.nif": {
+  "mesh": "meshes/pc/a/pc_a_silver_mask.nif"
+ },
+ "meshes/pc/a/pc_iron_helmet_02.nif": {
+  "mesh": "meshes/pc/a/pc_iron_helmet_02.nif"
+ },
+ "meshes/pc/a/pc_iron_helmet_03.nif": {
+  "mesh": "meshes/pc/a/pc_iron_helmet_03.nif"
+ },
+ "meshes/pi/a/pi_q_chitin_helm.nif": {
+  "mesh": "meshes/pi/a/pi_q_chitin_helm.nif"
+ },
+ "meshes/rv/dwemscr_helm.nif": {
+  "mesh": "meshes/rv/dwemscr_helm.nif"
+ },
+ "meshes/sky/a/sky_a_anor_helm03.nif": {
+  "mesh": "meshes/sky/a/sky_a_anor_helm03.nif"
+ },
+ "meshes/sky/a/sky_a_companion_he_g.nif": {
+  "mesh": "meshes/sky/a/sky_a_companion_he_g.nif",
+  "offset": [
+   -0.0,
+   0.9,
+   -15.2
+  ]
+ },
+ "meshes/sky/a/sky_a_dae_helm_hd.nif": {
+  "mesh": "meshes/sky/a/sky_a_dae_helm_hd.nif"
+ },
+ "meshes/sky/a/sky_a_db_helm_gnd_01.nif": {
+  "mesh": "meshes/sky/a/sky_a_db_helmet_h_01.nif"
+ },
+ "meshes/sky/a/sky_a_falkr_helm.nif": {
+  "mesh": "meshes/sky/a/sky_a_falkr_helm.nif"
+ },
+ "meshes/sky/a/sky_a_gkarth_hlm_gnd.nif": {
+  "mesh": "meshes/sky/a/sky_a_gkarth_hlm_gnd.nif",
+  "offset": [
+   -2.4,
+   5.1,
+   -0.4
+  ]
+ },
+ "meshes/sky/a/sky_a_toad_helm.nif": {
+  "mesh": "meshes/sky/a/sky_a_toad_helm.nif"
+ },
+ "meshes/sky/a/sky_a_toad_helm_p.nif": {
+  "mesh": "meshes/sky/a/sky_a_toad_helm_p.nif"
+ },
+ "meshes/sky/a/sky_hafspol_helm_gnd.nif": {
+  "mesh": "meshes/sky/a/sky_hafspol_helm_gnd.nif",
+  "offset": [
+   -0.0,
+   -0.9,
+   -7.6
+  ]
+ },
+ "meshes/sky/a/sky_uni_dcult_mask_01.nif": {
+  "mesh": "meshes/sky/a/sky_uni_dcult_mask_01.nif"
+ },
+ "meshes/sum/a/sum_a_heglass_helm.nif": {
+  "mesh": "meshes/sum/a/sum_a_heglass_helm.nif"
+ },
+ "meshes/tdg/tr_a_dae_l_helm.nif": {
+  "mesh": "meshes/tdg/tr_a_dae_l_helm.nif"
+ },
+ "meshes/tdg/tr_a_preyseeker_helm.nif": {
+  "mesh": "meshes/tdg/tr_a_preyseeker_helm.nif"
+ },
+ "meshes/tr/a/tr_a_alit_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_alit_helm.nif"
+ },
+ "meshes/tr/a/tr_a_almarula_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_almarula_helm.nif"
+ },
+ "meshes/tr/a/tr_a_bone_ch_helm_02gd.nif": {
+  "mesh": "meshes/tr/a/tr_a_bone_ch_helm_h_02.nif"
+ },
+ "meshes/tr/a/tr_a_bone_or_helm_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_bone_or_helm_01.nif"
+ },
+ "meshes/tr/a/tr_a_bone_st_helm_01gd.nif": {
+  "mesh": "meshes/tr/a/tr_a_bone_st_helm_h_01.nif"
+ },
+ "meshes/tr/a/tr_a_bone_ul_helm_01gd.nif": {
+  "mesh": "meshes/tr/a/tr_a_bone_ul_helm_h_01.nif"
+ },
+ "meshes/tr/a/tr_a_bonem_marad_h_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_bonem_marad_h_01.nif"
+ },
+ "meshes/tr/a/tr_a_bonem_marad_h_02.nif": {
+  "mesh": "meshes/tr/a/tr_a_bonem_marad_h_02.nif"
+ },
+ "meshes/tr/a/tr_a_bonemold_helm_r.nif": {
+  "mesh": "meshes/tr/a/tr_a_bonemold_helm_r.nif"
+ },
+ "meshes/tr/a/tr_a_chitin_pio_h_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_chitin_pio_h_01.nif"
+ },
+ "meshes/tr/a/tr_a_chitshin_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_chitshin_helm.nif"
+ },
+ "meshes/tr/a/tr_a_dae_face_bal.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_face_bal.nif"
+ },
+ "meshes/tr/a/tr_a_dae_face_dagon.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_face_dagon.nif"
+ },
+ "meshes/tr/a/tr_a_dae_face_humi_gnd.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_face_humi.nif"
+ },
+ "meshes/tr/a/tr_a_dae_face_mcath.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_face_mcath.nif"
+ },
+ "meshes/tr/a/tr_a_dae_face_sheog.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_face_sheog.nif"
+ },
+ "meshes/tr/a/tr_a_dae_renewal_h.nif": {
+  "mesh": "meshes/tr/a/tr_a_dae_renewal_h.nif"
+ },
+ "meshes/tr/a/tr_a_de_sammashelm_01g.nif": {
+  "mesh": "meshes/tr/a/tr_a_de_sammashelm_01.nif"
+ },
+ "meshes/tr/a/tr_a_dres_helmet.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_helmet.nif"
+ },
+ "meshes/tr/a/tr_a_dres_hunt_hh_gnd.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_hunt_hh.nif"
+ },
+ "meshes/tr/a/tr_a_dres_salthelm_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_salthelm_01.nif"
+ },
+ "meshes/tr/a/tr_a_dres_salthelm_02.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_salthelm_02.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_01a.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_01a.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_01b.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_01b.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_01c.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_01c.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_01d.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_01d.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_01e.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_01e.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_02a.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_02a.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_02b.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_02b.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_02c.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_02c.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_02d.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_02d.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_02e.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_02e.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_03a.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_03a.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_03b.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_03b.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_03c.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_03c.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_03d.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_03d.nif"
+ },
+ "meshes/tr/a/tr_a_dres_strawhat_03e.nif": {
+  "mesh": "meshes/tr/a/tr_a_dres_strawhat_03e.nif"
+ },
+ "meshes/tr/a/tr_a_dreugh_hunter_h.nif": {
+  "mesh": "meshes/tr/a/tr_a_dreugh_hunter_h.nif"
+ },
+ "meshes/tr/a/tr_a_dwegold_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_dwegold_helm.nif"
+ },
+ "meshes/tr/a/tr_a_dwrvscrp_helmet.nif": {
+  "mesh": "meshes/tr/a/tr_a_dwrvscrp_helmet.nif"
+ },
+ "meshes/tr/a/tr_a_ebonw_helm_hd.nif": {
+  "mesh": "meshes/tr/a/tr_a_ebonw_helm_hd.nif"
+ },
+ "meshes/tr/a/tr_a_ebony_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_ebony_helm.nif"
+ },
+ "meshes/tr/a/tr_a_glass_helm_closed.nif": {
+  "mesh": "meshes/tr/a/tr_a_glass_helm_closed.nif"
+ },
+ "meshes/tr/a/tr_a_gold_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_gold_helm.nif"
+ },
+ "meshes/tr/a/tr_a_guarskin_helmet.nif": {
+  "mesh": "meshes/tr/a/tr_a_guarskin_helmet.nif"
+ },
+ "meshes/tr/a/tr_a_helmoflight_h.nif": {
+  "mesh": "meshes/tr/a/tr_a_helmoflight_h.nif"
+ },
+ "meshes/tr/a/tr_a_hg_h.nif": {
+  "mesh": "meshes/tr/a/tr_a_hg_h.nif"
+ },
+ "meshes/tr/a/tr_a_hvchit_helm_gnd.nif": {
+  "mesh": "meshes/tr/a/tr_a_hvchit_helm.nif"
+ },
+ "meshes/tr/a/tr_a_ind_faceless_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_ind_faceless_helm.nif"
+ },
+ "meshes/tr/a/tr_a_iron_helm1_2.nif": {
+  "mesh": "meshes/tr/a/tr_a_iron_helm1_2.nif"
+ },
+ "meshes/tr/a/tr_a_iron_helm1_3.nif": {
+  "mesh": "meshes/tr/a/tr_a_iron_helm1_3.nif"
+ },
+ "meshes/tr/a/tr_a_kagouti_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_kagouti_helm.nif"
+ },
+ "meshes/tr/a/tr_a_katariah_mask.nif": {
+  "mesh": "meshes/tr/a/tr_a_katariah_mask.nif"
+ },
+ "meshes/tr/a/tr_a_kragen_helm_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_kragen_helm_01.nif"
+ },
+ "meshes/tr/a/tr_a_maoscale_helm_gnd.nif": {
+  "mesh": "meshes/tr/a/tr_a_maoscale_helm.nif"
+ },
+ "meshes/tr/a/tr_a_narsisw_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_narsisw_helm.nif"
+ },
+ "meshes/tr/a/tr_a_natebon_helm_c01.nif": {
+  "mesh": "meshes/tr/a/tr_a_natebon_helm_c01.nif"
+ },
+ "meshes/tr/a/tr_a_natebon_helm_c02.nif": {
+  "mesh": "meshes/tr/a/tr_a_natebon_helm_c02.nif"
+ },
+ "meshes/tr/a/tr_a_nec_helmet.nif": {
+  "mesh": "meshes/tr/a/tr_a_nec_helmet.nif"
+ },
+ "meshes/tr/a/tr_a_pasoroth_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_pasoroth_helm.nif"
+ },
+ "meshes/tr/a/tr_a_red_hero_helm_1.nif": {
+  "mesh": "meshes/tr/a/tr_a_red_hero_helm_1.nif"
+ },
+ "meshes/tr/a/tr_a_red_hero_helm_2.nif": {
+  "mesh": "meshes/tr/a/tr_a_red_hero_helm_2.nif"
+ },
+ "meshes/tr/a/tr_a_red_hero_helm_3.nif": {
+  "mesh": "meshes/tr/a/tr_a_red_hero_helm_3.nif"
+ },
+ "meshes/tr/a/tr_a_ringmail_helm_c.nif": {
+  "mesh": "meshes/tr/a/tr_a_ringmail_helm_c.nif"
+ },
+ "meshes/tr/a/tr_a_rogue_helm_01.nif": {
+  "mesh": "meshes/tr/a/tr_a_rogue_helm_01.nif"
+ },
+ "meshes/tr/a/tr_a_rvrwtch_helm_gnd.nif": {
+  "mesh": "meshes/tr/a/tr_a_rvrwtch_helm.nif"
+ },
+ "meshes/tr/a/tr_a_sea_tyrants_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_sea_tyrants_helm.nif"
+ },
+ "meshes/tr/a/tr_a_shell_helm_01gd.nif": {
+  "mesh": "meshes/tr/a/tr_a_shell_helm_01gd.nif",
+  "offset": [
+   0.0,
+   -1.4,
+   -6.2
+  ]
+ },
+ "meshes/tr/a/tr_a_sl_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_sl_helm.nif"
+ },
+ "meshes/tr/a/tr_a_steel_helmet_05.nif": {
+  "mesh": "meshes/tr/a/tr_a_steel_helmet_05.nif"
+ },
+ "meshes/tr/a/tr_a_thirr_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_thirr_helm.nif"
+ },
+ "meshes/tr/a/tr_a_wm_helm.nif": {
+  "mesh": "meshes/tr/a/tr_a_wm_helm.nif"
+ },
+ "meshes/va/a/va_a_wenb_helm.nif": {
+  "mesh": "meshes/va/a/va_a_wenb_helm.nif"
+ }
+}

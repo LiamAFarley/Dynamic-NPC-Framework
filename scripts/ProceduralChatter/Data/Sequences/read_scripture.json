@@ -1,0 +1,85 @@
+{
+  "read_scripture": {
+    "schemaVersion": 1,
+    "tags": ["desk", "worship"],
+    "posture": "both",
+    "description": "Bounded scripture reading: lifts a book in the left hand, reads, points at a passage, reads on and lowers it. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_book_support_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "read",
+        "role": "subject",
+        "action": "group",
+        "timeout": 70,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_read_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "book",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_point",
+            "mask": 14,
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_read_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.1,
+                "action": "prop.clear",
+                "ref": "book"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

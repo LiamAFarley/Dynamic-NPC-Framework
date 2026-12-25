@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Maar Gan, Guard Tower 1": {"exits": [
+        {"position": [768, 64, -256]}
+    ]},
+    "Maar Gan, Guard Tower 2": {"exits": [
+        {"position": [4496, 3984, 14928]}
+    ]},
+    "Maar Gan, Guard Tower 3": {"exits": [
+        {"position": [4512, 4128, 14944]}
+    ]}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "buildings": {
+    "Almas Thirr, Eastern Guard Tower": {"exits": [
+        {"position": [4612, 4032, 15552]},
+        {"position": [4356, 4032, 16064]}
+    ]},
+    "Almas Thirr, Southern Lighthouse": {"exits": [
+        {"position": [128, -384, -128]}
+    ]},
+    "Almas Thirr, Underworks": {"exits": [
+        {"position": [2112, -1472, 12032]}
+    ]},
+    "Almas Thirr, Western Guard Tower": {"exits": [
+        {"position": [-128, 64, -128]},
+        {"position": [128, 64, 384]}
+    ]}
+  }
+}

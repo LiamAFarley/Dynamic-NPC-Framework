@@ -1,0 +1,100 @@
+{
+  "buildings": {
+    "Bal Foyen, Andas Estate: Foyer": {"exits": [
+        {"position": [3048, 4112, 14375.98]}
+    ]},
+    "Bal Foyen, Andas Estate: Manor": {"exits": [
+        {"position": [5292, 8040, 12431.89]},
+        {"position": [5804, 7528, 12175.89]},
+        {"position": [6060, 7528, 12175.89]}
+    ]},
+    "Bal Foyen, Andas Estate: West Wing": {"exits": [
+        {"position": [1176, 7536, 12088.17]}
+    ]},
+    "Bal Foyen, Brewers and Fishmongers Hall": {"exits": [
+        {"position": [4352, 3968, 15680]}
+    ]},
+    "Bal Foyen, Canals Guard Tower": {"exits": [
+        {"position": [-64, 192, 64]}
+    ]},
+    "Bal Foyen, Council Club": {"exits": [
+        {"position": [3968, 3840, 12160]}
+    ]},
+    "Bal Foyen, Dervara Diron's House": {"exits": [
+        {"position": [-2.75, 198.19, 70.23]}
+    ]},
+    "Bal Foyen, Docks: Port Authority": {"exits": [
+        {"position": [6816, 3840, 13152]},
+        {"position": [6944, 3456, 12896]},
+        {"position": [7584, 4096, 13152]}
+    ]},
+    "Bal Foyen, Docks: Warehouse": {"exits": [
+        {"position": [4352, 3136, 14976]}
+    ]},
+    "Bal Foyen, Doure's House": {"exits": [
+        {"position": [5184, 4288, 12288]}
+    ]},
+    "Bal Foyen, Eastern Guard Tower North": {"exits": [
+        {"position": [4416, 3904, 15552]}
+    ]},
+    "Bal Foyen, Eastern Guard Tower South": {"exits": [
+        {"position": [4096, 4096, 15680]}
+    ]},
+    "Bal Foyen, Elar Fandas: Bookseller": {"exits": [
+        {"position": [2735.94, 3840, 18192]}
+    ]},
+    "Bal Foyen, Felanius Civeran: Trader": {"exits": [
+        {"position": [4480, 5488, 13824]}
+    ]},
+    "Bal Foyen, Hlaalu Retainer Apartments": {"exits": [
+        {"position": [2944, 3712, 16320]}
+    ]},
+    "Bal Foyen, Imperial Commission": {"exits": [
+        {"position": [7616, 4352, 14208]}
+    ]},
+    "Bal Foyen, Lloran Manor": {"exits": [
+        {"position": [3456, 2944, 12416]},
+        {"position": [3200, 2944, 12416]}
+    ]},
+    "Bal Foyen, Mathyn Manor": {"exits": [
+        {"position": [4480, 4224, 13504]},
+        {"position": [4480, 3968, 13504]}
+    ]},
+    "Bal Foyen, Melar Salosi's House": {"exits": [
+        {"position": [3584, 3968, 15168]}
+    ]},
+    "Bal Foyen, Mivanu Uralen's House": {"exits": [
+        {"position": [2496, 2240, 12160]}
+    ]},
+    "Bal Foyen, Nevusa Falen: Alchemist": {"exits": [
+        {"position": [3712, 4224, 15552]}
+    ]},
+    "Bal Foyen, Noravyn Manor": {"exits": [
+        {"position": [3968, 4160, 15744]}
+    ]},
+    "Bal Foyen, Northwestern Guard Tower": {"exits": [
+        {"position": [448, -315.43, 512]}
+    ]},
+    "Bal Foyen, Rani Vadryon's House": {"exits": [
+        {"position": [3712, 3840, 15104]}
+    ]},
+    "Bal Foyen, Rivyn Dalvani: Trader": {"exits": [
+        {"position": [2688, 3776, 13888]}
+    ]},
+    "Bal Foyen, Southern Guard Tower": {"exits": [
+        {"position": [3968, 3776, 14080]}
+    ]},
+    "Bal Foyen, Southwestern Guard Tower": {"exits": [
+        {"position": [-64, 192, 128]}
+    ]},
+    "Bal Foyen, Ulran Teryon: Fine Weaponsmith": {"exits": [
+        {"position": [0, -192, 48.68]}
+    ]},
+    "Bal Foyen, Vendicci Manor": {"exits": [
+        {"position": [2240, 4064, 14848]}
+    ]},
+    "Bal Foyen, Wharfside Guard Tower": {"exits": [
+        {"position": [3824, 4048, 15680]}
+    ]}
+  }
+}

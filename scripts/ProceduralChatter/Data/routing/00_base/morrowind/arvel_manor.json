@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Arvel Manor": {"exits": [
+        {"position": [704, -512, 128]}
+    ]}
+  }
+}

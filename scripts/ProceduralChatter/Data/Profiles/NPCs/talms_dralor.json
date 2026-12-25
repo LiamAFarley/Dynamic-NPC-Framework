@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "talms dralor": {
+      "displayName": "Talms Dralor",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (nelos song folder, ported to bard_song_nelos): performs in Gnisis, Madach Tradehouse 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Gnisis, Madach Tradehouse",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Gnisis, Madach Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Gnisis, Madach Tradehouse"
+            },
+            "2-5": {
+              "cell": "Gnisis, Madach Tradehouse"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Gnisis, Madach Tradehouse": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

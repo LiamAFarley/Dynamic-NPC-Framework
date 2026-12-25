@@ -1,0 +1,56 @@
+{
+  "stage_dance": {
+    "schemaVersion": 1,
+    "posture": "stand",
+    "description": "The dancers of Desele's House (Suran) on their platforms: the outfit goes off, the dance of their own body model (Idle9) plays until the schedule block ends, and the run's cleanup dresses them again.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "mark",
+        "role": "subject",
+        "action": "pose",
+        "target": "stage.pose",
+        "posture": "stand",
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "undress",
+        "role": "subject",
+        "action": "prop.unequip",
+        "recordId": "@outfit",
+        "timeout": 5,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dance",
+        "role": "subject",
+        "action": "animate",
+        "animation": "idle9",
+        "duration": 600,
+        "timeout": 620,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "loops": 999,
+        "forceLoop": true
+      }
+    ],
+    "targets": {
+      "stage": {
+        "source": "nativeOrigin",
+        "slot": "pose",
+        "reserve": false
+      }
+    }
+  }
+}

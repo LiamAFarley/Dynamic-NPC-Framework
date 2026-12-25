@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_571c161b90fb814f": {
+      "displayName": "Anvil, The Abecette: Inner Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "PC_m1_Quanendil",
+      "match": {
+        "cells": [
+          "anvil, the abecette: inner hall"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

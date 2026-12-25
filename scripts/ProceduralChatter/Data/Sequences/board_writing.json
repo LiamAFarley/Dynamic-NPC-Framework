@@ -1,0 +1,199 @@
+{
+  "board_writing": {
+    "schemaVersion": 1,
+    "description": "Desk correspondence, standing or in the scheduled seat, until the schedule block ends: writes in a held book with a quill (pc_writeboard, 45 s), then lifts a letter, presses a seal stamp into the wax and puts both away. Mask 14 keeps a sit on the legs.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "posture": "both",
+    "props": {
+      "board": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_board_write.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_quill_write.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "paper": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_letter_paper_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "sealed": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_letter_paper_sealed_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "stamp": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_seal_stamp_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "desk_work",
+        "role": "worker",
+        "action": "group",
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 120,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "group",
+            "timeout": 65,
+            "steps": [
+              {
+                "action": "prop.attach",
+                "ref": "board",
+                "timeout": 3
+              },
+              {
+                "action": "prop.attach",
+                "ref": "quill",
+                "timeout": 3
+              },
+              {
+                "action": "animate",
+                "animation": "pc_writeboard",
+                "mask": 14,
+                "loops": 999,
+                "forceLoop": true,
+                "duration": 45,
+                "timeout": 55
+              },
+              {
+                "action": "prop.clear",
+                "ref": "quill",
+                "timeout": 3
+              },
+              {
+                "action": "prop.clear",
+                "ref": "board",
+                "timeout": 3
+              }
+            ]
+          },
+          {
+            "action": "group",
+            "timeout": 50,
+            "steps": [
+              {
+                "action": "animate",
+                "animation": "pc_letter_lift",
+                "mask": 14,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 0.05,
+                    "action": "prop.attach",
+                    "ref": "paper",
+                    "persist": true
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_read",
+                "mask": 14,
+                "loops": 1,
+                "duration": 1.5,
+                "keepPlaying": true,
+                "timeout": 6
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_stamp_take",
+                "mask": 14,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 0.05,
+                    "action": "prop.attach",
+                    "ref": "stamp",
+                    "persist": true
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_stamp_hold",
+                "loops": 0,
+                "mask": 14,
+                "timeout": 6
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_seal",
+                "mask": 14,
+                "timeout": 10,
+                "cues": [
+                  {
+                    "at": 2,
+                    "action": "prop.clear",
+                    "ref": "paper"
+                  },
+                  {
+                    "at": 2,
+                    "action": "prop.attach",
+                    "ref": "sealed",
+                    "persist": true
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_stamp_stow",
+                "mask": 14,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 1.1,
+                    "action": "prop.clear",
+                    "ref": "stamp"
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_letter_lower",
+                "mask": 14,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 1.1,
+                    "action": "prop.clear",
+                    "ref": "sealed"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

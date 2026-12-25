@@ -1,0 +1,92 @@
+{
+  "pray_at_shrine": {
+    "schemaVersion": 1,
+    "tags": ["worship"],
+    "description": "Walk to a nearby shrine (an activator whose script marks it a shrine or Imperial altar, Daily Chores' shrine rule with its Tamriel Data and Varieties of Faith names and deny list; on this floor), face it and pray for about 25 s, standing or kneeling, with a low murmur (Daily Chores prayer1_dc / prayer2_dc at speed 0.8). Ends cleanly when no shrine is in reach.",
+    "roles": {
+      "worshipper": {
+        "required": true
+      }
+    },
+    "targets": {
+      "shrine": {
+        "keys": [
+          {
+            "type": "Activator",
+            "scriptContains": [ "shrine", "t_scobj_statue", "tr_m3-649_", "tr_m7_ns_ic_zenitharaltar_sc",
+              "vof_duntempshrnmw", "vof_impfthshrnmw", "vof_impfthshrncyrgen", "vof_daequestmw" ],
+            "excludeScripts": [ "tr_m3_hh_gm_glassshrine_scr", "tr_m3_hal_felmsshrineact_sc", "tr_m4_tt_triolithshrine",
+              "tr_m3-512_act_shrine", "tr_m2_q_a9_5_shrinescript", "tr_m3_kha_inactiveshrine_sc",
+              "tr_m3_oe_moraelynshrine_scp" ]
+          }
+        ],
+        "area": { "radius": 2000, "zBand": 160 },
+        "visits": { "min": 1, "max": 1 },
+        "reserve": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_shrine",
+        "role": "worshipper",
+        "action": "moveTo",
+        "target": "shrine.next",
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "pick_pose",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "pray_standing" },
+            { "weight": 1, "next": "pray_kneeling" }
+          ]
+        }
+      },
+      {
+        "id": "pray_standing",
+        "role": "worshipper",
+        "action": "animate",
+        "animation": "prayer1_dc",
+        "loops": 26,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 45,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 0.2, "action": "sound", "file": "sound/freesound_community-murmur-27730.mp3", "options": { "volume": 0.8, "loop": true } }
+        ]
+      },
+      {
+        "id": "pray_kneeling",
+        "role": "worshipper",
+        "action": "animate",
+        "animation": "prayer2_dc",
+        "loops": 26,
+        "mask": 15,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 45,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.2, "action": "sound", "file": "sound/freesound_community-murmur-27730.mp3", "options": { "volume": 0.8, "loop": true } }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

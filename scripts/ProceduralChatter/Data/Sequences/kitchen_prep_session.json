@@ -1,0 +1,254 @@
+{
+  "kitchen_prep_session": {
+    "unaware": true,
+    "schemaVersion": 1,
+    "tags": ["kitchen"],
+    "description": "Bounded cooking session in the Kitchens: cuts meat at the island (the height-fitted table cut), then stirs the cauldron, then walks back to the post.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "island_approach": {
+        "position": {
+          "x": 4484,
+          "y": 4965,
+          "z": 10721
+        },
+        "yaw": 3.1416,
+        "posture": "stand",
+        "reserve": false
+      },
+      "cauldron_approach": {
+        "position": {
+          "x": 4673,
+          "y": 4935,
+          "z": 10721
+        },
+        "yaw": 3.1416,
+        "posture": "stand",
+        "reserve": false
+      },
+      "cauldron": {
+        "position": {
+          "x": 4673,
+          "y": 4903,
+          "z": 10721
+        },
+        "yaw": 3.1416,
+        "posture": "stand",
+        "lerpSeconds": 0.8,
+        "reserve": false
+      }
+    },
+    "props": {
+      "cut_meat_meat": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_cut_meat.nif",
+        "bone": "PC Prop 1"
+      },
+      "knife_meat": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_knife_chop.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "ladle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_ladle_stir_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "walk_to_counter",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "island_approach.approach",
+        "arriveDistance": 64,
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "chop",
+        "role": "subject",
+        "action": "animate",
+        "mask": 15,
+        "timeout": 28,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cut_meat_meat"
+          },
+          {
+            "at": 5.883,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 15.383,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 19.715,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cut_meat_meat"
+          }
+        ],
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pccutmeatc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pccutmeatc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pccutmeatc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pccutmeatc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pccutmeatc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pccutmeatc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pccutmeatc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pccutmeatc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pccutmeatc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pccutmeatc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pccutmeatc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pccutmeatc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pccutmeatc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pccutmeatc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pccutmeatc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pccutmeatc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "walk_to_cauldron",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "cauldron_approach.approach",
+        "arriveDistance": 64,
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "settle_cauldron",
+        "role": "subject",
+        "action": "pose",
+        "target": "cauldron.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "stir",
+        "role": "subject",
+        "action": "animate",
+        "animation": "pc_stirpot_r",
+        "loops": 44,
+        "mask": 8,
+        "timeout": 100,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.6,
+            "action": "prop.attach",
+            "ref": "ladle"
+          },
+          {
+            "at": 91.4,
+            "action": "prop.clear",
+            "ref": "ladle"
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "subject",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

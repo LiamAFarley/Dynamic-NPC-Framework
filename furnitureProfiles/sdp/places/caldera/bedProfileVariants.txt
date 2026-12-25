@@ -1,0 +1,5 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+ab_furn_comrchbeddouble03	meshes/oaab/u/com_r_bed_d2_red.nif	ab_furn_comrchbeddouble03	sleep_a	180	14.019,68.796,-7.5	-90						calibrated from 2026-05-23 Caldera Irgola slot A export; explicit OAAB red common double bed	caldera	Caldera
+ab_furn_comrchbeddouble03	meshes/oaab/u/com_r_bed_d2_red.nif	ab_furn_comrchbeddouble03	sleep_b	180	14.019,-68.796,-7.5	-90						mirrored from 2026-05-23 Caldera Irgola slot A export; explicit OAAB red common double bed	caldera	Caldera

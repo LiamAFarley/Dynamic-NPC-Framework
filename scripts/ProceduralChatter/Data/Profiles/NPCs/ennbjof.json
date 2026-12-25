@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "ennbjof": {
+      "displayName": "Ennbjof",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (sold song folder, ported to bard_song_sold): performs in Vivec, The Lizard's Head 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Vivec, The Lizard's Head",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Vivec, The Lizard's Head",
+              "tag": "Performance",
+              "routine": "bard_song_sold",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Vivec, The Lizard's Head"
+            },
+            "2-5": {
+              "cell": "Vivec, The Lizard's Head"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Vivec, The Lizard's Head": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

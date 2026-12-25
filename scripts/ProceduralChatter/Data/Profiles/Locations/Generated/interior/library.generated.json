@@ -1,0 +1,2266 @@
+{
+  "locations": {
+    "interior_2628633cfc2ddf2a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ebon Tower, Palace: Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ebon tower, palace: library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_37181932204dba9a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Guild of Mages",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, guild of mages"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3c7abbbd4af326f7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Monastery of St. Aralor, Abbey",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "monastery of st. aralor, abbey"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_3ea44d0cef6523a0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_491e3a4bc2777664": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Shara Mantiti's House",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, shara mantiti's house"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_505b983e751cfb32": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gnisis, Temple",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gnisis, temple"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_7299da61c2f1a4de": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Orvadi",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "orvadi"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_751d2fa2abb76f95": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Tiriramannu",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tiriramannu"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_83443df45bc046a9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Guild of Mages: Arcane Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, guild of mages: arcane library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_a73f7292eaac8342": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gorne, Temple",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gorne, temple"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_ad0825d5ebae6405": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar West, Guild of Mages",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, guild of mages"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b61302b5acfb294d": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Andas Estate: West Wing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, andas estate: west wing"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_b7d9cd654f7677c7": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Necrom, Temple Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, temple library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_c7f2292729d79da0": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gilded-Shield Estate, Manor",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gilded-shield estate, manor"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_cb3cc9d47307fa91": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Monastery of St. Delyn, Tower",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "monastery of st. delyn, tower"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_de62296e455a4664": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Romithren Monastery, Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest__obj_pray_at_shrine"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "romithren monastery, library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_visitor_temple__obj_pray_at_shrine"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e19bb97a81d55da2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Imperial Archaeological Society: Top Floor",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, imperial archaeological society: top floor"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e37b45ac34408c65": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Port Telvannis, Gulael Timys' House",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, gulael timys' house"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e7643692d8e36314": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Second Family Manor: Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, second family manor: library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_e80d519a54424510": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, College: Library Tower",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, college: library tower"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_eac01f99faabbb57": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ghostgate, Tower of Dawn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ghostgate, tower of dawn"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_efb72506e31e05ea": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Charach, Nayad Irune's House",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_household__house"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "charach, nayad irune's house"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f10106a6913d0042": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Library of Vivec",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, library of vivec"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_f6bbdc7a75ce7913": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gorne, Sandil House: Library",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_bookish__obj_fetch_book_to_seat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_noble"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_pilgrim__house"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gorne, sandil house: library"
+        ]
+      },
+      "visitors": {
+        "service": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": {}
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_generic"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

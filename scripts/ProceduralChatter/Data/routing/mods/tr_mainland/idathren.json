@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Idathren, Guard Tower": {"exits": [
+        {"position": [3712, 3392, 17152]}
+    ]},
+    "Idathren, Sadrano Manor": {"exits": [
+        {"position": [4160, 3808, 12448]},
+        {"position": [3904, 3808, 12448]}
+    ]}
+  }
+}

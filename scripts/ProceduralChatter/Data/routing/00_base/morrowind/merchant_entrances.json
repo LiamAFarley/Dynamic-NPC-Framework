@@ -1,0 +1,130 @@
+{
+  "buildings": {
+    "Ald Velothi, Outpost": {"entrances": [
+        {"position": [0, -160, 32]}
+    ]},
+    "Balmora, Clagius Clanler: Outfitter": {"entrances": [
+        {"position": [256, 128, 0]}
+    ]},
+    "Balmora, Dorisa Darvel: Bookseller": {"entrances": [
+        {"position": [-640, 64, 0]}
+    ]},
+    "Balmora, Eight Plates": {"entrances": [
+        {"position": [-256, -320, -128]}
+    ]},
+    "Balmora, Guild of Fighters": {"entrances": [
+        {"position": [320, 384, 0]}
+    ]},
+    "Balmora, Guild of Mages": {"entrances": [
+        {"position": [-512, -384, 128]}
+    ]},
+    "Balmora, Hlaalu Council Manor": {"entrances": [
+        {"position": [512, 384, 640]}
+    ]},
+    "Balmora, Lucky Lockup": {"entrances": [
+        {"position": [-384, 576, -384]}
+    ]},
+    "Balmora, Milie Hastien: Fine Clothier": {"entrances": [
+        {"position": [-256, 384, 128]}
+    ]},
+    "Balmora, Nalcarya of White Haven: Fine Alchemist": {"entrances": [
+        {"position": [0, 384, 128]}
+    ]},
+    "Balmora, Ra'Virr: Trader": {"entrances": [
+        {"position": [-384, -128, 128]}
+    ]},
+    "Balmora, South Wall Cornerclub": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Balmora, The Razor Hole": {"entrances": [
+        {"position": [-128, -128, -128]}
+    ]},
+    "Buckmoth Legion Fort, Interior": {"entrances": [
+        {"position": [0, -256, 0]}
+    ]},
+    "Caldera, Governor's Hall": {"entrances": [
+        {"position": [-60, -292, -32]}
+    ]},
+    "Caldera, Shenk's Shovel": {"entrances": [
+        {"position": [-112, 0, 225.74]}
+    ]},
+    "Dren Plantation, Verethi and Dralor": {"entrances": [
+        {"position": [4211.95, 4218.78, 14649.85]}
+    ]},
+    "Ebonheart, Hawkmoth Legion Garrison": {"entrances": [
+        {"position": [1536, 2928, 352]}
+    ]},
+    "Fort Frostmoth, Armory": {"entrances": [
+        {"position": [-640, 0, 0]}
+    ]},
+    "Gnaar Mok, Druegh-jigger's Rest": {"entrances": [
+        {"position": [4417.13, 4246.15, 14549.95]}
+    ]},
+    "Gnaar Mok, Nadene Rotheran's Shack": {"entrances": [
+        {"position": [3942.17, 3864.09, 14698.83]}
+    ]},
+    "Gnisis, Fort Darius": {"entrances": [
+        {"position": [-256, 512, 256]}
+    ]},
+    "Hla Oad, Fatleg's Drop Off": {"entrances": [
+        {"position": [3685.25, 4250.69, 14476.45]}
+    ]},
+    "Pelagiad, Fort Pelagiad": {"entrances": [
+        {"position": [900.03, -59.73, 224.15]}
+    ]},
+    "Seyda Neen, Arrille's Tradehouse": {"entrances": [
+        {"position": [-272.39, 110.49, 240]}
+    ]},
+    "Suran, Desele's House of Earthly Delights": {"entrances": [
+        {"position": [-256, 128, 128]}
+    ]},
+    "Suran, Garothmuk gro-Muzgub: Smith": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Suran, Goldyn Belaram: Pawnbroker": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Suran, Ibarnadad Assirnarari: Apothecary": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Suran, Oran Manor": {"entrances": [
+        {"position": [-128, -256, 128]}
+    ]},
+    "Suran, Ralds Oril: Trader": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Suran, Ranosa Gilvayn: Outfitter": {"entrances": [
+        {"position": [-384, 512, 256]}
+    ]},
+    "Suran, Suran Tradehouse": {"entrances": [
+        {"position": [256, -128, 128]}
+    ]},
+    "Suran, Verara Rendo: Clothier": {"entrances": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Tel Aruhn, Tower Entry": {"entrances": [
+        {"position": [4107.42, 3454.62, 13496.85]}
+    ]},
+    "Tel Mora, Lower Tower": {"entrances": [
+        {"position": [-418.35, -21.21, 77.9]}
+    ]},
+    "Tel Vos, Services Tower": {"entrances": [
+        {"position": [4228.9, 3393.22, 16160]}
+    ]},
+    "Vivec, Foreign Quarter Lower Waistworks": {"entrances": [
+        {"position": [4288, 2688, 13440]}
+    ]},
+    "Vivec, Foreign Quarter Upper Waistworks": {"entrances": [
+        {"position": [4032, 3200, 14848]}
+    ]},
+    "Vivec, High Fane": {"entrances": [
+        {"position": [1216.37, -380.14, -640]}
+    ]},
+    "Vivec, Hlaalu Waistworks": {"entrances": [
+        {"position": [576, 1920, -128]}
+    ]},
+    "Vivec, St. Olms Waistworks": {"entrances": [
+        {"position": [480, -1920, -128]}
+    ]}
+  }
+}

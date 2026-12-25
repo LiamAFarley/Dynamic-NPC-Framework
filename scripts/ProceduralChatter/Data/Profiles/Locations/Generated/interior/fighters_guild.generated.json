@@ -1,0 +1,1407 @@
+{
+  "locations": {
+    "interior_09dd7fc063403089": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Balmora, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balmora, guild of fighters"
+        ]
+      },
+      "order": -1
+    },
+    "interior_1e38482a72d1396f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Nassudan",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nassudan"
+        ]
+      }
+    },
+    "interior_4637c1612037955e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, guild of fighters"
+        ]
+      }
+    },
+    "interior_51d27949cbd4e828": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Hlerynhul, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlerynhul, guild of fighters"
+        ]
+      }
+    },
+    "interior_6c151f65b86eb027": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, guild of fighters"
+        ]
+      }
+    },
+    "interior_786b42db8ed314da": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Old Ebonheart, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, guild of fighters"
+        ]
+      }
+    },
+    "interior_91b948e452329982": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald-ruhn, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "patch",
+            "patch": {
+              "cls_trainee_practice_on_dummy": {
+                "enabled": false
+              },
+              "ven_fighters_guild_practice_on_dummy": {
+                "enabled": false
+              }
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald-ruhn, guild of fighters"
+        ]
+      },
+      "order": -1
+    },
+    "interior_9d3a9a92f352b03e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Firewatch, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, guild of fighters"
+        ]
+      }
+    },
+    "interior_b6444627c26a54c9": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Sadrith Mora, Wolverine Hall: Fighter's Guild",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrith mora, wolverine hall: fighter's guild"
+        ]
+      }
+    },
+    "interior_ba002456fbb4278f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Almas Thirr, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, guild of fighters"
+        ]
+      }
+    },
+    "interior_cbc4b7ffc474ce5e": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_priest"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, guild of fighters"
+        ]
+      }
+    },
+    "interior_d0bac3a624d98232": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Akamora, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, guild of fighters"
+        ]
+      }
+    },
+    "interior_d1657d3a152de5dd": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Fighting Chance",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_tavern"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_tavern__obj_wipe_counter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_knife_table__obj_knife_game"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, fighting chance"
+        ]
+      },
+      "visitors": {
+        "evening": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "general_tavern_social"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "general_tavern_ordering"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_venue_knife_table__obj_knife_game"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "general_tavern_social"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "general_tavern_ordering"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_venue_knife_table__obj_knife_game"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "interior_de51345522a93324": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vivec, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        },
+        {
+          "activities": {
+            "mode": "patch",
+            "patch": {
+              "cls_trainee_practice_on_dummy": {
+                "enabled": false
+              },
+              "ven_fighters_guild_practice_on_dummy": {
+                "enabled": false
+              }
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, guild of fighters"
+        ]
+      },
+      "order": -1
+    },
+    "interior_e4081f14702e138f": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bal Foyen, Guild of Fighters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_fighters_guild__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__obj_practice_on_dummy"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior__helm"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trainee__mat__obj_practice_on_mat"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, guild of fighters"
+        ]
+      }
+    }
+  },
+  "npcs": {
+    "tr_m7_throlof": {
+      "cellEntries": {
+        "narsis, fighting chance": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "clean_with_sponge",
+                    "cut_bread_table",
+                    "stir_pot_counter",
+                    "stir_pot_ingredients",
+                    "sweep_and_wander"
+                  ]
+                }
+              }
+            },
+            "when": {
+              "hours": [
+                "2-14"
+              ]
+            }
+          },
+          {
+            "post": {
+              "native": true,
+              "static": true
+            },
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "clean_tankard",
+                    "count_coin_stack",
+                    "count_coins_purse",
+                    "cut_bread_table",
+                    "lean_at_counter",
+                    "polish_tankard",
+                    "stir_pot_counter",
+                    "stir_pot_ingredients",
+                    "wipe_counter"
+                  ]
+                }
+              },
+              "sit": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "14-2"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

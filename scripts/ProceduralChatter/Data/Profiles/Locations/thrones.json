@@ -1,0 +1,100 @@
+{
+  "locations": {
+    "throne_dragonstar_west__crown_palace__throne_room": {
+      "displayName": "Dragonstar West, Crown Palace: Throne Room",
+      "match": {
+        "cells": [
+          "Dragonstar West, Crown Palace: Throne Room"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "t_imp_furnr_chair_05"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "throne_ebon_tower__palace__great_hall": {
+      "displayName": "Ebon Tower, Palace: Great Hall",
+      "match": {
+        "cells": [
+          "Ebon Tower, Palace: Great Hall"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "t_imp_furn_throne_01"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "throne_goldstone__great_hall": {
+      "displayName": "Goldstone, Great Hall",
+      "match": {
+        "cells": [
+          "Goldstone, Great Hall"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "t_imp_furn_throneanvil01",
+                "t_imp_furn_throneanvil02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "throne_mournhold__royal_palace_throne_room": {
+      "displayName": "Mournhold, Royal Palace Throne Room",
+      "match": {
+        "cells": [
+          "Mournhold, Royal Palace Throne Room"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "furn_throne_01"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "throne_riverkeep__great_hall": {
+      "displayName": "Riverkeep, Great Hall",
+      "match": {
+        "cells": [
+          "Riverkeep, Great Hall"
+        ]
+      },
+      "entries": [
+        {
+          "furniture": {
+            "sit": {
+              "deniedRecordIds": [
+                "t_imp_furn_throne_01"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

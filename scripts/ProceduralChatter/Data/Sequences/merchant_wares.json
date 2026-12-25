@@ -1,0 +1,160 @@
+{
+  "inspect_gem": {
+    "schemaVersion": 1,
+    "tags": ["wares"],
+    "excludeBeast": true,
+    "posture": "both",
+    "tableForm": "inspect_item",
+    "description": "Hold a ruby, an emerald or a diamond up and turn it over, standing or seated (Daily Chores jewelcheck_dc at speed 0.8, two extra loops, about 50 s).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "ruby": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_JewelRuby.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "emerald": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_JewelEmerald.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "diamond": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_JewelDiamond.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_gem",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "check_ruby" },
+            { "weight": 1, "next": "check_emerald" },
+            { "weight": 1, "next": "check_diamond" }
+          ]
+        }
+      },
+      {
+        "id": "check_ruby",
+        "role": "worker",
+        "action": "animate",
+        "animation": "jewelcheck_dc",
+        "loops": 2,
+        "mask": 6,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 65,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 0.88, "action": "prop.attach", "ref": "ruby" }
+        ]
+      },
+      {
+        "id": "check_emerald",
+        "role": "worker",
+        "action": "animate",
+        "animation": "jewelcheck_dc",
+        "loops": 2,
+        "mask": 6,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 65,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 0.88, "action": "prop.attach", "ref": "emerald" }
+        ]
+      },
+      {
+        "id": "check_diamond",
+        "role": "worker",
+        "action": "animate",
+        "animation": "jewelcheck_dc",
+        "loops": 2,
+        "mask": 6,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 65,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.88, "action": "prop.attach", "ref": "diamond" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "study_parchment": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "excludeBeast": true,
+    "posture": "both",
+    "tableForm": "compare_paper_book",
+    "description": "Read over a parchment held in the left hand, standing or seated (Daily Chores parchment_dc at speed 0.6, one extra loop, about 69 s).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "parchment": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/Parchment.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "read",
+        "role": "worker",
+        "action": "animate",
+        "animation": "parchment_dc",
+        "loops": 1,
+        "mask": 6,
+        "speed": 0.6,
+        "forceLoop": true,
+        "timeout": 85,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.33, "action": "prop.attach", "ref": "parchment" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

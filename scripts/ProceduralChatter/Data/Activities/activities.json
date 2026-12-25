@@ -1,0 +1,216 @@
+{
+  "eating_snack": {
+    "id": "eating_snack",
+    "frequency": 0.8,
+    "posture": "both",
+    "enabled": true,
+    "location": "both",
+    "timeWindows": {
+      "dawn": true,
+      "morning": true,
+      "afternoon": true,
+      "evening": true
+    },
+    "sequenceRef": "eating_snack"
+  },
+  "eat_soup_outdoors": {
+    "id": "eat_soup_outdoors",
+    "location": "exterior",
+    "enabled": true,
+    "guard": false,
+    "frequency": 0.3,
+    "posture": "both",
+    "timeWindows": { "afternoon": true, "evening": true },
+    "sequenceRef": "eat_soup",
+    "description": "A bowl of soup in the hand, outdoors."
+  },
+  "fishing": {
+    "id": "fishing",
+    "location": "exterior",
+    "enabled": true,
+    "class": ["commoner", "t_glb_commoner", "pauper", "t_glb_pauper", "t_glb_fisherman", "t_glb_dockworker", "t_glb_sailor"],
+    "guard": false,
+    "excludeService": true,
+    "frequency": 0.2,
+    "posture": "stand",
+    "timeWindows": { "morning": true, "afternoon": true },
+    "sequenceRef": "shore_fishing"
+  },
+  "idle_scratch_head": {
+      "id": "idle_scratch_head",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_scratch_head",
+      "description": "Scratch the back of the head with one hand. One of 3 variants at random (xpc_idle_pool)."
+  },
+  "idle_scratch_arm": {
+      "id": "idle_scratch_arm",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_scratch_arm",
+      "description": "Scratch a forearm, then let the arms hang. One of 3 variants at random (xpc_idle_pool)."
+  },
+  "idle_over_shoulder": {
+      "id": "idle_over_shoulder",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_over_shoulder",
+      "description": "Glance over a shoulder, then face forward again. One of 5 variants at random (xpc_idle_pool)."
+  },
+  "idle_rub_neck": {
+      "id": "idle_rub_neck",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_rub_neck",
+      "description": "Rub the back of the neck tiredly. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_stroke_chin": {
+      "id": "idle_stroke_chin",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_stroke_chin",
+      "description": "Stroke the chin thoughtfully and nod. One of 3 variants at random (xpc_idle_pool)."
+  },
+  "idle_bored_sigh": {
+      "id": "idle_bored_sigh",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_bored_sigh",
+      "description": "Sigh, shrug and look down, bored. One of 3 variants at random (xpc_idle_pool)."
+  },
+  "idle_cough": {
+      "id": "idle_cough",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_cough",
+      "description": "Cough into a fist. One of 2 variants at random (xpc_idle_pool)."
+  },
+  "idle_cold_hands": {
+      "id": "idle_cold_hands",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_cold_hands",
+      "description": "Blow into cupped hands and rub them together. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_yawn": {
+      "id": "idle_yawn",
+      "location": "both",
+      "enabled": true,
+      "guard": false,
+      "frequency": 0.1,
+      "posture": "stand",
+      "sequenceRef": "idle_yawn",
+      "description": "Yawn and cover the mouth with one hand. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_noble_cuffs": {
+      "id": "idle_noble_cuffs",
+      "location": "both",
+      "enabled": true,
+      "class": [
+          "noble"
+      ],
+      "guard": false,
+      "frequency": 0.12,
+      "posture": "stand",
+      "sequenceRef": "idle_noble_cuffs",
+      "description": "Adjust the cuffs of both sleeves. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_noble_nails": {
+      "id": "idle_noble_nails",
+      "location": "both",
+      "enabled": true,
+      "class": [
+          "noble"
+      ],
+      "guard": false,
+      "frequency": 0.12,
+      "posture": "stand",
+      "sequenceRef": "idle_noble_nails",
+      "description": "Look over the fingernails of one hand. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_noble_ring": {
+      "id": "idle_noble_ring",
+      "location": "both",
+      "enabled": true,
+      "class": [
+          "noble"
+      ],
+      "guard": false,
+      "frequency": 0.12,
+      "posture": "stand",
+      "sequenceRef": "idle_noble_ring",
+      "description": "Hold a hand out and admire a ring. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_beggar_shiver": {
+      "id": "idle_beggar_shiver",
+      "location": "both",
+      "enabled": true,
+      "class": [
+          "pauper",
+          "t_glb_pauper"
+      ],
+      "guard": false,
+      "frequency": 0.2,
+      "posture": "stand",
+      "sequenceRef": "idle_beggar_shiver",
+      "description": "Hunch, shiver and hug the arms against the cold. One of 1 variants at random (xpc_idle_pool)."
+  },
+  "idle_beggar_plead": {
+      "id": "idle_beggar_plead",
+      "location": "both",
+      "enabled": true,
+      "class": [
+          "pauper",
+          "t_glb_pauper"
+      ],
+      "guard": false,
+      "frequency": 0.2,
+      "posture": "stand",
+      "sequenceRef": "idle_beggar_plead",
+      "description": "Hunch and hold out a cupped hand, pleading. One of 5 variants at random (xpc_idle_pool)."
+  },
+  "idle_guard_scan": {
+      "id": "idle_guard_scan",
+      "location": "both",
+      "enabled": true,
+      "guard": true,
+      "frequency": 0.25,
+      "posture": "stand",
+      "sequenceRef": "idle_guard_scan",
+      "description": "Scan the area, turning the upper body left and right. One of 5 variants at random (xpc_idle_pool)."
+  },
+  "idle_guard_shade_eyes": {
+      "id": "idle_guard_shade_eyes",
+      "location": "both",
+      "enabled": true,
+      "guard": true,
+      "frequency": 0.15,
+      "posture": "stand",
+      "sequenceRef": "idle_guard_shade_eyes",
+      "description": "Shade the eyes with one hand and peer into the distance. One of 5 variants at random (xpc_idle_pool)."
+  }
+}

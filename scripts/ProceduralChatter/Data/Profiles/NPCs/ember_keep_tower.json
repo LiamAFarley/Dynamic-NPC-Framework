@@ -1,0 +1,1225 @@
+{
+  "npcs": {
+    "tr_m1_selura": {
+      "displayName": "Selura",
+      "description": "Court wizard. Keeps a fixed round of alchemy, spell research and library reading in the tower, with the gaps spent grinding, pouring, taking notes and reading. The Rathra pilgrimage quest releases her from the routine at stage 10.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Wizard's Tower",
+      "originCell": "Firewatch, Ember Keep: Wizard's Tower",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "alchemy_grind",
+                  "note_taking",
+                  "block_reading",
+                  "grind_mortar",
+                  "pour_potion",
+                  "grind_reagents",
+                  "take_spell_notes",
+                  "study_with_note",
+                  "read_book",
+                  "consult_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "alchemy_grind",
+                  "note_taking",
+                  "block_reading",
+                  "grind_mortar",
+                  "pour_potion",
+                  "grind_reagents",
+                  "take_spell_notes",
+                  "study_with_note",
+                  "read_book",
+                  "consult_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xaaa0b",
+                "recordId": [
+                  "active_de_bedroll"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xaa985",
+                "recordId": [
+                  "t_imp_furnr_chair_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Wizard's Tower",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-10": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-12": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Spell research",
+              "segments": [
+                {
+                  "at": "10:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-15": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "block_reading"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-17": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Library",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-18": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "segments": [
+                {
+                  "at": "17:15",
+                  "do": {
+                    "perform": "alchemy_grind"
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4552.0,
+                      "y": 4832.0,
+                      "z": 3976.0
+                    },
+                    "yaw": 0.175
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-20": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Alchemy",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-23": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Evening reading",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Wizard's Tower",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Wizard's Tower": {
+          "cell": "Firewatch, Ember Keep: Wizard's Tower",
+          "position": [
+            4552.0,
+            4832.0,
+            3976.0
+          ],
+          "yaw": 0.175,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Wizard's Tower": [
+          {
+            "when": {
+              "hours": [
+                "12-14",
+                "15-17",
+                "20-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "9-10",
+                "12-14",
+                "15-17",
+                "18-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "9-10",
+                "12-14",
+                "15-17",
+                "18-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      },
+      "questConditions": [
+        {
+          "quest": "TR_m1_HT_Rathra_q5",
+          "stageMin": 10,
+          "entries": [
+            {
+              "systems": {
+                "schedule": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

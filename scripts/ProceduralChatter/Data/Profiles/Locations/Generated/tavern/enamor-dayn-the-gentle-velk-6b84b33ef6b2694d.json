@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_6b84b33ef6b2694d": {
+      "displayName": "Enamor Dayn, The Gentle Velk",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "enamor dayn, the gentle velk"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

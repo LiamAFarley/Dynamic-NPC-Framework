@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_5e1c85cf32f97f67": {
+      "displayName": "Hlerynhul, The Musty Mudcrab",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlerynhul, the musty mudcrab"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

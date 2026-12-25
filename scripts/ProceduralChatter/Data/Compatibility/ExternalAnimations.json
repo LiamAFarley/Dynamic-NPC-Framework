@@ -1,0 +1,32 @@
+{
+  "_comment": "Detection tables for externally animated NPCs (e.g. Animated Morrowind, MCA, GVAC, bard mods). Maps tokens to categories used by ExternalAnimationReservation.",
+  "exactRecordIds": {
+    "am_sit_example": "seated"
+  },
+  "recordIdPrefixes": {
+    "am_": "seated",
+    "mca_": "seated",
+    "gvac_": "seated",
+    "bard_": "seated"
+  },
+  "modelPathTokens": {
+    "am_sit": "seated",
+    "am\\sit": "seated",
+    "animated_morrowind": "seated",
+    "mca_sit": "seated",
+    "gvac_sit": "seated",
+    "bard_sit": "seated"
+  },
+  "scriptTokens": {
+    "am_sit": "seated",
+    "animated": "seated",
+    "mca_sit": "seated",
+    "gvac_sit": "seated",
+    "bard_sit": "seated"
+  },
+  "seatCategoryMappings": {
+    "seated": ["stool", "barstool", "bench", "backed_chair", "single_seat_bench", "table_task_chair"],
+    "sleeping": ["bed"],
+    "dancing": []
+  }
+}

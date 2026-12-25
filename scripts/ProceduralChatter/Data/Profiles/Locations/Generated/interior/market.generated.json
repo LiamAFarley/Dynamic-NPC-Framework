@@ -1,0 +1,2180 @@
+{
+  "locations": {
+    "interior_18f0a2ee2a48eab5": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Vhul, Moss Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_noble"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vhul, moss market"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_1a946b093d2b933c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Anvil, Bazaar of the Abecean",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_devotion__obj_pray_at_shrine"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, bazaar of the abecean"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_38a70738709fb268": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Othrenis, Grass Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othrenis, grass market"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_547dd8c80e3c7c64": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Mournhold, Great Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_noble"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mournhold, great bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_58fdb2484f7b8196": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Marog, Ash Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "marog, ash market"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_62f15b0391488d3a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Bosmora, Marketplace",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bosmora, marketplace"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_665ab3429c12c864": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Othrenis, Grass Market: Basement",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "othrenis, grass market: basement"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_80b69dd60eb135fe": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Karthwasten, Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_a09744428b5208b2": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Gah Sadrith, Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_mage"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "gah sadrith, market"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_a181f3312d18964a": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Sewers: Grand Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, sewers: grand bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_b29af2218ac3d609": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Ald Iuval, Market Tent",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald iuval, market tent"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_b84d183d6d216826": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Arvud, Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvud, bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_baf8dbd63902d4ff": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Grand Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_scholar"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, grand bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_c4c27c3abc2c3661": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Darvonis, Dust Market",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "darvonis, dust market"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_d474e986a38478ab": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Akamora, Underground Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_smith"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_tavern"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_tavern__obj_wipe_counter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_knife_table__obj_knife_game"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "akamora, underground bazaar"
+        ]
+      },
+      "visitors": {
+        "evening": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "general_tavern_social"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "general_tavern_ordering"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_venue_knife_table__obj_knife_game"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "general_tavern_social"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "general_tavern_ordering"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_venue_knife_table__obj_knife_game"
+              }
+            }
+          ]
+        },
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_d81aa25fcda07b6c": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Dragonstar West, Great Bazaar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_enchanter"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_rogue"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_warrior"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, great bazaar"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    },
+    "interior_fa35e08b85e3daa1": {
+      "browseTargets": {
+        "shopBrowse": {
+          "area": {
+            "radius": 1400,
+            "zBand": 160
+          },
+          "keys": [
+            "*chest",
+            "shelf",
+            "table"
+          ],
+          "visits": {
+            "max": 3,
+            "min": 2
+          }
+        }
+      },
+      "displayName": "Narsis, Grand Bazaar: Underground",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_alchemist"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_cook"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_class_trader"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, grand bazaar: underground"
+        ]
+      },
+      "visitors": {
+        "shop": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "interior_visitor_market"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            },
+            {
+              "systems": {
+                "sequence": {
+                  "participate": {
+                    "deny": [
+                      "store_browse_buy",
+                      "store_inspect",
+                      "store_counter_buy",
+                      "store_request_handoff",
+                      "market_browse_buy",
+                      "market_inspect",
+                      "market_counter_buy",
+                      "market_request_handoff"
+                    ]
+                  }
+                },
+                "sit": {
+                  "enabled": false
+                },
+                "sleep": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "idleAnchors": false,
+              "wanderRadius": 768
+            }
+          ]
+        }
+      }
+    }
+  },
+  "npcs": {
+    "ovis velas": {
+      "cellEntries": {
+        "mournhold, great bazaar": [
+          {
+            "systems": {
+              "activity": {
+                "enabled": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m2_llania darvani": {
+      "cellEntries": {
+        "akamora, underground bazaar": [
+          {
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "clean_with_sponge",
+                    "cut_bread_table",
+                    "stir_pot_counter",
+                    "stir_pot_ingredients",
+                    "sweep_and_wander"
+                  ]
+                }
+              }
+            },
+            "when": {
+              "hours": [
+                "2-14"
+              ]
+            }
+          },
+          {
+            "post": {
+              "native": true,
+              "static": true
+            },
+            "systems": {
+              "sequence": {
+                "lead": {
+                  "allow": [
+                    "clean_tankard",
+                    "count_coin_stack",
+                    "count_coins_purse",
+                    "cut_bread_table",
+                    "lean_at_counter",
+                    "polish_tankard",
+                    "stir_pot_counter",
+                    "stir_pot_ingredients",
+                    "wipe_counter"
+                  ]
+                }
+              },
+              "sit": {
+                "enabled": false
+              }
+            },
+            "when": {
+              "hours": [
+                "14-2"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

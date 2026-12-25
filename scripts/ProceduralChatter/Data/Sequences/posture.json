@@ -1,0 +1,92 @@
+{
+  "take_a_seat": {
+    "schemaVersion": 1,
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "protectSolo": true,
+    "inventoryPolicy": "disabled",
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "choose",
+        "role": "subject",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "settle"
+            }
+          ]
+        }
+      },
+      {
+        "id": "settle",
+        "role": "subject",
+        "action": "wait",
+        "seconds": 5,
+        "timeout": 10,
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "posture": "both"
+  },
+  "lean_at_counter": {
+    "schemaVersion": 1,
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "protectSolo": true,
+    "inventoryPolicy": "disabled",
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "choose",
+        "role": "subject",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "lean",
+              "next": "settle"
+            }
+          ]
+        }
+      },
+      {
+        "id": "settle",
+        "role": "subject",
+        "action": "wait",
+        "seconds": 5,
+        "timeout": 10,
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "pose": "lean"
+  }
+}

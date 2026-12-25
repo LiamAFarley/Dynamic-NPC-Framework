@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d2cb6d5c84f0eb8d": {
+      "displayName": "Narsis, The Hackle-Lounge",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the hackle-lounge"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "buildings": {
+    "Ebon Tower, Census and Excise Office": {"exits": [
+        {"position": [960, 768, 64]},
+        {"position": [1216, -409, -261]}
+    ]},
+    "Ebon Tower, Elsweyr Mission": {"exits": [
+        {"position": [699.99, 895.93, -32.74]}
+    ]},
+    "Ebon Tower, Hammerfell Mission": {"exits": [
+        {"position": [-59.64, -899.36, 736.23]}
+    ]},
+    "Ebon Tower, High Rock Mission": {"exits": [
+        {"position": [640, -256, -128]}
+    ]},
+    "Ebon Tower, Legion: Headquarters": {"exits": [
+        {"position": [3840, 5988.24, 11624]}
+    ]},
+    "Ebon Tower, Lower Gateway Tower": {"exits": [
+        {"position": [6421.53, 6786.48, 15269.37]}
+    ]},
+    "Ebon Tower, Mara's Tower": {"exits": [
+        {"position": [3239.03, 1066.5, 15664]}
+    ]},
+    "Ebon Tower, Resettlement Office": {"exits": [
+        {"position": [3712, 3584, 14208]}
+    ]},
+    "Ebon Tower, Stendarr's Tower": {"exits": [
+        {"position": [4418, 3652.5, 13406.97]}
+    ]},
+    "Ebon Tower, Valenwood Mission": {"exits": [
+        {"position": [5120, 3264, 14720]},
+        {"position": [3200, 5184, 14976]}
+    ]},
+    "Ebon Tower, Zenithar's Tower": {"exits": [
+        {"position": [4291, 3845.5, 13664.23]}
+    ]}
+  }
+}

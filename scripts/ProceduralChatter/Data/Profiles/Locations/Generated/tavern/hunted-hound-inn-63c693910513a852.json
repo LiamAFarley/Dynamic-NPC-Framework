@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_63c693910513a852": {
+      "displayName": "Hunted Hound Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hunted hound inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

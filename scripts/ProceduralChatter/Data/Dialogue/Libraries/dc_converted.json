@@ -1,0 +1,2996 @@
+{
+  "SmallTalk": {
+    "Snippets": {
+      "DC_Imperial_Legion_guard_banter_1": {
+        "conditions": {
+          "race": "imperial",
+          "gender": "m",
+          "faction": [
+            "imperial legion"
+          ],
+          "class": [
+            "guard"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "time": {
+            "min": 23,
+            "max": 4
+          },
+          "target": {
+            "class": [
+              "guard"
+            ],
+            "faction": [
+              "imperial legion"
+            ],
+            "race": "imperial",
+            "gender": "m"
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Another quiet night. Sometimes I miss the excitement of the city watch.",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_1"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Quiet's good. Quiet means no bandits, no drunken brawls to break up.",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_2"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "True, but doesn't it ever feel a bit too quiet? Like the calm before a storm?",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_3"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Maybe. But I'll take a calm night over dealing with a cliff racer nest any day. Remember last month?",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_4"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Ha! How could I forget? Took a week to get all the feathers out of my armor.",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_5"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Indeed. Well, I suppose we should get back to our patrol. Wouldn't want to miss anything exciting. Take it easy.",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_6"
+              }
+            ],
+            "next": "Line_7"
+          },
+          "Line_7": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "You too. Stay safe.",
+                "id": "DC_Imperial_Legion_Guard_Banter_1_7"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_Imperial_Legion_guard_banter_2": {
+        "conditions": {
+          "race": "imperial",
+          "gender": "m",
+          "faction": [
+            "imperial legion"
+          ],
+          "class": [
+            "guard"
+          ],
+          "target": {
+            "class": [
+              "guard"
+            ],
+            "faction": [
+              "imperial legion"
+            ],
+            "race": "imperial",
+            "gender": "m"
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Inspection's tomorrow. Again.",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_1"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Didn't we just have one?",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_2"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "We did. Captain says the last one didn't meet standards.",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_3"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Is that because of the mold behind the armory or because the captain stepped in it?",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_4"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Both. And he tripped over a spear rack.",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_5"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "He should be glad he missed the chamber pot behind it.",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_6"
+              }
+            ],
+            "next": "Line_7"
+          },
+          "Line_7": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Oh, Captain...",
+                "id": "DC_Imperial_Legion_Guard_Banter_2_7"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_Imperial_Legion_guard_banter_3": {
+        "conditions": {
+          "race": "imperial",
+          "gender": "m",
+          "faction": [
+            "imperial legion"
+          ],
+          "class": [
+            "guard"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "class": [
+              "guard"
+            ],
+            "faction": [
+              "imperial legion"
+            ],
+            "race": "imperial",
+            "gender": "m"
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Sometimes I forget what green looks like. Not mold. Real green.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_1"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "You mean like grass, or trees that don't hiss when you walk past?",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_2"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Yeah. Grass that doesn't crunch. Air that doesn't smell like egg and ash.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_3"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Back home, my post had a river behind it. Coldest water you've ever felt. Kept my ale down there to chill.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_4"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Closest thing I've got is a scrib nest under my bunk. They like the damp, apparently.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_5"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Well, we serve where we're needed. That's the oath.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_6"
+              }
+            ],
+            "next": "Line_7"
+          },
+          "Line_7": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Feels less like service, more like being forgotten in someone else's province.",
+                "id": "DC_Imperial_Legion_Guard_Banter_3_7"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_Imperial_Legion_modular_guard_banter_1": {
+        "conditions": {
+          "race": "imperial",
+          "gender": "m",
+          "faction": [
+            "imperial legion"
+          ],
+          "class": [
+            "guard"
+          ],
+          "target": {
+            "class": [
+              "guard"
+            ],
+            "faction": [
+              "imperial legion"
+            ],
+            "race": "imperial",
+            "gender": "m"
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_1_a"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_1_b"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_1_c"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_Imperial_Legion_modular_guard_banter_2": {
+        "conditions": {
+          "race": "imperial",
+          "gender": "m",
+          "faction": [
+            "imperial legion"
+          ],
+          "class": [
+            "guard"
+          ],
+          "target": {
+            "class": [
+              "guard"
+            ],
+            "faction": [
+              "imperial legion"
+            ],
+            "race": "imperial",
+            "gender": "m"
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_2_a"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_2_b"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_modular_guard_banter_2_c"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_generic_processus_rumor": {
+        "priority": 5,
+        "conditions": {
+          "raceSexPairs": [
+            {
+              "race": "dark elf"
+            },
+            {
+              "race": "imperial",
+              "gender": "m"
+            }
+          ],
+          "blacklist": [
+            "imperial guard",
+            "chargen class",
+            "chargen door guard"
+          ],
+          "quest": [
+            {
+              "id": "MV_DeadTaxman",
+              "max": 48
+            }
+          ],
+          "target": {
+            "raceSexPairs": [
+              {
+                "race": "dark elf"
+              },
+              {
+                "race": "imperial",
+                "gender": "m"
+              }
+            ],
+            "blacklist": [
+              "imperial guard",
+              "chargen class",
+              "chargen door guard"
+            ]
+          }
+        },
+        "category": "SmallTalk",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Have you noticed? Processus Vitellius hasn't been around lately. I haven't seen him collecting taxes for almost a week now.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_1"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Good riddance, if you ask me. That man's nothing but trouble with his constant prying and pestering. Maybe he's finally left for good - or better yet, maybe he's dead.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_2"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That's a harsh thing to say! Sure, he's a bit overzealous with his duties, but he's just doing his job. It's odd not to see him, though. I hope nothing bad has happened.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_3"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Bad? The only bad thing is if he comes back! Seyda Neen would be better off without him skulking around our homes, peering into our business.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_4"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Well, I think I'll ask around, see if anyone knows anything. It's unusual for someone to disappear like this, even someone as unpopular as the tax collector.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_5"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Waste of time if you ask me. But do as you like. I'll be here, enjoying the peace while it lasts.",
+                "id": "DC_generic_Seyda_Neen_Processus_Rumor_6"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      }
+    }
+  },
+  "GenericRumors": {
+    "Snippets": {
+      "DC_provinces_black_marsh_veterans": {
+        "conditions": {
+          "faction": [
+            "!imperial legion"
+          ],
+          "region": [
+            "!cyrodiil"
+          ],
+          "target": {
+            "faction": [
+              "!imperial legion"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They say a number of soldiers from the Legion's southern campaigns have settled near Leyawiin.",
+                "id": "DC_provinces_Black_Marsh_Veterans_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Veterans from the Black Marsh postings?",
+                "id": "DC_provinces_Black_Marsh_Veterans_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Yes, mostly Argonian fighters - experienced, disciplined, and keeping to themselves.",
+                "id": "DC_provinces_Black_Marsh_Veterans_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Veterans rarely gather without purpose.",
+                "id": "DC_provinces_Black_Marsh_Veterans_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_disappearances_in_high_rock": {
+        "conditions": {
+          "race": "!breton",
+          "target": {
+            "race": "!breton"
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard several minor lords in High Rock have vanished while traveling between their estates.",
+                "id": "DC_provinces_Disappearances_in_High_Rock_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That hardly narrows it down. Bretons poison each other over inheritance disputes.",
+                "id": "DC_provinces_Disappearances_in_High_Rock_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Maybe so, but no bodies have been found, and no houses have claimed responsibility.",
+                "id": "DC_provinces_Disappearances_in_High_Rock_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That province breeds intrigue faster than most places breed wheat.",
+                "id": "DC_provinces_Disappearances_in_High_Rock_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_high_hrothgar_silent": {
+        "conditions": {
+          "region": [
+            "!skyrim"
+          ]
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Word from Skyrim says the Greybeards haven't spoken in decades. Not even a whisper from High Hrothgar.",
+                "id": "DC_provinces_High_Hrothgar_Silent_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "They've always kept to their mountain. Silence is their way, isn't it?",
+                "id": "DC_provinces_High_Hrothgar_Silent_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Maybe. But the last time they called out a name, the ground shook and an Empire was born.",
+                "id": "DC_provinces_High_Hrothgar_Silent_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "If they're holding their tongues this long, either nothing's coming... or something big is.",
+                "id": "DC_provinces_High_Hrothgar_Silent_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_mages_guild_division": {
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Word is that Mages Guild chapters across Tamriel have started tightening access to certain types of magic.",
+                "id": "DC_provinces_Mages_Guild_Division_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "What types?",
+                "id": "DC_provinces_Mages_Guild_Division_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Necromancy, mostly. Some say a few high-ranking members are pushing for an outright ban.",
+                "id": "DC_provinces_Mages_Guild_Division_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "If true, that could cause a divide they won't be able to contain.",
+                "id": "DC_provinces_Mages_Guild_Division_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_moon_sugar_from_elsweyr": {
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard the moon sugar trade in Elsweyr has grown larger than some kingdoms' tax revenues.",
+                "id": "DC_provinces_Moon_Sugar_from_Elsweyr_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Moon sugar's always been valuable. Too many people willing to pay for escape.",
+                "id": "DC_provinces_Moon_Sugar_from_Elsweyr_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They say entire caravans travel under armed guard now, and even local rulers avoid interfering.",
+                "id": "DC_provinces_Moon_Sugar_from_Elsweyr_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That kind of wealth can corrupt entire provinces.",
+                "id": "DC_provinces_Moon_Sugar_from_Elsweyr_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_silence_in_summerset": {
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Travelers returning from Summerset say it's grown quieter, more... careful.",
+                "id": "DC_provinces_Silence_in_Summerset_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Careful in what way?",
+                "id": "DC_provinces_Silence_in_Summerset_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Public speech is cautious, and few speak openly about anything beyond approved topics.",
+                "id": "DC_provinces_Silence_in_Summerset_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That kind of silence is rarely natural.",
+                "id": "DC_provinces_Silence_in_Summerset_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_the_gray_fox": {
+        "conditions": {
+          "faction": [
+            "!imperial legion",
+            "!thieves guild"
+          ],
+          "region": [
+            "!cyrodiil"
+          ],
+          "target": {
+            "faction": [
+              "!imperial legion",
+              "!thieves guild"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard the Gray Fox struck again in Cyrodiil. Walked out of a noble's estate without a single guard seeing him.",
+                "id": "DC_provinces_The_Gray_Fox_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Assuming the Gray Fox even exists. Half those stories sound invented.",
+                "id": "DC_provinces_The_Gray_Fox_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Maybe. But the stolen valuables keep disappearing, and somehow The Watch always arrive too late.",
+                "id": "DC_provinces_The_Gray_Fox_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "You can arrest a man. Legends are harder to lock away.",
+                "id": "DC_provinces_The_Gray_Fox_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_provinces_unease_in_cyrodiil": {
+        "conditions": {
+          "faction": [
+            "!imperial legion"
+          ],
+          "region": [
+            "!cyrodiil"
+          ],
+          "target": {
+            "faction": [
+              "!imperial legion"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_ProvincesPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard unsettling things coming out of Cyrodiil, especially from the heart of the Empire.",
+                "id": "DC_provinces_Unease_in_Cyrodiil_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Unsettling how?",
+                "id": "DC_provinces_Unease_in_Cyrodiil_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Strange cult activity, vanished officials, and talk of protections quietly being strengthened around the capital.",
+                "id": "DC_provinces_Unease_in_Cyrodiil_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "When the Empire grows secretive, it usually means something is already wrong.",
+                "id": "DC_provinces_Unease_in_Cyrodiil_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_a_false_incarnate": {
+        "conditions": {
+          "faction": [
+            "!temple"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "quest": [
+            {
+              "id": "B8_All_Nerevarine",
+              "max": 49
+            }
+          ],
+          "target": {
+            "faction": [
+              "!temple"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard the Temple detained another self-proclaimed Incarnate somewhere in the Ashlands.",
+                "id": "DC_rumors_A_False_Incarnate_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That makes the third one this year, if the stories are true.",
+                "id": "DC_rumors_A_False_Incarnate_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They say he'd gathered followers before the Ordinators finally found him.",
+                "id": "DC_rumors_A_False_Incarnate_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Prophecy has a way of making fools dangerous.",
+                "id": "DC_rumors_A_False_Incarnate_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_blight_spreading": {
+        "conditions": {
+          "region": [
+            "morrowind"
+          ]
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The blight is spreading faster than ever. Have the Temple's healers found no solution?",
+                "id": "DC_rumors_The_Blight_is_spreading_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "They say they're close to a breakthrough, but who knows?",
+                "id": "DC_rumors_The_Blight_is_spreading_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "My cousin in Gnisis is sick; the blight took their crops first.",
+                "id": "DC_rumors_The_Blight_is_spreading_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Let's hope for a cure soon. We can't afford to lose more.",
+                "id": "DC_rumors_The_Blight_is_spreading_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_house_hlaalu_expanding": {
+        "conditions": {
+          "faction": [
+            "!hlaalu",
+            "!redoran",
+            "!telvanni"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "faction": [
+              "!hlaalu",
+              "!redoran",
+              "!telvanni"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "House Hlaalu seems to be making moves to expand their influence.",
+                "id": "DC_rumors_House_Hlaalu_Expanding_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Indeed. Word is that they're securing new trade routes and striking deals left and right.",
+                "id": "DC_rumors_House_Hlaalu_Expanding_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I wonder how the other Houses will respond. They're not known for taking such things lightly.",
+                "id": "DC_rumors_House_Hlaalu_Expanding_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That is true. It could lead to more tension between the Great Houses.",
+                "id": "DC_rumors_House_Hlaalu_Expanding_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_kwama_eggs_prices": {
+        "conditions": {
+          "faction": [
+            "!hlaalu"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "faction": [
+              "!hlaalu"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The price of kwama eggs has doubled since last month!",
+                "id": "DC_rumors_Kwama_egg_prices_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That ash storm ruined many of the kwama mines. It's bad luck for all of us.",
+                "id": "DC_rumors_Kwama_egg_prices_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I heard House Hlaalu is storing eggs to raise prices even higher.",
+                "id": "DC_rumors_Kwama_egg_prices_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "They would, wouldn't they? Nothing but greed!",
+                "id": "DC_rumors_Kwama_egg_prices_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_morag_tong_target": {
+        "conditions": {
+          "faction": [
+            "!morag tong"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "faction": [
+              "!morag tong"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard the Morag Tong has a new high-profile target.",
+                "id": "DC_rumors_New_Morag_Tong_target_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Really? I wonder who it could be.",
+                "id": "DC_rumors_New_Morag_Tong_target_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Some say it's a prominent merchant who's angered a powerful house.",
+                "id": "DC_rumors_New_Morag_Tong_target_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "If that's true, it won't be long before we see the outcome.",
+                "id": "DC_rumors_New_Morag_Tong_target_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_necromantic_activity": {
+        "conditions": {
+          "region": [
+            "morrowind"
+          ],
+          "blacklist": [
+            "ordinator stationary",
+            "ordinator wander_hp",
+            "ordinator wander",
+            "ordinator wander_ilpe_1",
+            "ordinator ilpe_2",
+            "ordinator_bal_ur",
+            "ordinator_high fane",
+            "ordinator_wander_hvault",
+            "ordinator_wander_tvault"
+          ],
+          "target": {
+            "blacklist": [
+              "ordinator stationary",
+              "ordinator wander_hp",
+              "ordinator wander",
+              "ordinator wander_ilpe_1",
+              "ordinator ilpe_2",
+              "ordinator_bal_ur",
+              "ordinator_high fane",
+              "ordinator_wander_hvault",
+              "ordinator_wander_tvault"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "There are reports of increased necromantic activity near the ancestral tombs.",
+                "id": "DC_rumors_Necromantic_activity_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "That's troubling news. The undead are not something to be taken lightly.",
+                "id": "DC_rumors_Necromantic_activity_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I heard the Ordinators are investigating the matter. I hope they find the culprits soon.",
+                "id": "DC_rumors_Necromantic_activity_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I'm sure they will. The Ordinators are very efficient when it comes to dealing with such matters.",
+                "id": "DC_rumors_Necromantic_activity_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_new_arrival": {
+        "conditions": {
+          "race": "dark elf",
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "race": "dark elf"
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "A stranger arrived by silt strider early this morning.",
+                "id": "DC_rumors_A_new_arrival_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Another outlander? We see more and more these days.",
+                "id": "DC_rumors_A_new_arrival_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "He asked a lot of questions about ancient ruins nearby.",
+                "id": "DC_rumors_A_new_arrival_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Curious or foolish, it's hard to tell. Either way, it spells trouble.",
+                "id": "DC_rumors_A_new_arrival_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_skooma_trade_balmora": {
+        "conditions": {
+          "region": [
+            "morrowind"
+          ]
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Rumor has it that the skooma trade is becoming more rampant in Balmora.",
+                "id": "DC_rumors_Skooma_trade_in_Balmora_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "It's a scourge, really. So many lives ruined by that vile substance.",
+                "id": "DC_rumors_Skooma_trade_in_Balmora_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've heard whispers that even some officials are involved.",
+                "id": "DC_rumors_Skooma_trade_in_Balmora_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Corruption is a hard beast to slay, especially where profit is concerned.",
+                "id": "DC_rumors_Skooma_trade_in_Balmora_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_sotha_sil_activities": {
+        "conditions": {
+          "region": [
+            "morrowind"
+          ]
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Sotha Sil's recent activities have been the subject of much speculation.",
+                "id": "DC_rumors_Sotha_Sil_recent_activities_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Yes, he's been more reclusive than usual, even for him.",
+                "id": "DC_rumors_Sotha_Sil_recent_activities_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Some believe he's working on a grand project in his clockwork city.",
+                "id": "DC_rumors_Sotha_Sil_recent_activities_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Whatever it is, it's bound to be something extraordinary.",
+                "id": "DC_rumors_Sotha_Sil_recent_activities_4"
+              }
+            ],
+            "next": "Line_6"
+          },
+          "Line_6": {
+            "speaker": 2,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_Agree"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_telvanni_disturbance": {
+        "conditions": {
+          "faction": [
+            "!telvanni"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "faction": [
+              "!telvanni"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Have you heard about the disturbance at the Telvanni Council House?",
+                "id": "DC_rumors_Disturbance_at_Telvanni_Council_House_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Yes, they say a rogue mage unleashed some sort of experiment.",
+                "id": "DC_rumors_Disturbance_at_Telvanni_Council_House_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's always the Telvanni. Aren't there laws against such recklessness?",
+                "id": "DC_rumors_Disturbance_at_Telvanni_Council_House_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "In theory, yes. But who dares enforce them against a master wizard?",
+                "id": "DC_rumors_Disturbance_at_Telvanni_Council_House_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_vvardenfell_wildlife": {
+        "conditions": {
+          "region": [
+            "morrowind"
+          ]
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The wildlife on Vvardenfell seems to be changing lately.",
+                "id": "DC_rumors_Vvardenfell_wildlife_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Yes, more aggressive creatures are appearing in places they weren't before.",
+                "id": "DC_rumors_Vvardenfell_wildlife_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Some think it's due to the influence of Red Mountain.",
+                "id": "DC_rumors_Vvardenfell_wildlife_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Whatever the cause, it's making travel more perilous.",
+                "id": "DC_rumors_Vvardenfell_wildlife_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      },
+      "DC_rumors_west_gash_bandits": {
+        "conditions": {
+          "faction": [
+            "!redoran"
+          ],
+          "region": [
+            "morrowind"
+          ],
+          "target": {
+            "faction": [
+              "!redoran"
+            ]
+          }
+        },
+        "category": "Rumors",
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "type": "Generic",
+                "pool": "DC_RumorsPrompt"
+              }
+            ],
+            "next": "Line_2"
+          },
+          "Line_2": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Travelers should avoid the West Gash region. Bandits have become a serious problem.",
+                "id": "DC_rumors_West_Gash_bandits_1"
+              }
+            ],
+            "next": "Line_3"
+          },
+          "Line_3": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Again? Weren't the Redoran guards supposed to handle that?",
+                "id": "DC_rumors_West_Gash_bandits_2"
+              }
+            ],
+            "next": "Line_4"
+          },
+          "Line_4": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They try, but the bandits are cunning, hiding in the ashlands.",
+                "id": "DC_rumors_West_Gash_bandits_3"
+              }
+            ],
+            "next": "Line_5"
+          },
+          "Line_5": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Seems like nowhere in Vvardenfell is safe these days.",
+                "id": "DC_rumors_West_Gash_bandits_4"
+              }
+            ],
+            "next": "End"
+          }
+        }
+      }
+    }
+  },
+  "Generics": {
+    "DC_modular_guard_banter_1_a": [
+      {
+        "text": "Quiet today.",
+        "id": "DC_Template_modular_guard_banter_1_a_01"
+      },
+      {
+        "text": "Long shift ahead.",
+        "id": "DC_Template_modular_guard_banter_1_a_02"
+      },
+      {
+        "text": "I hate standing still.",
+        "id": "DC_Template_modular_guard_banter_1_a_03"
+      },
+      {
+        "text": "Sun's out, armor's hot.",
+        "id": "DC_Template_modular_guard_banter_1_a_04"
+      },
+      {
+        "text": "Wish we had more shade.",
+        "id": "DC_Template_modular_guard_banter_1_a_05"
+      }
+    ],
+    "DC_modular_guard_banter_1_b": [
+      {
+        "text": "Could be worse.",
+        "id": "DC_Template_modular_guard_banter_1_b_01"
+      },
+      {
+        "text": "At least it's not raining.",
+        "id": "DC_Template_modular_guard_banter_1_b_02"
+      },
+      {
+        "text": "We've had longer shifts.",
+        "id": "DC_Template_modular_guard_banter_1_b_03"
+      },
+      {
+        "text": "Still better than patrol duty.",
+        "id": "DC_Template_modular_guard_banter_1_b_04"
+      },
+      {
+        "text": "Beats chasing smugglers.",
+        "id": "DC_Template_modular_guard_banter_1_b_05"
+      }
+    ],
+    "DC_modular_guard_banter_1_c": [
+      {
+        "text": "Suppose we'll manage.",
+        "id": "DC_Template_modular_guard_banter_1_c_01"
+      },
+      {
+        "text": "Same old routine.",
+        "id": "DC_Template_modular_guard_banter_1_c_02"
+      },
+      {
+        "text": "Hope it stays quiet.",
+        "id": "DC_Template_modular_guard_banter_1_c_03"
+      },
+      {
+        "text": "Let's get through it.",
+        "id": "DC_Template_modular_guard_banter_1_c_04"
+      },
+      {
+        "text": "Back to it, then.",
+        "id": "DC_Template_modular_guard_banter_1_c_05"
+      }
+    ],
+    "DC_modular_guard_banter_2_a": [
+      {
+        "text": "Anything to report?",
+        "id": "DC_Template_modular_guard_banter_2_a_01"
+      },
+      {
+        "text": "Seen anything unusual?",
+        "id": "DC_Template_modular_guard_banter_2_a_02"
+      },
+      {
+        "text": "Everything quiet?",
+        "id": "DC_Template_modular_guard_banter_2_a_03"
+      },
+      {
+        "text": "Anything worth noting?",
+        "id": "DC_Template_modular_guard_banter_2_a_04"
+      },
+      {
+        "text": "Any incidents?",
+        "id": "DC_Template_modular_guard_banter_2_a_05"
+      }
+    ],
+    "DC_modular_guard_banter_2_b": [
+      {
+        "text": "Nothing so far.",
+        "id": "DC_Template_modular_guard_banter_2_b_01"
+      },
+      {
+        "text": "Nothing to report.",
+        "id": "DC_Template_modular_guard_banter_2_b_02"
+      },
+      {
+        "text": "Just dust and silence.",
+        "id": "DC_Template_modular_guard_banter_2_b_03"
+      },
+      {
+        "text": "Not a thing.",
+        "id": "DC_Template_modular_guard_banter_2_b_04"
+      },
+      {
+        "text": "Same as usual.",
+        "id": "DC_Template_modular_guard_banter_2_b_05"
+      }
+    ],
+    "DC_modular_guard_banter_2_c": [
+      {
+        "text": "Good. Let's keep it that way.",
+        "id": "DC_Template_modular_guard_banter_2_c_01"
+      },
+      {
+        "text": "Good. Stay alert.",
+        "id": "DC_Template_modular_guard_banter_2_c_02"
+      },
+      {
+        "text": "Understood. Carry on, soldier.",
+        "id": "DC_Template_modular_guard_banter_2_c_03"
+      },
+      {
+        "text": "Very well - as you were.",
+        "id": "DC_Template_modular_guard_banter_2_c_04"
+      },
+      {
+        "text": "Well, let's not jinx it.",
+        "id": "DC_Template_modular_guard_banter_2_c_05"
+      }
+    ],
+    "DC_Agree": [
+      {
+        "text": "Absolutely.",
+        "id": "DC_Template_agree_01"
+      },
+      {
+        "text": "Certainly.",
+        "id": "DC_Template_agree_02"
+      },
+      {
+        "text": "Definitely.",
+        "id": "DC_Template_agree_03"
+      },
+      {
+        "text": "Without a doubt.",
+        "id": "DC_Template_agree_04"
+      },
+      {
+        "text": "Indeed.",
+        "id": "DC_Template_agree_05"
+      },
+      {
+        "text": "For sure.",
+        "id": "DC_Template_agree_06"
+      },
+      {
+        "text": "Of course.",
+        "id": "DC_Template_agree_07"
+      },
+      {
+        "text": "Undoubtedly.",
+        "id": "DC_Template_agree_08"
+      }
+    ],
+    "DC_Leaving": [
+      {
+        "text": "Well, I must be off now.",
+        "id": "DC_Template_leaving_01"
+      },
+      {
+        "text": "Anyway, I must be on my way now.",
+        "id": "DC_Template_leaving_02"
+      },
+      {
+        "text": "I should get going.",
+        "id": "DC_Template_leaving_03"
+      },
+      {
+        "text": "Well, I should be on my way.",
+        "id": "DC_Template_leaving_04"
+      },
+      {
+        "text": "Anyway, I ought to get moving.",
+        "id": "DC_Template_leaving_05"
+      }
+    ],
+    "DC_ProvincesPrompt": [
+      {
+        "text": "Have you heard any recent news from the other provinces?",
+        "id": "DC_Template_provinces_01"
+      },
+      {
+        "text": "Any word traveling in from beyond our borders?",
+        "id": "DC_Template_provinces_02"
+      },
+      {
+        "text": "What's going on in other parts of Tamriel?",
+        "id": "DC_Template_provinces_03"
+      },
+      {
+        "text": "Any rumors making their way here from other lands?",
+        "id": "DC_Template_provinces_04"
+      }
+    ],
+    "DC_RumorsPrompt": [
+      {
+        "text": "Have you heard any recent news?",
+        "id": "DC_Template_rumors_01"
+      },
+      {
+        "text": "What are the latest whispers?",
+        "id": "DC_Template_rumors_02"
+      },
+      {
+        "text": "Any recent happenings?",
+        "id": "DC_Template_rumors_03"
+      },
+      {
+        "text": "Have you come upon any rumors?",
+        "id": "DC_Template_rumors_04"
+      },
+      {
+        "text": "What's the latest gossip?",
+        "id": "DC_Template_rumors_05"
+      },
+      {
+        "text": "Any news to share?",
+        "id": "DC_Template_rumors_06"
+      },
+      {
+        "text": "What are the current murmurings?",
+        "id": "DC_Template_rumors_07"
+      },
+      {
+        "text": "What's the latest word?",
+        "id": "DC_Template_rumors_08"
+      }
+    ]
+  },
+  "Greetings": {
+    "DC_Template_Hello_01": {
+      "text": "Hello there.",
+      "type": "Both",
+      "id": "DC_Template_hello_01"
+    },
+    "DC_Template_Hello_02": {
+      "text": "Well met.",
+      "type": "Both",
+      "id": "DC_Template_hello_02"
+    },
+    "DC_Template_Hello_03": {
+      "text": "Greetings.",
+      "type": "Both",
+      "id": "DC_Template_hello_03"
+    },
+    "DC_Template_Hello_04": {
+      "text": "How's it going?",
+      "type": "Both",
+      "id": "DC_Template_hello_04"
+    },
+    "DC_Template_Hello_05": {
+      "text": "Good to see you.",
+      "type": "Both",
+      "id": "DC_Template_hello_05"
+    },
+    "DC_Template_Hello_06": {
+      "text": "Good day.",
+      "type": "Both",
+      "id": "DC_Template_hello_06"
+    },
+    "DC_Template_Hello_07": {
+      "text": "How are you?",
+      "type": "Both",
+      "id": "DC_Template_hello_07"
+    },
+    "DC_Template_Hello_08": {
+      "text": "How do you do?",
+      "type": "Both",
+      "id": "DC_Template_hello_08"
+    }
+  },
+  "Goodbyes": {
+    "DC_Template_Bye_01": {
+      "text": "Farewell.",
+      "type": "Both",
+      "id": "DC_Template_bye_01"
+    },
+    "DC_Template_Bye_02": {
+      "text": "Goodbye.",
+      "type": "Both",
+      "id": "DC_Template_bye_02"
+    },
+    "DC_Template_Bye_03": {
+      "text": "Take care.",
+      "type": "Both",
+      "id": "DC_Template_bye_03"
+    },
+    "DC_Template_Bye_04": {
+      "text": "Until next time.",
+      "type": "Both",
+      "id": "DC_Template_bye_04"
+    },
+    "DC_Template_Bye_05": {
+      "text": "See you later.",
+      "type": "Both",
+      "id": "DC_Template_bye_05"
+    },
+    "DC_Template_Bye_06": {
+      "text": "See you.",
+      "type": "Both",
+      "id": "DC_Template_bye_06"
+    },
+    "DC_Template_Bye_07": {
+      "text": "See you around.",
+      "type": "Both",
+      "id": "DC_Template_bye_07"
+    },
+    "DC_Template_Bye_08": {
+      "text": "Stay safe.",
+      "type": "Both",
+      "id": "DC_Template_bye_08"
+    },
+    "DC_Template_Leaving_01": {
+      "text": "Well, I must be off now.",
+      "type": "Initiator",
+      "id": "DC_Template_leaving_01"
+    },
+    "DC_Template_Leaving_02": {
+      "text": "Anyway, I must be on my way now.",
+      "type": "Initiator",
+      "id": "DC_Template_leaving_02"
+    },
+    "DC_Template_Leaving_03": {
+      "text": "I should get going.",
+      "type": "Initiator",
+      "id": "DC_Template_leaving_03"
+    },
+    "DC_Template_Leaving_04": {
+      "text": "Well, I should be on my way.",
+      "type": "Initiator",
+      "id": "DC_Template_leaving_04"
+    },
+    "DC_Template_Leaving_05": {
+      "text": "Anyway, I ought to get moving.",
+      "type": "Initiator",
+      "id": "DC_Template_leaving_05"
+    }
+  },
+  "UniqueSnippets": {
+    "DC_unique_guard_and_fargoth": {
+      "priority": 5,
+      "initiator": "imperial guard",
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Hold on there, Fargoth. We need to have a little talk. Seems there have been some complaints about you lately.",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_guard_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Complaints? I haven't done anything wrong, I assure you. What is this about?",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_fargoth_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Oh, it's nothing too serious. Just a few minor issues here and there. But, you know, a small donation might help clear any misunderstandings.",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_guard_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "A donation? But I'm just a simple townsfolk, not a wealthy merchant. What kind of donation are we talking about?",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_fargoth_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Let's call it a goodwill gesture. Say... fifty septims? It would ensure that these... minor issues don't escalate.",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_guard_3"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": " Fifty septims? Wait... Hrisskar put you up to this, didn't he? Please... isn't there another way to settle this misunderstanding?",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_fargoth_3"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I'm afraid not. It's a small price for peace of mind, don't you think?",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_guard_4"
+            }
+          ],
+          "next": "Line_8"
+        },
+        "Line_8": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": " Fine... take you darn septims then, you fetcher! I swear one of these days you guards are gonna get what's coming to you!",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_fargoth_4"
+            }
+          ],
+          "next": "Line_9"
+        },
+        "Line_9": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Thank you for your understanding, Fargoth. I'll make sure this goes towards... keeping the peace. Carry on now.",
+              "id": "DC_unique_Guard_shaking_down_Fargoth_guard_5"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_socucius_and_ganciele_1": {
+      "initiator": "chargen class",
+      "conditions": {
+        "quest": [
+          {
+            "id": "A1_1_FindSpymaster",
+            "min": 1
+          }
+        ]
+      },
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Ganciele, have you gone over the records for that new arrival yet? There seem to be some inconsistencies that we can't just ignore.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_socucius_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Yes, I've noticed. The documents are a mess - barely legible. It looks like they've been through more hands than I have fingers. But, Socucius, y'know, not everyone coming through is a spy or smuggler.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_ganciele_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "That may be, but we can't take risks. Our job is to be cautious. I want you to dig deeper into this. If they're clean, fine, but if not, we need to know before they vanish into the streets.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_socucius_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Fine, I'll look into it. Though, I do hope for their sake it's just wear and tear. Not everyone enjoys the luxury of fresh parchment and leisurely travel.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_ganciele_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Just make sure it's thorough, Ganciele! Remember, the safety of Imperial operations here in Vvardenfell doesn't hinge on hope. It hinges on certainty.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_socucius_3"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Understood. I'll get to the bottom of it. Though, sometimes I think your mistrust wears on you more than these cases do.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_ganciele_3"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Perhaps. But until we're sure, keep your suspicions sharp, not your tongue.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_socucius_4"
+            }
+          ],
+          "next": "Line_8"
+        },
+        "Line_8": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "As you say. I'll have the information soon.",
+              "id": "DC_unique_Socucius_and_Ganciele_1_ganciele_4"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_socucius_and_ganciele_2": {
+      "initiator": "chargen door guard",
+      "conditions": {
+        "quest": [
+          {
+            "id": "A1_1_FindSpymaster",
+            "min": 1
+          }
+        ]
+      },
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Socucius, there's been an increase in complaints about the guards lately, particularly concerning Hrisskar and his men. The citizens are quite upset.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_ganciele_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": " Complaints? Let me guess, Fargoth's at it again with his tales? You know how he can be. Always feeling slighted more than most.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_socucius_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "It's not just Fargoth, though. Others have voiced concerns too. It seems there might be some merit to what they're saying this time.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_ganciele_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Merit or not, I have more pressing issues to handle than policing the complaints of every disgruntled villager. Hrisskar keeps things in order, that's what matters.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_socucius_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Understood, but if we ignore these issues, it might escalate. Shouldn't we at least look into it?",
+              "id": "DC_unique_Socucius_and_Ganciele_2_ganciele_3"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": " Look, Ganciele, if it bothers you so much, take it up with Gravius. The Legion presence here is his responsibility. Let him take care of these minor scuffles.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_socucius_3"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Very well, I'll bring it to Sellus then. Hopefully, he can provide some guidance on this.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_ganciele_4"
+            }
+          ],
+          "next": "Line_8"
+        },
+        "Line_8": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Good boy. Now, if there's nothing else, I need to get back to my work.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_socucius_4"
+            }
+          ],
+          "next": "Line_9"
+        },
+        "Line_9": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Of course, Socucius. I'll leave you to it. Thank you for your... guidance.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_ganciele_5"
+            }
+          ],
+          "next": "Line_10"
+        },
+        "Line_10": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Mhm.",
+              "id": "DC_unique_Socucius_and_Ganciele_2_socucius_5"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_vodunius_and_eldafire": {
+      "priority": 5,
+      "initiator": "vodunius nuccius",
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Eldafire, have you heard the news about Addamasartus? Rumour has it that it's turned into a smuggler's nest. ",
+              "id": "DC_unique_Vodunius_and_Eldafire_vodunius_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "I steer clear of such places, Vodunius. But yes, it's troubling to hear. Smugglers can only bring trouble.",
+              "id": "DC_unique_Vodunius_and_Eldafire_eldafire_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Indeed, and the guards seem to be looking the other way. It's a bad sign for all of us in Seyda Neen.",
+              "id": "DC_unique_Vodunius_and_Eldafire_vodunius_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "I'll keep my ears open and stay out of it. I suggest you do the same, Vodunius. It's safer that way.",
+              "id": "DC_unique_Vodunius_and_Eldafire_eldafire_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Wise words. Let's hope the situation resolves soon. Take care, Eldafire.",
+              "id": "DC_unique_Vodunius_and_Eldafire_vodunius_3"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "You too, Vodunius. Stay safe.",
+              "id": "DC_unique_Vodunius_and_Eldafire_eldafire_3"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_vodunius_and_fargoth_1": {
+      "priority": 10,
+      "initiator": "vodunius nuccius",
+      "conditions": {
+        "quest": [
+          {
+            "id": "MS_FargothRing",
+            "max": 10
+          }
+        ]
+      },
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Hello, Fargoth. How are you today? The air seems fresher than usual, does it not?",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_vodunius_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Greetings, Vodunius! I'm still searching for that darn ring... Have you seen it around by any chance?",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_fargoth_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "A ring, you say? I haven't seen it, but I'll keep my eyes open. What does it look like?",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_vodunius_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "It's a small, silver ring with intricate engravings. It's very dear to me.",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_fargoth_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Sounds unique. I'll definitely watch for it. If I find it or hear anything, I'll let you know.",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_vodunius_3"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Thank you, Vodunius. I really appreciate your help.",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_fargoth_3"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "No problem, Fargoth. I hope it turns up soon. Take care until then!",
+              "id": "DC_unique_Vodunius_and_Fargoth_1_vodunius_4"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_vodunius_and_fargoth_2_a": {
+      "priority": 10,
+      "initiator": "vodunius nuccius",
+      "conditions": {
+        "quest": [
+          {
+            "id": "MS_FargothRing",
+            "min": 100
+          },
+          {
+            "id": "MS_Nuccius",
+            "max": 1
+          }
+        ]
+      },
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Hello again, Fargoth. Did you manage to find your ring?",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Yes, Vodunius, I did! The newcomer found it and was kind enough to bring it back to me.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "That's great news. It's good to see things worked out for you.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Indeed, I'm very relieved. Thank you again for keeping an eye out, Vodunius.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Of course. Speaking of rings, I've actually got one myself that I'd like to part with.  It's proved to be more trouble than it's worth, unfortunately.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_3_a"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Oh? What kind of ring is it?",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_3_a"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Just an old piece of jewelry. Maybe I'll find someone who wants it. Anyway, I'm glad you found yours. Take care, Fargoth.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_4_a"
+            }
+          ],
+          "next": "Line_8"
+        },
+        "Line_8": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "You too, Vodunius. Good luck with your ring.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_4_a"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    },
+    "DC_unique_vodunius_and_fargoth_2_b": {
+      "initiator": "vodunius nuccius",
+      "conditions": {
+        "quest": [
+          {
+            "id": "MS_FargothRing",
+            "min": 100
+          },
+          {
+            "id": "MS_Nuccius",
+            "min": 100
+          }
+        ]
+      },
+      "category": "SmallTalk",
+      "chunks": {
+        "Intro": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Hello again, Fargoth. Did you manage to find your ring?",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_1"
+            }
+          ],
+          "next": "Line_2"
+        },
+        "Line_2": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Yes, Vodunius, I did! The newcomer found it and was kind enough to bring it back to me.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_1"
+            }
+          ],
+          "next": "Line_3"
+        },
+        "Line_3": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "That's great news. It's good to see things worked out for you.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_2"
+            }
+          ],
+          "next": "Line_4"
+        },
+        "Line_4": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "Indeed, I'm very relieved. Thank you again for keeping an eye out, Vodunius.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_2"
+            }
+          ],
+          "next": "Line_5"
+        },
+        "Line_5": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Of course. I've been meaning to tell you, this might be the last time we chat like this for a while.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_3_b"
+            }
+          ],
+          "next": "Line_6"
+        },
+        "Line_6": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "What do you mean?",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_3_b"
+            }
+          ],
+          "next": "Line_7"
+        },
+        "Line_7": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I've decided to leave Seyda Neen. It's time for me to see what else is out there beyond this swamp and these familiar faces.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_4_b"
+            }
+          ],
+          "next": "Line_8"
+        },
+        "Line_8": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "That's unexpected. Where will you go?",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_4_b"
+            }
+          ],
+          "next": "Line_9"
+        },
+        "Line_9": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I'll be taking a boat to Narsis. After that, I'm not quite sure yet. Maybe I'll head to Mournhold or perhaps travel as far as the Imperial City. Anywhere I can start anew.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_5_b"
+            }
+          ],
+          "next": "Line_10"
+        },
+        "Line_10": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": "I'll miss you, Vodunius. You've always been one of the good ones here in Seyda Neen. I hope you find what you're looking for.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_5_b"
+            }
+          ],
+          "next": "Line_11"
+        },
+        "Line_11": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Thank you, Fargoth. I appreciate that. Keep your spirits high and that ring close. Maybe our paths will cross again someday.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_6_b"
+            }
+          ],
+          "next": "Line_12"
+        },
+        "Line_12": {
+          "speaker": 2,
+          "lines": [
+            {
+              "text": " Safe travels, my friend.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_fargoth_6_b"
+            }
+          ],
+          "next": "Line_13"
+        },
+        "Line_13": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": " Farewell, Fargoth. Take care of yourself here.",
+              "id": "DC_unique_Vodunius_and_Fargoth_2_vodunius_7_b"
+            }
+          ],
+          "next": "End"
+        }
+      }
+    }
+  },
+  "UniqueConversations": {
+    "imperial guard": {
+      "fargoth": "DC_unique_guard_and_fargoth"
+    },
+    "fargoth": {
+      "imperial guard": "DC_unique_guard_and_fargoth",
+      "vodunius nuccius": "DC_unique_vodunius_and_fargoth_2_b"
+    },
+    "chargen class": {
+      "chargen door guard": "DC_unique_socucius_and_ganciele_2"
+    },
+    "chargen door guard": {
+      "chargen class": "DC_unique_socucius_and_ganciele_2"
+    },
+    "vodunius nuccius": {
+      "eldafire": "DC_unique_vodunius_and_eldafire",
+      "fargoth": "DC_unique_vodunius_and_fargoth_2_b"
+    },
+    "eldafire": {
+      "vodunius nuccius": "DC_unique_vodunius_and_eldafire"
+    }
+  }
+}

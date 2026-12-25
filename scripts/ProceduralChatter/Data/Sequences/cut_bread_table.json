@@ -1,0 +1,925 @@
+{
+  "cut_bread_table": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "kitchen"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Cutting food on a table (seated) or a counter (standing): bread, meat or an ash yam is put down and let go, a knife taken out and cut with, then knife and food are put away.",
+    "roles": {
+      "diner": {
+        "required": true
+      }
+    },
+    "props": {
+      "cut_bread_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_cut_bread.nif",
+        "bone": "PC Prop 1"
+      },
+      "knife_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_knife_chop.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "cut_meat_meat": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_cut_meat.nif",
+        "bone": "PC Prop 1"
+      },
+      "knife_meat": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_knife_chop.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "cut_yam_yam": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_cut_yam.nif",
+        "bone": "PC Prop 1"
+      },
+      "knife_yam": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_knife_chop.nif",
+        "bone": "Bip01 R Hand"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "diner",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 1,
+              "next": "sit_bread"
+            },
+            {
+              "weight": 1,
+              "next": "sit_meat"
+            },
+            {
+              "weight": 1,
+              "next": "sit_yam"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit_bread",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 28,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cut_bread_bread"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "knife_bread"
+          },
+          {
+            "at": 15.4,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "knife_bread"
+          },
+          {
+            "at": 19.15,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cut_bread_bread"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pccutt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_meat",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 28,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cut_meat_meat"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 15.4,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 19.15,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cut_meat_meat"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pccutmeatt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutmeatt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutmeatt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutmeatt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutmeatt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutmeatt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutmeatt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutmeatt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutmeatt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutmeatt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutmeatt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutmeatt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutmeatt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutmeatt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutmeatt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_yam",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 28,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cut_yam_yam"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "knife_yam"
+          },
+          {
+            "at": 15.4,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "knife_yam"
+          },
+          {
+            "at": 19.15,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cut_yam_yam"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pccutyamt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutyamt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutyamt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutyamt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutyamt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutyamt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutyamt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutyamt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutyamt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutyamt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccutyamt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccutyamt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccutyamt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccutyamt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccutyamt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "stand",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 1,
+              "next": "stand_bread"
+            },
+            {
+              "weight": 1,
+              "next": "stand_meat"
+            },
+            {
+              "weight": 1,
+              "next": "stand_yam"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_bread",
+        "role": "diner",
+        "action": "animate",
+        "lean": {
+          "pieces": [
+            "setup",
+            {
+              "loop": "loop",
+              "loops": 3,
+              "loopsMax": 7
+            },
+            "away"
+          ]
+        },
+        "mask": 15,
+        "timeout": 34,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "work start",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "cut_bread_bread"
+          },
+          {
+            "at": 4.03,
+            "atKey": "cue2",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "knife_bread"
+          },
+          {
+            "at": 12.13,
+            "atKey": "cue1",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "knife_bread"
+          },
+          {
+            "at": 15.57,
+            "atKey": "work stop",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "cut_bread_bread"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pccutc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pccutc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pccutc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pccutc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pccutc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pccutc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pccutc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pccutc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pccutc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pccutc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pccutc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pccutc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pccutc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pccutc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pccutc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pccutc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_meat",
+        "role": "diner",
+        "action": "animate",
+        "lean": {
+          "pieces": [
+            "setup",
+            {
+              "loop": "loop",
+              "loops": 3,
+              "loopsMax": 7
+            },
+            "away"
+          ]
+        },
+        "mask": 15,
+        "timeout": 34,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "work start",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "cut_meat_meat"
+          },
+          {
+            "at": 4.03,
+            "atKey": "cue2",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 12.13,
+            "atKey": "cue1",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "knife_meat"
+          },
+          {
+            "at": 15.57,
+            "atKey": "work stop",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "cut_meat_meat"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pccutmeatc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pccutmeatc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pccutmeatc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pccutmeatc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pccutmeatc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pccutmeatc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pccutmeatc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pccutmeatc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pccutmeatc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pccutmeatc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pccutmeatc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pccutmeatc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pccutmeatc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pccutmeatc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pccutmeatc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pccutmeatc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_yam",
+        "role": "diner",
+        "action": "animate",
+        "lean": {
+          "pieces": [
+            "setup",
+            {
+              "loop": "loop",
+              "loops": 3,
+              "loopsMax": 7
+            },
+            "away"
+          ]
+        },
+        "mask": 15,
+        "timeout": 34,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "work start",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "cut_yam_yam"
+          },
+          {
+            "at": 4.03,
+            "atKey": "cue2",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "knife_yam"
+          },
+          {
+            "at": 12.13,
+            "atKey": "cue1",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "knife_yam"
+          },
+          {
+            "at": 15.57,
+            "atKey": "work stop",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "cut_yam_yam"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pccutyamc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pccutyamc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pccutyamc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pccutyamc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pccutyamc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pccutyamc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pccutyamc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pccutyamc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pccutyamc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pccutyamc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pccutyamc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pccutyamc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pccutyamc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pccutyamc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pccutyamc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pccutyamc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

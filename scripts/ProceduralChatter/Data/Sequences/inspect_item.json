@@ -1,0 +1,1511 @@
+{
+  "inspect_item": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "alchemy",
+      "wares"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Looking a small thing over at a table or counter: it is laid down and let go, then taken up, held before the eyes and turned, and laid back; then put away.",
+    "roles": {
+      "appraiser": {
+        "required": true
+      }
+    },
+    "props": {
+      "show_diamond_diamond": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_diamond.nif",
+        "bone": "PC Prop 1"
+      },
+      "show_ruby_ruby": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_ruby.nif",
+        "bone": "PC Prop 1"
+      },
+      "show_emerald_emerald": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_emerald.nif",
+        "bone": "PC Prop 1"
+      },
+      "show_pearl_pearl": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_pearl.nif",
+        "bone": "PC Prop 1"
+      },
+      "show_ebony_ebony": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_ebony.nif",
+        "bone": "PC Prop 1"
+      },
+      "show_amulet_amulet": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_show_amulet.nif",
+        "bone": "PC Prop 1"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "appraiser",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 1,
+              "next": "sit_diamond"
+            },
+            {
+              "weight": 1,
+              "next": "sit_ruby"
+            },
+            {
+              "weight": 1,
+              "next": "sit_emerald"
+            },
+            {
+              "weight": 1,
+              "next": "sit_pearl"
+            },
+            {
+              "weight": 1,
+              "next": "sit_ebony"
+            },
+            {
+              "weight": 1,
+              "next": "sit_amulet"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit_diamond",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_diamond_diamond"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_diamond_diamond"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_ruby",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_ruby_ruby"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_ruby_ruby"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_emerald",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_emerald_emerald"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_emerald_emerald"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_pearl",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_pearl_pearl"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_pearl_pearl"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_ebony",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_ebony_ebony"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_ebony_ebony"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "sit_amulet",
+        "role": "appraiser",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "show_amulet_amulet"
+          },
+          {
+            "at": 31.3,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "show_amulet_amulet"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcinspectt20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcinspectt22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcinspectt26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcinspectt34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcinspectt36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "stand",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 1,
+              "next": "stand_diamond"
+            },
+            {
+              "weight": 1,
+              "next": "stand_ruby"
+            },
+            {
+              "weight": 1,
+              "next": "stand_emerald"
+            },
+            {
+              "weight": 1,
+              "next": "stand_pearl"
+            },
+            {
+              "weight": 1,
+              "next": "stand_ebony"
+            },
+            {
+              "weight": 1,
+              "next": "stand_amulet"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_diamond",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_diamond_diamond"
+          },
+          {
+            "at": 31.66,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_diamond_diamond"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_ruby",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_ruby_ruby"
+          },
+          {
+            "at": 31.634,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_ruby_ruby"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_emerald",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_emerald_emerald"
+          },
+          {
+            "at": 31.634,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_emerald_emerald"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_pearl",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_pearl_pearl"
+          },
+          {
+            "at": 31.621,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_pearl_pearl"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_ebony",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_ebony_ebony"
+          },
+          {
+            "at": 31.695,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_ebony_ebony"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "stand_amulet",
+        "role": "appraiser",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "show_amulet_amulet"
+          },
+          {
+            "at": 31.688,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "show_amulet_amulet"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcinspectc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcinspectc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcinspectc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcinspectc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcinspectc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcinspectc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcinspectc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcinspectc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcinspectc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcinspectc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcinspectc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcinspectc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcinspectc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcinspectc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcinspectc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcinspectc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

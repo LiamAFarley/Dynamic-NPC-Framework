@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Suran, Goldyn Belaram: Pawnbroker": {"exits": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Suran, Ibarnadad Assirnarari: Apothecary": {"exits": [
+        {"position": [-128, 0, 128]},
+        {"position": [512, -384, 384]}
+    ]}
+  }
+}

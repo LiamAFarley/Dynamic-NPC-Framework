@@ -1,0 +1,164 @@
+{
+  "stir_cauldron": {
+    "schemaVersion": 1,
+    "tags": ["kitchen"],
+    "description": "Bounded stir at the Kitchens cauldron: stands north of the free-standing iron cauldron, facing it, stirs with a ladle, then walks back.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "cauldron_approach": {
+        "position": {
+          "x": 4673,
+          "y": 4935,
+          "z": 10721
+        },
+        "yaw": 3.1416,
+        "posture": "stand",
+        "reserve": false
+      },
+      "cauldron": {
+        "position": {
+          "x": 4673,
+          "y": 4903,
+          "z": 10721
+        },
+        "yaw": 3.1416,
+        "posture": "stand",
+        "lerpSeconds": 0.8,
+        "reserve": false
+      }
+    },
+    "props": {
+      "ladle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_ladle_stir_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "walk_to_cauldron",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "cauldron_approach.approach",
+        "arriveDistance": 64,
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "settle",
+        "role": "subject",
+        "action": "pose",
+        "target": "cauldron.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "stir",
+        "role": "subject",
+        "action": "animate",
+        "animation": "pc_stirpot_r",
+        "loops": 44,
+        "mask": 8,
+        "timeout": 100,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.6,
+            "action": "prop.attach",
+            "ref": "ladle"
+          },
+          {
+            "at": 91.4,
+            "action": "prop.clear",
+            "ref": "ladle"
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "subject",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "stir_held_pot": {
+    "schemaVersion": 1,
+    "tags": ["kitchen"],
+    "description": "Bounded stir with a held saucepan: the left hand holds the pot at the waist and the right hand circles a ladle in it, wherever the actor stands.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "pot": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_pot_stir.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "ladle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_ladle_stir.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "stir",
+        "role": "subject",
+        "action": "animate",
+        "animation": "pc_stirpot",
+        "loops": 44,
+        "mask": 12,
+        "timeout": 100,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.6,
+            "action": "prop.attach",
+            "ref": "pot"
+          },
+          {
+            "at": 0.6,
+            "action": "prop.attach",
+            "ref": "ladle"
+          },
+          {
+            "at": 91.4,
+            "action": "prop.clear",
+            "ref": "pot"
+          },
+          {
+            "at": 91.4,
+            "action": "prop.clear",
+            "ref": "ladle"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

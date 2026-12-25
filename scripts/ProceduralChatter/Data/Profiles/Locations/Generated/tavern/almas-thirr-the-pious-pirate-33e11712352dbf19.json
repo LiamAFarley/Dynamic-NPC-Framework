@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_33e11712352dbf19": {
+      "displayName": "Almas Thirr, The Pious Pirate",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, the pious pirate"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

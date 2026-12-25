@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_c830a91f2e3730f6": {
+      "displayName": "Mavandes Caravanserai, Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "mavandes caravanserai, inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

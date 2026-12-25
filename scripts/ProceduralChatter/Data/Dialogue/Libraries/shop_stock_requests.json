@@ -1,0 +1,27 @@
+{
+  "UniqueSnippets": {
+    "Shop_Stock_Request": {
+      "priority": 100,
+      "chunks": {
+        "Ask": {
+          "speaker": 1,
+          "lines": [
+            {"id": "Shop_Stock_Request_01", "text": "What have you for sale today?"},
+            {"id": "Shop_Stock_Request_02", "text": "Could you show me something you have in stock?"},
+            {"id": "Shop_Stock_Request_03", "text": "May I see what you recommend?"},
+            {"id": "Shop_Stock_Request_04", "text": "I'm picking up a few things before I leave."},
+            {"id": "Shop_Stock_Request_05", "text": "I've coin to spend if you have something suitable."},
+            {"id": "Shop_Stock_Request_06", "text": "Anything interesting come in recently?"},
+            {"id": "Shop_Stock_Request_07", "text": "Do you have any new wares?"},
+            {"id": "Shop_Stock_Request_08", "text": "Got anything new in?"},
+            {"id": "Shop_Stock_Request_09", "text": "What's new on your shelves?"},
+            {"id": "Shop_Stock_Request_10", "text": "Anything worth a look today?"},
+            {"id": "Shop_Stock_Request_11", "text": "Has anything good come in lately?"},
+            {"id": "Shop_Stock_Request_12", "text": "What came in since I was last here?"},
+            {"id": "Shop_Stock_Request_13", "text": "Do you have anything unusual today?"}
+          ]
+        }
+      }
+    }
+  }
+}

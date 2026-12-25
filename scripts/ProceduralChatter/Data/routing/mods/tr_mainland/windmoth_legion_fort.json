@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Windmoth Legion Fort, Interior": {"exits": [
+        {"position": [4288, 4560, 12256]}
+    ]},
+    "Windmoth Legion Fort, Towers": {"exits": [
+        {"position": [4928, 5568, 14912]}
+    ]}
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "mine_ore_vein": {
+    "schemaVersion": 1,
+    "tags": ["mine"],
+    "description": "Daily Chores mining: walk to a nearby ore vein (Daily Chores ore list: diamond, ebony, glass, Tamriel Data ore and Correct Diverse Ore Variants records) and work it for a 2-4 minute bout, then rest leaning on the pickaxe and move on to the next of 2-3 free veins. Each run picks its style: Daily Chores' mine8_dc with the miner's strike sounds, leaving the loop through the exit group of the loop key it is on (mine8_dcx0-x10), or our pc_miner family: take the pick, two-hand strikes that end on a stroke, stand up, wipe the brow and stow the pick. The rest plants the pickaxe and leans on it (pc_pick_rest), with a brow wipe after a Daily Chores bout. Ends cleanly when no vein is in reach.",
+    "roles": {
+      "miner": {
+        "required": true
+      }
+    },
+    "targets": {
+      "vein": {
+        "keys": [
+          "rock_diamond",
+          "rock_ebony",
+          "rock_glass",
+          "_mine_ore",
+          "_oreco_",
+          "cdov_"
+        ],
+        "area": {
+          "radius": 1500,
+          "zBand": 200
+        },
+        "visits": {
+          "min": 2,
+          "max": 3
+        },
+        "reserve": true,
+        "required": true
+      }
+    },
+    "props": {
+      "pick": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/MinerPick.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "pick_l": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_miners_pick_shaft_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "pick_rest": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_pickaxe_rest_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_style",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 2,
+              "next": "veins"
+            },
+            {
+              "weight": 1,
+              "next": "pc_veins"
+            }
+          ]
+        }
+      },
+      {
+        "id": "veins",
+        "role": "miner",
+        "action": "group",
+        "repeat": {
+          "count": 3
+        },
+        "timeout": 375,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "to_vein",
+            "action": "moveTo",
+            "target": "vein.next",
+            "timeout": 60
+          },
+          {
+            "id": "mine",
+            "action": "animate",
+            "animation": "mine8_dc",
+            "loops": 999,
+            "mask": 15,
+            "duration": 120,
+            "durationMax": 240,
+            "exits": true,
+            "timeout": 255,
+            "cues": [
+              {
+                "at": 0.0,
+                "action": "prop.attach",
+                "ref": "pick"
+              },
+              {
+                "at": 1.05,
+                "every": 5.047,
+                "action": "sound",
+                "file": "sound/MinerSOund1.wav"
+              },
+              {
+                "at": 2.35,
+                "every": 5.047,
+                "action": "sound",
+                "file": "sound/MinerSound2.wav"
+              },
+              {
+                "at": 3.7,
+                "every": 5.047,
+                "action": "sound",
+                "file": "sound/MinerSOund1.wav"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "lean_enter",
+            "animation": "pc_pick_rest_enter",
+            "mask": 14,
+            "keepPlaying": true,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.58,
+                "action": "prop.attach",
+                "ref": "pick_rest",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "lean_hold",
+            "animation": "pc_pick_rest_hold",
+            "loops": 999,
+            "mask": 14,
+            "duration": 6,
+            "durationMax": 12,
+            "finishLoop": true,
+            "keepPlaying": true,
+            "timeout": 25
+          },
+          {
+            "action": "animate",
+            "id": "lean_brow",
+            "animation": "pc_pick_rest_brow",
+            "mask": 14,
+            "keepPlaying": true,
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "id": "lean_exit",
+            "animation": "pc_pick_rest_exit",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 2.0,
+                "action": "prop.clear",
+                "ref": "pick_rest"
+              }
+            ]
+          }
+        ],
+        "next": "done"
+      },
+      {
+        "id": "pc_veins",
+        "role": "miner",
+        "action": "group",
+        "repeat": {
+          "count": 3
+        },
+        "timeout": 410,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "pc_to_vein",
+            "action": "moveTo",
+            "target": "vein.next",
+            "timeout": 60
+          },
+          {
+            "action": "animate",
+            "id": "take",
+            "animation": "pc_miner_take",
+            "mask": 15,
+            "keepPlaying": true,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.5,
+                "action": "prop.attach",
+                "ref": "pick_l",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "ready",
+            "animation": "pc_miner_idle_to_work",
+            "mask": 15,
+            "keepPlaying": true,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "id": "strikes",
+            "animation": "pc_miner_work",
+            "loops": 999,
+            "mask": 15,
+            "duration": 120,
+            "durationMax": 240,
+            "finishLoop": true,
+            "keepPlaying": true,
+            "timeout": 255,
+            "cues": [
+              {
+                "at": 1.95,
+                "every": 4.0,
+                "action": "sound",
+                "file": "sound/MinerSOund1.wav"
+              },
+              {
+                "at": 3.95,
+                "every": 4.0,
+                "action": "sound",
+                "file": "sound/MinerSound2.wav"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "rise",
+            "animation": "pc_miner_work_to_idle",
+            "mask": 15,
+            "keepPlaying": true,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "id": "brow",
+            "animation": "pc_miner_brow",
+            "mask": 15,
+            "keepPlaying": true,
+            "timeout": 10
+          },
+          {
+            "action": "animate",
+            "id": "stow",
+            "animation": "pc_miner_stow",
+            "mask": 15,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.5,
+                "action": "prop.clear",
+                "ref": "pick_l"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "pc_lean_enter",
+            "animation": "pc_pick_rest_enter",
+            "mask": 14,
+            "keepPlaying": true,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.58,
+                "action": "prop.attach",
+                "ref": "pick_rest",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "id": "pc_lean_hold",
+            "animation": "pc_pick_rest_hold",
+            "loops": 999,
+            "mask": 14,
+            "duration": 6,
+            "durationMax": 12,
+            "finishLoop": true,
+            "keepPlaying": true,
+            "timeout": 25
+          },
+          {
+            "action": "animate",
+            "id": "pc_lean_exit",
+            "animation": "pc_pick_rest_exit",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 2.0,
+                "action": "prop.clear",
+                "ref": "pick_rest"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

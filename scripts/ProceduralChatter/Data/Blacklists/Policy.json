@@ -1,0 +1,131 @@
+{
+  "__README__": "Plan 02 subsystem policy. These keys are merged additively with blacklist.json; do not duplicate per-file defaults here unless they are truly subsystem-specific. actorBlacklists / actorWhitelists / exclusiveWhitelists / cellBlacklists / cellWhitelists use deep merge; furnitureWhitelists uses map merge.",
+  "actorBlacklists": {
+    "sit": {
+      "classes": {
+        "guard": true
+      }
+    },
+    "sleep": {
+      "classes": {
+        "guard": true,
+        "publican": true
+      }
+    },
+    "conversationWalk": {
+      "classes": {
+        "publican": true
+      }
+    },
+    "activity": {},
+    "conversation": {},
+    "schedule": {}
+  },
+  "actorWhitelists": {
+    "sit": {},
+    "sleep": {},
+    "activity": {},
+    "conversation": {},
+    "conversationWalk": {},
+    "schedule": {}
+  },
+  "exclusiveWhitelists": {
+    "sit": {},
+    "sleep": {},
+    "activity": {},
+    "conversation": {},
+    "conversationWalk": {},
+    "schedule": {}
+  },
+  "cellBlacklists": {
+    "sit": {
+      "names": {
+        "caldera, ghorak manor": true,
+        "mournhold, temple courtyard": true,
+        "ebonheart, flavianna: trader": true,
+        "ebonheart, flàvianna: trader": true,
+        "ebonheart, argonian mission": true
+      }
+    },
+    "sleep": {
+      "names": {}
+    },
+    "activity": {
+      "names": {}
+    },
+    "conversation": {
+      "names": {}
+    },
+    "conversationWalk": {
+      "names": {}
+    },
+    "schedule": {
+      "names": {}
+    }
+  },
+  "cellWhitelists": {
+    "sit": {},
+    "sleep": {},
+    "activity": {},
+    "conversation": {},
+    "conversationWalk": {},
+    "schedule": {}
+  },
+  "verifiedCellNames": {
+    "ahemmusa camp": true,
+    "ald velothi": true,
+    "ald-ruhn": true,
+    "arvel plantation": true,
+    "balmora": true,
+    "caldera": true,
+    "dagon fel": true,
+    "dren plantation": true,
+    "ebonheart": true,
+    "erabenimsun camp": true,
+    "gnaar mok": true,
+    "gnisis": true,
+    "hla oad": true,
+    "khuul": true,
+    "maar gan": true,
+    "molag mar": true,
+    "pelagiad": true,
+    "sadrith mora": true,
+    "seyda neen": true,
+    "skaal village": true,
+    "suran": true,
+    "tel aruhn": true,
+    "tel branora": true,
+    "tel mora": true,
+    "tel vos": true,
+    "urshilaku camp": true,
+    "vivec, arena": true,
+    "vivec, foreign quarter": true,
+    "vivec, foreign quarter waistworks": true,
+    "vivec, foreign quarter lower waistworks": true,
+    "vivec, hlaalu": true,
+    "vivec, hlaalu plaza": true,
+    "vivec, hlaalu waistworks": true,
+    "vivec, redoran": true,
+    "vivec, redoran waistworks": true,
+    "vivec, st. delyn": true,
+    "vivec, st. delyn plaza": true,
+    "vivec, st. olms": true,
+    "vivec, st. olms plaza": true,
+    "vivec, telvanni": true,
+    "vivec, telvanni plaza": true,
+    "vivec, telvanni waistworks": true,
+    "vivec, temple": true,
+    "vos": true,
+    "wolverine hall": true,
+    "zainab camp": true,
+    "mournhold, godsreach": true,
+    "mournhold, great bazaar": true,
+    "mournhold, plaza brindisi dorom": true,
+    "mournhold, royal palace: courtyard": true,
+    "mournhold, temple courtyard": true
+  },
+  "verifiedGridCells": [
+    { "x": -2, "y": -6 },
+    { "x": -3, "y": -2 }
+  ]
+}

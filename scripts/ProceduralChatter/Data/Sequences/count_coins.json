@@ -1,0 +1,261 @@
+{
+  "count_coins_at_chest": {
+    "schemaVersion": 1,
+    "tags": ["coins", "wares"],
+    "description": "Bounded count at the nearest treasure chest: walks to its open side, lifts a stack of coins in the left hand, counts it for two passes and lowers it into the chest, then walks back. No payment and no inventory change.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "chest": {
+        "selector": {
+          "type": [
+            "Container"
+          ],
+          "recordId": [
+            "t_cyrcom_furn_ch3g500",
+            "t_cyrcom_furn_ch3jewel",
+            "com_chest_02_w_ebony"
+          ],
+          "maxDistance": 1500
+        },
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": -75,
+              "z": -19.1
+            }
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": -45,
+              "z": -19.1
+            },
+            "yawFromObject": true,
+            "posture": "stand",
+            "lerpSeconds": 1
+          }
+        }
+      }
+    },
+    "props": {
+      "coins": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coin_count_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "walk_to_chest",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "chest.approach",
+        "arriveDistance": 24,
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "settle",
+        "role": "subject",
+        "action": "pose",
+        "target": "chest.pose",
+        "posture": "stand",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "count",
+        "role": "subject",
+        "action": "group",
+        "timeout": 50,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.8,
+                "action": "prop.attach",
+                "ref": "coins",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_loop",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 30
+          },
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.9,
+                "action": "prop.clear",
+                "ref": "coins"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "subject",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "count_coins_short_at_chest": {
+    "schemaVersion": 1,
+    "tags": ["coins", "wares"],
+    "description": "Bounded short count at the nearest treasure chest: the same approach, the stack counted for a single partial pass and put into the chest through the 7 s exit of the counting loop.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "chest": {
+        "selector": {
+          "type": [
+            "Container"
+          ],
+          "recordId": [
+            "t_cyrcom_furn_ch3g500",
+            "t_cyrcom_furn_ch3jewel",
+            "com_chest_02_w_ebony"
+          ],
+          "maxDistance": 1500
+        },
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": -75,
+              "z": -19.1
+            }
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": -45,
+              "z": -19.1
+            },
+            "yawFromObject": true,
+            "posture": "stand",
+            "lerpSeconds": 1
+          }
+        }
+      }
+    },
+    "props": {
+      "coins": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coin_count_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "walk_to_chest",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "chest.approach",
+        "arriveDistance": 24,
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "settle",
+        "role": "subject",
+        "action": "pose",
+        "target": "chest.pose",
+        "posture": "stand",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "count",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.8,
+                "action": "prop.attach",
+                "ref": "coins",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_loop",
+            "mask": 14,
+            "duration": 5,
+            "keepPlaying": true,
+            "timeout": 12
+          },
+          {
+            "action": "animate",
+            "animation": "pc_coin_count_loopx3",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.9,
+                "action": "prop.clear",
+                "ref": "coins"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "subject",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "presets": {
+    "evening": { "periods": ["evening"] },
+    "service_hours": { "hours": ["8-18"] }
+  }
+}

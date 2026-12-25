@@ -1,0 +1,63 @@
+{
+  "buildings": {
+    "Karthwasten, Agmarrod Seven-Eyes' House": {"exits": [
+        {"position": [509.18, -26.62, 75.49]}
+    ]},
+    "Karthwasten, Cassius Manor": {"exits": [
+        {"position": [752.91, 140.24, 76]}
+    ]},
+    "Karthwasten, Ciron's House": {"exits": [
+        {"position": [4054.97, 3724.62, 12685.8]}
+    ]},
+    "Karthwasten, Groga gra-Moka's House": {"exits": [
+        {"position": [4016, 4352, 14944]}
+    ]},
+    "Karthwasten, Guard Barracks": {"exits": [
+        {"position": [1469.13, -1846.89, 75.49]}
+    ]},
+    "Karthwasten, Guild of Mages": {"exits": [
+        {"position": [4112, 3744, 15459.49]}
+    ]},
+    "Karthwasten, Hall of the Boar Snout Clan": {"exits": [
+        {"position": [4686.97, 4069.73, 15435.25]},
+        {"position": [3987.11, 1669.34, 15432.24]},
+        {"position": [3982.96, 2698.75, 15755.03]}
+    ]},
+    "Karthwasten, Ildos Norvor's House": {"exits": [
+        {"position": [-256, 112, 75.49]}
+    ]},
+    "Karthwasten, Jolnor: Trader": {"exits": [
+        {"position": [188, 152, 11.49]}
+    ]},
+    "Karthwasten, Mabon Cestus' House": {"exits": [
+        {"position": [5613.98, 3955.78, 15692.51]},
+        {"position": [3857.5, 4108.92, 15692.51]}
+    ]},
+    "Karthwasten, Nerus Lalrav's House": {"exits": [
+        {"position": [4204.17, 3954.55, 15723.49]}
+    ]},
+    "Karthwasten, Round-Head Manor": {"exits": [
+        {"position": [4589.2, 4348.99, 15690.67]},
+        {"position": [4589.2, 4348.99, 15998.7]},
+        {"position": [3859.91, 4108.25, 15691.47]},
+        {"position": [3852.56, 4882.78, 15693.93]}
+    ]},
+    "Karthwasten, Ruby Drake Inn": {"exits": [
+        {"position": [349.31, 212.29, 75.49]},
+        {"position": [-843.27, 453.51, 75.49]},
+        {"position": [-482.81, 339.87, 395.49]}
+    ]},
+    "Karthwasten, Sjoor's House": {"exits": [
+        {"position": [3642.18, 3289.4, 16011.49]}
+    ]},
+    "Karthwasten, Tandera's House": {"exits": [
+        {"position": [253.16, -626.96, 75.49]}
+    ]},
+    "Karthwasten, The Droopy Mare": {"exits": [
+        {"position": [120.4, -560.53, 75]}
+    ]},
+    "Karthwasten, Yngnir the Unyielding's House": {"exits": [
+        {"position": [4301.33, 4208.81, 15692.32]}
+    ]}
+  }
+}

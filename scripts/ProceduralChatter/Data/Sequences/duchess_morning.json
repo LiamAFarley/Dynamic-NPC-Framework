@@ -1,0 +1,133 @@
+{
+  "duchess_morning": {
+    "schemaVersion": 1,
+    "description": "Duchess Jandacia's morning after waking: fixkneel_dc (5 s) and dress at her dresser, then walk to the jewellery dresser, loot1, and itemidle1_dc with her amulet in hand (attached at the animation's attach key, cleared at its discard key) as she takes her necklace for the day. The run then returns her to her Ducal Chambers native spot, where she wanders until the 7:00 block.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "props": {
+      "amulet": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/pc/c/pc_c_etamulet_01.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "targets": {
+      "dresser": {
+        "position": {
+          "x": -149.71839904785,
+          "y": -133.33688354492,
+          "z": 129.10000610352
+        },
+        "yaw": -1.565252661705,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      },
+      "amulet": {
+        "position": {
+          "x": -80.53832244873,
+          "y": 484.02447509766,
+          "z": 129
+        },
+        "yaw": 1.6428524255753,
+        "posture": "stand",
+        "lerpSeconds": 1.2,
+        "reserve": false
+      }
+    },
+    "steps": [
+      {
+        "id": "to_dresser",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "dresser.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "at_dresser",
+        "role": "subject",
+        "action": "pose",
+        "target": "dresser.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dresser_idle",
+        "role": "subject",
+        "action": "animate",
+        "animation": "fixkneel_dc",
+        "duration": 5,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dress",
+        "role": "subject",
+        "action": "prop.equip",
+        "recordId": "@outfit",
+        "timeout": 5,
+        "onFailure": "skip"
+      },
+      {
+        "id": "to_amulet",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "amulet.approach",
+        "arriveDistance": 32,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "at_amulet",
+        "role": "subject",
+        "action": "pose",
+        "target": "amulet.pose",
+        "posture": "stand",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "amulet_loot",
+        "role": "subject",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "amulet_take",
+        "role": "subject",
+        "action": "animate",
+        "animation": "itemidle1_dc",
+        "timeout": 15,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.4,
+            "action": "prop.attach",
+            "ref": "amulet"
+          },
+          {
+            "at": 8.1,
+            "action": "prop.clear",
+            "ref": "amulet"
+          }
+        ]
+      }
+    ]
+  }
+}

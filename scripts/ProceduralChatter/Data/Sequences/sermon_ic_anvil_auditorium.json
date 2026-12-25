@@ -1,0 +1,982 @@
+{
+  "sermon_ic_anvil_auditorium": {
+    "warmup": { "minutes": 15 },
+    "teardown": "quick",
+    "audience": {"layout": "nave", "capacity": 8, "roles": ["attendee"], "attendeeRole": "attendee", "open": true},
+    "schemaVersion": 1,
+    "description": "Imperial Cult sermon for Anvil, Temple of Dibella Estetica: Auditorium (deity dibella). One sermon per cycle run, chosen by selection_weight; each sentence of the chosen entry is its own line/speak so subtitles track the generated segments.",
+    "roles": {
+      "preacher": {
+        "required": true
+      }
+    },
+    "targets": {
+      "pulpit": {
+        "selector": {
+          "type": [
+            "Static",
+            "Activator",
+            "Miscellaneous"
+          ],
+          "tag": [
+            "pulpit"
+          ],
+          "maxDistance": 6000
+        },
+        "reserve": true,
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "posture": "stand"
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": 44,
+              "z": 0
+            },
+            "yawFromObject": true,
+            "posture": "stand",
+            "lerpSeconds": 0.6
+          }
+        }
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "dropParticipant"
+    },
+    "steps": [
+      {
+        "id": "book_up",
+        "role": "preacher",
+        "action": "prop.equip",
+        "recordId": "am_book",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "go_pulpit",
+        "role": "preacher",
+        "action": "moveTo",
+        "target": "pulpit.approach",
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "stand",
+        "role": "preacher",
+        "action": "pose",
+        "target": "pulpit.pose",
+        "posture": "stand",
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "pick_sermon",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "noRepeat": true,
+          "branches": [
+            {
+              "weight": 5,
+              "next": "deliver_IC_SERMON_012"
+            },
+            {
+              "weight": 4,
+              "next": "deliver_IC_SERMON_029"
+            },
+            {
+              "weight": 10,
+              "next": "deliver_IC_SERMON_002"
+            },
+            {
+              "weight": 8,
+              "next": "deliver_IC_SERMON_005"
+            },
+            {
+              "weight": 8,
+              "next": "deliver_IC_SERMON_009"
+            },
+            {
+              "weight": 8,
+              "next": "deliver_IC_SERMON_020"
+            },
+            {
+              "weight": 10,
+              "next": "deliver_IC_SERMON_001"
+            },
+            {
+              "weight": 9,
+              "next": "deliver_IC_SERMON_019"
+            },
+            {
+              "weight": 9,
+              "next": "deliver_IC_SERMON_030"
+            },
+            {
+              "weight": 7,
+              "next": "deliver_IC_SERMON_003"
+            },
+            {
+              "weight": 7,
+              "next": "deliver_IC_SERMON_014"
+            },
+            {
+              "weight": 5,
+              "next": "deliver_IC_SERMON_021"
+            }
+          ]
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_012",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_012",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_012_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_012_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_012_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_012_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_012_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_012_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_012",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_029",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_029",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_029_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_029_seg1"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_029",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_002",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_002",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_002_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_002_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_002_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_002_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_002_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_002_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_002",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_005",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_005",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_005_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_005_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_005_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_005_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_005_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_005_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_005",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_009",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_009",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_009_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_009_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_009_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_009_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_009_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_009_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_009",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_020",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_020",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_020_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_020_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_020_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_020_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_020_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_020_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_020",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_001",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_001",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_001_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_001_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_001_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_001_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_001_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_001_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_001",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_019",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_019",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_019_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_019_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_019_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_019_seg2"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_019",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_030",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_030",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_030_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_030_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_030_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_030_seg2"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_030",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_003",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_003",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_003_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_003_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_003_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_003_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_003_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_003_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_003",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_014",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_014",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_014_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_014_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_014_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_014_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_014_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_014_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_014",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "deliver_IC_SERMON_021",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "first",
+        "timeout": 420,
+        "focusRadius": 2000,
+        "next": "done",
+        "steps": [
+          {
+            "id": "words_IC_SERMON_021",
+            "action": "group",
+            "role": "preacher",
+            "steps": [
+              {
+                "id": "line_IC_SERMON_021_1",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_021_seg1"
+              },
+              {
+                "id": "line_IC_SERMON_021_2",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_021_seg2"
+              },
+              {
+                "id": "line_IC_SERMON_021_3",
+                "action": "speak",
+                "snippet": "sermon_ic_anvil_auditorium",
+                "chunk": "Sermons",
+                "line": "IC_SERMON_021_seg3"
+              }
+            ]
+          },
+          {
+            "id": "reading_IC_SERMON_021",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "timeout": 420
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Imperial",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Imperial",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

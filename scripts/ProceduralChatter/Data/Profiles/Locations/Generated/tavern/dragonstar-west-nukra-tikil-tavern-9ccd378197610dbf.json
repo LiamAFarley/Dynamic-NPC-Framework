@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_9ccd378197610dbf": {
+      "displayName": "Dragonstar West, Nukra-Tikil Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar west, nukra-tikil tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

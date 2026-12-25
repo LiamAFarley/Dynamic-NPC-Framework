@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Dren Plantation, Guardhouse": {"exits": [
+        {"position": [3816, 2688, 15168]},
+        {"position": [4224, 4112, 15168]}
+    ]}
+  }
+}

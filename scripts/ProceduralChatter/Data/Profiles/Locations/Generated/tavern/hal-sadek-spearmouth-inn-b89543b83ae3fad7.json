@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b89543b83ae3fad7": {
+      "displayName": "Hal Sadek, Spearmouth Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hal sadek, spearmouth inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Goldstone, Garrison": {"exits": [
+        {"position": [3520, 3968, 13632]}
+    ]},
+    "Goldstone, Grand Foyer": {"exits": [
+        {"position": [5440, 3008, 7040]}
+    ]}
+  }
+}

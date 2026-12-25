@@ -1,0 +1,52 @@
+{
+  "npcs": {
+    "bard_common": {
+      "displayName": "Bard (shared behaviour)",
+      "description": "Shared bard behaviour template, inherited via \"inheritsNpcProfiles\": [\"bard_common\"]. NOTE: template files must not use the \"_\" filename prefix - ProfileDataLoader.discoverJsonFiles skips basenames starting with \"_\" - and templates live in the same npcs/ table as normal NPC profiles. Template entries apply before the owner's own entries, so a bard profile can override anything here. Covers the performance window (14:00-02:00: ambient activities/sit/sleep/conversation off while the routine owns the actor, so the chatter scanner can never recruit a bard mid-set or in a handoff gap). Hour ranges are end-exclusive (TimeMatcher.hourInRange), so the evening entry runs to 24, not 23.",
+      "entries": [
+        {
+          "when": {
+            "hours": [
+              "14-24"
+            ]
+          },
+          "systems": {
+            "activity": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false
+            },
+            "sit": {
+              "enabled": false
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "0-2"
+            ]
+          },
+          "systems": {
+            "activity": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false
+            },
+            "sit": {
+              "enabled": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

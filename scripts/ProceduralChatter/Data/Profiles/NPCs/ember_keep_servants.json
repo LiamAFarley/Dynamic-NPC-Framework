@@ -1,0 +1,1075 @@
+{
+  "npcs": {
+    "tr_m1_muriele jerine": {
+      "displayName": "Muriele Jerine",
+      "description": "Caretaker of the servants' quarters. Wakes at 6, starts work at 8 with the sweeping, then spends her day on small chores, meals and mending, resting on the benches at midday.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Servants' Quarters",
+      "originCell": "Firewatch, Ember Keep: Servants' Quarters",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "sweep_floor",
+                  "wipe_surface",
+                  "sermon_ic_firewatch_akatosh",
+                  "sweep_and_wander",
+                  "clean_tankard",
+                  "mend_garment",
+                  "eating_snack",
+                  "eat_soup",
+                  "drink_tankard"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "sweep_floor",
+                  "wipe_surface",
+                  "sermon_ic_firewatch_akatosh",
+                  "sweep_and_wander",
+                  "clean_tankard",
+                  "mend_garment",
+                  "eating_snack",
+                  "eat_soup",
+                  "drink_tankard"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa7bb5",
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            },
+            "ek_bench": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7bdd",
+                  "TR_Mainland.esm:0xa7bde",
+                  "TR_Mainland.esm:0xa7bf6",
+                  "TR_Mainland.esm:0xa7bf7"
+                ],
+                "recordId": [
+                  "furn_com_rm_bench_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-5:45"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Servants' Quarters",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Sunday service",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "perform": "sermon_ic_firewatch_akatosh",
+                    "role": "attendee"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "5:45-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-10": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sweeping",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "sweep_floor"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "10-11": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-12": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Rest",
+              "segments": [
+                {
+                  "at": "12:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-16": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Cleaning",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "wipe_surface"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Chores",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-5:45": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Servants' Quarters": {
+          "cell": "Firewatch, Ember Keep: Servants' Quarters",
+          "position": [
+            4161.9,
+            3370.4,
+            13314.8
+          ],
+          "yaw": 2.094,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Servants' Quarters": [
+          {
+            "when": {
+              "hours": [
+                "5:45-8",
+                "11-12",
+                "17-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "5:45-8",
+                "10-14",
+                "16-23"
+              ],
+              "days": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "read_book",
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "5:45-8",
+                "10-14",
+                "16-23"
+              ],
+              "days": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "5:45-8",
+                "10-12",
+                "16-23"
+              ],
+              "days": [
+                "Sunday"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "read_book",
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "5:45-8",
+                "10-12",
+                "16-23"
+              ],
+              "days": [
+                "Sunday"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Vorus Odathil's House": {"exits": [
+        {"position": [-64, -1152, -128]}
+    ]}
+  }
+}

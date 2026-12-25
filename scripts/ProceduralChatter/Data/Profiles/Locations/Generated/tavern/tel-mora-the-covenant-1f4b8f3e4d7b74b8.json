@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1f4b8f3e4d7b74b8": {
+      "displayName": "Tel Mora, The Covenant",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel mora, the covenant"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

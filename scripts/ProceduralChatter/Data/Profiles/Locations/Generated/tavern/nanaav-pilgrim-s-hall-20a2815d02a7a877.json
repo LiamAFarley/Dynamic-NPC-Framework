@@ -1,0 +1,21 @@
+{
+  "locations": {
+    "general_tavern_20a2815d02a7a877": {
+      "displayName": "Nanaav, Pilgrim's Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_meals"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanaav, pilgrim's hall"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

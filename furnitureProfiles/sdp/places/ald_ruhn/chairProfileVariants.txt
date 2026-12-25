@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+furn_de_r_chair_03	meshes/vasit_furn_de_chair_03.nif	furn_de_r_chair_03	default	0	0	7	3	180	Ald-ruhn visible-model Redoran chair positive-yaw print from 2026-05-25; narrowed away from the straight-yaw BMG row.	20	35	ald_ruhn	Ald-ruhn

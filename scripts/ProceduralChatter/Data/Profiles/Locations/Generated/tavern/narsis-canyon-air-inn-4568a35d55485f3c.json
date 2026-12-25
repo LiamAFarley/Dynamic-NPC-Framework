@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_4568a35d55485f3c": {
+      "displayName": "Narsis, Canyon Air Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, canyon air inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

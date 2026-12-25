@@ -1,0 +1,9 @@
+{
+  "npcs": {
+    "khinjarsi": {
+      "displayName": "Khinjarsi",
+      "inheritsLocationProfiles": true,
+      "description": "Helps behind the bar at Desele's House. The schedule leaves slaves alone; this profile only declares her, and the house's own profiles give her the helper's day."
+    }
+  }
+}

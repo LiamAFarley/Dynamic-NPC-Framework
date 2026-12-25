@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_63b024718b96d052": {
+      "displayName": "Raven Rock, Bar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "raven rock, bar"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

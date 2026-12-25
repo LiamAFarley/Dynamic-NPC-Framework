@@ -1,0 +1,56 @@
+{
+  "eating_snack": {
+    "schemaVersion": 1,
+    "tags": ["food"],
+    "consumes": {
+      "role": "subject",
+      "exterior": true,
+      "kinds": [
+        "snack"
+      ]
+    },
+    "description": "Quick pocket snack: attach the food VFX prop, play eatingr two to four times, clear the prop. The only consumption allowed outdoors. Seated eaters adopt their ambient seat instead of standing up.",
+    "posture": "both",
+    "tableForm": "eat_plate",
+    "avoidSurface": true,
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "steps": [
+      {
+        "id": "prepare",
+        "role": "subject",
+        "action": "prop.attach",
+        "ref": "eating_habits_food_common",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "eat",
+        "role": "subject",
+        "action": "animate",
+        "animation": "eatingr",
+        "loops": 1,
+        "mask": 14,
+        "repeat": { "count": 2, "countMax": 4 },
+        "timeout": 20,
+        "onFailure": "skip"
+      },
+      {
+        "id": "finish",
+        "role": "subject",
+        "action": "prop.clear",
+        "ref": "eating_habits_food_common",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

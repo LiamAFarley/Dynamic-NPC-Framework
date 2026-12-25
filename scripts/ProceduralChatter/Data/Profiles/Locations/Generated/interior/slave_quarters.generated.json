@@ -1,0 +1,817 @@
+{
+  "locations": {
+    "interior_10f744f2642d02a7": {
+      "displayName": "Dread Minotaur",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dread minotaur"
+        ]
+      }
+    },
+    "interior_1b8420d65a54fcea": {
+      "displayName": "Alendu Plantation, Slave Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "alendu plantation, slave shack"
+        ]
+      }
+    },
+    "interior_29e51958f1659bb9": {
+      "displayName": "Oran Plantation, Southern Slave Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "oran plantation, southern slave shack"
+        ]
+      }
+    },
+    "interior_2a916e6d101ba2fa": {
+      "displayName": "Oran Plantation, Northern Slave Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "oran plantation, northern slave shack"
+        ]
+      }
+    },
+    "interior_3393521428bdaa17": {
+      "displayName": "Balathren Farm, Slave Housing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "balathren farm, slave housing"
+        ]
+      }
+    },
+    "interior_46e184a04f0f9379": {
+      "displayName": "Felms Ithul, Slave Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "felms ithul, slave shack"
+        ]
+      }
+    },
+    "interior_4dee9463fd74175c": {
+      "displayName": "Caldera, Slave Shack One",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "caldera, slave shack one"
+        ]
+      }
+    },
+    "interior_57338562baa66704": {
+      "displayName": "Vathras Plantation, Slaves' Shack Two",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vathras plantation, slaves' shack two"
+        ]
+      }
+    },
+    "interior_5efecff49fd456ef": {
+      "displayName": "Vathras Plantation, Slaves' Shack One",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vathras plantation, slaves' shack one"
+        ]
+      }
+    },
+    "interior_5f42286e3a5c19c5": {
+      "displayName": "Narsis, Measurehall: Slave Quarters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, measurehall: slave quarters"
+        ]
+      }
+    },
+    "interior_6828a059c9a0dd8f": {
+      "displayName": "Thavas Farm, Slave Shack",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "thavas farm, slave shack"
+        ]
+      }
+    },
+    "interior_73acabd09b6257b0": {
+      "displayName": "Sobhidaz",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sobhidaz"
+        ]
+      }
+    },
+    "interior_77de1d679647617d": {
+      "displayName": "Kushrendar",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "kushrendar"
+        ]
+      }
+    },
+    "interior_7928427f3da6f89a": {
+      "displayName": "Nanaav, Slave Quarters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "nanaav, slave quarters"
+        ]
+      }
+    },
+    "interior_85bd57fb06aaa5ac": {
+      "displayName": "Caldera, Slave Shack Two",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "caldera, slave shack two"
+        ]
+      }
+    },
+    "interior_a46759a9b3392e7a": {
+      "displayName": "Orelu Plantation, Slave Dwelling",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "orelu plantation, slave dwelling"
+        ]
+      }
+    },
+    "interior_aed41cb0b6b37423": {
+      "displayName": "Narsis, Second Family Manor: Slave Quarters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, second family manor: slave quarters"
+        ]
+      }
+    },
+    "interior_b11c62b7215f7503": {
+      "displayName": "Vathras Plantation, Slaves' Shack Three",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vathras plantation, slaves' shack three"
+        ]
+      }
+    },
+    "interior_dadc5705391d7f85": {
+      "displayName": "Roa Dyr, Hall of Judgement: Slave Quarters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "roa dyr, hall of judgement: slave quarters"
+        ]
+      }
+    },
+    "interior_db9c20f4b49a6f31": {
+      "displayName": "Hlaalu Egg Mine, Slave Dwellings",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlaalu egg mine, slave dwellings"
+        ]
+      }
+    },
+    "interior_e4582b95e5f5c6b2": {
+      "displayName": "Adavrin Plantation, Slave Housing",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "adavrin plantation, slave housing"
+        ]
+      }
+    },
+    "interior_efbe31647a0f2017": {
+      "displayName": "Tomaril Manor, Reception Hall and Slave Quarters",
+      "entries": [
+        {
+          "activities": {
+            "mode": "replace",
+            "pool": "interior_generic"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_slave_quarters"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_home_cooking"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_guard_duty"
+          }
+        },
+        {
+          "systems": {
+            "activity": {
+              "allowGuard": true
+            }
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tomaril manor, reception hall and slave quarters"
+        ]
+      }
+    }
+  }
+}

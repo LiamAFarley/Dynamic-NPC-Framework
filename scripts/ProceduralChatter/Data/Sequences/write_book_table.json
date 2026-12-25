@@ -1,0 +1,197 @@
+{
+  "write_book_table": {
+    "schemaVersion": 1,
+    "tags": [
+      "desk"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Writing at a table: an open book and an inkwell are put down, the quill is dipped and written with twice, then all three are put away.",
+    "roles": {
+      "writer": {
+        "required": true
+      }
+    },
+    "props": {
+      "book_small": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_book_small.nif",
+        "bone": "PC Prop 1"
+      },
+      "inkwell": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_inkwell.nif",
+        "bone": "PC Prop 2"
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_quill_write.nif",
+        "bone": "Bip01 R Hand"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "sit_do",
+        "role": "writer",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 42,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "book_small"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "inkwell"
+          },
+          {
+            "at": 9.2,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "quill"
+          },
+          {
+            "at": 26.333,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "quill"
+          },
+          {
+            "at": 29.733,
+            "atKey": "cue5",
+            "action": "prop.clear",
+            "ref": "inkwell"
+          },
+          {
+            "at": 33.133,
+            "atKey": "cue6",
+            "action": "prop.clear",
+            "ref": "book_small"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcwritet20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcwritet22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcwritet26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcwritet34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcwritet36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcwritet20e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcwritet22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcwritet26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcwritet34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcwritet36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcwritet20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcwritet22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcwritet26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pcwritet34e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 36,
+              "animation": "pcwritet36e28",
+              "edge": 28.0,
+              "lean": true
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

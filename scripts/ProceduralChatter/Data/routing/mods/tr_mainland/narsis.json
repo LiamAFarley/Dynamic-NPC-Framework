@@ -1,0 +1,173 @@
+{
+  "buildings": {
+    "Narsis, Ahdishni's Apartment": {"exits": [
+        {"position": [4608, 4480, 15616]}
+    ]},
+    "Narsis, Atestas' Pawn & Loan": {"exits": [
+        {"position": [512, -128, -128]}
+    ]},
+    "Narsis, Briricca Private Bank": {"exits": [
+        {"position": [5248, 3904, 15680]}
+    ]},
+    "Narsis, Canyon Air Inn": {"exits": [
+        {"position": [-128, 0, 0]}
+    ]},
+    "Narsis, Canyon Keep: South": {"exits": [
+        {"position": [4352, 4224, 15680]}
+    ]},
+    "Narsis, Census and Excise Office": {"exits": [
+        {"position": [4328, 3984, 15744]}
+    ]},
+    "Narsis, Census and Excise Office: Coast Guard Tower": {"exits": [
+        {"position": [4224, 4160, 15680]}
+    ]},
+    "Narsis, Doronil Manor": {"exits": [
+        {"position": [3968, 3776, 14336]},
+        {"position": [3968, 3776, 14592]}
+    ]},
+    "Narsis, Dovis Radreno: Jeweler": {"exits": [
+        {"position": [0, -128, 0]}
+    ]},
+    "Narsis, Dravos Turil: Exquisite Goods": {"exits": [
+        {"position": [5440, 4736, 15616]}
+    ]},
+    "Narsis, Drawbridge North": {"exits": [
+        {"position": [384, 160, 0]},
+        {"position": [-384, 160, 0]}
+    ]},
+    "Narsis, Drawbridge South": {"exits": [
+        {"position": [-384, 128, 0]},
+        {"position": [384, 128, 0]}
+    ]},
+    "Narsis, Drerith Residence": {"exits": [
+        {"position": [0, -128, 32]}
+    ]},
+    "Narsis, Erver Drinith's House": {"exits": [
+        {"position": [4352, 3840, 15680]}
+    ]},
+    "Narsis, Feldryn Tero: Bonesmith": {"exits": [
+        {"position": [-128, -384, 0]}
+    ]},
+    "Narsis, Feleryn Manor": {"exits": [
+        {"position": [2688, 1920, 15808]}
+    ]},
+    "Narsis, Fighting Chance": {"exits": [
+        {"position": [4160, 4288, 15680]}
+    ]},
+    "Narsis, First Family Manor": {"exits": [
+        {"position": [-512, 960, 0]},
+        {"position": [0, 192, 0]}
+    ]},
+    "Narsis, Foreign Quarter Watchtower": {"exits": [
+        {"position": [-128, 288, 16]}
+    ]},
+    "Narsis, Gold Dragon Inn": {"exits": [
+        {"position": [-96, -96, 32]}
+    ]},
+    "Narsis, Harbor Guard Tower": {"exits": [
+        {"position": [2112, 4416, 12800]}
+    ]},
+    "Narsis, Heron Hall": {"exits": [
+        {"position": [3392, 3328, 15808]},
+        {"position": [3392, 4352, 15808]},
+        {"position": [3136, 4352, 15808]},
+        {"position": [3136, 3328, 15808]}
+    ]},
+    "Narsis, Heron Hall: Guard Tower": {"exits": [
+        {"position": [4160, 3712, 15680]}
+    ]},
+    "Narsis, Hlaalu Council Company Warehouse": {"exits": [
+        {"position": [-768, -128, 0]},
+        {"position": [-512, -128, 0]},
+        {"position": [-128, 512, 0]}
+    ]},
+    "Narsis, Hlaalu Theater": {"exits": [
+        {"position": [0, 128, 0]},
+        {"position": [256, 128, 0]}
+    ]},
+    "Narsis, Idyn Ramori's Apartment": {"exits": [
+        {"position": [-320, 256, 384]}
+    ]},
+    "Narsis, Imperial Consulate": {"exits": [
+        {"position": [0, 0, 0]},
+        {"position": [0, 256, 0]}
+    ]},
+    "Narsis, Irusa Sanys: Alchemist": {"exits": [
+        {"position": [4480, 3872, 14112]},
+        {"position": [4480, 3872, 13856]}
+    ]},
+    "Narsis, Lladres Sadreno: Fine Foods": {"exits": [
+        {"position": [-128, 576, 0]}
+    ]},
+    "Narsis, Market Guard Tower North": {"exits": [
+        {"position": [0, -128, -256]}
+    ]},
+    "Narsis, Market Guard Tower South": {"exits": [
+        {"position": [64, 320, -512]}
+    ]},
+    "Narsis, Mesa Exchange": {"exits": [
+        {"position": [64, -128, 0]}
+    ]},
+    "Narsis, Narusa Manor": {"exits": [
+        {"position": [-32, 32, 32]}
+    ]},
+    "Narsis, Nerendas Farmhouse": {"exits": [
+        {"position": [0, -128, 0]}
+    ]},
+    "Narsis, Purple Road Watchtower": {"exits": [
+        {"position": [3616, 4096, 15680]}
+    ]},
+    "Narsis, Raran Manor": {"exits": [
+        {"position": [1024, 1152, 1024]}
+    ]},
+    "Narsis, Redwater Theater": {"exits": [
+        {"position": [4160, 3904, 15744]}
+    ]},
+    "Narsis, Rethendus Residence": {"exits": [
+        {"position": [4160, 4032, 15296]}
+    ]},
+    "Narsis, Sarvayn Residence": {"exits": [
+        {"position": [0, -130.67, 0]}
+    ]},
+    "Narsis, Second Family Manor": {"exits": [
+        {"position": [9600, 4160, 12224]},
+        {"position": [9600, 3904, 12224]},
+        {"position": [8832, 4032, 12736]}
+    ]},
+    "Narsis, Second Family Manor: Guard Tower": {"exits": [
+        {"position": [4192, 4192, 15680]}
+    ]},
+    "Narsis, St. Veloth Guard Tower East": {"exits": [
+        {"position": [128, 512, 256]}
+    ]},
+    "Narsis, St. Veloth Guard Tower West": {"exits": [
+        {"position": [3968, 4224, 15680]}
+    ]},
+    "Narsis, Sunel Rethandus' Apartment": {"exits": [
+        {"position": [4032, 3968, 15616]}
+    ]},
+    "Narsis, Tanners and Miners Hall": {"exits": [
+        {"position": [-320, 3264, 15296]},
+        {"position": [320, 2624, 15296]},
+        {"position": [-320, 3008, 15296]}
+    ]},
+    "Narsis, The Canyon Echo": {"exits": [
+        {"position": [3968, 3584, 15424]}
+    ]},
+    "Narsis, The Fortuna": {"exits": [
+        {"position": [768, 896, 256]},
+        {"position": [-128, 0, 0]},
+        {"position": [-128, 768, 256]},
+        {"position": [768, 640, 0]}
+    ]},
+    "Narsis, The Purple Lantern": {"exits": [
+        {"position": [4480, 3776, 13440]}
+    ]},
+    "Narsis, Ulvini Balen: Fine Clothier": {"exits": [
+        {"position": [-32, -128, 32]}
+    ]},
+    "Narsis, Waterfront Guard Tower": {"exits": [
+        {"position": [3776, 4096, 15424]}
+    ]}
+  }
+}

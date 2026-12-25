@@ -1,0 +1,100 @@
+{
+  "bard_song_ptr_male_bard_jim_cummings": {
+    "schemaVersion": 1,
+    "posture": "both",
+    "description": "PTR Bard repertoire for Jim Cummings (Nord Male) (2 vocal, 8 instrumental). Routine-scoped lute.",
+    "roles": {
+      "bard": {
+        "required": true
+      }
+    },
+    "steps": [
+      {
+        "id": "lute_up",
+        "role": "bard",
+        "action": "prop.attach",
+        "ref": "lute",
+        "hold": "routine",
+        "timeout": 10
+      },
+      {
+        "id": "song",
+        "role": "bard",
+        "action": "parallel",
+        "completion": "all",
+        "timeout": 300,
+        "focusRadius": 1500,
+        "steps": [
+          {
+            "id": "song_line",
+            "action": "speak",
+            "snippet": "BardSongs_ptr_male_bard_jim_cummings",
+            "chunk": "Songs",
+            "pick": "cycle"
+          },
+          {
+            "id": "play",
+            "action": "animate",
+            "animation": "pc_bard_lute_play",
+            "forceLoop": true,
+            "loops": 999,
+            "mask": 14,
+            "durationFrom": "line"
+          }
+        ],
+        "reaction": {
+          "speakerResponse": {
+            "snippet": "Bard_Thanks",
+            "chunk": "Thanks",
+            "delay": 0.4
+          },
+          "kind": "cheer",
+          "anim": "spec4",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "lines": {
+            "snippet": "GenericCheers",
+            "chunk": "Cheers",
+            "cooldown": "session"
+          },
+          "responses": [
+            {
+              "outcomes": [
+                {
+                  "kind": "bard_praise",
+                  "weight": 2,
+                  "anim": "spec4",
+                  "mask": 14,
+                  "duration": 1.6,
+                  "lines": {
+                    "snippet": "Bard_Praise",
+                    "pick": "cycle",
+                    "chunk": "Praise",
+                    "cooldown": "session"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "priority": 10,
+    "props": {
+      "lute": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/am/am_lute.nif",
+        "bone": "Shield Bone"
+      }
+    }
+  }
+}

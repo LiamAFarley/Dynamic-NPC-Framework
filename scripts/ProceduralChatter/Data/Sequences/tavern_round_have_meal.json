@@ -1,0 +1,3667 @@
+{
+  "tavern_round_have_meal": {
+    "unaware": true,
+    "needsTable": true,
+    "schemaVersion": 1,
+    "tags": [
+      "food",
+      "drink"
+    ],
+    "interruptsSolo": true,
+    "consumes": {
+      "role": "asker",
+      "servedBy": "publican",
+      "kinds": [
+        "meal",
+        "drink"
+      ],
+      "shares": {
+        "drink": 0.4
+      }
+    },
+    "roles": {
+      "asker": {
+        "required": true
+      },
+      "publican": {
+        "required": true,
+        "resolve": {
+          "service": "publican",
+          "maxDistance": 4096
+        }
+      }
+    },
+    "description": "Full pipeline scene (profile-gated): the food order with a tankard. A standing customer walks onto the shared exchange stand-off (the publican stays at the post and turns as the customer steps onto the spot), then soup, bread or meat with a tankard (weight 1 each, only when the customer's seat table fits the dish grid) is rolled first so the customer asks for food and a drink while paying with the paired coin clips. The publican draws the dish up from their own side and hands it over, then passes the tankard; the customer carries both to the seat, sets the dish down at the fitted table, settles the tankard beside it and eats (bites, sips, rests over the seat idle, the dish and tankard put away). The asker eats once per meal window and only where the window allows drinking (lunch and later; consumes). Food alone is tavern_round_have_food.",
+    "teardown": {
+      "sections": [
+        {
+          "from": "meal_soup_pickup",
+          "through": "meal_soup_bite3",
+          "to": "meal_soup_putdown"
+        },
+        {
+          "from": "meal_bread_lean_in",
+          "through": "meal_bread_sit_back3",
+          "to": "meal_bread_stow"
+        },
+        {
+          "from": "meal_meat_pickup",
+          "through": "meal_meat_bite3",
+          "to": "meal_meat_putdown"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "id": "publican_face",
+        "role": "publican",
+        "action": "orient",
+        "toward": "asker",
+        "onMeet": true,
+        "timeout": 60
+      },
+      {
+        "id": "walk_to_publican",
+        "role": "asker",
+        "action": "moveTo",
+        "anchor": "publican",
+        "arriveDistance": 20,
+        "timeout": 60,
+        "onFailure": "abort",
+        "meet": {
+          "spacing": 32
+        }
+      },
+      {
+        "id": "face_publican",
+        "role": "asker",
+        "action": "orient",
+        "toward": "publican",
+        "timeout": 8
+      },
+      {
+        "id": "approach_done",
+        "action": "barrier",
+        "waitFor": [
+          "face_publican",
+          "publican_face"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "pick_dish",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "meal_soup_order",
+              "seatFit": "meal_soup_settle_food",
+              "consumes": [
+                "meal",
+                "drink"
+              ]
+            },
+            {
+              "weight": 1,
+              "next": "meal_bread_order",
+              "seatFit": "meal_bread_settle_food",
+              "consumes": [
+                "meal",
+                "drink"
+              ]
+            },
+            {
+              "weight": 1,
+              "next": "meal_meat_order",
+              "seatFit": "meal_meat_settle_food",
+              "consumes": [
+                "meal",
+                "drink"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "meal_soup_order",
+        "focus": false,
+        "role": "asker",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_soup_order_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealOrder",
+            "chunk": "Order",
+            "timeout": 10
+          },
+          {
+            "id": "meal_soup_pay_pass",
+            "action": "animate",
+            "animation": "pc_give_low",
+            "mask": 8,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.42,
+                "action": "prop.attach",
+                "ref": "coins_give"
+              },
+              {
+                "at": 1.21,
+                "action": "prop.clear",
+                "ref": "coins_give"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_receive",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_receive_low",
+        "mask": 8,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.21,
+            "action": "prop.attach",
+            "ref": "coins_receive"
+          },
+          {
+            "at": 1.92,
+            "action": "prop.clear",
+            "ref": "coins_receive"
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_paid",
+        "action": "barrier",
+        "waitFor": [
+          "meal_soup_order",
+          "meal_soup_receive"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_soup_fetch",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_soup_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.05,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "bowl",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_face_publican",
+        "role": "asker",
+        "action": "orient",
+        "toward": "publican",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_soup_met",
+        "action": "barrier",
+        "waitFor": [
+          "meal_soup_face_publican",
+          "meal_soup_fetch"
+        ],
+        "quorum": "all",
+        "timeout": 12,
+        "onTimeout": "skip"
+      },
+      {
+        "id": "meal_soup_serve",
+        "focus": false,
+        "role": "publican",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_soup_serve_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealServe",
+            "chunk": "Serve",
+            "timeout": 10
+          },
+          {
+            "id": "meal_soup_serve_pass",
+            "action": "animate",
+            "animation": "pc_x_soup_give_{ratio}",
+            "heightRatio": {
+              "partner": "asker"
+            },
+            "mask": 15,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "bowl"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_take_food",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_soup_meal_take_food_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 1.25,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "bowl",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_food_passed",
+        "action": "barrier",
+        "waitFor": [
+          "meal_soup_serve",
+          "meal_soup_take_food"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_soup_giver_prepare",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.28,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_prepare",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_soup_meal_prepare_food",
+        "mask": 15,
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_soup_prepared",
+        "action": "barrier",
+        "waitFor": [
+          "meal_soup_giver_prepare",
+          "meal_soup_prepare"
+        ],
+        "quorum": "all",
+        "timeout": 10,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_soup_give_drink",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_give_{ratio}",
+        "heightRatio": {
+          "partner": "asker"
+        },
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_take_drink",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_soup_meal_take_drink_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ],
+        "propBones": {
+          "tankard": "PC Prop 6"
+        }
+      },
+      {
+        "id": "meal_soup_walk_back",
+        "role": "asker",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip",
+        "animation": "pc_soup_meal_carry",
+        "mask": 14,
+        "blendDuration": 0.6,
+        "keepOverlay": true,
+        "loops": 999,
+        "forceLoop": true,
+        "departTurn": true
+      },
+      {
+        "id": "meal_soup_take_seat",
+        "role": "asker",
+        "action": "pose",
+        "posture": "sit",
+        "seat": "held",
+        "timeout": 25,
+        "onFailure": "skip",
+        "animation": "pc_soup_meal_seated_hold",
+        "mask": 14,
+        "seatOverlay": {
+          "bands": {
+            "fitStep": "meal_soup_settle_food",
+            "groups": {
+              "20": "pc_soup_meal_raise_low",
+              "22": "pc_soup_meal_raise_low",
+              "26": "pc_soup_meal_raise_mid",
+              "34": "pc_soup_meal_raise_high",
+              "36": "pc_soup_meal_raise_high"
+            }
+          }
+        }
+      },
+      {
+        "id": "meal_soup_handoff_done",
+        "action": "barrier",
+        "waitFor": [
+          "meal_soup_give_drink",
+          "meal_soup_take_drink"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_soup_publican_face_back",
+        "role": "publican",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_soup_settle_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "meal_soup_no_table",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_settle_food",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0
+        },
+        "seatLean": "with"
+      },
+      {
+        "id": "meal_soup_release_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_release_food",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_settle_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_settle_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_release_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_release_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_pickup",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_pickup",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "spoon",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_bite",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_soup_sit_back",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_rest",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_soup_sip",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_lean_in",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_bite2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_soup_sit_back2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_rest2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_soup_sip2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_lean_in2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        }
+      },
+      {
+        "id": "meal_soup_bite3",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_soup_putdown",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_putdown",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "spoon"
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_stow",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_stow",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "bowl"
+          }
+        ]
+      },
+      {
+        "id": "meal_soup_stow_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_soup_table{fit}e{edge}_stow_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_soup_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ],
+        "seatLean": "out",
+        "next": "asker_face_back"
+      },
+      {
+        "id": "meal_soup_no_table",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "bowl",
+        "clearStep": "meal_soup_take_food",
+        "timeout": 5
+      },
+      {
+        "id": "meal_soup_no_table_tankard",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "tankard",
+        "clearStep": "meal_soup_take_drink",
+        "timeout": 5,
+        "next": "asker_face_back"
+      },
+      {
+        "id": "meal_bread_order",
+        "focus": false,
+        "role": "asker",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_bread_order_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealOrder",
+            "chunk": "Order",
+            "timeout": 10
+          },
+          {
+            "id": "meal_bread_pay_pass",
+            "action": "animate",
+            "animation": "pc_give_low",
+            "mask": 8,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.42,
+                "action": "prop.attach",
+                "ref": "coins_give"
+              },
+              {
+                "at": 1.21,
+                "action": "prop.clear",
+                "ref": "coins_give"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_receive",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_receive_low",
+        "mask": 8,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.21,
+            "action": "prop.attach",
+            "ref": "coins_receive"
+          },
+          {
+            "at": 1.92,
+            "action": "prop.clear",
+            "ref": "coins_receive"
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_paid",
+        "action": "barrier",
+        "waitFor": [
+          "meal_bread_order",
+          "meal_bread_receive"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_bread_fetch",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_plate_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.05,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "plate_bread",
+            "persist": true
+          },
+          {
+            "at": 1.05,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "food_bread_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_face_publican",
+        "role": "asker",
+        "action": "orient",
+        "toward": "publican",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_bread_met",
+        "action": "barrier",
+        "waitFor": [
+          "meal_bread_face_publican",
+          "meal_bread_fetch"
+        ],
+        "quorum": "all",
+        "timeout": 12,
+        "onTimeout": "skip"
+      },
+      {
+        "id": "meal_bread_serve",
+        "focus": false,
+        "role": "publican",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_bread_serve_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealServe",
+            "chunk": "Serve",
+            "timeout": 10
+          },
+          {
+            "id": "meal_bread_serve_pass",
+            "action": "animate",
+            "animation": "pc_x_plate_give_{ratio}",
+            "heightRatio": {
+              "partner": "asker"
+            },
+            "mask": 15,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "plate_bread"
+              },
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "food_bread_bread"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_take_food",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_take_food_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 1.25,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "plate_bread",
+            "persist": true
+          },
+          {
+            "at": 1.25,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "food_bread_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_food_passed",
+        "action": "barrier",
+        "waitFor": [
+          "meal_bread_serve",
+          "meal_bread_take_food"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_bread_giver_prepare",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.28,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_prepare",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_prepare_food",
+        "mask": 15,
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_bread_prepared",
+        "action": "barrier",
+        "waitFor": [
+          "meal_bread_giver_prepare",
+          "meal_bread_prepare"
+        ],
+        "quorum": "all",
+        "timeout": 10,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_bread_give_drink",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_give_{ratio}",
+        "heightRatio": {
+          "partner": "asker"
+        },
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_take_drink",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_take_drink_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ],
+        "propBones": {
+          "tankard": "PC Prop 6"
+        }
+      },
+      {
+        "id": "meal_bread_walk_back",
+        "role": "asker",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip",
+        "animation": "pc_plate_meal_carry",
+        "mask": 14,
+        "blendDuration": 0.6,
+        "keepOverlay": true,
+        "loops": 999,
+        "forceLoop": true,
+        "departTurn": true
+      },
+      {
+        "id": "meal_bread_take_seat",
+        "role": "asker",
+        "action": "pose",
+        "posture": "sit",
+        "seat": "held",
+        "timeout": 25,
+        "onFailure": "skip",
+        "animation": "pc_plate_meal_seated_hold",
+        "mask": 14,
+        "seatOverlay": {
+          "bands": {
+            "fitStep": "meal_bread_settle_food",
+            "groups": {
+              "20": "pc_plate_meal_raise_low",
+              "22": "pc_plate_meal_raise_low",
+              "26": "pc_plate_meal_raise_mid"
+            }
+          }
+        }
+      },
+      {
+        "id": "meal_bread_handoff_done",
+        "action": "barrier",
+        "waitFor": [
+          "meal_bread_give_drink",
+          "meal_bread_take_drink"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_bread_publican_face_back",
+        "role": "publican",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_bread_settle_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "meal_bread_no_table",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_settle_food",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0
+        },
+        "seatLean": "with"
+      },
+      {
+        "id": "meal_bread_release_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_release_food",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_settle_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_settle_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_release_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_release_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_lean_in",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_bite",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_bread_74_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_sit_back",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_rest",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_bread_sip",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_lean_in2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_bite2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_74_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_bread_50_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_sit_back2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_rest2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_bread_sip2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_lean_in3",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_bite3",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_50_bread"
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_sit_back3",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        }
+      },
+      {
+        "id": "meal_bread_stow",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_stow",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "plate_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_74_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_50_bread"
+          }
+        ]
+      },
+      {
+        "id": "meal_bread_stow_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_stow_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_bread_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ],
+        "seatLean": "out",
+        "next": "asker_face_back"
+      },
+      {
+        "id": "meal_bread_no_table",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "plate_bread",
+        "clearStep": "meal_bread_take_food",
+        "timeout": 5
+      },
+      {
+        "id": "meal_bread_no_table_2",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "food_bread_bread",
+        "clearStep": "meal_bread_take_food",
+        "timeout": 5
+      },
+      {
+        "id": "meal_bread_no_table_tankard",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "tankard",
+        "clearStep": "meal_bread_take_drink",
+        "timeout": 5,
+        "next": "asker_face_back"
+      },
+      {
+        "id": "meal_meat_order",
+        "focus": false,
+        "role": "asker",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_meat_order_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealOrder",
+            "chunk": "Order",
+            "timeout": 10
+          },
+          {
+            "id": "meal_meat_pay_pass",
+            "action": "animate",
+            "animation": "pc_give_low",
+            "mask": 8,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.42,
+                "action": "prop.attach",
+                "ref": "coins_give"
+              },
+              {
+                "at": 1.21,
+                "action": "prop.clear",
+                "ref": "coins_give"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_receive",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_receive_low",
+        "mask": 8,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.21,
+            "action": "prop.attach",
+            "ref": "coins_receive"
+          },
+          {
+            "at": 1.92,
+            "action": "prop.clear",
+            "ref": "coins_receive"
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_paid",
+        "action": "barrier",
+        "waitFor": [
+          "meal_meat_order",
+          "meal_meat_receive"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_meat_fetch",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_plate_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.05,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "plate",
+            "persist": true
+          },
+          {
+            "at": 1.05,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "food_leg",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_face_publican",
+        "role": "asker",
+        "action": "orient",
+        "toward": "publican",
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_meat_met",
+        "action": "barrier",
+        "waitFor": [
+          "meal_meat_face_publican",
+          "meal_meat_fetch"
+        ],
+        "quorum": "all",
+        "timeout": 12,
+        "onTimeout": "skip"
+      },
+      {
+        "id": "meal_meat_serve",
+        "focus": false,
+        "role": "publican",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "meal_meat_serve_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_MealServe",
+            "chunk": "Serve",
+            "timeout": 10
+          },
+          {
+            "id": "meal_meat_serve_pass",
+            "action": "animate",
+            "animation": "pc_x_plate_give_{ratio}",
+            "heightRatio": {
+              "partner": "asker"
+            },
+            "mask": 15,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "plate"
+              },
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "food_leg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_take_food",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_take_food_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 1.25,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "plate",
+            "persist": true
+          },
+          {
+            "at": 1.25,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "food_leg",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_food_passed",
+        "action": "barrier",
+        "waitFor": [
+          "meal_meat_serve",
+          "meal_meat_take_food"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_meat_giver_prepare",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_fetch",
+        "mask": 15,
+        "timeout": 5,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.28,
+            "atKey": "attach",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_prepare",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_prepare_food",
+        "mask": 15,
+        "timeout": 4,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_meat_prepared",
+        "action": "barrier",
+        "waitFor": [
+          "meal_meat_giver_prepare",
+          "meal_meat_prepare"
+        ],
+        "quorum": "all",
+        "timeout": 10,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_meat_give_drink",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_tankard_give_{ratio}",
+        "heightRatio": {
+          "partner": "asker"
+        },
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_take_drink",
+        "role": "asker",
+        "action": "animate",
+        "animation": "pc_plate_meal_take_drink_{ratio}",
+        "mask": 15,
+        "timeout": 6,
+        "onFailure": "skip",
+        "heightRatio": {
+          "partner": "publican"
+        },
+        "cues": [
+          {
+            "at": 0.83,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "tankard",
+            "persist": true
+          }
+        ],
+        "propBones": {
+          "tankard": "PC Prop 6"
+        }
+      },
+      {
+        "id": "meal_meat_walk_back",
+        "role": "asker",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip",
+        "animation": "pc_plate_meal_carry",
+        "mask": 14,
+        "blendDuration": 0.6,
+        "keepOverlay": true,
+        "loops": 999,
+        "forceLoop": true,
+        "departTurn": true
+      },
+      {
+        "id": "meal_meat_take_seat",
+        "role": "asker",
+        "action": "pose",
+        "posture": "sit",
+        "seat": "held",
+        "timeout": 25,
+        "onFailure": "skip",
+        "animation": "pc_plate_meal_seated_hold",
+        "mask": 14,
+        "seatOverlay": {
+          "bands": {
+            "fitStep": "meal_meat_settle_food",
+            "groups": {
+              "20": "pc_plate_meal_raise_low",
+              "22": "pc_plate_meal_raise_low",
+              "26": "pc_plate_meal_raise_mid"
+            }
+          }
+        }
+      },
+      {
+        "id": "meal_meat_handoff_done",
+        "action": "barrier",
+        "waitFor": [
+          "meal_meat_give_drink",
+          "meal_meat_take_drink"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "meal_meat_publican_face_back",
+        "role": "publican",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "meal_meat_settle_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "meal_meat_no_table",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_settle_food",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0
+        },
+        "seatLean": "with"
+      },
+      {
+        "id": "meal_meat_release_food",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_release_food",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_settle_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_settle_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_release_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_release_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_pickup",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_pickup",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "fork",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_bite",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_74",
+            "persist": true,
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_meat_sit_back",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_rest",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_meat_sip",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_lean_in",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_bite2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_74",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_50",
+            "persist": true,
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_meat_sit_back2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_rest2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "meal_meat_sip2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 16,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sip",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_lean_in2",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        }
+      },
+      {
+        "id": "meal_meat_bite3",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_50",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "meal_meat_putdown",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_putdown",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "fork"
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_stow",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_stow",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "plate"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_74"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_50"
+          }
+        ]
+      },
+      {
+        "id": "meal_meat_stow_drink",
+        "role": "asker",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_dishes",
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_stow_drink",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "fitTolerance": 8,
+          "reachBeyond": 0,
+          "sameAs": "meal_meat_settle_food"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "tankard"
+          }
+        ],
+        "seatLean": "out",
+        "next": "asker_face_back"
+      },
+      {
+        "id": "meal_meat_no_table",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "plate",
+        "clearStep": "meal_meat_take_food",
+        "timeout": 5
+      },
+      {
+        "id": "meal_meat_no_table_2",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "food_leg",
+        "clearStep": "meal_meat_take_food",
+        "timeout": 5
+      },
+      {
+        "id": "meal_meat_no_table_tankard",
+        "role": "asker",
+        "action": "prop.clear",
+        "ref": "tankard",
+        "clearStep": "meal_meat_take_drink",
+        "timeout": 5,
+        "next": "asker_face_back"
+      },
+      {
+        "id": "asker_face_back",
+        "role": "asker",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "props": {
+      "tankard": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_tankard.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "coins_give": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_give.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "coins_receive": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_receive.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "bowl": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_bowl.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "spoon": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_eat_spoon.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "plate_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_plate.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "food_bread_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      },
+      "food_bread_74_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread_74.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      },
+      "food_bread_50_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread_50.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      },
+      "plate": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_plate.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "food_leg": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      },
+      "fork": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_fork.nif",
+        "bone": "PC Prop 3",
+        "loop": true
+      },
+      "food_leg_74": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_74.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      },
+      "food_leg_bite": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_bite.nif",
+        "bone": "PC Prop 4",
+        "loop": true
+      },
+      "food_leg_50": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_50.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      }
+    }
+  }
+}

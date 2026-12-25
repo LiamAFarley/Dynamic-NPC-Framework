@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_nor_furnm_bench_01	meshes/sky/f/sky_furn_n_m_bench_01.nif	t_nor_furnm_bench_01	default	0	0	5	0	0	Dagon Fel End of the World short Nord bench yaw-0 table-facing correction from _dat_dalinnorvayne print; narrowed to straight object yaw.	-3	3	dagon_fel	Dagon Fel

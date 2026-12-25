@@ -1,0 +1,9 @@
+{
+  "npcs": {
+    "hasphat antabolis": {
+      "displayName": "Hasphat Antabolis",
+      "inheritsLocationProfiles": true,
+      "description": "Drillmaster of the Balmora Fighters Guild. Flagged essential for one main-quest step and otherwise unscripted, so he takes part in the hall like any other member; this profile only declares him, the hall's own profiles give him his activities."
+    }
+  }
+}

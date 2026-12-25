@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Salthearth, Guest Quarters": {"exits": [
+        {"position": [4128, 4088.62, 15776.49]},
+        {"position": [3104, 3065.35, 15776]}
+    ]}
+  }
+}

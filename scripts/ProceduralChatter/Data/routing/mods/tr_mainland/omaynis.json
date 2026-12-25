@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Omaynis, Aro Helseri: Trader": {"exits": [
+        {"position": [-130.99, -897.29, 127.94]}
+    ]},
+    "Omaynis, Horusia Luctor's House": {"exits": [
+        {"position": [4864, 3840, 16000]}
+    ]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b454e20e6b39d361": {
+      "displayName": "Omaynis, The Kwama's Scuttle",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "omaynis, the kwama's scuttle"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

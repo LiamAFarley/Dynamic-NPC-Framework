@@ -1,0 +1,280 @@
+{
+  "UniqueSnippets": {
+    "sermon_rd": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "sermon_rd_01"
+            },
+            {
+              "id": "sermon_rd_02"
+            },
+            {
+              "id": "sermon_rd_03"
+            },
+            {
+              "id": "sermon_rd_04"
+            },
+            {
+              "id": "sermon_rd_05"
+            },
+            {
+              "id": "sermon_rd_06"
+            },
+            {
+              "id": "sermon_rd_07"
+            },
+            {
+              "id": "sermon_rd_08"
+            },
+            {
+              "id": "sermon_rd_09"
+            },
+            {
+              "id": "sermon_rd_10"
+            },
+            {
+              "id": "sermon_rd_11"
+            },
+            {
+              "id": "sermon_rd_12"
+            },
+            {
+              "id": "sermon_rd_13"
+            },
+            {
+              "id": "sermon_rd_14"
+            },
+            {
+              "id": "sermon_rd_15"
+            },
+            {
+              "id": "sermon_rd_16"
+            },
+            {
+              "id": "sermon_rd_17"
+            },
+            {
+              "id": "sermon_rd_18"
+            },
+            {
+              "id": "sermon_rd_19"
+            },
+            {
+              "id": "sermon_rd_20"
+            },
+            {
+              "id": "sermon_rd_21"
+            },
+            {
+              "id": "sermon_rd_22"
+            },
+            {
+              "id": "sermon_rd_23"
+            },
+            {
+              "id": "sermon_rd_24"
+            },
+            {
+              "id": "sermon_rd_25"
+            },
+            {
+              "id": "sermon_rd_26"
+            },
+            {
+              "id": "sermon_rd_27"
+            },
+            {
+              "id": "sermon_rd_28"
+            },
+            {
+              "id": "sermon_rd_29"
+            },
+            {
+              "id": "sermon_rd_30"
+            },
+            {
+              "id": "sermon_rd_31"
+            },
+            {
+              "id": "sermon_rd_32"
+            },
+            {
+              "id": "sermon_rd_33"
+            },
+            {
+              "id": "sermon_rd_34"
+            },
+            {
+              "id": "sermon_rd_35"
+            },
+            {
+              "id": "sermon_rd_36"
+            }
+          ]
+        }
+      }
+    },
+    "sermon_vc": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "sermon_vc_01"
+            },
+            {
+              "id": "sermon_vc_02"
+            },
+            {
+              "id": "sermon_vc_03"
+            },
+            {
+              "id": "sermon_vc_04"
+            },
+            {
+              "id": "sermon_vc_05"
+            },
+            {
+              "id": "sermon_vc_06"
+            },
+            {
+              "id": "sermon_vc_07"
+            },
+            {
+              "id": "sermon_vc_08"
+            },
+            {
+              "id": "sermon_vc_09"
+            },
+            {
+              "id": "sermon_vc_10"
+            }
+          ]
+        }
+      }
+    },
+    "sermon_dfn": {
+      "priority": 100,
+      "chunks": {
+        "Sermons": {
+          "speaker": 1,
+          "lines": [
+            {
+              "id": "sermon_dfn_01"
+            },
+            {
+              "id": "sermon_dfn_02"
+            },
+            {
+              "id": "sermon_dfn_03"
+            },
+            {
+              "id": "sermon_dfn_04"
+            },
+            {
+              "id": "sermon_dfn_05"
+            },
+            {
+              "id": "sermon_dfn_06"
+            },
+            {
+              "id": "sermon_dfn_07"
+            },
+            {
+              "id": "sermon_dfn_08"
+            },
+            {
+              "id": "sermon_dfn_09"
+            },
+            {
+              "id": "sermon_dfn_10"
+            },
+            {
+              "id": "sermon_dfn_11"
+            },
+            {
+              "id": "sermon_dfn_12"
+            },
+            {
+              "id": "sermon_dfn_13"
+            },
+            {
+              "id": "sermon_dfn_14"
+            },
+            {
+              "id": "sermon_dfn_15"
+            },
+            {
+              "id": "sermon_dfn_16"
+            },
+            {
+              "id": "sermon_dfn_17"
+            },
+            {
+              "id": "sermon_dfn_18"
+            },
+            {
+              "id": "sermon_dfn_19"
+            },
+            {
+              "id": "sermon_dfn_20"
+            },
+            {
+              "id": "sermon_dfn_21"
+            },
+            {
+              "id": "sermon_dfn_22"
+            },
+            {
+              "id": "sermon_dfn_23"
+            },
+            {
+              "id": "sermon_dfn_24"
+            },
+            {
+              "id": "sermon_dfn_25"
+            },
+            {
+              "id": "sermon_dfn_26"
+            },
+            {
+              "id": "sermon_dfn_27"
+            },
+            {
+              "id": "sermon_dfn_28"
+            },
+            {
+              "id": "sermon_dfn_29"
+            },
+            {
+              "id": "sermon_dfn_30"
+            },
+            {
+              "id": "sermon_dfn_31"
+            },
+            {
+              "id": "sermon_dfn_32"
+            },
+            {
+              "id": "sermon_dfn_33"
+            },
+            {
+              "id": "sermon_dfn_34"
+            },
+            {
+              "id": "sermon_dfn_35"
+            },
+            {
+              "id": "sermon_dfn_36"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "count_coins_purse": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "coins",
+      "wares"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Counting coins into a purse at a table or counter: an open purse and a stack of six coins are put down, the coins are moved into the purse one at a time, and the purse is put away.",
+    "roles": {
+      "counter": {
+        "required": true
+      }
+    },
+    "props": {
+      "purse": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_purse.nif",
+        "bone": "PC Prop 1"
+      },
+      "coin0": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin0.nif",
+        "bone": "PC Prop 3"
+      },
+      "coin1": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin1.nif",
+        "bone": "PC Prop 4"
+      },
+      "coin2": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin2.nif",
+        "bone": "PC Prop 5"
+      },
+      "coin3": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin3.nif",
+        "bone": "PC Prop 6"
+      },
+      "coin4": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin4.nif",
+        "bone": "PC Prop 7"
+      },
+      "coin5": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_coin5.nif",
+        "bone": "PC Prop 2"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "counter",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "seated",
+              "next": "sit"
+            },
+            {
+              "form": "lean",
+              "next": "stand"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sit",
+        "role": "counter",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 39,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "purse"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "coin0"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "coin1"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue4",
+            "action": "prop.attach",
+            "ref": "coin2"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue5",
+            "action": "prop.attach",
+            "ref": "coin3"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue6",
+            "action": "prop.attach",
+            "ref": "coin4"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue7",
+            "action": "prop.attach",
+            "ref": "coin5"
+          },
+          {
+            "at": 10.672,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "coin5"
+          },
+          {
+            "at": 13.672,
+            "atKey": "cue9",
+            "action": "prop.clear",
+            "ref": "coin4"
+          },
+          {
+            "at": 16.672,
+            "atKey": "cue10",
+            "action": "prop.clear",
+            "ref": "coin3"
+          },
+          {
+            "at": 19.672,
+            "atKey": "cue11",
+            "action": "prop.clear",
+            "ref": "coin2"
+          },
+          {
+            "at": 22.672,
+            "atKey": "cue12",
+            "action": "prop.clear",
+            "ref": "coin1"
+          },
+          {
+            "at": 25.672,
+            "atKey": "cue13",
+            "action": "prop.clear",
+            "ref": "coin0"
+          },
+          {
+            "at": 30.25,
+            "atKey": "cue14",
+            "action": "prop.clear",
+            "ref": "purse"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pccoinst20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccoinst22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccoinst26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccoinst34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccoinst36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccoinst20e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccoinst22e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccoinst26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccoinst34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccoinst36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pccoinst20e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 22,
+              "animation": "pccoinst22e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 26,
+              "animation": "pccoinst26e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 34,
+              "animation": "pccoinst34e28",
+              "edge": 28.0
+            },
+            {
+              "fit": 36,
+              "animation": "pccoinst36e28",
+              "edge": 28.0
+            }
+          ],
+          "reachBeyond": 0
+        }
+      },
+      {
+        "id": "stand",
+        "role": "counter",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 40,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "purse"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "coin0"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "coin1"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue4",
+            "action": "prop.attach",
+            "ref": "coin2"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue5",
+            "action": "prop.attach",
+            "ref": "coin3"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue6",
+            "action": "prop.attach",
+            "ref": "coin4"
+          },
+          {
+            "at": 5.555,
+            "atKey": "cue7",
+            "action": "prop.attach",
+            "ref": "coin5"
+          },
+          {
+            "at": 11.716,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "coin5"
+          },
+          {
+            "at": 14.716,
+            "atKey": "cue9",
+            "action": "prop.clear",
+            "ref": "coin4"
+          },
+          {
+            "at": 17.716,
+            "atKey": "cue10",
+            "action": "prop.clear",
+            "ref": "coin3"
+          },
+          {
+            "at": 20.716,
+            "atKey": "cue11",
+            "action": "prop.clear",
+            "ref": "coin2"
+          },
+          {
+            "at": 23.716,
+            "atKey": "cue12",
+            "action": "prop.clear",
+            "ref": "coin1"
+          },
+          {
+            "at": 26.716,
+            "atKey": "cue13",
+            "action": "prop.clear",
+            "ref": "coin0"
+          },
+          {
+            "at": 31.2,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "purse"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pccoinsc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pccoinsc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pccoinsc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pccoinsc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pccoinsc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pccoinsc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pccoinsc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pccoinsc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pccoinsc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pccoinsc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pccoinsc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pccoinsc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pccoinsc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pccoinsc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pccoinsc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pccoinsc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

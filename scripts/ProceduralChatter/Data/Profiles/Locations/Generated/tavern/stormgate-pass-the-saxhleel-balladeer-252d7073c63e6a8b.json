@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_252d7073c63e6a8b": {
+      "displayName": "Stormgate Pass, The Saxhleel Balladeer",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "stormgate pass, the saxhleel balladeer"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

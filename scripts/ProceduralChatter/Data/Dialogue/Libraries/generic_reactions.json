@@ -1,0 +1,17 @@
+{
+  "Generics": {
+    "Cheers": [
+      { "text": "Good on you, friend!", "id": "genCheer09" },
+      { "text": "Now there's a generous soul!", "id": "genCheer10" },
+      { "text": "Fill the cups!", "id": "genCheer11" },
+      { "text": "Gods bless this company!", "id": "genCheer12" }
+    ],
+    "Jeers": [
+      { "text": "Hmph. Is that all?", "id": "genJeer05" },
+      { "text": "Don't expect thanks.", "id": "genJeer06" },
+      { "text": "Your coin, not your company.", "id": "genJeer07" },
+      { "text": "Typical outlander show.", "id": "genJeer08" },
+      { "text": "Hmph. I'll drink it anyway.", "id": "genJeer09" }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Nethril Plantation, Guard Tower": {"exits": [
+        {"position": [3855.24, 4064, 15680]}
+    ]}
+  }
+}

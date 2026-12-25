@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_fea162ace286dd4d": {
+      "displayName": "Maar Gan, Andus Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "maar gan, andus tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

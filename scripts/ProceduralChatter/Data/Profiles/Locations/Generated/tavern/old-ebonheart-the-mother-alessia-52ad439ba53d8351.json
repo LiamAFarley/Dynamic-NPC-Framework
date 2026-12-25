@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_52ad439ba53d8351": {
+      "displayName": "Old Ebonheart, The Mother Alessia",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "TR_m3_Calsa Attius",
+      "match": {
+        "cells": [
+          "old ebonheart, the mother alessia"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

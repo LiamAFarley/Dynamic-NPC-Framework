@@ -1,0 +1,66 @@
+{
+  "read_book": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "description": "Bounded leisure read: takes a book in hand, reads in place for 20 s, then puts it down. Ends on its own, unlike the block-bound reading. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Book.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "reading1_dc",
+        "loops": 0,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 13.3, "every": 15.967, "action": "sound", "file": "sound/AM_BookSound.wav" }
+        ]
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

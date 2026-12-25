@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_cd082c5665cef589": {
+      "displayName": "Hlersis, The Leaking Spore",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "hlersis, the leaking spore"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

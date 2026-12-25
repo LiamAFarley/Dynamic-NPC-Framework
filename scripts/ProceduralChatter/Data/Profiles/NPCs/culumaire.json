@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "culumaire": {
+      "displayName": "Culumaire",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (hession song folder, ported to bard_song_hession): performs in Balmora, Lucky Lockup 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Lucky Lockup",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Balmora, Lucky Lockup",
+              "tag": "Performance",
+              "routine": "bard_song_hession",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Balmora, Lucky Lockup"
+            },
+            "2-5": {
+              "cell": "Balmora, Lucky Lockup"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Balmora, Lucky Lockup": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

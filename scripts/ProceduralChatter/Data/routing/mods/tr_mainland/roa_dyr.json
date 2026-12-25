@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Roa Dyr, Craftsmen's Hall": {"exits": [
+        {"position": [-2176, -352, 472.65]}
+    ]},
+    "Roa Dyr, Crossing of Lamps": {"exits": [
+        {"position": [-2367.62, -1185.11, -475.71]}
+    ]},
+    "Roa Dyr, Guard Tower": {"exits": [
+        {"position": [0, -1056, 600.65]}
+    ]}
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "helm_care": {
+    "schemaVersion": 1,
+    "tags": ["gear"],
+    "posture": "both",
+    "description": "Helmet care, one activity with two subtasks: most often a bounded inspection (lift a helmet in the right hand, turn it over, put it away), otherwise a polish of a steel or iron helmet with a cloth (Daily Chores helmpolish_dc / helmpolishiron_dc). Standing or seated, no surface.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "helm": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "meshes": [
+          "meshes/a/a_iron_helm_01.nif",
+          "meshes/dailytasks/AM_HelmPolish.nif",
+          "meshes/dailytasks/AM_HelmPolishIron.nif"
+        ],
+        "bone": "Bip01 R Hand",
+        "loop": true,
+        "meshTransforms": {
+          "meshes/a/a_iron_helm_01.nif": {
+            "translation": [
+              -0.727455,
+              7.259027,
+              2.027649
+            ],
+            "rotation": [
+              -18.067708,
+              -49.431367,
+              -67.254755
+            ],
+            "scale": 1.000002
+          }
+        }
+      },
+      "helm_steel": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolish.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "helm_iron": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolishIron.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmCloth.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_task",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 0.7,
+              "next": "inspect"
+            },
+            {
+              "weight": 0.3,
+              "next": "pick_helmet"
+            }
+          ]
+        }
+      },
+      {
+        "id": "inspect",
+        "role": "worker",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_reach",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_lift",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "helm",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_inspect",
+            "loops": 1,
+            "mask": 10,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_lower",
+            "mask": 10,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.0,
+                "action": "prop.clear",
+                "ref": "helm"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_inspect_item_r_back",
+            "mask": 10,
+            "loops": 0,
+            "timeout": 8
+          }
+        ],
+        "next": "done"
+      },
+      {
+        "id": "pick_helmet",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "polish_steel"
+            },
+            {
+              "weight": 1,
+              "next": "polish_iron"
+            }
+          ]
+        }
+      },
+      {
+        "id": "polish_steel",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolish_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          {
+            "at": 1.0,
+            "action": "prop.attach",
+            "ref": "helm_steel"
+          },
+          {
+            "at": 1.0,
+            "action": "prop.attach",
+            "ref": "cloth"
+          }
+        ]
+      },
+      {
+        "id": "polish_iron",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolishiron_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.0,
+            "action": "prop.attach",
+            "ref": "helm_iron"
+          },
+          {
+            "at": 1.0,
+            "action": "prop.attach",
+            "ref": "cloth"
+          }
+        ],
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_6ffc0a38271e8ac2": {
+      "displayName": "Uman, Hound's Rest Inn",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "uman, hound's rest inn"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

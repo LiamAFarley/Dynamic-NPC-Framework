@@ -1,0 +1,5 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+# furn_de_p_chair_02	meshes/vasit_furn_de_chair_02.nif	furn_de_p_chair_02	default	90	-5	12	0	165	Gorne visible-model padded chair yaw-90 print from 2026-05-29; scoped so it does not replace the existing higher-Z 85-100 and 130-136 families.	110	120	gorne	Gorne	retired 2026-06-08: yaw-offset 165 padded-chair family repeatedly produced visually wrong seats; replaced by 180-style rows from current calibration prints.
+furn_de_r_chair_03	meshes/vasit_furn_de_chair_03.nif	furn_de_r_chair_03	default	90	0	7	2	180	Gorne visible-model Redoran chair yaw-90 print from 2026-05-29; scoped to the table-facing object-yaw band.	100	115	gorne	Gorne

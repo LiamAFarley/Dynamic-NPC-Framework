@@ -1,0 +1,148 @@
+{
+  "Greetings": {
+    "Greeting_Gen_01": {
+      "text": "Can we talk?.",
+      "type": "Initiator",
+      "id": "Greeting_Gen_01",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Gen_02": {
+      "text": "Listen friend.",
+      "type": "Initiator",
+      "id": "Greeting_Gen_02",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Gen_03": {
+      "text": "Excuse me.",
+      "type": "Initiator",
+      "id": "Greeting_Gen_03",
+      "animation": {
+        "anim": "followme"
+      }
+    },
+    "Greeting_Gen_04": {
+      "text": "A moment of your time?",
+      "type": "Initiator",
+      "id": "Greeting_Gen_04",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Gen_05": {
+      "text": "Hail.",
+      "type": "Initiator",
+      "id": "Greeting_Gen_05",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Gen_06": {
+      "text": "Good day.",
+      "type": "Initiator",
+      "id": "Greeting_Gen_06",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_01": {
+      "text": "Yes?",
+      "type": "Responder",
+      "id": "Greeting_Resp_01",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_02": {
+      "text": "What is it?",
+      "type": "Responder",
+      "id": "Greeting_Resp_02",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_03": {
+      "text": "I am listening.",
+      "type": "Responder",
+      "id": "Greeting_Resp_03",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_04": {
+      "text": "Go on.",
+      "type": "Responder",
+      "id": "Greeting_Resp_04",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_05": {
+      "text": "Speak friend.",
+      "type": "Responder",
+      "id": "Greeting_Resp_05",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Resp_06": {
+      "text": "Yes, hello.",
+      "type": "Responder",
+      "id": "Greeting_Resp_06",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_01": {
+      "text": "Hello.",
+      "type": "Both",
+      "id": "Greeting_Both_01",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_02": {
+      "text": "Hi.",
+      "type": "Both",
+      "id": "Greeting_Both_02",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_03": {
+      "text": "Good to see you.",
+      "type": "Both",
+      "id": "Greeting_Both_03",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_04": {
+      "text": "Salutations.",
+      "type": "Both",
+      "id": "Greeting_Both_04",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_05": {
+      "text": "Welcome.",
+      "type": "Both",
+      "id": "Greeting_Both_05",
+      "animation": {
+        "template": "greet"
+      }
+    },
+    "Greeting_Both_06": {
+      "text": "Greetings.",
+      "type": "Both",
+      "id": "Greeting_Both_06",
+      "animation": {
+        "template": "greet"
+      }
+    }
+  }
+}

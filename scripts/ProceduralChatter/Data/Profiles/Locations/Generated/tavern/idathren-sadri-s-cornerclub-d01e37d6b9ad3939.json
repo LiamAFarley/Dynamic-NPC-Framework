@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d01e37d6b9ad3939": {
+      "displayName": "Idathren, Sadri's Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "idathren, sadri's cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

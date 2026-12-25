@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Vedas Plantation, Guard Tower": {"exits": [
+        {"position": [2688, 4096, 14464]}
+    ]},
+    "Vedas Plantation, Windmill": {"exits": [
+        {"position": [-128, 0, 0]},
+        {"position": [-128, 512, 0]}
+    ]}
+  }
+}

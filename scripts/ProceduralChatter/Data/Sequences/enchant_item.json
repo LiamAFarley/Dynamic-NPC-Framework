@@ -1,0 +1,369 @@
+{
+  "enchant_item": {
+    "schemaVersion": 1,
+    "tags": [
+      "enchanting"
+    ],
+    "posture": "stand",
+    "description": "Enchant a dagger or a staff, standing: draw it and look it over, one to three passes of the free hand along it with a glow in the palm, a flare as it takes, one last look, put it away. 15 to 24 s. One clip per hold (pc_enchant_short_*, pc_enchant_staff_*); another weapon is one row and one prop.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "dagger_iron": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_iron_dagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "dagger_silver": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_silver_dagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "dagger_chitin": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_dagger_chitin.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "dagger_nordic": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_nord_dagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "dagger_glass": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_dagger_glass.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "tanto": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_tanto.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "staff_wooden": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_wooden_staff.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "staff_silver": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_silver_staff.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "staff_plain": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_staff00.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "staff_dreugh": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/w/w_dreugh_staff.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "stepTemplates": {
+      "short": {
+        "branch": "pick_short",
+        "rows": [
+          {
+            "key": "dagger_iron",
+            "weight": 3
+          },
+          {
+            "key": "dagger_silver",
+            "weight": 3
+          },
+          {
+            "key": "dagger_chitin",
+            "weight": 2
+          },
+          {
+            "key": "dagger_nordic",
+            "weight": 1
+          },
+          {
+            "key": "dagger_glass",
+            "weight": 0.5
+          },
+          {
+            "key": "tanto",
+            "weight": 1
+          }
+        ],
+        "steps": [
+          {
+            "id": "{key}",
+            "role": "worker",
+            "action": "group",
+            "timeout": 60,
+            "onFailure": "abort",
+            "next": "done",
+            "steps": [
+              {
+                "action": "animate",
+                "animation": "pc_enchant_short_in",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 9,
+                "cues": [
+                  {
+                    "at": 0.45,
+                    "atKey": "attach",
+                    "action": "prop.attach",
+                    "ref": "{key}",
+                    "persist": true
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_short_pass",
+                "mask": 14,
+                "loops": 0,
+                "loopsMax": 2,
+                "timeout": 16,
+                "cues": [
+                  {
+                    "at": 0.15,
+                    "every": 3.2,
+                    "action": "vfx",
+                    "static": "VFX_Hands",
+                    "particle": "vfx_myst_flare01.tga",
+                    "bone": "Bip01 L Hand"
+                  },
+                  {
+                    "at": 0.15,
+                    "action": "sound",
+                    "file": "sound/fx/magic/mystc.wav",
+                    "options": {
+                      "volume": 0.35
+                    }
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_short_flare",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 6,
+                "cues": [
+                  {
+                    "at": 1.05,
+                    "atKey": "flare",
+                    "action": "vfx",
+                    "static": "VFX_MysticismCast",
+                    "particle": "vfx_myst_flare01.tga",
+                    "file": "sound/fx/magic/enchant.wav",
+                    "options": {
+                      "volume": 0.7
+                    }
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_short_out",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 3.3,
+                    "atKey": "clear",
+                    "action": "prop.clear",
+                    "ref": "{key}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "staff": {
+        "branch": "pick_staff",
+        "rows": [
+          {
+            "key": "staff_wooden",
+            "weight": 3
+          },
+          {
+            "key": "staff_silver",
+            "weight": 2
+          },
+          {
+            "key": "staff_plain",
+            "weight": 2
+          },
+          {
+            "key": "staff_dreugh",
+            "weight": 0.5
+          }
+        ],
+        "steps": [
+          {
+            "id": "{key}",
+            "role": "worker",
+            "action": "group",
+            "timeout": 60,
+            "onFailure": "abort",
+            "next": "done",
+            "steps": [
+              {
+                "action": "animate",
+                "animation": "pc_enchant_staff_in",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 9,
+                "cues": [
+                  {
+                    "at": 0.7,
+                    "atKey": "attach",
+                    "action": "prop.attach",
+                    "ref": "{key}",
+                    "persist": true
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_staff_pass",
+                "mask": 14,
+                "loops": 0,
+                "loopsMax": 2,
+                "timeout": 16,
+                "cues": [
+                  {
+                    "at": 0.2,
+                    "every": 3.8,
+                    "action": "vfx",
+                    "static": "VFX_Hands",
+                    "particle": "vfx_myst_flare01.tga",
+                    "bone": "Bip01 L Hand"
+                  },
+                  {
+                    "at": 0.2,
+                    "action": "sound",
+                    "file": "sound/fx/magic/mystc.wav",
+                    "options": {
+                      "volume": 0.35
+                    }
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_staff_flare",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 6,
+                "cues": [
+                  {
+                    "at": 1.35,
+                    "atKey": "flare",
+                    "action": "vfx",
+                    "static": "VFX_MysticismCast",
+                    "particle": "vfx_myst_flare01.tga",
+                    "file": "sound/fx/magic/enchant.wav",
+                    "options": {
+                      "volume": 0.7
+                    }
+                  }
+                ]
+              },
+              {
+                "action": "animate",
+                "animation": "pc_enchant_staff_out",
+                "mask": 14,
+                "loops": 0,
+                "timeout": 8,
+                "cues": [
+                  {
+                    "at": 3.4,
+                    "atKey": "clear",
+                    "action": "prop.clear",
+                    "ref": "{key}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "id": "pick_weapon",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 6,
+              "next": "pick_short"
+            },
+            {
+              "weight": 4,
+              "next": "pick_staff"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pick_short",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": []
+        }
+      },
+      {
+        "template": "short"
+      },
+      {
+        "id": "pick_staff",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": []
+        }
+      },
+      {
+        "template": "staff"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "pick_chest_lock": {
+    "schemaVersion": 1,
+    "description": "Lockpicking practice: walk to a free chest within about 300 units on the same floor (up to three in reach are tried in turn), square up at its latch, kneel drawing a lockpick in the right hand and a probe in the left, work the lock with a pause held at the latch, then withdraw the tools and rise (pc_chest_enter, pc_chest_work, pc_chest_hold, pc_chest_exit). Ends cleanly when no chest is in reach or the chest stands on furniture rather than the floor or has its latch side blocked.",
+    "roles": {
+      "thief": {
+        "required": true
+      }
+    },
+    "targets": {
+      "chest": {
+        "keys": [ { "type": "Container", "modelContains": "chest" } ],
+        "area": { "radius": 300, "zBand": 48 },
+        "visits": { "min": 3, "max": 3 },
+        "reserve": true,
+        "stand": { "offset": { "x": 0, "y": -58, "z": 0 }, "lerpSeconds": 0.5, "rise": { "min": -8, "max": 36 }, "maxShift": 24 }
+      }
+    },
+    "props": {
+      "pick": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_lockpick_chest_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "probe": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_probe_chest_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_chest",
+        "role": "thief",
+        "action": "moveTo",
+        "target": "chest.next",
+        "timeout": 30,
+        "onFailure": "to_second_chest",
+        "next": "square_up"
+      },
+      {
+        "id": "to_second_chest",
+        "role": "thief",
+        "action": "moveTo",
+        "target": "chest.next",
+        "timeout": 30,
+        "onFailure": "to_third_chest",
+        "next": "square_up"
+      },
+      {
+        "id": "to_third_chest",
+        "role": "thief",
+        "action": "moveTo",
+        "target": "chest.next",
+        "timeout": 30,
+        "onFailure": "abort"
+      },
+      {
+        "id": "square_up",
+        "role": "thief",
+        "action": "pose",
+        "target": "chest.pose",
+        "posture": "stand",
+        "timeout": 5,
+        "onFailure": "abort"
+      },
+      {
+        "id": "kneel",
+        "role": "thief",
+        "action": "animate",
+        "animation": "pc_chest_enter",
+        "mask": 15,
+        "keepPlaying": true,
+        "timeout": 8,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.75, "action": "prop.attach", "ref": "pick", "persist": true },
+          { "at": 1.917, "action": "prop.attach", "ref": "probe", "persist": true }
+        ]
+      },
+      {
+        "id": "work",
+        "role": "thief",
+        "action": "animate",
+        "animation": "pc_chest_work",
+        "loops": 999,
+        "mask": 15,
+        "duration": 12,
+        "durationMax": 20,
+        "finishLoop": true,
+        "keepPlaying": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "pause",
+        "role": "thief",
+        "action": "animate",
+        "animation": "pc_chest_hold",
+        "loops": 999,
+        "mask": 15,
+        "duration": 2,
+        "durationMax": 6,
+        "finishLoop": true,
+        "keepPlaying": true,
+        "timeout": 15,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work_on",
+        "role": "thief",
+        "action": "animate",
+        "animation": "pc_chest_work",
+        "loops": 999,
+        "mask": 15,
+        "duration": 8,
+        "durationMax": 16,
+        "finishLoop": true,
+        "keepPlaying": true,
+        "timeout": 30,
+        "onFailure": "skip"
+      },
+      {
+        "id": "withdraw",
+        "role": "thief",
+        "action": "animate",
+        "animation": "pc_chest_exit",
+        "mask": 15,
+        "timeout": 8,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.417, "action": "prop.clear", "ref": "pick" },
+          { "at": 1.583, "action": "prop.clear", "ref": "probe" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

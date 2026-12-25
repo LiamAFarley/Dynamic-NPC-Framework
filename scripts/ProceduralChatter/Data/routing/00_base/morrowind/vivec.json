@@ -1,0 +1,12 @@
+{
+  "buildings": {
+    "Vivec, Puzzle Canal, Level 3": {"exits": [
+        {"position": [2049.45, 1260.03, 15.61]},
+        {"position": [5122.01, 1265.58, 16.42]}
+    ]},
+    "Vivec, Puzzle Canal, Level 5": {"exits": [
+        {"position": [2047.11, 3995.39, 14.61]},
+        {"position": [6142.25, 3996.17, 16.81]}
+    ]}
+  }
+}

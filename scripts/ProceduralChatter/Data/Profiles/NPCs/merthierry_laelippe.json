@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "merthierry laelippe": {
+      "displayName": "Merthierry Laelippe",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (merthierry song folder, ported to bard_song_merthierry): performs in Ald-ruhn, Ald Skar Inn 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ald-ruhn, Ald Skar Inn",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Ald-ruhn, Ald Skar Inn",
+              "tag": "Performance",
+              "routine": "bard_song_merthierry",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, Ald Skar Inn"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Ald-ruhn, Ald Skar Inn": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

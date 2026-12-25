@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_e8478828e1a5884e": {
+      "displayName": "Vivec, Elven Nations Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "gadela andus",
+      "match": {
+        "cells": [
+          "vivec, elven nations cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

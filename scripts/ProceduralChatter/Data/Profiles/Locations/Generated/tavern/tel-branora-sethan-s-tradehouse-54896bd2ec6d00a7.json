@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_54896bd2ec6d00a7": {
+      "displayName": "Tel Branora, Sethan's Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "tel branora, sethan's tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

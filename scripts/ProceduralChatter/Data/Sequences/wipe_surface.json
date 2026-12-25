@@ -1,0 +1,98 @@
+{
+  "wipe_surface": {
+    "schemaVersion": 1,
+    "description": "Scrub the floor with a sponge until the schedule block ends, around where the run began: three 20 s passes of the Animated Morrowind clea7 scrub with a 4 s short wander between them, then a walk back to the start, repeated.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/am/ii/cleanersponge.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_sponge",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "group",
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 150,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "clea7",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30
+          },
+          {
+            "action": "wander",
+            "seconds": 4,
+            "distance": 250,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "clea7",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30
+          },
+          {
+            "action": "wander",
+            "seconds": 4,
+            "distance": 250,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "clea7",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30
+          },
+          {
+            "action": "moveTo",
+            "return": true,
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "id": "put_down_sponge",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "sponge",
+        "clearStep": "take_sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

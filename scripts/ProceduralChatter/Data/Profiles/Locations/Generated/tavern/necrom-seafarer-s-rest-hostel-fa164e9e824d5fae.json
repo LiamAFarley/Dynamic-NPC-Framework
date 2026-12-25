@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_fa164e9e824d5fae": {
+      "displayName": "Necrom, Seafarer's Rest Hostel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, seafarer's rest hostel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

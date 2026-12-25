@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_c3fbf40d3865d12c": {
+      "displayName": "Arvud, Lucky Shalaasa's Caravanserai",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "arvud, lucky shalaasa's caravanserai"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

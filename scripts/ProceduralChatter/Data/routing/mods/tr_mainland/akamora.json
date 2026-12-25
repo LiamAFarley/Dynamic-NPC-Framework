@@ -1,0 +1,17 @@
+{
+  "buildings": {
+    "Akamora, Indaren-Veri Egg Mine": {"exits": [
+        {"position": [1663.99, -191.02, 15744]}
+    ]},
+    "Akamora, Miners Club": {"exits": [
+        {"position": [3691.64, 3546.11, 14921.2]},
+        {"position": [4091.64, 4090.11, 14921.2]}
+    ]},
+    "Akamora, The Laughing Goblin": {"exits": [
+        {"position": [3759.99, 4303.97, 5.19]}
+    ]},
+    "Akamora, Underground Bazaar": {"exits": [
+        {"position": [4176, 4000, 15696]}
+    ]}
+  }
+}

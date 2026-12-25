@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_4bb5d4937970149b": {
+      "displayName": "Narsis, The Last Drop",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the last drop"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

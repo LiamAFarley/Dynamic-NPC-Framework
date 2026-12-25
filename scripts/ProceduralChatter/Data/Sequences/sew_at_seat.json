@@ -1,0 +1,404 @@
+{
+  "sew_at_seat": {
+    "schemaVersion": 1,
+    "tags": [
+      "sewing"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Seated mending. The actor lays a folded stock shirt on the table or in their lap, sews it with a needle, and puts both away.",
+    "roles": {
+      "sewer": {
+        "required": true
+      }
+    },
+    "props": {
+      "cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "bone": "PC Prop 1",
+        "meshes": [
+          "meshes/c/c_common_nordic01shirtgnd.nif",
+          "meshes/c/c_common_nordic02shirtgnd.nif",
+          "meshes/c/c_common_wool01shirtgnd.nif",
+          "meshes/c/c_common_wool02shirtgnd.nif",
+          "meshes/c/c_m_shirt_common1_gnd.nif",
+          "meshes/c/c_m_shirt_common2_gnd.nif",
+          "meshes/c/c_m_shirt_common_1_a_gnd.nif",
+          "meshes/c/c_m_shirt_common_1_e_gnd.nif",
+          "meshes/c/c_m_shirt_common_1_u_gnd.nif",
+          "meshes/c/c_m_shirt_common_1_z_gnd.nif",
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif",
+          "meshes/c/c_m_shirt_common_2_r_gnd.nif",
+          "meshes/c/c_m_shirt_common_2_t_gnd.nif",
+          "meshes/c/c_m_shirt_common_2hh_gnd.nif",
+          "meshes/c/c_m_shirt_common_2rr_gnd.nif",
+          "meshes/c/c_m_shirt_common_2tt_gnd.nif",
+          "meshes/c/c_m_shirt_common_3_gnd.nif",
+          "meshes/c/c_m_shirt_common_3b_gnd.nif",
+          "meshes/c/c_m_shirt_common_3c_gnd.nif",
+          "meshes/c/c_m_shirt_common_4_a_gnd.nif",
+          "meshes/c/c_m_shirt_common_4_b_gnd.nif",
+          "meshes/c/c_m_shirt_common_4_c_gnd.nif",
+          "meshes/c/c_m_shirt_common_5_gnd.nif",
+          "meshes/c/c_m_shirt_expens_1_a_gnd.nif",
+          "meshes/c/c_m_shirt_expens_1_e_gnd.nif",
+          "meshes/c/c_m_shirt_expens_1_u_gnd.nif",
+          "meshes/c/c_m_shirt_expens_1_z_gnd.nif",
+          "meshes/c/c_m_shirt_expens_3_gnd.nif",
+          "meshes/c/c_m_shirt_expensive_1_gnd.nif",
+          "meshes/c/c_m_shirt_expensive_2_gnd.nif",
+          "meshes/c/c_m_shirt_exquisite_1_gnd.nif",
+          "meshes/c/c_m_shirt_extrav_1_gnd.nif",
+          "meshes/c/c_m_shirt_extrav_1_hgnd.nif",
+          "meshes/c/c_m_shirt_extrav_1_rgnd.nif",
+          "meshes/c/c_m_shirt_extrav_1_tgnd.nif",
+          "meshes/c/c_m_shirt_extrav_2_gnd.nif",
+          "meshes/c/c_m_shirt_gnd_common01.nif",
+          "meshes/c/c_m_shirt_gnd_commonl02.nif",
+          "meshes/c/c_m_shirt_gnd_commonl04.nif",
+          "meshes/c/c_m_shirt_gondolier_gnd.nif",
+          "meshes/c/c_m_shirt_mournhold_gnd.nif",
+          "meshes/c/c_shirt_aralor_gnd.nif"
+        ],
+        "transform": {
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "translation": [
+            0,
+            0,
+            0.025856
+          ]
+        },
+        "meshTransforms": {
+          "meshes/c/c_common_wool01shirtgnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          "meshes/c/c_common_wool02shirtgnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              0
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_h_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_r_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_2_t_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_3_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_3b_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_4_a_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_4_b_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_common_4_c_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          },
+          "meshes/c/c_m_shirt_expensive_2_gnd.nif": {
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "translation": [
+              0,
+              0,
+              -0.673629
+            ]
+          }
+        }
+      },
+      "needle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_mend_needle_r.nif",
+        "bone": "Bip01 R Hand"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "sit_do",
+        "role": "sewer",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 31,
+        "onFailure": "lap_do",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cloth"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "needle"
+          },
+          {
+            "at": 18.45,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "needle"
+          },
+          {
+            "at": 21.85,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cloth"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcsewedget20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcsewedget22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcsewedget26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcsewedget34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcsewedget36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcsewedget20e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcsewedget22e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcsewedget26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcsewedget34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcsewedget36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcsewedget20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcsewedget22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcsewedget26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pcsewedget34e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 36,
+              "animation": "pcsewedget36e28",
+              "edge": 28.0,
+              "lean": true
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "lap_do",
+        "role": "sewer",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 31,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "cloth"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "needle"
+          },
+          {
+            "at": 18.45,
+            "atKey": "cue3",
+            "action": "prop.clear",
+            "ref": "needle"
+          },
+          {
+            "at": 21.85,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "cloth"
+          }
+        ],
+        "next": "done",
+        "animation": "pcsewedgel0"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

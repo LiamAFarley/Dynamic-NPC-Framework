@@ -1,0 +1,3135 @@
+{
+  "locations": {
+    "sermons_maar_gan_shrine": {
+      "displayName": "Sermon attendance: Maar Gan, Shrine",
+      "match": {
+        "cells": [
+          "Maar Gan, Shrine"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -1838.0,
+                1331.0,
+                920.0
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1455.1,
+                    1854.8,
+                    801.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    -1191.3,
+                    1606.0,
+                    790.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1470.9,
+                    1972.5,
+                    801.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1334.8,
+                    1921.3,
+                    801.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1114.2,
+                    1848.2,
+                    801.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1108.3,
+                    1978.4,
+                    801.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_04",
+                  "near": [
+                    -3179.6,
+                    1362.9,
+                    786.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    -3158.1,
+                    1594.4,
+                    790.2
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "tralas rendas",
+                  "name": "Tralas Rendas",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 14,
+                "anchor": null,
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_vivec_high_fane": {
+      "displayName": "Sermon attendance: Vivec, High Fane",
+      "match": {
+        "cells": [
+          "Vivec, High Fane"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -1097.2,
+                603.7,
+                -621.6
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -995.1,
+                    474.7,
+                    -596.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -1132.2,
+                    806.9,
+                    -595.3
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -870.6,
+                    624.9,
+                    -596.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -855.4,
+                    221.9,
+                    -596.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -1440.7,
+                    285.4,
+                    -597.5
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -1417.6,
+                    89.7,
+                    -594.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -1416.1,
+                    -13.5,
+                    -594.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -1347.2,
+                    -104.8,
+                    -594.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -866.6,
+                    -219.2,
+                    -596.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    860.8,
+                    680.5,
+                    -592.6
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "tholer saryoni",
+                  "name": "Tholer Saryoni",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 27,
+                "anchor": null,
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_ald-ruhn_temple": {
+      "displayName": "Sermon attendance: Ald-ruhn, Temple",
+      "match": {
+        "cells": [
+          "Ald-ruhn, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3589.7,
+                3837.5,
+                15032.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3901.8,
+                    4120.8,
+                    14742.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    3837.5,
+                    3533.5,
+                    14760.5
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3264.6,
+                    3898.8,
+                    14742.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    4013.3,
+                    5145.8,
+                    14757.3
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    3916.0,
+                    5151.7,
+                    14757.3
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "methal seran",
+                  "name": "Methal Seran",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 18,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    3589.7,
+                    3837.5,
+                    15032.1
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    4.7124
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_balmora_temple": {
+      "displayName": "Sermon attendance: Balmora, Temple",
+      "match": {
+        "cells": [
+          "Balmora, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                4612.0,
+                3944.6,
+                15052.4
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    4628.9,
+                    5075.6,
+                    15014.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    3957.4,
+                    5077.0,
+                    15014.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    3936.0,
+                    5216.0,
+                    14752.0
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "llarara omayn",
+                  "name": "Llarara Omayn",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 18,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    4612.0,
+                    3944.6,
+                    15052.4
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    2.3562
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_ebonheart_imperial_chapels": {
+      "displayName": "Sermon attendance: Ebonheart, Imperial Chapels",
+      "match": {
+        "cells": [
+          "Ebonheart, Imperial Chapels"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                49.0,
+                -375.9,
+                22.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    320.0,
+                    -384.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    288.0,
+                    -128.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    288.0,
+                    -640.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    434.8,
+                    -385.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    416.0,
+                    -128.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    416.0,
+                    -640.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    552.3,
+                    -385.8,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    544.0,
+                    -128.0,
+                    18.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    544.0,
+                    -640.0,
+                    18.8
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": null,
+                "preacher": {
+                  "id": "Lalatia Varian",
+                  "name": "Lalatia Varian",
+                  "class": "Priest Service",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 10,
+                "anchor": null,
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_gnisis_temple": {
+      "displayName": "Sermon attendance: Gnisis, Temple",
+      "match": {
+        "cells": [
+          "Gnisis, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                517.7,
+                2557.5,
+                184.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    969.0,
+                    3549.1,
+                    171.6
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    822.7,
+                    3554.6,
+                    171.6
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "mehra drora",
+                  "name": "Mehra Drora",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 20,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    517.7,
+                    2557.5,
+                    184.1
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    4.7124
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_sadrith_mora_wolverine_hall_imperial_shrine": {
+      "displayName": "Sermon attendance: Sadrith Mora, Wolverine Hall: Imperial Shrine",
+      "match": {
+        "cells": [
+          "Sadrith Mora, Wolverine Hall: Imperial Shrine"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -837.4,
+                274.9,
+                -84.5
+              ],
+              "sit": [
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -904.8,
+                    416.1,
+                    -77.2
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    -187.4,
+                    320.7,
+                    -52.7
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    -199.5,
+                    70.9,
+                    -52.7
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    13.0,
+                    201.6,
+                    -51.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    13.4,
+                    114.6,
+                    -51.3
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": null,
+                "preacher": {
+                  "id": "aunius autrus",
+                  "name": "Aunius Autrus",
+                  "class": "Priest Service",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 5,
+                "anchor": null,
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_suran_suran_temple": {
+      "displayName": "Sermon attendance: Suran, Suran Temple",
+      "match": {
+        "cells": [
+          "Suran, Suran Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -496.5,
+                402.5,
+                -87.0
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    -558.2,
+                    302.4,
+                    -94.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -793.0,
+                    -649.2,
+                    -350.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -962.2,
+                    -650.2,
+                    -350.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -1084.3,
+                    -542.8,
+                    -350.9
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "elynu saren",
+                  "name": "Elynu Saren",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 9,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    -496.5,
+                    402.5,
+                    -87.0
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    6.2832
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_vivec_hlaalu_temple": {
+      "displayName": "Sermon attendance: Vivec, Hlaalu Temple",
+      "match": {
+        "cells": [
+          "Vivec, Hlaalu Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                647.2,
+                -251.8,
+                -134.3
+              ],
+              "sit": [],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "rirnas athren",
+                  "name": "Rirnas Athren",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 3,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    647.2,
+                    -251.8,
+                    -134.3
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    0.7854
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_vos_vos_chapel": {
+      "displayName": "Sermon attendance: Vos, Vos Chapel",
+      "match": {
+        "cells": [
+          "Vos, Vos Chapel"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -540.4,
+                -321.0,
+                -70.3
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_stool_01",
+                  "near": [
+                    -510.2,
+                    -339.6,
+                    -361.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_01",
+                  "near": [
+                    -664.5,
+                    -631.0,
+                    -361.6
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "eldrilu dalen",
+                  "name": "Eldrilu Dalen",
+                  "class": "Priest Service",
+                  "faction": "Temple"
+                },
+                "seats": 6,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    -540.4,
+                    -321.0,
+                    -70.3
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    5.2978
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_molag_mar_temple": {
+      "displayName": "Sermon attendance: Molag Mar, Temple",
+      "match": {
+        "cells": [
+          "Molag Mar, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -472.3,
+                -322.4,
+                54.8
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -114.0,
+                    36.4,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    73.8,
+                    -136.0,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -13.3,
+                    64.8,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    198.9,
+                    -181.5,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    -29.8,
+                    159.8,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    204.2,
+                    -49.1,
+                    -222.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    555.6,
+                    2.4,
+                    22.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    550.7,
+                    286.4,
+                    32.0
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    791.3,
+                    -160.1,
+                    -222.3
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    550.1,
+                    422.9,
+                    33.1
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "sortis rathryon",
+                  "name": "Sortis Rathryon",
+                  "class": "Monk",
+                  "faction": "Temple"
+                },
+                "seats": 15,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    -472.3,
+                    -322.4,
+                    54.8
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    0.7854
+                  ]
+                },
+                "source": "Morrowind.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_karthwasten_imperial_cult_chapel": {
+      "displayName": "Sermon attendance: Karthwasten, Imperial Cult Chapel",
+      "match": {
+        "cells": [
+          "Karthwasten, Imperial Cult Chapel"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                4734.8,
+                4114.6,
+                15885.2
+              ],
+              "sit": [
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    5002.9,
+                    3852.1,
+                    15896.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    5005.5,
+                    3708.4,
+                    15896.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4939.3,
+                    3856.3,
+                    15896.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4943.9,
+                    3710.0,
+                    15896.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    5221.3,
+                    4118.3,
+                    15574.5
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4860.2,
+                    3854.6,
+                    15895.9
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4862.8,
+                    3708.9,
+                    15895.9
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4790.6,
+                    3855.1,
+                    15895.9
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    5227.9,
+                    4200.8,
+                    15574.5
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4788.1,
+                    3707.5,
+                    15895.9
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4990.6,
+                    3371.3,
+                    15572.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4878.8,
+                    3380.1,
+                    15572.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4989.3,
+                    3232.0,
+                    15572.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4873.2,
+                    3243.4,
+                    15572.2
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_chair_01",
+                  "near": [
+                    4278.7,
+                    3341.7,
+                    15917.0
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4164.4,
+                    4099.7,
+                    15894.5
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4157.1,
+                    3450.6,
+                    15894.5
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_chair_01",
+                  "near": [
+                    4137.9,
+                    3341.9,
+                    15917.0
+                  ]
+                },
+                {
+                  "ref": "t_nor_furnm_bench_02",
+                  "near": [
+                    4006.2,
+                    2931.0,
+                    15894.5
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": null,
+                "preacher": {
+                  "id": "Sky_qRe_KW2_DadaDar",
+                  "name": "Dada-Dar",
+                  "class": "T_Glb_Priest",
+                  "faction": "T_Sky_ImperialCult"
+                },
+                "seats": 30,
+                "anchor": {
+                  "id": "Sky_Altar_talos",
+                  "pos": [
+                    4734.8,
+                    4114.6,
+                    15885.2
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    3.1416
+                  ]
+                },
+                "source": "Sky_Main.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_taurus_hall_imperial_cult_shrine": {
+      "displayName": "Sermon attendance: Taurus Hall, Imperial Cult Shrine",
+      "match": {
+        "cells": [
+          "Taurus Hall, Imperial Cult Shrine"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                976.8,
+                -515.0,
+                94.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    767.0,
+                    -368.0,
+                    89.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    658.0,
+                    -365.0,
+                    89.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    757.0,
+                    -663.0,
+                    89.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    550.0,
+                    -370.0,
+                    89.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    647.0,
+                    -680.0,
+                    89.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    552.5,
+                    -677.4,
+                    89.0
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": null,
+                "preacher": {
+                  "id": "Sky_qRe_DSE1_Cypriana",
+                  "name": "Cypriana",
+                  "class": "T_Glb_Priest",
+                  "faction": "T_Sky_ImperialCult"
+                },
+                "seats": 6,
+                "anchor": {
+                  "id": "T_Imp_Legion_AltarCure_01",
+                  "pos": [
+                    976.8,
+                    -515.0,
+                    94.1
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    1.5708
+                  ]
+                },
+                "source": "Sky_Main.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_anvil_temple_of_dibella_estetica": {
+      "displayName": "Sermon attendance: Anvil, Temple of Dibella Estetica: Auditorium",
+      "match": {
+        "cells": [
+          "Anvil, Temple of Dibella Estetica: Auditorium"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3407.8,
+                3797.9,
+                12473.4
+              ],
+              "sit": [
+                {
+                  "ref": "t_imp_furnr_bench_01",
+                  "near": [
+                    3605.6,
+                    3661.1,
+                    12434.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    3725.2,
+                    3473.1,
+                    12076.6
+                  ]
+                },
+                {
+                  "ref": "furn_com_r_chair_01",
+                  "near": [
+                    3973.1,
+                    3703.2,
+                    12076.9
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4054.8,
+                    3971.0,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    3940.7,
+                    3374.9,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4067.1,
+                    4213.0,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4444.6,
+                    4117.6,
+                    12113.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4489.0,
+                    3491.8,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4164.6,
+                    4668.2,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_chair_03",
+                  "near": [
+                    4563.3,
+                    3764.0,
+                    12460.9
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4490.1,
+                    4550.1,
+                    12113.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4490.0,
+                    4688.4,
+                    12817.7
+                  ]
+                },
+                {
+                  "ref": "t_imp_furnr_bench_02",
+                  "near": [
+                    4772.5,
+                    4265.1,
+                    12433.7
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": null,
+                "preacher": {
+                  "id": "PC_m1_LarianMuthor",
+                  "name": "Larian Muthor",
+                  "class": "Knight",
+                  "faction": "T_Cyr_ImperialCult"
+                },
+                "seats": 13,
+                "anchor": {
+                  "id": "t_imp_furnr_lectern_01",
+                  "pos": [
+                    3407.8,
+                    3797.9,
+                    12473.4
+                  ]
+                },
+                "source": "Cyr_Main.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_ald_iuval_temple": {
+      "displayName": "Sermon attendance: Ald Iuval, Temple",
+      "match": {
+        "cells": [
+          "Ald Iuval, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3605.6,
+                4442.8,
+                12377.7
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    3249.4,
+                    4094.2,
+                    12084.1
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3714.6,
+                    4673.1,
+                    12356.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3468.9,
+                    4848.1,
+                    12100.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    2946.7,
+                    4217.9,
+                    12081.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    2732.2,
+                    3700.2,
+                    12083.7
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    2757.3,
+                    3617.0,
+                    12083.7
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    2644.6,
+                    3716.5,
+                    12083.7
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m7_Valara Filansi",
+                  "name": "Valara Filansi",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 23,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    3605.6,
+                    4442.8,
+                    12377.7
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    3.927
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_almas_thirr_monastery_of_st._veloth": {
+      "displayName": "Sermon attendance: Almas Thirr, Monastery of St. Veloth",
+      "match": {
+        "cells": [
+          "Almas Thirr, Monastery of St. Veloth"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                4618.9,
+                3172.7,
+                1082.4
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    4370.1,
+                    3343.7,
+                    1043.7
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    4716.5,
+                    3466.9,
+                    1046.3
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    4580.9,
+                    3516.3,
+                    1046.2
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    4645.0,
+                    3682.1,
+                    1046.3
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    4223.8,
+                    2543.3,
+                    812.0
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5586.6,
+                    3446.0,
+                    1043.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5579.5,
+                    3598.9,
+                    1045.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5709.6,
+                    3699.5,
+                    1045.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5605.4,
+                    3880.4,
+                    1043.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5644.0,
+                    3851.0,
+                    1043.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5809.5,
+                    3553.5,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5890.3,
+                    3474.7,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5861.5,
+                    3624.8,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5828.1,
+                    3757.5,
+                    1043.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5956.2,
+                    3588.5,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    6054.8,
+                    3583.4,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    6128.8,
+                    3500.1,
+                    787.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    5992.8,
+                    3890.4,
+                    787.7
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m3_Giln Ullor",
+                  "name": "Giln Ullor",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 30,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_almas_thirr_temple": {
+      "displayName": "Sermon attendance: Almas Thirr, Temple",
+      "match": {
+        "cells": [
+          "Almas Thirr, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                4411.1,
+                3029.5,
+                13499.0
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    3380.0,
+                    3133.3,
+                    13457.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    3530.7,
+                    3364.1,
+                    13201.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    3855.7,
+                    2766.6,
+                    13457.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    3642.0,
+                    3554.7,
+                    13477.8
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_02",
+                  "near": [
+                    4050.2,
+                    3072.6,
+                    13457.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    2863.3,
+                    2539.2,
+                    13476.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    4155.2,
+                    3363.3,
+                    13201.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    4603.3,
+                    2540.5,
+                    13476.5
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m3_Manyn Llando",
+                  "name": "Manyn Llando",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 42,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    4411.1,
+                    3029.5,
+                    13499.0
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    3.2724
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_bal_foyen_temple": {
+      "displayName": "Sermon attendance: Bal Foyen, Temple",
+      "match": {
+        "cells": [
+          "Bal Foyen, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3921.3,
+                4444.7,
+                15022.0
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_bench_04",
+                  "near": [
+                    3598.9,
+                    4442.1,
+                    14754.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3659.2,
+                    4711.9,
+                    14758.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    3865.3,
+                    4041.5,
+                    15025.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3668.0,
+                    4824.0,
+                    14758.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3941.4,
+                    4983.5,
+                    14758.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3668.9,
+                    4977.5,
+                    14758.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    4191.4,
+                    5012.7,
+                    15025.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    3996.9,
+                    5077.0,
+                    15014.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    4101.7,
+                    3776.0,
+                    14755.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    3599.2,
+                    3761.1,
+                    14769.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    4192.4,
+                    3684.8,
+                    14755.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    4540.8,
+                    5053.9,
+                    15025.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    3723.2,
+                    5322.6,
+                    14769.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    4724.1,
+                    5010.9,
+                    15029.3
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_04",
+                  "near": [
+                    3720.1,
+                    3470.5,
+                    14754.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_01",
+                  "near": [
+                    4709.1,
+                    5073.1,
+                    15029.3
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m4_TT_Nalvs_Andolin",
+                  "name": "Nalvs Andolin",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 41,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_firewatch_grand_chapel_of_akatosh": {
+      "displayName": "Sermon attendance: Firewatch, Grand Chapel of Akatosh",
+      "match": {
+        "cells": [
+          "Firewatch, Grand Chapel of Akatosh"
+        ]
+      },
+      "bindings": {
+        "firewatch_nave_seat": {
+          "owner": {
+            "type": "role",
+            "id": "p5_hard_seat"
+          },
+          "purpose": "seat",
+          "mode": "hard",
+          "fallback": "fail_step",
+          "stable": true,
+          "selector": {
+            "type": [
+              "Activator",
+              "Static"
+            ],
+            "recordId": [
+              "T_Imp_FurnR_Chair_05"
+            ],
+            "maxDistance": 2048
+          }
+        }
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                335.1,
+                260.7,
+                153.5
+              ],
+              "sit": [
+                {
+                  "box": {
+                    "min": [
+                      101.75,
+                      838.339,
+                      86.086
+                    ],
+                    "max": [
+                      165.75,
+                      902.339,
+                      150.086
+                    ]
+                  },
+                  "refs": [
+                    "T_Imp_FurnR_Chair_05"
+                  ]
+                },
+                {
+                  "box": {
+                    "min": [
+                      -420.0,
+                      844.0,
+                      86.096
+                    ],
+                    "max": [
+                      -356.0,
+                      908.0,
+                      150.096
+                    ]
+                  },
+                  "refs": [
+                    "T_Imp_FurnR_Chair_05"
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [
+                {
+                  "position": [
+                    -255.7877,
+                    550.5643,
+                    74.4632
+                  ],
+                  "yaw": 0.3212
+                },
+                {
+                  "position": [
+                    -334.3709,
+                    694.3611,
+                    74.4632
+                  ],
+                  "yaw": 0.7906
+                },
+                {
+                  "position": [
+                    80.5177,
+                    729.6082,
+                    74.4632
+                  ],
+                  "yaw": -0.8411
+                },
+                {
+                  "position": [
+                    -11.3309,
+                    617.7451,
+                    74.4632
+                  ],
+                  "yaw": -0.4723
+                },
+                {
+                  "position": [
+                    -241.9919,
+                    454.7419,
+                    74.4632
+                  ],
+                  "yaw": 0.3547
+                },
+                {
+                  "position": [
+                    -10.5995,
+                    463.7663,
+                    74.4632
+                  ],
+                  "yaw": -0.2475
+                },
+                {
+                  "position": [
+                    192.2094,
+                    579.8581,
+                    74.4632
+                  ],
+                  "yaw": -0.7666
+                },
+                {
+                  "position": [
+                    -435.1841,
+                    562.2903,
+                    74.4632
+                  ],
+                  "yaw": 0.7124
+                }
+              ],
+              "_hint": {
+                "faith": "imperial",
+                "deity": "akatosh",
+                "preacher": {
+                  "id": "TR_m1_Tarom",
+                  "name": "Tarom",
+                  "class": "Priest",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 18,
+                "anchor": {
+                  "id": "T_Imp_FurnR_Lectern_01",
+                  "pos": [
+                    335.1,
+                    260.7,
+                    153.5
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    5.0824
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration.",
+                "authored": {
+                  "date": "2026-09-16",
+                  "by": "user in-game recording (PositionRecorder) + console RefNum reports",
+                  "sit": "2x T_Imp_FurnR_Chair_05 (console RefNums 681076 @ [133.75, 870.339, 118.086], 680946 @ [-388, 876, 118.096]); authored as one tight 64u box per chair (min/max = center +/-32) so the record match cannot pick a neighbouring chair",
+                  "stand": "8 recorded player positions (nave floor z=74.4632), yaw = recorded player yaw",
+                  "boxFormat": "sit entries may be {box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}; every instance inside the box becomes a seat slot"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_helnim_chapel_of_kynareth": {
+      "displayName": "Sermon attendance: Helnim, Chapel of Kynareth",
+      "match": {
+        "cells": [
+          "Helnim, Chapel of Kynareth"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -140.8,
+                459.7,
+                289.5
+              ],
+              "sit": [
+                {
+                  "ref": "furn_com_pm_chair_02",
+                  "near": [
+                    128.9,
+                    292.5,
+                    -6.5
+                  ]
+                },
+                {
+                  "ref": "furn_com_pm_chair_02",
+                  "near": [
+                    133.0,
+                    210.3,
+                    -6.5
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -133.6,
+                    22.6,
+                    13.0
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -81.0,
+                    -78.0,
+                    250.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    377.0,
+                    -78.0,
+                    250.8
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    68.1,
+                    -319.7,
+                    13.0
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": "kynareth",
+                "preacher": {
+                  "id": "TR_m2_Cantorius Tramel",
+                  "name": "Cantorius Tramel",
+                  "class": "Priest",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 7,
+                "anchor": {
+                  "id": "T_Imp_FurnM_Lectern_01",
+                  "pos": [
+                    -140.8,
+                    459.7,
+                    289.5
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    2.6416
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_hlan_oek_temple": {
+      "displayName": "Sermon attendance: Hlan Oek, Temple",
+      "match": {
+        "cells": [
+          "Hlan Oek, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3171.0,
+                4271.6,
+                15821.9
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_stool_02",
+                  "near": [
+                    3889.0,
+                    3896.1,
+                    15572.8
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    4000.1,
+                    4429.0,
+                    15830.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    4030.9,
+                    4486.6,
+                    15585.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_04",
+                  "near": [
+                    4497.1,
+                    3781.9,
+                    15826.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    4406.5,
+                    3517.2,
+                    15830.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    4405.6,
+                    3396.2,
+                    15830.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    4303.4,
+                    3200.2,
+                    15830.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_bench_03",
+                  "near": [
+                    4463.8,
+                    3206.8,
+                    15830.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    4372.8,
+                    2901.4,
+                    15841.1
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m7_Nivis Serethran",
+                  "name": "Nivis Serethran",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 30,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_hlerynhul_chapel_of_dibella": {
+      "displayName": "Sermon attendance: Hlerynhul, Chapel of Dibella",
+      "match": {
+        "cells": [
+          "Hlerynhul, Chapel of Dibella"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3084.4,
+                3975.8,
+                12578.7
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    3045.1,
+                    4104.7,
+                    12329.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    3454.1,
+                    4223.5,
+                    12315.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    3046.6,
+                    4537.3,
+                    12337.8
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    3528.1,
+                    3496.7,
+                    12315.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    2918.0,
+                    3304.8,
+                    12315.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    2801.7,
+                    3311.9,
+                    12315.4
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_02",
+                  "near": [
+                    2522.6,
+                    3452.4,
+                    12314.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    2297.4,
+                    4417.9,
+                    12337.0
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    2410.7,
+                    4583.9,
+                    12337.0
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    2150.8,
+                    3665.0,
+                    12570.6
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": "dibella",
+                "preacher": {
+                  "id": "TR_m7_Maria Afrana",
+                  "name": "Maria Afrana",
+                  "class": "Priest",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 12,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_narsis_chapel_of_zenithar": {
+      "displayName": "Sermon attendance: Narsis, Chapel of Zenithar",
+      "match": {
+        "cells": [
+          "Narsis, Chapel of Zenithar"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                8946.2,
+                5779.7,
+                12414.0
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    9707.5,
+                    5366.3,
+                    12137.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_03",
+                  "near": [
+                    9436.0,
+                    5404.1,
+                    12136.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_03",
+                  "near": [
+                    9407.3,
+                    5539.4,
+                    12136.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_03",
+                  "near": [
+                    9132.3,
+                    5381.5,
+                    12133.9
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    10109.0,
+                    5794.6,
+                    12378.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_03",
+                  "near": [
+                    9026.9,
+                    5470.1,
+                    12133.9
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_02",
+                  "near": [
+                    9054.8,
+                    5863.2,
+                    12377.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    10090.0,
+                    6131.2,
+                    12379.0
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_02",
+                  "near": [
+                    8982.2,
+                    5909.3,
+                    12377.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    9097.1,
+                    6113.7,
+                    12379.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_02",
+                  "near": [
+                    10342.8,
+                    6417.2,
+                    12374.7
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    9724.8,
+                    6791.7,
+                    12137.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    9649.5,
+                    6801.2,
+                    12137.5
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_chair_03",
+                  "near": [
+                    10009.1,
+                    6792.4,
+                    12145.0
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    9736.0,
+                    6864.5,
+                    12137.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    9659.0,
+                    6881.5,
+                    12137.5
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    9079.6,
+                    6846.4,
+                    12123.4
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": "zenithar",
+                "preacher": {
+                  "id": "TR_m7_Lysima Venitus",
+                  "name": "Lysima Venitus",
+                  "class": "Priest",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 23,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    8946.2,
+                    5779.7,
+                    12414.0
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    0.6668
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_narsis_eight-bones_temple": {
+      "displayName": "Sermon attendance: Narsis, Eight-Bones Temple",
+      "match": {
+        "cells": [
+          "Narsis, Eight-Bones Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                7718.6,
+                23395.3,
+                13561.5
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnr_stool_03",
+                  "near": [
+                    7748.0,
+                    23189.9,
+                    13280.7
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    7333.2,
+                    23369.4,
+                    13526.1
+                  ]
+                },
+                {
+                  "ref": "furn_de_r_bench_01",
+                  "near": [
+                    7705.2,
+                    23038.3,
+                    13270.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_stool_01",
+                  "near": [
+                    6465.5,
+                    23303.7,
+                    13526.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnr_chair_01",
+                  "near": [
+                    6511.6,
+                    22508.9,
+                    13540.5
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m7_Traynili Rovel",
+                  "name": "Traynili Rovel",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 43,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    7718.6,
+                    23395.3,
+                    13561.5
+                  ],
+                  "rot": [
+                    0.0,
+                    -0.0,
+                    4.3324
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_narsis_shrine_of_the_hidden_saints": {
+      "displayName": "Sermon attendance: Narsis, Shrine of the Hidden Saints",
+      "match": {
+        "cells": [
+          "Narsis, Shrine of the Hidden Saints"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                4569.8,
+                4568.5,
+                15225.7
+              ],
+              "sit": [
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    3482.7,
+                    3862.8,
+                    15185.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_stool_01",
+                  "near": [
+                    3307.6,
+                    3788.6,
+                    14931.7
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3442.6,
+                    4341.0,
+                    14951.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3561.5,
+                    4444.0,
+                    14951.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3369.0,
+                    4447.5,
+                    14951.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    3446.0,
+                    4543.4,
+                    14951.4
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_bench_01",
+                  "near": [
+                    4385.8,
+                    3810.1,
+                    15185.6
+                  ]
+                },
+                {
+                  "ref": "t_de_furnm_chair_01",
+                  "near": [
+                    4218.5,
+                    4644.8,
+                    14949.3
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m7_Erver Drinith",
+                  "name": "Erver Drinith",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 17,
+                "anchor": {
+                  "id": "furn_de_lecturn",
+                  "pos": [
+                    4569.8,
+                    4568.5,
+                    15225.7
+                  ],
+                  "rot": [
+                    0.0,
+                    0.0,
+                    0.7854
+                  ]
+                },
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_old_ebonheart_grand_chapel_of_talos": {
+      "displayName": "Sermon attendance: Old Ebonheart, Grand Chapel of Talos",
+      "match": {
+        "cells": [
+          "Old Ebonheart, Grand Chapel of Talos"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                -700.8,
+                525.7,
+                -378.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -686.6,
+                    409.7,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -645.9,
+                    421.6,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -729.1,
+                    409.0,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -680.4,
+                    307.7,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -728.5,
+                    305.7,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -897.2,
+                    406.5,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -939.6,
+                    409.4,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -898.2,
+                    307.4,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -980.4,
+                    422.8,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -682.4,
+                    207.1,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -731.1,
+                    204.2,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -950.9,
+                    304.8,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -898.3,
+                    212.5,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_chair_03",
+                  "near": [
+                    -951.5,
+                    212.9,
+                    -359.3
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -636.4,
+                    -420.3,
+                    -376.9
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -994.5,
+                    -417.9,
+                    -376.9
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -635.2,
+                    -599.4,
+                    -376.9
+                  ]
+                },
+                {
+                  "ref": "furn_com_rm_bench_02",
+                  "near": [
+                    -990.7,
+                    -599.2,
+                    -376.9
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "imperial",
+                "deity": "talos",
+                "preacher": {
+                  "id": "TR_m3_Valacca Prontia",
+                  "name": "Valacca Prontia",
+                  "class": "Priest",
+                  "faction": "Imperial Cult"
+                },
+                "seats": 18,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sermons_ranyon-ruhn_temple": {
+      "displayName": "Sermon attendance: Ranyon-ruhn, Temple",
+      "match": {
+        "cells": [
+          "Ranyon-ruhn, Temple"
+        ]
+      },
+      "entries": [
+        {
+          "sermonAttendance": {
+            "nave": {
+              "facing": [
+                3740.6,
+                3778.8,
+                14991.1
+              ],
+              "sit": [
+                {
+                  "ref": "furn_de_p_chair_02",
+                  "near": [
+                    3696.9,
+                    4196.9,
+                    15009.1
+                  ]
+                }
+              ],
+              "kneel": [],
+              "stand": [],
+              "_hint": {
+                "faith": "tribunal",
+                "deity": null,
+                "preacher": {
+                  "id": "TR_m1_Ratagos",
+                  "name": "Ratagos",
+                  "class": "Priest",
+                  "faction": "Temple"
+                },
+                "seats": 6,
+                "anchor": null,
+                "source": "TR_Mainland.esm",
+                "authoringNote": "Fill facing with the pulpit point, then list seat refs under sit - either explicit refs (recordId, recordId:slot, or +`near` [x,y,z] to pick one of several instances) or bounding boxes ({box:{min:[x,y,z],max:[x,y,z]}, refs:[recordId,...]}) where every instance inside the box becomes a seat. Ground points go under kneel/stand ({position:[x,y,z], yaw?}). Empty groups fall through to normal behaviour; authored groups survive regeneration."
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

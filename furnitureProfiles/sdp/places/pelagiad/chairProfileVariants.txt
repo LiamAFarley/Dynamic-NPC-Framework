@@ -1,0 +1,6 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+ab_furn_commidchaircushgreen	meshes/oaab/u/com_m_chr_green.nif	ab_furn_commidchaircushgreen	default	0	0	10	5	-195	OAAB green cushioned chair yaw-0 kept in sync with raised Pelagiad base row.			pelagiad	Pelagiad
+ab_furn_commidchaircushgreen	meshes/oaab/u/com_m_chr_green.nif	ab_furn_commidchaircushgreen	default	180	0	10	5	-195	Pelagiad Halfway Tavern Ahnassi yaw-180 correction; fixes lower-band surface placement on the floor.			pelagiad	Pelagiad
+ab_furn_commidchaircushgreen	meshes/oaab/u/com_m_chr_green.nif	ab_furn_commidchaircushgreen	default	270	-2	15	5	-195	Pelagiad Halfway Tavern Maurrie yaw-270 correction; keeps fireplace-facing placement out of the floor.			pelagiad	Pelagiad

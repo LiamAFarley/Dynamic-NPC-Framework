@@ -1,0 +1,4 @@
+{
+  "__README__": "Author-defined furniture whitelist for whitelistOnly SDP profiles. Map record IDs and/or model paths to true. These entries are merged additively with the user's userFurnitureWhitelist setting.",
+  "furnitureWhitelists": {}
+}

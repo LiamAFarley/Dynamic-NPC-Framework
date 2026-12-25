@@ -1,0 +1,178 @@
+{
+  "fetch_book_to_seat": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "description": "Seated reader option, built like the tavern drink purchase: the actor stands (the seat stays held), walks to a nearby bookshelf (any model containing `bookshelf` within the search area), takes a book with loot1 and carries it closed in the right hand (pc_book_carry_r, the closed form of the open book), walks back and sits in the held seat, opens it and reads (Daily Chores reading1_dc with AM_Book and the page-turn sound), closes it, stands with the seat still held (keepSeat), carries it closed back to the same shelf, puts it back with loot1 and sits back down in the held seat. Offer it only to seated actors: the activity entry uses posture \"sit\" with standUp true.",
+    "roles": {
+      "reader": {
+        "required": true
+      }
+    },
+    "targets": {
+      "shelf": {
+        "keys": [
+          { "modelContains": "bookshelf" }
+        ],
+        "area": {
+          "radius": 1500,
+          "zBand": 128
+        },
+        "visits": {
+          "min": 1,
+          "max": 1
+        }
+      }
+    },
+    "props": {
+      "book_carry": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_book_carry_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Book.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_shelf",
+        "role": "reader",
+        "action": "moveTo",
+        "target": "shelf.next",
+        "timeout": 60,
+        "onFailure": "abort"
+      },
+      {
+        "id": "take_book",
+        "role": "reader",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.333, "action": "prop.attach", "ref": "book_carry", "persist": true }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "reader",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_seat",
+        "role": "reader",
+        "action": "pose",
+        "posture": "sit",
+        "seat": "held",
+        "timeout": 25,
+        "onFailure": "skip"
+      },
+      {
+        "id": "read",
+        "role": "reader",
+        "action": "animate",
+        "animation": "reading1_dc",
+        "loops": 2,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 70,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.0, "action": "prop.clear", "ref": "book_carry" },
+          { "at": 0.0, "action": "prop.attach", "ref": "book", "persist": true },
+          { "at": 13.3, "every": 15.967, "action": "sound", "file": "sound/AM_BookSound.wav" }
+        ]
+      },
+      {
+        "id": "close_book",
+        "role": "reader",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "read",
+        "timeout": 5
+      },
+      {
+        "id": "carry_book",
+        "role": "reader",
+        "action": "prop.attach",
+        "ref": "book_carry",
+        "timeout": 5
+      },
+      {
+        "id": "stand_up",
+        "role": "reader",
+        "action": "pose",
+        "posture": "stand",
+        "keepSeat": true,
+        "timeout": 15,
+        "onFailure": "skip"
+      },
+      {
+        "id": "to_shelf_again",
+        "role": "reader",
+        "action": "moveTo",
+        "target": "shelf.approach",
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_back",
+        "role": "reader",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.333, "action": "prop.clear", "ref": "book_carry" }
+        ]
+      },
+      {
+        "id": "clear_book",
+        "role": "reader",
+        "action": "prop.clear",
+        "ref": "book_carry",
+        "clearStep": "carry_book",
+        "timeout": 5
+      },
+      {
+        "id": "walk_back_again",
+        "role": "reader",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sit_again",
+        "role": "reader",
+        "action": "pose",
+        "posture": "sit",
+        "seat": "held",
+        "timeout": 25,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

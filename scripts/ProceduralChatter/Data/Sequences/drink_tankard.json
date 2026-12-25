@@ -1,0 +1,209 @@
+{
+  "drink_tankard": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": ["drink"],
+    "consumes": {
+      "role": "subject",
+      "kinds": [
+        "drink"
+      ]
+    },
+    "posture": "both",
+    "tableForm": "drink_tankard_table",
+    "description": "Bounded drink: raises a tankard, six to eight sips (drink3) with 7-11 s holds (drink3idle) between, then puts it away. Works standing or from the seat the actor already occupies. Leaning on a counter (not for staff: its lean case excludes service roles), the tankard comes from the pocket and is stood on the top for three sips (pcmugc<top>), played from the held lean through its bridges and back into it.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "tankard": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dbs/Tankard.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "counter_tankard": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_tankard.nif",
+        "bone": "PC Prop 1"
+      }
+    },
+    "teardown": {
+      "sections": [
+        { "from": "raise", "through": "sips", "to": "put_away" }
+      ]
+    },
+    "steps": [
+      {
+        "id": "pick_form",
+        "role": "subject",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "lean",
+              "next": "lean_drink",
+              "excludeService": true
+            },
+            {
+              "next": "raise"
+            }
+          ]
+        }
+      },
+      {
+        "id": "raise",
+        "role": "subject",
+        "action": "prop.attach",
+        "ref": "tankard",
+        "timeout": 5,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sips",
+        "role": "subject",
+        "action": "group",
+        "onFailure": "skip",
+        "repeat": {
+          "count": 6,
+          "countMax": 8
+        },
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "drink3idle",
+            "mask": 14,
+            "loops": 999,
+            "forceLoop": true,
+            "duration": 7,
+            "durationMax": 11,
+            "keepPlaying": true,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "drink3",
+            "mask": 14,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "put_away",
+        "role": "subject",
+        "action": "prop.clear",
+        "ref": "tankard",
+        "clearStep": "raise",
+        "timeout": 5
+      },
+      {
+        "id": "lean_drink",
+        "role": "subject",
+        "action": "animate",
+        "lean": true,
+        "mask": 15,
+        "timeout": 59,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.0,
+            "atKey": "work start",
+            "action": "prop.attach",
+            "ref": "counter_tankard"
+          },
+          {
+            "at": 47.708,
+            "atKey": "work stop",
+            "action": "prop.clear",
+            "ref": "counter_tankard"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "fitTolerance": 1.1,
+          "match": ["_bar_", "demidbar", "counter", "table"],
+          "exclude": ["barstool", "barrel", "chair", "stool", "bench"],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcmugc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcmugc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcmugc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcmugc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcmugc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcmugc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcmugc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcmugc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcmugc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcmugc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcmugc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcmugc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcmugc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcmugc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcmugc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcmugc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

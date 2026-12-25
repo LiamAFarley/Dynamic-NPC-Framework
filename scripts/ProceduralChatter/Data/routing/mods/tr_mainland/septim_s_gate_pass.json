@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Septim's Gate Pass, Main Keep": {"exits": [
+        {"position": [3520, 3968, 14464]}
+    ]},
+    "Septim's Gate Pass, Northern Gatehouse": {"exits": [
+        {"position": [4608, 6080, 14208]}
+    ]},
+    "Septim's Gate Pass, Southern Gatehouse": {"exits": [
+        {"position": [3840, 4480, 15104]}
+    ]}
+  }
+}

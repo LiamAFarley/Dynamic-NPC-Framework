@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_cebb86e64bb4de50": {
+      "displayName": "Helnim, Mjornir's Meadhouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "TR_m2_Mjornir",
+      "match": {
+        "cells": [
+          "helnim, mjornir's meadhouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

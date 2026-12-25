@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d9dbaf54e3c72da9": {
+      "displayName": "Ald Marak, Elval Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "ald marak, elval tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

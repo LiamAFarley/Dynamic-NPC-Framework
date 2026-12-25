@@ -1,0 +1,74 @@
+{
+  "remove_own_helmet": {
+    "unaware": true,
+    "schemaVersion": 1,
+    "tags": [
+      "gear"
+    ],
+    "posture": "both",
+    "avoidSurface": true,
+    "description": "Take the worn helmet off with both hands, look it over inside and out, and put the same helmet back on. About 20 s, one uncut clip (pc_helmet_look), standing or from a seat with no table ahead. The worn mesh is shown: every helmet that covers the face (closedHelmets), and the open ones listed.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "inspect",
+        "role": "subject",
+        "action": "animate",
+        "timeout": 30,
+        "equipmentPresentation": {
+          "slot": "Helmet",
+          "animation": "pc_helmet_look",
+          "bone": "PC Prop 1",
+          "takeKey": "grip",
+          "restoreKey": "rewear",
+          "closedHelmets": true,
+          "variants": {
+            "meshes/a/a_adamantium_helm.nif": {
+              "beast": true
+            },
+            "meshes/a/a_glass_helmet.nif": {
+              "beast": true
+            },
+            "meshes/a/a_helm_silver.nif": {
+              "beast": true
+            },
+            "meshes/a/a_imperial_m_helmet.nif": {
+              "beast": true
+            },
+            "meshes/a/a_netch_m_helmet.nif": {
+              "beast": true
+            },
+            "meshes/a/a_nordicfur_helmet.nif": {
+              "beast": true
+            },
+            "meshes/a/a_nordicmail_f_helmet.nif": {
+              "beast": true
+            },
+            "meshes/a/a_nordicmail_m_helmet.nif": {
+              "beast": true,
+              "femaleMesh": "meshes/a/a_nordicmail_f_helmet.nif"
+            }
+          }
+        },
+        "onFailure": "abort",
+        "next": "done",
+        "mask": 14
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

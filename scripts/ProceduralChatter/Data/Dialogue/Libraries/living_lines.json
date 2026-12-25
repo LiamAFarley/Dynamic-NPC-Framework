@@ -1,0 +1,593 @@
+{
+  "UniqueSnippets": {
+    "Shop_Customer_Haggle": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Would you take a little less?",
+              "id": "Shop_Customer_Haggle_01"
+            },
+            {
+              "text": "That's a fair bit more than I'm carrying. Could you come down?",
+              "id": "Shop_Customer_Haggle_02"
+            },
+            {
+              "text": "A bit steep for me. Can you do better?",
+              "id": "Shop_Customer_Haggle_03"
+            },
+            {
+              "text": "Could you spare me a few coins off that?",
+              "id": "Shop_Customer_Haggle_04"
+            },
+            {
+              "text": "Surely you could let it go for less.",
+              "id": "Shop_Customer_Haggle_05"
+            },
+            {
+              "text": "Is that the lowest you'll go?",
+              "id": "Shop_Customer_Haggle_06"
+            },
+            {
+              "text": "This one's purse is light. A little less, perhaps?",
+              "id": "Shop_Customer_Haggle_07",
+              "race": [
+                "khajiit"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Sell_Hold": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I can't go lower than that.",
+              "id": "Sell_Hold_01"
+            },
+            {
+              "text": "The price stands.",
+              "id": "Sell_Hold_02"
+            },
+            {
+              "text": "That is already a fair price.",
+              "id": "Sell_Hold_03"
+            },
+            {
+              "text": "That's my best offer.",
+              "id": "Sell_Haggle_04"
+            }
+          ]
+        }
+      }
+    },
+    "Toast_Respond_Cool": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "If I must.",
+              "id": "Toast_Respond_Cool_01"
+            },
+            {
+              "text": "To your health, I suppose.",
+              "id": "Toast_Respond_Cool_02"
+            },
+            {
+              "text": "Fine. I'll drink.",
+              "id": "Toast_Respond_Cool_03"
+            }
+          ]
+        }
+      }
+    },
+    "Toast_Respond_Hostile": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Save your toasts.",
+              "id": "Toast_Respond_Hostile_01"
+            },
+            {
+              "text": "Drink your own health.",
+              "id": "Toast_Respond_Hostile_02"
+            },
+            {
+              "text": "I've nothing to drink to with you.",
+              "id": "Toast_Respond_Hostile_03"
+            }
+          ]
+        }
+      }
+    },
+    "Round_Refuse": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Keep your coin.",
+              "id": "Round_Refuse_01"
+            },
+            {
+              "text": "I'll buy my own.",
+              "id": "Round_Refuse_02"
+            },
+            {
+              "text": "Not from you.",
+              "id": "Round_Refuse_03"
+            },
+            {
+              "text": "I pay for my own drink.",
+              "id": "Round_Refuse_04"
+            }
+          ]
+        }
+      }
+    },
+    "Grumble_Hungry": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "What I'd give for a warm bowl of soup.",
+              "id": "Grumble_Hungry_01"
+            },
+            {
+              "text": "A plate of something hot would set me right.",
+              "id": "Grumble_Hungry_02"
+            },
+            {
+              "text": "Bread and a bit of meat. Is that so much to ask?",
+              "id": "Grumble_Hungry_03"
+            },
+            {
+              "text": "Hard to think on an empty stomach.",
+              "id": "Grumble_Hungry_04"
+            },
+            {
+              "text": "A good thick stew, that's what I need.",
+              "id": "Grumble_Hungry_05"
+            },
+            {
+              "text": "I'd settle for a crust of bread.",
+              "id": "Grumble_Hungry_06"
+            }
+          ]
+        }
+      }
+    },
+    "Grumble_Drink": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "What I wouldn't give for a tankard of ale.",
+              "id": "Grumble_Drink_01"
+            },
+            {
+              "text": "A cup of something strong would see me through the day.",
+              "id": "Grumble_Drink_02"
+            },
+            {
+              "text": "One mug. Just to take the edge off.",
+              "id": "Grumble_Drink_03"
+            },
+            {
+              "text": "My purse is too light for the tavern.",
+              "id": "Grumble_Drink_04"
+            },
+            {
+              "text": "A cold ale would go down well about now.",
+              "id": "Grumble_Drink_05"
+            },
+            {
+              "text": "I'd settle for a cup of the cheap stuff.",
+              "id": "Grumble_Drink_06"
+            },
+            {
+              "text": "It's been too long since my last drink.",
+              "id": "Grumble_Drink_07"
+            }
+          ]
+        }
+      }
+    },
+    "Spar_Ask": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Care to spar?",
+              "id": "Spar_Ask_01"
+            },
+            {
+              "text": "Fancy a bout?",
+              "id": "Spar_Ask_02"
+            },
+            {
+              "text": "Come and train with me.",
+              "id": "Spar_Ask_03"
+            },
+            {
+              "text": "I could use a sparring partner.",
+              "id": "Spar_Ask_04"
+            },
+            {
+              "text": "Join me on the mats?",
+              "id": "Spar_Ask_05"
+            },
+            {
+              "text": "A few rounds, you and I?",
+              "id": "Spar_Ask_06"
+            }
+          ]
+        }
+      }
+    },
+    "Ask_Coin": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Could you spare a coin?",
+              "id": "Ask_Coin_01"
+            },
+            {
+              "text": "I'm short on coin. Could you lend me a little?",
+              "id": "Ask_Coin_02"
+            },
+            {
+              "text": "Have you a few coins to spare?",
+              "id": "Ask_Coin_03"
+            },
+            {
+              "text": "I'll pay you back. Could you lend me some coin?",
+              "id": "Ask_Coin_04"
+            }
+          ]
+        }
+      }
+    },
+    "Ask_Tab": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Put it on my tab?",
+              "id": "Ask_Tab_01"
+            },
+            {
+              "text": "Any chance of a tab tonight?",
+              "id": "Ask_Tab_02"
+            },
+            {
+              "text": "I'll settle up later. Could you open a tab for me?",
+              "id": "Ask_Tab_03"
+            }
+          ]
+        }
+      }
+    },
+    "Ask_Favour": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Could you do me a favour?",
+              "id": "Ask_Favour_01"
+            },
+            {
+              "text": "I need a small favour, if you can.",
+              "id": "Ask_Favour_02"
+            },
+            {
+              "text": "Would you help me with something?",
+              "id": "Ask_Favour_03"
+            }
+          ]
+        }
+      }
+    },
+    "No_Neighbour": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I know what you are. I'm not lending you anything.",
+              "id": "No_Neighbour_01"
+            },
+            {
+              "text": "You still owe me. The answer is no.",
+              "id": "No_Neighbour_02"
+            },
+            {
+              "text": "Ask someone who doesn't know you.",
+              "id": "No_Neighbour_03"
+            },
+            {
+              "text": "Not you. Never you.",
+              "id": "No_Neighbour_04"
+            }
+          ]
+        }
+      }
+    },
+    "No_Merchant": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I know what you did. I'm not selling you anything.",
+              "id": "No_Merchant_01"
+            },
+            {
+              "text": "You still owe me. No.",
+              "id": "No_Merchant_02"
+            },
+            {
+              "text": "Come back when you've paid what you owe.",
+              "id": "No_Merchant_03"
+            },
+            {
+              "text": "I won't serve you.",
+              "id": "No_Merchant_04"
+            }
+          ]
+        }
+      }
+    },
+    "Pay_Up": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "You still owe me.",
+              "id": "Pay_Up_01"
+            },
+            {
+              "text": "I'd like my coin back.",
+              "id": "Pay_Up_02"
+            },
+            {
+              "text": "When can I expect what you owe?",
+              "id": "Pay_Up_03"
+            },
+            {
+              "text": "The debt is still open.",
+              "id": "Pay_Up_04"
+            },
+            {
+              "text": "Don't make me ask again.",
+              "id": "Pay_Up_05"
+            }
+          ]
+        }
+      }
+    },
+    "Begging": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Alms, please?",
+              "id": "Begging_01"
+            },
+            {
+              "text": "Could you spare a coin?",
+              "id": "Begging_02"
+            },
+            {
+              "text": "Anything you can give, please?",
+              "id": "Begging_03"
+            },
+            {
+              "text": "A coin for a meal, please?",
+              "id": "Begging_04"
+            },
+            {
+              "text": "Please, I need a bite to eat.",
+              "id": "Begging_05"
+            }
+          ]
+        }
+      }
+    },
+    "Scorn": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Everyone knows what you are.",
+              "id": "Scorn_01"
+            },
+            {
+              "text": "You've no shame, have you?",
+              "id": "Scorn_02"
+            },
+            {
+              "text": "Nobody here wants you.",
+              "id": "Scorn_03"
+            },
+            {
+              "text": "Crawl back where you came from.",
+              "id": "Scorn_04"
+            },
+            {
+              "text": "You're a waste of breath.",
+              "id": "Scorn_05"
+            },
+            {
+              "text": "Do everyone a favour and leave.",
+              "id": "Scorn_06"
+            }
+          ]
+        }
+      }
+    },
+    "Merchant_OnHouse": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "On the house.",
+              "id": "Merchant_OnHouse_01"
+            },
+            {
+              "text": "No charge for that one.",
+              "id": "Merchant_OnHouse_02"
+            },
+            {
+              "text": "Keep your coin. It's on the house.",
+              "id": "Merchant_OnHouse_03"
+            },
+            {
+              "text": "This one's on me.",
+              "id": "Merchant_OnHouse_04"
+            },
+            {
+              "text": "Consider it a gift.",
+              "id": "Merchant_OnHouse_05"
+            }
+          ]
+        }
+      }
+    },
+    "Gift_Give": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Take this.",
+              "id": "Gift_Give_01"
+            },
+            {
+              "text": "A gift, for you.",
+              "id": "Gift_Give_02"
+            },
+            {
+              "text": "I thought of you. Take it.",
+              "id": "Gift_Give_03"
+            },
+            {
+              "text": "Here, it's yours.",
+              "id": "Gift_Give_04"
+            }
+          ]
+        }
+      }
+    },
+    "Gift_Receive": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "For me? Thank you.",
+              "id": "Gift_Receive_01"
+            },
+            {
+              "text": "You didn't have to.",
+              "id": "Gift_Receive_02"
+            },
+            {
+              "text": "That's kind of you.",
+              "id": "Gift_Receive_03"
+            },
+            {
+              "text": "I'll not forget this.",
+              "id": "Gift_Receive_04"
+            }
+          ]
+        }
+      }
+    },
+    "SmallTalk_State_Hungry": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "I haven't had a proper meal in days.",
+              "id": "SmallTalk_State_Hungry_01"
+            },
+            {
+              "text": "I'm hungry, to tell you the truth.",
+              "id": "SmallTalk_State_Hungry_02"
+            },
+            {
+              "text": "I could really use a hot meal.",
+              "id": "SmallTalk_State_Hungry_03"
+            }
+          ]
+        }
+      }
+    },
+    "Spar_Answer": {
+      "priority": 100,
+      "chunks": {
+        "Line": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Agreed.",
+              "id": "Sell_Agree_01"
+            },
+            {
+              "text": "Very well.",
+              "id": "Sell_Agree_02"
+            },
+            {
+              "text": "Certainly.",
+              "id": "genAgreement08"
+            },
+            {
+              "text": "I suppose so.",
+              "id": "genNeutral05"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

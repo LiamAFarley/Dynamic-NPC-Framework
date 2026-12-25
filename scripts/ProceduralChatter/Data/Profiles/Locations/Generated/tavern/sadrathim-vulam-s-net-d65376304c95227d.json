@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d65376304c95227d": {
+      "displayName": "Sadrathim, Vulam's Net",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "sadrathim, vulam's net"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

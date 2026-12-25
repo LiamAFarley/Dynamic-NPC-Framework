@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_d61e165d60bcd1fb": {
+      "displayName": "Maar-Bani Crossing, Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "maar-bani crossing, tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

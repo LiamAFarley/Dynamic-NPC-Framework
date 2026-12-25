@@ -1,0 +1,33 @@
+{
+  "locations": {
+    "example_tavern": {
+      "displayName": "Example Tavern",
+      "match": {
+        "cells": ["Balmora, South Wall Cornerclub"]
+      },
+      "entries": [
+        {
+          "when": { "periods": ["evening"] },
+          "systems": {
+            "activity": { "enabled": true },
+            "sit": { "enabled": true },
+            "sleep": { "enabled": false },
+            "conversation": { "enabled": true, "allowWalk": true },
+            "schedule": { "enabled": true }
+          },
+          "activities": {
+            "mode": "patch",
+            "add": { "eating_snack": { "frequency": 4.0 } }
+          },
+          "furniture": {
+            "sit": {
+              "preferredTags": ["bar"]
+            }
+          },
+          "wanderRadius": 512,
+          "sittingRadius": 1024
+        }
+      ]
+    }
+  }
+}

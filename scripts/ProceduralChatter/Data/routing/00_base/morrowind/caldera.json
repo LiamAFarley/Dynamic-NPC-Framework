@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Caldera, Ghorak Manor": {"exits": [
+        {"position": [-640, 66, 128]}
+    ]}
+  }
+}

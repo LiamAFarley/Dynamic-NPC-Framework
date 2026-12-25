@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_0bd845d6f1e26832": {
+      "displayName": "Port Telvannis, The Lost Crab Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "port telvannis, the lost crab tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

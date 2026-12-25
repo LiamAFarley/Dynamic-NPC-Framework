@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_5753cbb16edb4057": {
+      "displayName": "Fort Heath, Iron Man Tavern",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "fort heath, iron man tavern"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

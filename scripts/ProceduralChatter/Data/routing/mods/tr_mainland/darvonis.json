@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Darvonis, Guard Tower": {"exits": [
+        {"position": [-64, -132.51, -128]}
+    ]},
+    "Darvonis, Watch Keep": {"exits": [
+        {"position": [-64, -132.44, -128]}
+    ]}
+  }
+}

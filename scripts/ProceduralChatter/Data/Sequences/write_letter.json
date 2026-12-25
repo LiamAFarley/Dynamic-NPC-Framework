@@ -1,0 +1,207 @@
+{
+  "write_letter": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "tableForm": "stamp_paper",
+    "description": "Bounded correspondence from a seat the actor already occupies: writes with a spell book and quill (12 s), puts them down, then lifts the finished letter, takes a seal stamp, presses it into the wax and puts both away. Mask 14 keeps the sit on the legs and no surface is used.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellBook.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellQuill.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "paper": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_letter_paper_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "sealed": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_letter_paper_sealed_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "stamp": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_seal_stamp_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_quill",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "write",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "mask": 14,
+        "forceLoop": true,
+        "duration": 12,
+        "timeout": 27,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_quill",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "quill",
+        "clearStep": "take_quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "seal",
+        "role": "worker",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_letter_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "paper",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_read",
+            "mask": 14,
+            "loops": 1,
+            "duration": 1.5,
+            "keepPlaying": true,
+            "timeout": 6
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_stamp_take",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "stamp",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_stamp_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 6
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_seal",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 2,
+                "action": "prop.clear",
+                "ref": "paper"
+              },
+              {
+                "at": 2,
+                "action": "prop.attach",
+                "ref": "sealed",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_stamp_stow",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.1,
+                "action": "prop.clear",
+                "ref": "stamp"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_letter_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.1,
+                "action": "prop.clear",
+                "ref": "sealed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

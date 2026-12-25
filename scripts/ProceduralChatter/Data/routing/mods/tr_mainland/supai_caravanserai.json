@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Supai Caravanserai, Guard Tower": {"exits": [
+        {"position": [4416, 4347.65, 12928]}
+    ]},
+    "Supai Caravanserai, Inn": {"exits": [
+        {"position": [5760, 3579.61, 13248]}
+    ]}
+  }
+}

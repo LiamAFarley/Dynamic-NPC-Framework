@@ -1,0 +1,100 @@
+{
+  "bard_song_sold": {
+    "schemaVersion": 1,
+    "posture": "both",
+    "description": "Bards of Bardenfell set (BardSongs): one song per run. The lute is routine-scoped (attached in bard_set_intro, re-asserted idempotently) and held across the whole set; this run plays one song - the audience reacts to the song and the bard answers via the reaction speakerResponse - then the routine policy re-arms the next song or the tip intermission.",
+    "roles": {
+      "bard": {
+        "required": true
+      }
+    },
+    "steps": [
+      {
+        "id": "lute_up",
+        "role": "bard",
+        "action": "prop.attach",
+        "ref": "lute",
+        "hold": "routine",
+        "timeout": 10
+      },
+      {
+        "id": "song",
+        "action": "parallel",
+        "completion": "all",
+        "timeout": 300,
+        "focusRadius": 1500,
+        "steps": [
+          {
+            "id": "song_line",
+            "action": "speak",
+            "snippet": "BardSongs_Sold",
+            "chunk": "Songs",
+            "pick": "cycle"
+          },
+          {
+            "id": "play",
+            "action": "animate",
+            "animation": "pc_bard_lute_play",
+            "forceLoop": true,
+            "loops": 999,
+            "mask": 14,
+            "durationFrom": "line"
+          }
+        ],
+        "reaction": {
+          "speakerResponse": {
+            "snippet": "Bard_Thanks",
+            "chunk": "Thanks",
+            "delay": 0.4
+          },
+          "kind": "cheer",
+          "anim": "spec4",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "lines": {
+            "snippet": "GenericCheers",
+            "chunk": "Cheers",
+            "cooldown": "session"
+          },
+          "responses": [
+            {
+              "outcomes": [
+                {
+                  "kind": "bard_praise",
+                  "weight": 2,
+                  "anim": "spec4",
+                  "mask": 14,
+                  "duration": 1.6,
+                  "lines": {
+                    "snippet": "Bard_Praise",
+                    "pick": "cycle",
+                    "chunk": "Praise",
+                    "cooldown": "session"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "role": "bard"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ],
+    "priority": 10,
+    "props": {
+      "lute": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/am/am_lute.nif",
+        "bone": "Shield Bone"
+      }
+    }
+  }
+}

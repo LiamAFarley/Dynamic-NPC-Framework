@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Velonith, Hetman Valen's House": {"exits": [
+        {"position": [-640, 64, -128]}
+    ]}
+  }
+}

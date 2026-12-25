@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_5e9bb2c98b36418c": {
+      "displayName": "Anvil, Caravan Stop",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, caravan stop"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

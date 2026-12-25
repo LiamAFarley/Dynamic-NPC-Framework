@@ -1,0 +1,2256 @@
+{
+  "npcs": {
+    "tr_m1_edwinn moliere": {
+      "displayName": "Edwinn Moliere",
+      "description": "The Duchess' gardener. Wakes at 6 in the servants' quarters, starts work at 8 in the Ducal Chambers with small chores and runs an errand to the High Halls 16-18.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Servants' Quarters",
+      "originCell": "Firewatch, Ember Keep: Ducal Chambers",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "sermon_ic_firewatch_akatosh",
+                  "sweep_and_wander",
+                  "clean_tankard",
+                  "mend_garment",
+                  "eating_snack",
+                  "eat_soup",
+                  "drink_tankard",
+                  "read_book",
+                  "consult_note"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "sermon_ic_firewatch_akatosh",
+                  "sweep_and_wander",
+                  "clean_tankard",
+                  "mend_garment",
+                  "eating_snack",
+                  "eat_soup",
+                  "drink_tankard",
+                  "read_book",
+                  "consult_note"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa7bb8",
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-6"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Servants' Quarters",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-15": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Sunday service",
+              "segments": [
+                {
+                  "at": "13:30",
+                  "do": {
+                    "perform": "sermon_ic_firewatch_akatosh",
+                    "role": "attendee"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "15-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "6-8": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Garden work",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-18": {
+              "cell": "Firewatch, Ember Keep: High Halls",
+              "tag": "Errands",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-6": {
+              "cell": "Firewatch, Ember Keep: Servants' Quarters",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Ducal Chambers": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "position": [
+            395.3,
+            -28.3,
+            131.7
+          ],
+          "yaw": 5.498,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Ducal Chambers": [
+          {
+            "when": {
+              "hours": [
+                "12-13",
+                "18-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-16",
+                "18-23"
+              ],
+              "days": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "drink_goblet",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-16",
+                "18-23"
+              ],
+              "days": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-13",
+                "15-16",
+                "18-23"
+              ],
+              "days": [
+                "Sunday"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "drink_goblet",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-13",
+                "15-16",
+                "18-23"
+              ],
+              "days": [
+                "Sunday"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: Servants' Quarters": [
+          {
+            "when": {
+              "hours": [
+                "6-8"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "6-8"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "drink_goblet",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "6-8"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_hassanda lendeth": {
+      "displayName": "Hassanda Lendeth",
+      "description": "Sole guard of the Ducal Chambers. Posted 2-20 with Frascia covering the post 20-2 while Hassanda is off duty in the barracks and sleeps in a bunk.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Ducal Chambers",
+      "originCell": "Firewatch, Ember Keep: Ducal Chambers",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "0-2"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-20": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "2:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 0.0,
+                      "y": -8.0,
+                      "z": 136.0
+                    },
+                    "yaw": 3.142
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "20-24": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Ducal Chambers": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "position": [
+            0.0,
+            -8.0,
+            136.0
+          ],
+          "yaw": 3.142,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Ducal Chambers": [
+          {
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-20"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "20-24"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-24"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "20-24"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_levreius_secunia": {
+      "displayName": "Levreius Secunia",
+      "description": "The Duchess' consort. Spends his day in the Ducal Chambers: reads in the morning and evening and has free time in between. Never in the Great Hall.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Ducal Chambers",
+      "originCell": "Firewatch, Ember Keep: Ducal Chambers",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "block_reading",
+                  "read_book",
+                  "study_with_note",
+                  "consult_note",
+                  "drink_goblet",
+                  "write_letter",
+                  "seal_letter",
+                  "eat_soup",
+                  "eating_snack"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "block_reading",
+                  "read_book",
+                  "study_with_note",
+                  "consult_note",
+                  "drink_goblet",
+                  "write_letter",
+                  "seal_letter",
+                  "eat_soup",
+                  "eating_snack"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa251b",
+                "recordId": [
+                  "active_com_bed_06"
+                ]
+              }
+            },
+            "ek_reading_seat": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa25ba",
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Afternoon",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-22": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:15",
+                  "do": {
+                    "perform": "block_reading"
+                  },
+                  "posture": {
+                    "seatPool": "ek_reading_seat"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "22-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Ducal Chambers": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "position": [
+            -270.3,
+            70.1,
+            -119.5
+          ],
+          "yaw": 1.396,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Ducal Chambers": [
+          {
+            "when": {
+              "hours": [
+                "12-19",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "12-19",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "12-19",
+                "22-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

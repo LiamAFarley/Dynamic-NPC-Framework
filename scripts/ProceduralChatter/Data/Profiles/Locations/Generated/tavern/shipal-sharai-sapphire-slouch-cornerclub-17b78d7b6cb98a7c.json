@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_17b78d7b6cb98a7c": {
+      "displayName": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "shipal-sharai, sapphire slouch cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "clean_tankard": {
+    "schemaVersion": 1,
+    "tags": ["cleaning"],
+    "posture": "both",
+    "description": "Bounded chore in place, standing or from the seat the actor already occupies: lifts a tankard and a cloth, scrubs for three strokes of four seconds and puts both away.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "tankard": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_tankard_clean_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_tankard_cloth_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "clean",
+        "role": "subject",
+        "action": "group",
+        "timeout": 40,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_tankard_clean_lift",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 0.21,
+                "action": "prop.attach",
+                "ref": "tankard",
+                "persist": true
+              },
+              {
+                "at": 0.38,
+                "action": "prop.attach",
+                "ref": "cloth",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_tankard_clean_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 6
+          },
+          {
+            "action": "animate",
+            "animation": "pc_tankard_clean_work",
+            "loops": 2,
+            "mask": 14,
+            "timeout": 18
+          },
+          {
+            "action": "animate",
+            "animation": "pc_tankard_clean_lower",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 2.13,
+                "action": "prop.clear",
+                "ref": "cloth"
+              },
+              {
+                "at": 2.3,
+                "action": "prop.clear",
+                "ref": "tankard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "polish_tankard": {
+    "schemaVersion": 1,
+    "tags": ["cleaning"],
+    "posture": "both",
+    "description": "Daily Chores variant of clean_tankard: polish an iron or a pewter tankard with a sponge, standing or seated (tankard_dc, two extra loops, about 36 s). Pools split one tankard-cleaning weight between this and clean_tankard.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "tankard_iron": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/Tankard.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "tankard_pewter": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/TankardPewter.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/SpongeP.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_tankard",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "polish_iron" },
+            { "weight": 1, "next": "polish_pewter" }
+          ]
+        }
+      },
+      {
+        "id": "polish_iron",
+        "role": "worker",
+        "action": "animate",
+        "animation": "tankard_dc",
+        "loops": 2,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 50,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 0.8, "action": "prop.attach", "ref": "tankard_iron" },
+          { "at": 0.8, "action": "prop.attach", "ref": "sponge" }
+        ]
+      },
+      {
+        "id": "polish_pewter",
+        "role": "worker",
+        "action": "animate",
+        "animation": "tankard_dc",
+        "loops": 2,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 50,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 0.8, "action": "prop.attach", "ref": "tankard_pewter" },
+          { "at": 0.8, "action": "prop.attach", "ref": "sponge" }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

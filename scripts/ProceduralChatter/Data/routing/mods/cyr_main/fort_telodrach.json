@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Fort Telodrach, East Tower": {"exits": [
+        {"position": [4288, 5056, 15584]}
+    ]},
+    "Fort Telodrach, Lighthouse": {"exits": [
+        {"position": [2381.9, 3040.57, 15012.94]}
+    ]}
+  }
+}

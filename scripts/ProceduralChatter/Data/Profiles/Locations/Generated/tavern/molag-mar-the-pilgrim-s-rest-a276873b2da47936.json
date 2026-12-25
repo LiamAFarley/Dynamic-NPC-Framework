@@ -1,0 +1,21 @@
+{
+  "locations": {
+    "general_tavern_a276873b2da47936": {
+      "displayName": "Molag Mar, The Pilgrim's Rest",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "molag mar, the pilgrim's rest"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

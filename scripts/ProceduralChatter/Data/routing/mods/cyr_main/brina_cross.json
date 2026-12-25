@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Brina Cross, Mandilaron Sundries": {"exits": [
+        {"position": [5360, 11552, 15203]}
+    ]},
+    "Brina Cross, The Standard Issue Smithy": {"exits": [
+        {"position": [4120.06, 4926.72, 13667.89]}
+    ]}
+  }
+}

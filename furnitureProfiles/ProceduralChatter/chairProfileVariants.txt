@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	WidthOffset	DepthOffset	HeightOffset	YawOffset	ObjectX	ObjectY	ObjectZ	Notes
+t_imp_furnr_barstool_01	meshes/pc/f/pc_furn_com_r_barstl.nif	t_imp_furnr_barstool_01	default	0	-7	16	1	6185.2	3700.2	16278.4	Firewatch Queen's Cutlass bucket-0 barstool: object-keyed addon override so the measured +16 seat height wins over the SDP Anvil yaw-bucket variant (HeightOffset 1) which matches this yaw bucket globally.
+t_imp_furnr_barstool_01	meshes/pc/f/pc_furn_com_r_barstl.nif	t_imp_furnr_barstool_01	default	0	-7	16	1	6203.7	4126.8	16067.0	Firewatch Queen's Cutlass second bucket-0 barstool (upper floor): same object-keyed override over the SDP Anvil yaw-bucket variant.
+t_imp_furnr_chair_03	meshes/tr/f/tr_furn_com_chair_03.nif	t_imp_furnr_chair_03	default	0	-3	-6	-180	6635.5	4210.1	16301.0	Firewatch Queen's Cutlass chair: object-keyed override over an SDP scoped variant that would otherwise drop the seat to HeightOffset -33.

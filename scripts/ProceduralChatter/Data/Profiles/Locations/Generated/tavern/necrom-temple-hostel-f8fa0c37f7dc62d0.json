@@ -1,0 +1,21 @@
+{
+  "locations": {
+    "general_tavern_f8fa0c37f7dc62d0": {
+      "displayName": "Necrom, Temple Hostel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_meals"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "necrom, temple hostel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

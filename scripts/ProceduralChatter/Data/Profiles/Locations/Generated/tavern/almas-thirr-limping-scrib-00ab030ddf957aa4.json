@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_00ab030ddf957aa4": {
+      "displayName": "Almas Thirr, Limping Scrib",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, limping scrib"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

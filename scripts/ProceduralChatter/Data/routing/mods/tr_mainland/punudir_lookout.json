@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Punudir Lookout": {"exits": [
+        {"position": [4032, 3776, 15456]}
+    ]}
+  }
+}

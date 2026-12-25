@@ -1,0 +1,2028 @@
+{
+  "npcs": {
+    "pc_m1_sannustoralius": {
+      "displayName": "Sannus Toralius",
+      "description": "PTR Bard performer (voice set: male_bard_colby_west): performs in Anvil, The Anchor's Rest 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Anvil, The Anchor's Rest",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Anvil, The Anchor's Rest",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_colby_west",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Anvil, The Anchor's Rest"
+            },
+            "2-5": {
+              "cell": "Anvil, The Anchor's Rest"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Anvil, The Anchor's Rest": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sky_ire_dsw_basir": {
+      "displayName": "Basir",
+      "description": "PTR Bard performer (voice set: male_bard_river_vitae): performs in Dragonstar West, Dragon Fountain Inn 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Dragonstar West, Dragon Fountain Inn",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Dragonstar West, Dragon Fountain Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_river_vitae",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            },
+            "2-5": {
+              "cell": "Dragonstar West, Dragon Fountain Inn"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Dragonstar West, Dragon Fountain Inn": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m3_tadas andoren": {
+      "displayName": "Tadas Andoren",
+      "description": "PTR Bard performer (voice set: male_bard_gideon_emery): performs in Aimrah, The Sailors' Inn 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Aimrah, The Sailors' Inn",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Aimrah, The Sailors' Inn",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Aimrah, The Sailors' Inn"
+            },
+            "2-5": {
+              "cell": "Aimrah, The Sailors' Inn"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Aimrah, The Sailors' Inn": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_seneclius blavius": {
+      "displayName": "Seneclius Blavius",
+      "description": "PTR Bard performer (voice set: male_bard_crispin_freeman): performs in Arvud, Lucky Shalaasa's Caravanserai 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Arvud, Lucky Shalaasa's Caravanserai",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            },
+            "2-5": {
+              "cell": "Arvud, Lucky Shalaasa's Caravanserai"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Arvud, Lucky Shalaasa's Caravanserai": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_carzog gro-mulag": {
+      "displayName": "Carzog gro-Mulag",
+      "description": "PTR Bard performer (voice set: male_bard_crispin_freeman): performs in Narsis, The Rigged Challenge 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, The Rigged Challenge",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Narsis, The Rigged Challenge",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Rigged Challenge"
+            },
+            "2-5": {
+              "cell": "Narsis, The Rigged Challenge"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Narsis, The Rigged Challenge": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_davide cassel": {
+      "displayName": "Davide Cassel",
+      "description": "PTR Bard performer (voice set: male_bard_crispin_freeman): performs in Narsis, The Fortuna 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, The Fortuna",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Narsis, The Fortuna",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_crispin_freeman",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Fortuna"
+            },
+            "2-5": {
+              "cell": "Narsis, The Fortuna"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Narsis, The Fortuna": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_lucinia strilla": {
+      "displayName": "Lucinia Strilla",
+      "description": "PTR Bard performer (voice set: female_bard_malukah): performs in Narsis, Fighting Chance 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, Fighting Chance",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Narsis, Fighting Chance",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, Fighting Chance"
+            },
+            "2-5": {
+              "cell": "Narsis, Fighting Chance"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Narsis, Fighting Chance": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_taluro nerathal": {
+      "displayName": "Taluro Nerathal",
+      "description": "PTR Bard performer (voice set: female_bard_baraka_may): performs in Shipal-Sharai, Sapphire Slouch Cornerclub 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_baraka_may",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            },
+            "2-5": {
+              "cell": "Shipal-Sharai, Sapphire Slouch Cornerclub"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Shipal-Sharai, Sapphire Slouch Cornerclub": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_thirvam maleran": {
+      "displayName": "Thirvam Maleran",
+      "description": "PTR Bard performer (voice set: male_bard_gideon_emery): performs in Ald Marak, Elval Tradehouse 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ald Marak, Elval Tradehouse",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Ald Marak, Elval Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_male_bard_gideon_emery",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro_instrument"
+              }
+            },
+            "5-14": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            },
+            "2-5": {
+              "cell": "Ald Marak, Elval Tradehouse"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Ald Marak, Elval Tradehouse": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_tiffany": {
+      "displayName": "Tiffany of Tigonus",
+      "description": "PTR Bard performer (voice set: female_bard_malukah): performs in Narsis, The Last Drop 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Narsis, The Last Drop",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Narsis, The Last Drop",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Narsis, The Last Drop"
+            },
+            "2-5": {
+              "cell": "Narsis, The Last Drop"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Narsis, The Last Drop": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_vicenia ginzo": {
+      "displayName": "Vicenia Ginzo",
+      "description": "PTR Bard performer (voice set: female_bard_malukah): performs in Septim's Gate Pass, Scent of Niben 14-2, cycling songs with the shared bard behaviour from bard_common.",
+      "inheritsLocationProfiles": true,
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Septim's Gate Pass, Scent of Niben",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Septim's Gate Pass, Scent of Niben",
+              "tag": "Performance",
+              "routine": "bard_song_ptr_female_bard_malukah",
+              "routinePolicy": {
+                "every": 2,
+                "intermission": "bard_tip",
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            },
+            "2-5": {
+              "cell": "Septim's Gate Pass, Scent of Niben"
+            }
+          }
+        }
+      },
+      "cellEntries": {
+        "Septim's Gate Pass, Scent of Niben": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

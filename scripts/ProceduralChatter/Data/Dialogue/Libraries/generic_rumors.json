@@ -1,0 +1,1348 @@
+{
+  "GenericRumors": {
+    "Snippets": {
+      "Rumor_BlightStorms": {
+        "priority": 5,
+        "conditions": {
+          "location": [
+            "Ald-ruhn",
+            "Maar Gan",
+            "Ghostgate",
+            "Molag Mar",
+            "Gnisis",
+            "Khuul"
+          ],
+          "quest": [
+            {
+              "id": "c3_destroydagoth",
+              "max": 19
+            }
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I heard the Blight storms are getting worse up north.",
+                "id": "Rumor_Blight_01"
+              },
+              {
+                "text": "They say the Blight is spreading faster from Red Mountain.",
+                "id": "Rumor_Blight_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's a dark sign for all of us on the island.",
+                "id": "Rumor_Blight_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "The Temple says it's under control, but the ash keeps falling.",
+                "id": "Rumor_Blight_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_Ghostfence": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Temple",
+          "quest": [
+            {
+              "id": "c3_destroydagoth",
+              "max": 19
+            }
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The Ghostfence is the only thing keeping the Blight at bay.",
+                "id": "Rumor_Ghostfence_01"
+              },
+              {
+                "text": "I heard they're reinforcing the Ghostfence again.",
+                "id": "Rumor_Ghostfence_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Let's hope it holds. I've heard rumors of cracks in the barrier.",
+                "id": "Rumor_Ghostfence_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Better that than what's on the other side.",
+                "id": "Rumor_Ghostfence_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_ImperialTaxes": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Imperial Legion",
+          "race": "!Imperial"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I heard the Emperor is raising taxes on the provinces again.",
+                "id": "Rumor_Taxes_01"
+              },
+              {
+                "text": "Imperial taxes are bleeding Vvardenfell dry.",
+                "id": "Rumor_Taxes_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They'll take every septim if we let them.",
+                "id": "Rumor_Taxes_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "More coin for the Legions, I suppose.",
+                "id": "Rumor_Taxes_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Dismissive",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_ThievesGuild": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Thieves Guild"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The Thieves Guild has been busy in the city lately.",
+                "id": "Rumor_Thieves_01"
+              },
+              {
+                "text": "I heard some houses were hit by thieves last night.",
+                "id": "Rumor_Thieves_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The guards are doing nothing to stop them.",
+                "id": "Rumor_Thieves_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Best to keep your doors locked.",
+                "id": "Rumor_Thieves_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_MoragTong": {
+        "priority": 5,
+        "conditions": {
+          "race": "Dark Elf"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The Morag Tong always gets their target.",
+                "id": "Rumor_MoragTong_01"
+              },
+              {
+                "text": "I heard a high-born noble was executed by the Tong.",
+                "id": "Rumor_MoragTong_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's the Dunmer way. Law and honor.",
+                "id": "Rumor_MoragTong_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Better than a messy assassination by outlanders.",
+                "id": "Rumor_MoragTong_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Neutral",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_Ordinators": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Temple"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Don't look an Ordinator in the eye if you've got something to hide.",
+                "id": "Rumor_Ordinators_01"
+              },
+              {
+                "text": "The Ordinators are watching every outlander's move.",
+                "id": "Rumor_Ordinators_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Justice is swift and harsh under the Temple.",
+                "id": "Rumor_Ordinators_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "They're a cold bunch, even for Dunmer.",
+                "id": "Rumor_Ordinators_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_HlaaluCorruption": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Hlaalu",
+          "race": "Dark Elf"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "House Hlaalu is making another backroom deal with the Empire.",
+                "id": "Rumor_Hlaalu_01"
+              },
+              {
+                "text": "I heard corruption runs deep in the Hlaalu council.",
+                "id": "Rumor_Hlaalu_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Coin is the only god they worship.",
+                "id": "Rumor_Hlaalu_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "That's how they stay in power in this province.",
+                "id": "Rumor_Hlaalu_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Dismissive",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_RedoranHonor": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Redoran",
+          "quest": [
+            {
+              "id": "c3_destroydagoth",
+              "max": 19
+            }
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "House Redoran is reinforcing the northern outposts against the Blight.",
+                "id": "Rumor_Redoran_01"
+              },
+              {
+                "text": "I heard Redoran guards are as stiff as their armor.",
+                "id": "Rumor_Redoran_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They take their duty seriously.",
+                "id": "Rumor_Redoran_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Duty and honor. That's Redoran for you.",
+                "id": "Rumor_Redoran_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_TelvanniMadness": {
+        "priority": 5,
+        "conditions": {
+          "faction": "!Telvanni"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I heard another Telvanni wizard has gone mad in their tower.",
+                "id": "Rumor_Telvanni_01"
+              },
+              {
+                "text": "Stay away from the mushroom towers if you value your sanity.",
+                "id": "Rumor_Telvanni_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They're more dangerous than Daedra when they're like that.",
+                "id": "Rumor_Telvanni_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Powerful, but completely insane.",
+                "id": "Rumor_Telvanni_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_AshlanderTribes": {
+        "priority": 5,
+        "conditions": {
+          "location": [
+            "Ald-ruhn",
+            "Maar Gan",
+            "Khuul",
+            "Gnisis",
+            "Molag Mar"
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The Ashlanders are moving closer to the settlements lately.",
+                "id": "Rumor_Ashlanders_01"
+              },
+              {
+                "text": "I heard the tribes are getting restless.",
+                "id": "Rumor_Ashlanders_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They're a strange, primitive folk.",
+                "id": "Rumor_Ashlanders_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Best to keep our distance from their camps.",
+                "id": "Rumor_Ashlanders_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Neutral",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_NerevarineWhispers": {
+        "priority": 4,
+        "conditions": {
+          "quest": [
+            {
+              "id": "b8_all_nerevarine",
+              "max": 49
+            }
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Some fools claim the Nerevarine has returned.",
+                "id": "Rumor_Nerevarine_01"
+              },
+              {
+                "text": "I heard talk of a reincarnated hero among the Ashlanders.",
+                "id": "Rumor_Nerevarine_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Blasphemy. The Temple will deal with such talk.",
+                "id": "Rumor_Nerevarine_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "More Ashlander nonsense to lead the weak-minded astray.",
+                "id": "Rumor_Nerevarine_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Dismissive",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_CliffRacers": {
+        "priority": 5,
+        "conditions": {
+          "region": "Morrowind"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Those cliff racers are a plague.",
+                "id": "Rumor_CliffRacers_01"
+              },
+              {
+                "text": "I saw a swarm of cliff racers near the hills yesterday.",
+                "id": "Rumor_CliffRacers_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I hate them. They never leave you alone.",
+                "id": "Rumor_CliffRacers_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Saint Jiub should do something about them.",
+                "id": "Rumor_CliffRacers_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_SkoomaTrade": {
+        "priority": 5,
+        "conditions": {
+          "region": "Morrowind"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The skooma trade is ruining the cities.",
+                "id": "Rumor_Skooma_01"
+              },
+              {
+                "text": "I heard the guards found another skooma den in the canal works.",
+                "id": "Rumor_Skooma_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's a filth that shouldn't be allowed in Morrowind.",
+                "id": "Rumor_Skooma_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "There's too much coin in it for the Tong to stop it.",
+                "id": "Rumor_Skooma_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_ArgonianSlaves": {
+        "priority": 5,
+        "conditions": {
+          "location": [
+            "Suran",
+            "Pelagiad",
+            "Vivec",
+            "Ebonheart",
+            "Sadrith Mora"
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I heard some slaves escaped from the plantations near Suran.",
+                "id": "Rumor_Slaves_01"
+              },
+              {
+                "text": "The Twin Lamps are getting bolder with their rescues lately.",
+                "id": "Rumor_Slaves_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The masters won't be happy about the lost property.",
+                "id": "Rumor_Slaves_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "A dangerous game to play under House Hlaalu's nose.",
+                "id": "Rumor_Slaves_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_MagesDwemer": {
+        "priority": 5,
+        "conditions": {
+          "faction": "Mages Guild"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The Guild is searching for old Dwemer artifacts in the ruins again.",
+                "id": "Rumor_MagesDwemer_01"
+              },
+              {
+                "text": "Scholars are worried about some new discovery in the Dwemer sites.",
+                "id": "Rumor_MagesDwemer_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The Deep Elves left nothing but trouble for us.",
+                "id": "Rumor_MagesDwemer_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Typical, poking where they don't belong.",
+                "id": "Rumor_MagesDwemer_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_Smuggling": {
+        "priority": 5,
+        "conditions": {
+          "location": [
+            "Seyda Neen",
+            "Hla Oad",
+            "Gnaar Mok",
+            "Khuul",
+            "Sadrith Mora"
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Smugglers are using the old coastal caves again.",
+                "id": "Rumor_Smuggling_01"
+              },
+              {
+                "text": "I heard a shipment of moon sugar was lost off the Bitter Coast.",
+                "id": "Rumor_Smuggling_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "There's always someone looking to make a quick septim from the Empire.",
+                "id": "Rumor_Smuggling_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "The coast is never safe from those criminals.",
+                "id": "Rumor_Smuggling_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Neutral",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_MarketPrices": {
+        "priority": 5,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Prices at the local market are getting out of hand.",
+                "id": "Rumor_Prices_01"
+              },
+              {
+                "text": "I heard the merchants are raising prices on Imperial goods.",
+                "id": "Rumor_Prices_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's getting harder to make ends meet in this city.",
+                "id": "Rumor_Prices_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Everything costs more septims since the new taxes.",
+                "id": "Rumor_Prices_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_OutlandersVvardenfell": {
+        "priority": 5,
+        "conditions": {
+          "race": "Dark Elf"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Have you seen how many outlanders are arriving on Vvardenfell lately?",
+                "id": "Rumor_Outlanders_01"
+              },
+              {
+                "text": "I heard more outlanders are arriving from the mainland every day.",
+                "id": "Rumor_Outlanders_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Too many, if you ask me. They think they own the place.",
+                "id": "Rumor_Outlanders_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "They bring coin, but they also bring their Imperial ways.",
+                "id": "Rumor_Outlanders_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Dismissive",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Rumor_RoadBandits": {
+        "priority": 5,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Watch out for bandits on the roads between settlements.",
+                "id": "Rumor_Bandits_01"
+              },
+              {
+                "text": "I heard a merchant caravan was ambushed near the coast road.",
+                "id": "Rumor_Bandits_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "The roads are never truly safe without a guard.",
+                "id": "Rumor_Bandits_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Best to travel in groups when heading out.",
+                "id": "Rumor_Bandits_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_Mudcrabs": {
+        "priority": 3,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I saw a mudcrab the other day. Disgusting creatures.",
+                "id": "Gen_Mudcrab_01"
+              },
+              {
+                "text": "Mudcrabs are everywhere in these swamps.",
+                "id": "Gen_Mudcrab_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "They're annoying, but they make for decent eating if you're desperate.",
+                "id": "Gen_Mudcrab_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "I've seen bigger ones near the coast.",
+                "id": "Gen_Mudcrab_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Dismissive",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_BitterCoastWater": {
+        "priority": 3,
+        "conditions": {
+          "region": "Morrowind"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The water in the Bitter Coast is foul and brackish.",
+                "id": "Gen_Water_01"
+              },
+              {
+                "text": "I wouldn't drink from the marshes if I were you.",
+                "id": "Gen_Water_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's the smell that gets to you after a while.",
+                "id": "Gen_Water_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "It's a wonder anything lives in it.",
+                "id": "Gen_Water_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_LongWalk": {
+        "priority": 3,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "It's a long walk to the next settlement on this island.",
+                "id": "Gen_Walk_01"
+              },
+              {
+                "text": "Traveling Vvardenfell by foot is a grueling task.",
+                "id": "Gen_Walk_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Better to take a silt strider if you have the coin.",
+                "id": "Gen_Walk_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "The roads are never as short as they look on the maps.",
+                "id": "Gen_Walk_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_FlinSentiments": {
+        "priority": 3,
+        "conditions": {
+          "location": [
+            "Balmora",
+            "Vivec",
+            "Ald-ruhn",
+            "Sadrith Mora",
+            "Suran"
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "There's nothing like a cold flin after a long day's work.",
+                "id": "Gen_Flin_01"
+              },
+              {
+                "text": "I'm looking forward to a drink at the cornerclub later.",
+                "id": "Gen_Flin_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I prefer mazte myself, but flin has its charms.",
+                "id": "Gen_Flin_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "The local brew is the only thing that keeps me going.",
+                "id": "Gen_Flin_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_TravelerLook": {
+        "priority": 3,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "You look like someone who has seen a lot of the world.",
+                "id": "Gen_Traveler_01"
+              },
+              {
+                "text": "Travelers like you always have the most interesting stories.",
+                "id": "Gen_Traveler_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I've seen enough to know that home is the best place to be.",
+                "id": "Gen_Traveler_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Most stories aren't worth the breath it takes to tell them.",
+                "id": "Gen_Traveler_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_GearMaintenance": {
+        "priority": 3,
+        "conditions": {
+          "faction": [
+            "Fighters Guild",
+            "Imperial Legion",
+            "Redoran"
+          ]
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "A dull blade is a dangerous thing for its owner.",
+                "id": "Gen_Gear_01"
+              },
+              {
+                "text": "I spent all morning mending my armor.",
+                "id": "Gen_Gear_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Better to spend the time now than bleed for it later.",
+                "id": "Gen_Gear_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Maintenance is half the battle, as they say.",
+                "id": "Gen_Gear_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_MorrowindWeather": {
+        "priority": 4,
+        "conditions": {
+          "region": "Morrowind"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "The air is particularly thick with ash today.",
+                "id": "Gen_Weather_01"
+              },
+              {
+                "text": "I miss the clear skies and the fresh breeze.",
+                "id": "Gen_Weather_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It's the price we pay for living in this land.",
+                "id": "Gen_Weather_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "At least the wind isn't howling for once.",
+                "id": "Gen_Weather_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Neutral",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_DailyLife": {
+        "priority": 2,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Life is hard, but we make the best of it.",
+                "id": "Gen_Life_01"
+              },
+              {
+                "text": "The days seem longer when there's so much work to be done.",
+                "id": "Gen_Life_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "We get by, one day at a time.",
+                "id": "Gen_Life_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Work is a blessing, even when it's exhausting.",
+                "id": "Gen_Life_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_FriendlyFace": {
+        "priority": 2,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "It's always good to see a friendly face in times like these.",
+                "id": "Gen_Friendly_01"
+              },
+              {
+                "text": "A kind word can go a long way, don't you think?",
+                "id": "Gen_Friendly_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "True enough. Kindness is rare enough these days.",
+                "id": "Gen_Friendly_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "We must look out for one another.",
+                "id": "Gen_Friendly_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_StayOutOfTrouble": {
+        "priority": 2,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Best to keep your head down and stay out of trouble.",
+                "id": "Gen_Trouble_01"
+              },
+              {
+                "text": "I've found it's always safer to mind your own business.",
+                "id": "Gen_Trouble_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "A wise way to live, especially lately.",
+                "id": "Gen_Trouble_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Trouble has a way of finding you, even if you're not looking.",
+                "id": "Gen_Trouble_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_ExtraCoin": {
+        "priority": 2,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I'm looking for a way to make some extra coin.",
+                "id": "Gen_Coin_01"
+              },
+              {
+                "text": "Septims don't grow on trees, unfortunately.",
+                "id": "Gen_Coin_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "There's always work for those willing to get their hands dirty.",
+                "id": "Gen_Coin_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "If I find a steady way to earn, I'll let you know.",
+                "id": "Gen_Coin_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Interest",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "Generic_NewsFromAfar": {
+        "priority": 2,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I wonder what's happening in the rest of the world.",
+                "id": "Gen_News_01"
+              },
+              {
+                "text": "It feels like we're so isolated here on this island.",
+                "id": "Gen_News_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "No news is good news, as my father used to say.",
+                "id": "Gen_News_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "I'm sure it's just as chaotic everywhere else.",
+                "id": "Gen_News_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Neutral",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

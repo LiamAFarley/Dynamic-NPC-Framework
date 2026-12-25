@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Ulven Plantation, Manor": {"exits": [
+        {"position": [4000, 3712, 15040]}
+    ]}
+  }
+}

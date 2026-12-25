@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "dro'tasarr": {
+      "displayName": "Dro'Tasarr",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (khajm song folder, ported to bard_song_khajm): performs in Ald-ruhn, The Rat In The Pot 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Ald-ruhn, The Rat In The Pot",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Ald-ruhn, The Rat In The Pot",
+              "tag": "Performance",
+              "routine": "bard_song_khajm",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            },
+            "2-5": {
+              "cell": "Ald-ruhn, The Rat In The Pot"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Ald-ruhn, The Rat In The Pot": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

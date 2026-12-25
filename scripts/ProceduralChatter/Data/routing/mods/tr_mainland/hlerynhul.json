@@ -1,0 +1,35 @@
+{
+  "buildings": {
+    "Hlerynhul, Furnishers and Caravaners Hall": {"exits": [
+        {"position": [3584, 3968, 13888]}
+    ]},
+    "Hlerynhul, Hlaalu Manor": {"exits": [
+        {"position": [3904, 3968, 15680]}
+    ]},
+    "Hlerynhul, Hleryn Estate": {"exits": [
+        {"position": [3712, 4096, 14592]}
+    ]},
+    "Hlerynhul, Hleryn Estate: Guardhouse": {"exits": [
+        {"position": [4416, 4288, 14976]}
+    ]},
+    "Hlerynhul, Keep": {"exits": [
+        {"position": [3392, 4096, 15936]},
+        {"position": [4032, 3968, 15680]}
+    ]},
+    "Hlerynhul, Myron Rothalen: Fine Outfitter": {"exits": [
+        {"position": [3456, 2176, 14272]}
+    ]},
+    "Hlerynhul, Southern Guard Tower": {"exits": [
+        {"position": [3845.5, 4097.64, 15680]}
+    ]},
+    "Hlerynhul, The Musty Mudcrab": {"exits": [
+        {"position": [4224, 4472.49, 16448.06]}
+    ]},
+    "Hlerynhul, Valeti's Apartment": {"exits": [
+        {"position": [4288, 2688, 14400]}
+    ]},
+    "Hlerynhul, Vermilion Hound Cornerclub": {"exits": [
+        {"position": [4480, 3968, 15680]}
+    ]}
+  }
+}

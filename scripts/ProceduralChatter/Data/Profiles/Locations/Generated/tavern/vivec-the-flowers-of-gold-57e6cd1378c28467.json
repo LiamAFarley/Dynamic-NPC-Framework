@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_57e6cd1378c28467": {
+      "displayName": "Vivec, The Flowers of Gold",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, the flowers of gold"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "sermon": {
+    "schemaVersion": 1,
+    "description": "A leader delivers a sermon to seated attendees; attendees are dropped below quorum.",
+    "roles": {
+      "leader": {
+        "required": true
+      },
+      "attendee": {
+        "required": false,
+        "min": 2,
+        "max": 6
+      }
+    },
+    "targets": {
+      "pulpit": {
+        "selector": {
+          "type": [
+            "Static",
+            "Activator"
+          ],
+          "tag": [
+            "pulpit"
+          ],
+          "maxDistance": 2000
+        },
+        "reserve": true,
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": 48,
+              "z": 0
+            },
+            "yawFromObject": true,
+            "posture": "stand",
+            "lerpSeconds": 0.6
+          }
+        }
+      },
+      "benches": {
+        "selector": {
+          "type": [
+            "Static",
+            "Activator"
+          ],
+          "tag": [
+            "sermon_bench"
+          ],
+          "maxDistance": 2000
+        },
+        "reserve": true,
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "capacity": 6
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": 36,
+              "z": 0
+            },
+            "yawFromObject": true,
+            "posture": "seated",
+            "lerpSeconds": 1.2,
+            "capacity": 6
+          }
+        }
+      }
+    },
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "dropParticipant"
+    },
+    "steps": [
+      {
+        "id": "leader_move",
+        "role": "leader",
+        "action": "moveTo",
+        "target": "pulpit.approach",
+        "timeout": 90
+      },
+      {
+        "id": "attendee_move",
+        "role": "attendee",
+        "action": "moveTo",
+        "target": "benches.approach",
+        "timeout": 90
+      },
+      {
+        "id": "leader_pose",
+        "role": "leader",
+        "action": "pose",
+        "target": "pulpit.pose",
+        "lerpSeconds": 0.6,
+        "timeout": 8,
+        "posture": "stand"
+      },
+      {
+        "id": "attendee_pose",
+        "role": "attendee",
+        "action": "pose",
+        "target": "benches.pose",
+        "lerpSeconds": 1.2,
+        "timeout": 12,
+        "posture": "seated"
+      },
+      {
+        "id": "gathered",
+        "action": "barrier",
+        "waitFor": [
+          "leader_pose",
+          "attendee_pose"
+        ],
+        "quorum": {
+          "percent": 60
+        },
+        "timeout": 60,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "opening",
+        "role": "leader",
+        "action": "speak",
+        "snippet": "Sermon_Open",
+        "repeat": {
+          "count": 2
+        },
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "listen",
+        "role": "attendee",
+        "action": "animate",
+        "animation": "sitidle1",
+        "loops": 8,
+        "mask": 14,
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "dismiss",
+        "role": "leader",
+        "action": "speak",
+        "snippet": "Sermon_Dismiss",
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "release_all",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

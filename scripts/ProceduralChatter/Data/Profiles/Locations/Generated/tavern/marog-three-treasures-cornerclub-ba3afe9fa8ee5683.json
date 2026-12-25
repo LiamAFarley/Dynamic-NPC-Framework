@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_ba3afe9fa8ee5683": {
+      "displayName": "Marog, Three Treasures Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "marog, three treasures cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

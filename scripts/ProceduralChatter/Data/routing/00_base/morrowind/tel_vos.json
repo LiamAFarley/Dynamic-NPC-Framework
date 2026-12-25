@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Tel Vos, Southern Tower": {"exits": [
+        {"position": [5372.13, 5819.44, 13855.59]}
+    ]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_36d78b311c55bb7d": {
+      "displayName": "Anvil, Three Sturgeons Pub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "anvil, three sturgeons pub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

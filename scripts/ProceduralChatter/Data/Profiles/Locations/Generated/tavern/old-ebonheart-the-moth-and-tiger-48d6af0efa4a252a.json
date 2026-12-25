@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_48d6af0efa4a252a": {
+      "displayName": "Old Ebonheart, The Moth and Tiger",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "old ebonheart, the moth and tiger"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "stamp_paper": {
+    "schemaVersion": 1,
+    "tags": [
+      "desk"
+    ],
+    "posture": "both",
+    "unaware": true,
+    "description": "Writing a letter and sealing it at a table: the paper is laid down and held by its corner, an inkwell set beside it, the quill dipped and written with, quill and inkwell put away; then a stamp is taken out and pressed on it once, the wax there from the press; stamp and letter are put away.",
+    "roles": {
+      "clerk": {
+        "required": true
+      }
+    },
+    "props": {
+      "letter": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_letter.nif",
+        "bone": "PC Prop 1"
+      },
+      "inkwell": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_inkwell.nif",
+        "bone": "PC Prop 2"
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_quill_write.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "stamp": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_seal_stamp_r.nif",
+        "bone": "Bip01 R Hand"
+      },
+      "letter_sealed": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_letter_sealed.nif",
+        "bone": "PC Prop 1"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "sit_do",
+        "role": "clerk",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 39,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "letter"
+          },
+          {
+            "at": 4.95,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "inkwell"
+          },
+          {
+            "at": 9.2,
+            "atKey": "cue3",
+            "action": "prop.attach",
+            "ref": "quill"
+          },
+          {
+            "at": 18.017,
+            "atKey": "cue4",
+            "action": "prop.clear",
+            "ref": "quill"
+          },
+          {
+            "at": 21.417,
+            "atKey": "cue5",
+            "action": "prop.clear",
+            "ref": "inkwell"
+          },
+          {
+            "at": 22.817,
+            "atKey": "cue6",
+            "action": "prop.attach",
+            "ref": "stamp"
+          },
+          {
+            "at": 24.517,
+            "atKey": "cue7",
+            "action": "prop.attach",
+            "ref": "letter_sealed"
+          },
+          {
+            "at": 24.517,
+            "atKey": "cue8",
+            "action": "prop.clear",
+            "ref": "letter"
+          },
+          {
+            "at": 27.317,
+            "atKey": "cue9",
+            "action": "prop.clear",
+            "ref": "stamp"
+          },
+          {
+            "at": 30.717,
+            "atKey": "cue10",
+            "action": "prop.clear",
+            "ref": "letter"
+          },
+          {
+            "at": 30.717,
+            "atKey": "cue11",
+            "action": "prop.clear",
+            "ref": "letter_sealed"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 20,
+              "animation": "pcstampt20e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 22,
+              "animation": "pcstampt22e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 26,
+              "animation": "pcstampt26e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcstampt34e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcstampt36e16",
+              "edge": 16.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcstampt20e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcstampt22e22",
+              "edge": 22.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcstampt26e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 34,
+              "animation": "pcstampt34e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 36,
+              "animation": "pcstampt36e22",
+              "edge": 22.0
+            },
+            {
+              "fit": 20,
+              "animation": "pcstampt20e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 22,
+              "animation": "pcstampt22e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 26,
+              "animation": "pcstampt26e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 34,
+              "animation": "pcstampt34e28",
+              "edge": 28.0,
+              "lean": true
+            },
+            {
+              "fit": 36,
+              "animation": "pcstampt36e28",
+              "edge": 28.0,
+              "lean": true
+            }
+          ],
+          "reachBeyond": 0
+        },
+        "seatLean": "around"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Ranyon-ruhn, Guard Tower": {"exits": [
+        {"position": [4028.31, 3967.93, 15808]}
+    ]},
+    "Ranyon-ruhn, Silt Strider Tower": {"exits": [
+        {"position": [4032, 4800, 14784]}
+    ]}
+  }
+}

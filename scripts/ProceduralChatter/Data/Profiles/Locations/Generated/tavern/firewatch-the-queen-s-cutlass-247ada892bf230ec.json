@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_247ada892bf230ec": {
+      "displayName": "Firewatch, The Queen's Cutlass",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "firewatch, the queen's cutlass"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

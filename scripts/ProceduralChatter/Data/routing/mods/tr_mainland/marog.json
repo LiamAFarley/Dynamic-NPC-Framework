@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Marog, Ash Market": {"exits": [
+        {"position": [3648, 3643.61, 14336]},
+        {"position": [3067.23, 4096, 14592]}
+    ]},
+    "Marog, Western Guard Tower": {"exits": [
+        {"position": [3840, 2364, 13408]}
+    ]}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Fort Ancylis, Curtain Wall": {"exits": [
+        {"position": [1792, 1792, 12768]}
+    ]},
+    "Fort Ancylis, Main Keep": {"exits": [
+        {"position": [3396.61, 5311.86, 12704.68]},
+        {"position": [3841.8, 6020, 13217.01]}
+    ]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_bf77680d21abaa1c": {
+      "displayName": "Vivec, The Lizard's Head",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vivec, the lizard's head"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

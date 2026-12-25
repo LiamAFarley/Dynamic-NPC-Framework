@@ -1,0 +1,740 @@
+{
+  "eat_plate": {
+    "schemaVersion": 1,
+    "tags": ["food"],
+    "consumes": {
+      "role": "diner",
+      "kinds": [
+        "meal"
+      ]
+    },
+    "posture": "both",
+    "unaware": true,
+    "description": "A plate of food at a table: the plate is set down with the food on it and let go; the food is taken up for three bites, smaller after each, put back between them and gone on the last; the plate is put away.",
+    "roles": {
+      "diner": {
+        "required": true
+      }
+    },
+    "props": {
+      "plate_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_plate.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "food_bread_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      },
+      "food_bread_74_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread_74.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      },
+      "food_bread_50_bread": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_bread_50.nif",
+        "bone": "PC Prop 2",
+        "loop": true,
+        "transform": {
+          "translation": [
+            1.170737,
+            0.155511,
+            -0.417601
+          ],
+          "rotation": [
+            31.638491,
+            -3.266385,
+            -130.730094
+          ]
+        }
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "teardown": {
+      "sections": [
+        { "from": "eat_lean_in", "through": "eat_sit_back3", "to": "eat_stow" }
+      ]
+    },
+    "steps": [
+      {
+        "id": "eat_fetch",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 13,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_fetch",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          }
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_bread_bread",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "plate_bread",
+            "persist": true
+          }
+        ],
+        "seatLean": "in"
+      },
+      {
+        "id": "eat_lean_in",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_bite",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_bread_74_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "eat_sit_back",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_rest",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "eat_lean_in2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_bite2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_74_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_bread_50_bread",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "eat_sit_back2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_rest2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "eat_lean_in3",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_bite3",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 15,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_50_bread"
+          }
+        ]
+      },
+      {
+        "id": "eat_sit_back3",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_stow",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_bread_table{fit}e{edge}_stow",
+            "leanSpots": [
+              "20e28",
+              "22e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "plate_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_74_bread"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_bread_50_bread"
+          }
+        ],
+        "seatLean": "out",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

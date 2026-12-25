@@ -1,0 +1,141 @@
+{
+  "smoke_skooma": {
+    "schemaVersion": 1,
+    "posture": "both",
+    "description": "Smokes a skooma pipe in place, for the measured moon-sugar carriers at night. Seated on a chair or stool: Eating Habits' SkoomaPipe with its bong (arms and torso only). Standing: Animated Morrowind's skoo2 (inhale) or the same SkoomaPipe. Animated Morrowind's skoo3 and skoo4 are floor-sitting clips and are not used on seated actors. The pipe is Eating Habits' spipe_vfx.nif (the vanilla skooma pipe model) on the shield bone, as Eating Habits holds it; Animated Morrowind's own prop was baked into its NPC models and has no mesh of its own.",
+    "roles": {
+      "smoker": {
+        "required": true
+      }
+    },
+    "props": {
+      "pipe": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/eatingh/spipe_vfx.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "steps": [
+      {
+        "id": "pick_posture",
+        "role": "smoker",
+        "action": "branch",
+        "choose": {
+          "type": "posture",
+          "branches": [
+            {
+              "posture": "sit",
+              "next": "pipe"
+            },
+            {
+              "next": "pick_standing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pick_standing",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "inhale"
+            },
+            {
+              "weight": 1,
+              "next": "pipe"
+            }
+          ]
+        }
+      },
+      {
+        "id": "inhale",
+        "role": "smoker",
+        "action": "group",
+        "timeout": 20,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "skoo2",
+            "mask": 14,
+            "loops": 1,
+            "timeout": 9,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "pipe",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "prop.clear",
+            "ref": "pipe"
+          }
+        ]
+      },
+      {
+        "id": "inhale_end",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "done"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pipe",
+        "role": "smoker",
+        "action": "group",
+        "timeout": 20,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "skoomapipe",
+            "mask": 14,
+            "loops": 1,
+            "timeout": 6,
+            "cues": [
+              {
+                "at": 0.2,
+                "action": "prop.attach",
+                "ref": "pipe",
+                "persist": true
+              },
+              {
+                "at": 0.4,
+                "action": "sound",
+                "file": "Sound/detd_Bongsound.wav",
+                "options": {
+                  "volume": 0.6
+                }
+              }
+            ]
+          },
+          {
+            "action": "prop.clear",
+            "ref": "pipe"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_0e467ed53d5c5d52": {
+      "displayName": "Varon, Hem and Harper",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "varon, hem and harper"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "locations": {
+    "eight_plates": {
+      "displayName": "Balmora, Eight Plates",
+      "match": {
+        "cells": [
+          "Balmora, Eight Plates"
+        ]
+      },
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "eight_plates_patron"
+          }
+        }
+      ],
+      "visitors": {
+        "evening": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "eight_plates_patron"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        },
+        "shelter": {
+          "entries": [
+            {
+              "activities": {
+                "mode": "replace",
+                "pool": "eight_plates_patron"
+              }
+            },
+            {
+              "activities": {
+                "mode": "add",
+                "pool": "interior_idles"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pools": {
+    "eight_plates_patron": {
+      "type": "activities",
+      "entries": {
+        "tavern_round_have_drink": {
+          "id": "tavern_round_have_drink",
+          "sequenceRef": "tavern_round_have_drink",
+          "description": "Balmora tavern hosting the bard set: customers (bard included, when not performing) buy a round, drink it and return to their seat.",
+          "standUp": true,
+          "frequency": 0.75,
+          "group": "order",
+          "posture": "both",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
+          },
+          "excludeService": "publican"
+        },
+        "tavern_round_have_food": {
+          "id": "tavern_round_have_food",
+          "sequenceRef": "tavern_round_have_food",
+          "description": "Balmora tavern: customers buy food from the publican and eat it at their table; once per meal window.",
+          "standUp": true,
+          "frequency": 0.75,
+          "group": "order",
+          "posture": "sit",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "dawn": true,
+            "morning": true,
+            "afternoon": true,
+            "evening": true
+          },
+          "excludeService": "publican"
+        },
+        "tavern_round_have_meal": {
+          "id": "tavern_round_have_meal",
+          "sequenceRef": "tavern_round_have_meal",
+          "description": "Balmora tavern: customers buy food and a tankard from the publican and have both at their table, from lunch; once per meal window.",
+          "standUp": true,
+          "frequency": 0.75,
+          "group": "order",
+          "posture": "sit",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true
+          },
+          "excludeService": "publican"
+        }
+      }
+    }
+  }
+}

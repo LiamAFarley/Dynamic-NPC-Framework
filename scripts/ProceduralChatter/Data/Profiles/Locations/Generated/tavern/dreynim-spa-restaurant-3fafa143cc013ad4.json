@@ -1,0 +1,21 @@
+{
+  "locations": {
+    "general_tavern_3fafa143cc013ad4": {
+      "displayName": "Dreynim Spa, Restaurant",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dreynim spa, restaurant"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

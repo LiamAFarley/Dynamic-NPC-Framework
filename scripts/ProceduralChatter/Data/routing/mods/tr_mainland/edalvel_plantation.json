@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Edalvel Plantation, Guard Tower": {"exits": [
+        {"position": [4224, 4160, 15680]}
+    ]},
+    "Edalvel Plantation, Manor": {"exits": [
+        {"position": [4288, 4224, 15680]}
+    ]}
+  }
+}

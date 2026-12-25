@@ -1,0 +1,185 @@
+{
+  "UniqueSnippets": {
+    "Bard_Thanks": {
+      "priority": 100,
+      "chunks": {
+        "Thanks": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Many thanks, friends.",
+              "id": "Bard_Thanks_01"
+            },
+            {
+              "text": "You're too kind.",
+              "id": "Bard_Thanks_02"
+            },
+            {
+              "text": "I'll play another for you.",
+              "id": "Bard_Thanks_03"
+            },
+            {
+              "text": "That's the spirit!",
+              "id": "Bard_Thanks_04"
+            },
+            {
+              "text": "Kind of you, friend.",
+              "id": "Bard_Thanks_05"
+            },
+            {
+              "text": "Coin well given.",
+              "id": "Bard_Thanks_06"
+            },
+            {
+              "text": "You honor me.",
+              "id": "Bard_Thanks_07"
+            },
+            {
+              "text": "Gladly played.",
+              "id": "Bard_Thanks_08"
+            }
+          ]
+        }
+      }
+    },
+    "Bard_Break": {
+      "priority": 100,
+      "chunks": {
+        "Break": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Time for a drink.",
+              "id": "Bard_Break_01"
+            },
+            {
+              "text": "A moment's rest.",
+              "id": "Bard_Break_02"
+            },
+            {
+              "text": "My throat's gone dry.",
+              "id": "Bard_Break_03"
+            }
+          ]
+        }
+      }
+    },
+    "Bard_Opening": {
+      "priority": 100,
+      "chunks": {
+        "Opening": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "Let me play you something.",
+              "id": "Bard_Opening_01"
+            },
+            {
+              "text": "Gather round, friends.",
+              "id": "Bard_Opening_02"
+            },
+            {
+              "text": "A song for the house.",
+              "id": "Bard_Opening_03"
+            },
+            {
+              "text": "Quiet, friends. A song.",
+              "id": "Bard_Opening_04"
+            },
+            {
+              "text": "Here's one you may know.",
+              "id": "Bard_Opening_05"
+            },
+            {
+              "text": "Listen well.",
+              "id": "Bard_Opening_06"
+            },
+            {
+              "text": "An old song, for tonight.",
+              "id": "Bard_Opening_07"
+            },
+            {
+              "text": "Lend me your ears.",
+              "id": "Bard_Opening_08"
+            }
+          ]
+        }
+      }
+    },
+    "Bard_Praise": {
+      "priority": 100,
+      "chunks": {
+        "Praise": {
+          "lines": [
+            {
+              "text": "Play us another!",
+              "id": "Bard_Praise_01"
+            },
+            {
+              "text": "What a beautiful song.",
+              "id": "Bard_Praise_02"
+            },
+            {
+              "text": "You've a gift, friend.",
+              "id": "Bard_Praise_03"
+            },
+            {
+              "text": "Well played!",
+              "id": "Bard_Praise_04"
+            },
+            {
+              "text": "Sing it again!",
+              "id": "Bard_Praise_05"
+            },
+            {
+              "text": "Wonderful!",
+              "id": "Bard_Praise_06"
+            },
+            {
+              "text": "That one stays with you.",
+              "id": "Bard_Praise_07"
+            },
+            {
+              "text": "Another, please!",
+              "id": "Bard_Praise_08"
+            }
+          ]
+        }
+      }
+    },
+    "Bard_Tip_Give": {
+      "priority": 100,
+      "chunks": {
+        "Give": {
+          "speaker": 1,
+          "lines": [
+            {
+              "text": "For the song.",
+              "id": "Bard_Tip_Give_01"
+            },
+            {
+              "text": "Well played, friend.",
+              "id": "Bard_Tip_Give_02"
+            },
+            {
+              "text": "Take this, with thanks.",
+              "id": "Bard_Tip_Give_03"
+            },
+            {
+              "text": "You've earned it.",
+              "id": "Bard_Tip_Give_04"
+            },
+            {
+              "text": "For a fine tune.",
+              "id": "Bard_Tip_Give_05"
+            },
+            {
+              "text": "A little something.",
+              "id": "Bard_Tip_Give_06"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

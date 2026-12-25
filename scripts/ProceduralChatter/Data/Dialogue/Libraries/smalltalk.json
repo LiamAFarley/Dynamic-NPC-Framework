@@ -1,0 +1,595 @@
+{
+  "SmallTalk": {
+    "Snippets": {
+      "SmallTalk_Rain_Complaint": {
+        "priority": 10,
+        "conditions": {
+          "weather": "Rain"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Another rainy day.",
+                "race": "Imperial",
+                "id": "SmallTalk_Rain_Intro_01"
+              },
+              {
+                "text": "Mud everywhere.",
+                "id": "SmallTalk_Rain_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Good for the crops though.",
+                "next": "End",
+                "id": "SmallTalk_Rain_Reply_01"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_AnyElves": {
+        "priority": 10,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Seen any elves, HAHAHAHA!",
+                "race": "Imperial",
+                "id": "SmallTalk_AnyElves_Intro_01"
+              },
+              {
+                "text": "Seen any elves?",
+                "id": "SmallTalk_AnyElves_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I'm not sure what you mean.",
+                "race": "!dark elf",
+                "next": "End",
+                "id": "SmallTalk_AnyElves_Reply_01"
+              },
+              {
+                "text": "Pathetic N'wah, keep your jokes to yourself.",
+                "race": "dark elf",
+                "next": "End",
+                "id": "SmallTalk_AnyElves_Reply_02"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_AskingHowAreYou": {
+        "priority": 10,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "How have you been friend?",
+                "id": "SmallTalk_AskingHowAreYou_Intro_01"
+              },
+              {
+                "text": "How have you been fairing?",
+                "id": "SmallTalk_AskingHowAreYou_Intro_02"
+              },
+              {
+                "text": "How have you been?",
+                "id": "SmallTalk_AskingHowAreYou_Intro_03"
+              },
+              {
+                "text": "How are things with you?",
+                "id": "SmallTalk_AskingHowAreYou_Intro_04"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "I'm doing well, thanks. How about you?",
+                "next": "Reply_Good",
+                "id": "SmallTalk_AskingHowAreYou_Reply_01"
+              },
+              {
+                "text": "I'm doing terribly. How about you?",
+                "next": "Reply_Bad",
+                "id": "SmallTalk_AskingHowAreYou_Reply_02"
+              },
+              {
+                "text": "I've been doing well, thank you.",
+                "id": "SmallTalk_State_Well_01",
+                "next": "Glad"
+              },
+              {
+                "text": "Things have been going well for me lately.",
+                "id": "SmallTalk_State_Well_02",
+                "next": "Glad"
+              },
+              {
+                "text": "I can't complain, work has been steady.",
+                "id": "SmallTalk_State_Well_03",
+                "next": "Glad"
+              },
+              {
+                "text": "It's been a good few weeks.",
+                "id": "SmallTalk_State_Well_04",
+                "next": "Glad"
+              },
+              {
+                "text": "Business has been good lately.",
+                "id": "SmallTalk_State_Well_05",
+                "next": "Glad",
+                "offersAny": [
+                  "Barter",
+                  "Spells",
+                  "Spellmaking",
+                  "Enchanting",
+                  "Repair"
+                ]
+              },
+              {
+                "text": "Well enough, I suppose.",
+                "id": "SmallTalk_State_Fine_01",
+                "next": "End"
+              },
+              {
+                "text": "About the same as always.",
+                "id": "SmallTalk_State_Fine_02",
+                "next": "End"
+              },
+              {
+                "text": "I'm getting by.",
+                "id": "SmallTalk_State_Fine_03",
+                "next": "End"
+              },
+              {
+                "text": "It could be better, but it could be worse.",
+                "id": "SmallTalk_State_Fine_04",
+                "next": "End"
+              },
+              {
+                "text": "Not very well, to be honest.",
+                "id": "SmallTalk_State_Poor_01",
+                "next": "Sorry"
+              },
+              {
+                "text": "It's been a hard few weeks.",
+                "id": "SmallTalk_State_Poor_02",
+                "next": "Sorry"
+              },
+              {
+                "text": "Money has been tight lately.",
+                "id": "SmallTalk_State_Poor_03",
+                "next": "Sorry"
+              },
+              {
+                "text": "There hasn't been much work lately.",
+                "id": "SmallTalk_State_Poor_04",
+                "next": "Sorry"
+              },
+              {
+                "text": "Business has been slow.",
+                "id": "SmallTalk_State_Poor_05",
+                "next": "Sorry",
+                "offersAny": [
+                  "Barter",
+                  "Spells",
+                  "Spellmaking",
+                  "Enchanting",
+                  "Repair"
+                ]
+              }
+            ]
+          },
+          "Reply_Good": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Wonderful, I am fairing well too.",
+                "next": "End",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_01"
+              },
+              {
+                "text": "Good to hear, I wish I was sharing your good fortune, things have been poor for me.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_02",
+                "next": "End"
+              },
+              {
+                "text": "Things are how they are, you know how it is.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_03",
+                "next": "End"
+              }
+            ]
+          },
+          "Reply_Bad": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I'm sorry to hear that. I am well",
+                "next": "End",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_01"
+              },
+              {
+                "text": "Well that makes two of us then",
+                "next": "End",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_02"
+              },
+              {
+                "text": "I've seen better days and worse",
+                "next": "End",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_03"
+              }
+            ]
+          },
+          "Glad": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I'm glad to hear it.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_04",
+                "next": "End"
+              },
+              {
+                "text": "That's good to hear.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_05",
+                "next": "End"
+              },
+              {
+                "text": "I wish I could say the same.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Good_06",
+                "next": "End"
+              }
+            ]
+          },
+          "Sorry": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "I'm sorry to hear that.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_04",
+                "next": "End"
+              },
+              {
+                "text": "It's been the same for me.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_05",
+                "next": "End"
+              },
+              {
+                "text": "I hope things get better for you soon.",
+                "id": "SmallTalk_AskingHowAreYou_Reply_Bad_06",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_Work": {
+        "priority": 5,
+        "conditions": {},
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "Keeping busy?",
+                "id": "SmallTalk_Work_Intro_01"
+              },
+              {
+                "text": "Much work to be done?",
+                "id": "SmallTalk_Work_Intro_02"
+              },
+              {
+                "text": "How has business been?",
+                "id": "SmallTalk_Work_Intro_03",
+                "target": {
+                  "offersAny": [
+                    "Barter",
+                    "Spells",
+                    "Spellmaking",
+                    "Enchanting",
+                    "Repair"
+                  ]
+                }
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "There is always work to be done.",
+                "id": "SmallTalk_Work_Reply_Yes",
+                "next": "End"
+              },
+              {
+                "text": "Not as much as I'd like.",
+                "id": "SmallTalk_Work_Reply_No",
+                "next": "End"
+              },
+              {
+                "text": "I can't complain, work has been steady.",
+                "id": "SmallTalk_State_Well_03",
+                "next": "End"
+              },
+              {
+                "text": "There hasn't been much work lately.",
+                "id": "SmallTalk_State_Poor_04",
+                "next": "End"
+              },
+              {
+                "text": "Business has been good lately.",
+                "id": "SmallTalk_State_Well_05",
+                "next": "End",
+                "offersAny": [
+                  "Barter",
+                  "Spells",
+                  "Spellmaking",
+                  "Enchanting",
+                  "Repair"
+                ]
+              },
+              {
+                "text": "Business has been slow.",
+                "id": "SmallTalk_State_Poor_05",
+                "next": "End",
+                "offersAny": [
+                  "Barter",
+                  "Spells",
+                  "Spellmaking",
+                  "Enchanting",
+                  "Repair"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_ClearWeather": {
+        "priority": 10,
+        "conditions": {
+          "weather": "Clear"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "A fine day, isn't it?",
+                "id": "SmallTalk_Clear_Intro_01"
+              },
+              {
+                "text": "The weather is pleasant today.",
+                "id": "SmallTalk_Clear_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Indeed, perfect for a walk.",
+                "id": "SmallTalk_Clear_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Let's hope it lasts.",
+                "id": "SmallTalk_Clear_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_AshStorm": {
+        "priority": 10,
+        "conditions": {
+          "weather": "Ash"
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "My eyes are stinging from this ash.",
+                "id": "SmallTalk_Ash_Intro_01"
+              },
+              {
+                "text": "I hate these storms.",
+                "id": "SmallTalk_Ash_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "You should cover your face.",
+                "id": "SmallTalk_Ash_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "It gets everywhere.",
+                "id": "SmallTalk_Ash_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_Time_Morning": {
+        "priority": 10,
+        "conditions": {
+          "time": {
+            "min": 5,
+            "max": 11
+          }
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "A fine morning, isn't it?",
+                "id": "SmallTalk_Time_Morning_Intro_01"
+              },
+              {
+                "text": "Up early today?",
+                "id": "SmallTalk_Time_Morning_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Indeed, the air is fresh.",
+                "id": "SmallTalk_Time_Morning_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Best time of the day.",
+                "id": "SmallTalk_Time_Morning_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_Time_Day": {
+        "priority": 10,
+        "conditions": {
+          "time": {
+            "min": 11,
+            "max": 17
+          }
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "A fine day we're having.",
+                "id": "SmallTalk_Time_Day_Intro_01"
+              },
+              {
+                "text": "Good day to you.",
+                "id": "SmallTalk_Time_Day_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "It is a pleasant day.",
+                "id": "SmallTalk_Time_Day_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Good day.",
+                "id": "SmallTalk_Time_Day_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      },
+      "SmallTalk_Time_Evening": {
+        "priority": 10,
+        "conditions": {
+          "time": {
+            "min": 17,
+            "max": 22
+          }
+        },
+        "chunks": {
+          "Intro": {
+            "speaker": 1,
+            "lines": [
+              {
+                "text": "A fine evening.",
+                "id": "SmallTalk_Time_Evening_Intro_01"
+              },
+              {
+                "text": "The sun is setting nicely.",
+                "id": "SmallTalk_Time_Evening_Intro_02"
+              }
+            ],
+            "next": "Reply"
+          },
+          "Reply": {
+            "speaker": 2,
+            "lines": [
+              {
+                "text": "Peaceful evening.",
+                "id": "SmallTalk_Time_Evening_Reply_01",
+                "next": "End"
+              },
+              {
+                "text": "Time to rest soon.",
+                "id": "SmallTalk_Time_Evening_Reply_02",
+                "next": "End"
+              },
+              {
+                "type": "Generic",
+                "pool": "Agreement",
+                "next": "End"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_8c89896a4963243d": {
+      "displayName": "Vos, Varo Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "vos, varo tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

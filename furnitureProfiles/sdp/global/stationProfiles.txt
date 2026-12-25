@@ -1,0 +1,15 @@
+RecordID	Model	ProfileID	StationType	SlotName	LocalOffset	FacingYawDeg	Radius	Flags	Notes
+furn_de_lecturn	f/Furn_De_Lecturn.NIF	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	Default Dunmer lecturn presenter station; conflicting same-record prints now belong in stationProfileVariants.txt or stationObjectOverrides.txt.
+furn_de_lecturn_act	f/furn_de_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	Default Dunmer activator lecturn presenter station.
+ab_furn_commidlecturn	OAAB/u/com_m_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB common middle lecturn presenter station.
+ab_furn_commidlectern	OAAB/u/com_m_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB common middle lectern presenter station.
+ab_furn_comrchlecturn	OAAB/u/com_r_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB common rich lecturn presenter station.
+ab_furn_comrchlectern	OAAB/u/com_r_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB common rich lectern presenter station.
+ab_furn_tellecturn01	OAAB/u/furn_root_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB Telvanni root lecturn presenter station.
+ab_furn_tellectern	OAAB/u/furn_root_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	OAAB Telvanni root lectern presenter station.
+tr_m7_ns_il_5_lectern	TR/f/TR_furn_de_p_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	Tamriel Rebuilt lectern presenter station.
+tr_m4_tj_court_lectern	f/furn_de_lecturn.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	Tamriel Rebuilt court lectern presenter station.
+t_imp_furnm_lectern_01	pc/f/pc_furn_com_m_lectr_01.nif	lectern_presenter	lectern	presenter	0,72,0	0	260	trainerOrFactionRankOnly	Latest Anvil conservatory print; presenter faces the lectern from the usable side.
+t_imp_furnr_lectern_01	pc/f/pc_furn_com_r_lectr_02.nif	lectern_presenter	lectern	presenter	0,72,0	180	260	trainerOrFactionRankOnly	Cyrodiil Imperial rich lectern presenter station; model faces opposite the Dunmer lectern family, so presenter stands behind it.
+t_nor_furnm_lectern_01	sky/f/sky_furn_n_m_lectr_01.nif	lectern_presenter	lectern	presenter	0,-72,0	0	260	trainerOrFactionRankOnly	Skyrim Nordic middle lectern presenter station.
+pc_m1_anv_gr_li_lectern	pc/f/pc_furn_com_m_lectr_01.nif	lectern_presenter	lectern	presenter	0,72,0	180	260	trainerOrFactionRankOnly	Anvil great library lectern presenter station; imperial model uses the reversed presenter side.

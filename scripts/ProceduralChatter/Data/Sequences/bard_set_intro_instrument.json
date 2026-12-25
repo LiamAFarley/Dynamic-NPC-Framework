@@ -1,0 +1,97 @@
+{
+  "bard_set_intro_instrument": {
+    "schemaVersion": 1,
+    "description": "Set intro for a venue with a placed instrument (routinePolicy.intro): the bard walks to the instrument the venue profile names (browseTargets.bard_instrument), grabs it, the placed object is disabled for the whole set and comes back when the routine ends, the instrument is attached as the routine-scoped lute prop, and the bard sits in the venue's seat (interactionSlots.bard_seat), which the routine keeps across the song runs. A bard already sitting in that seat keeps it: the walk and grab are skipped and the seat passes to the routine in place. Song runs are posture \"both\" and adopt that seat.",
+    "priority": 10,
+    "roles": {
+      "bard": {}
+    },
+    "targets": {
+      "instrument": {
+        "profile": "bard_instrument",
+        "reserve": true
+      },
+      "seat": {
+        "selector": "bard_seat",
+        "slots": {
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        }
+      }
+    },
+    "props": {
+      "lute": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/am/am_lute.nif",
+        "bone": "Shield Bone"
+      }
+    },
+    "steps": [
+      {
+        "id": "to_instrument",
+        "role": "bard",
+        "action": "moveTo",
+        "target": "instrument.next",
+        "timeout": 60,
+        "onFailure": "skip",
+        "skipWhenSeatHeld": true
+      },
+      {
+        "id": "grab",
+        "role": "bard",
+        "action": "animate",
+        "animation": "loot1",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "skipWhenSeatHeld": true
+      },
+      {
+        "id": "take_instrument",
+        "role": "bard",
+        "action": "object.disable",
+        "target": "instrument.pose",
+        "hold": "routine",
+        "onFailure": "skip"
+      },
+      {
+        "id": "lute_up",
+        "role": "bard",
+        "action": "prop.attach",
+        "ref": "lute",
+        "hold": "routine",
+        "timeout": 10
+      },
+      {
+        "id": "take_seat",
+        "role": "bard",
+        "action": "pose",
+        "target": "seat.pose",
+        "posture": "sit",
+        "hold": "routine",
+        "timeout": 60,
+        "onFailure": "skip"
+      },
+      {
+        "id": "opening",
+        "role": "bard",
+        "action": "speak",
+        "snippet": "Bard_Opening",
+        "chunk": "Opening",
+        "timeout": 15,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

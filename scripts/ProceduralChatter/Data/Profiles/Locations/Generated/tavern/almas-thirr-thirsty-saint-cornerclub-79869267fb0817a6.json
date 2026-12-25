@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_79869267fb0817a6": {
+      "displayName": "Almas Thirr, Thirsty Saint Cornerclub",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "almas thirr, thirsty saint cornerclub"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "bard_bathmar_hail_to_the_ancient_spirits": {
+    "duration": 132.92,
+    "file": "Sound/Vo/bard/bathmar/Hail to the Ancient Spirits.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_bathmar_reach_hunting_hymn": {
+    "duration": 127.05,
+    "file": "Sound/Vo/bard/bathmar/Reach Hunting Hymn.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_bathmar_reach_witch_chant": {
+    "duration": 161.34,
+    "file": "Sound/Vo/bard/bathmar/Reach Witch Chant.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_bathmar_red_eagles_song": {
+    "duration": 197.31,
+    "file": "Sound/Vo/bard/bathmar/Red Eagles Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_dftelv_house_telvanni_song_f": {
+    "duration": 157.12,
+    "file": "Sound/Vo/bard/dftelv/House Telvanni Song (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_dftelv_song_of_fate_f": {
+    "duration": 139.08,
+    "file": "Sound/Vo/bard/dftelv/Song of Fate (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_dftelv_the_spotted_towers_f": {
+    "duration": 187.65,
+    "file": "Sound/Vo/bard/dftelv/The Spotted Towers (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_dftelv_the_waiting_door_f": {
+    "duration": 176.04,
+    "file": "Sound/Vo/bard/dftelv/The Waiting Door (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_divine_chant1": {
+    "duration": 124.63,
+    "file": "Sound/Vo/bard/divine/chant1.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_divine_chant2": {
+    "duration": 57.62,
+    "file": "Sound/Vo/bard/divine/chant2.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_armiger_marching_song_f": {
+    "duration": 118.69,
+    "file": "Sound/Vo/bard/Fathusa/Armiger Marching Song (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_brave_little_scrib_song_f": {
+    "duration": 114.79,
+    "file": "Sound/Vo/bard/Fathusa/Brave Little Scrib Song (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_red_mountain_drinking_song_f": {
+    "duration": 105.82,
+    "file": "Sound/Vo/bard/Fathusa/Red Mountain Drinking Song (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_six_are_the_walking_ways_f": {
+    "duration": 148.24,
+    "file": "Sound/Vo/bard/Fathusa/Six are the Walking Ways (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_song_of_the_word_f": {
+    "duration": 108.78,
+    "file": "Sound/Vo/bard/Fathusa/Song of the Word (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_fathusa_the_cliff_strider_song_f": {
+    "duration": 144.33,
+    "file": "Sound/Vo/bard/Fathusa/The Cliff-Strider Song (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_hession_charge_of_the_welkynar": {
+    "duration": 130.56,
+    "file": "Sound/Vo/bard/Hession/Charge of the Welkynar.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_hession_folly_of_man": {
+    "duration": 131.92,
+    "file": "Sound/Vo/bard/Hession/Folly of Man.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_hession_praise_be_ancestor_song": {
+    "duration": 146.22,
+    "file": "Sound/Vo/bard/Hession/Praise Be (Ancestor Song).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_hession_the_star_eyed_bride_of_alinor": {
+    "duration": 146.53,
+    "file": "Sound/Vo/bard/Hession/The Star-Eyed Bride of Alinor.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_hession_the_tale_of_syrabane": {
+    "duration": 153.12,
+    "file": "Sound/Vo/bard/Hession/The Tale of Syrabane.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_chim_el_adabal_a_ballad": {
+    "duration": 97.26,
+    "file": "Sound/Vo/bard/jamie/Chim-el Adabal A Ballad.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_hymn_to_kyne": {
+    "duration": 79.8,
+    "file": "Sound/Vo/bard/jamie/Hymn to Kyne.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_stagger_sway": {
+    "duration": 91.81,
+    "file": "Sound/Vo/bard/jamie/Stagger Sway.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_the_coldharbour_compact": {
+    "duration": 128.27,
+    "file": "Sound/Vo/bard/jamie/The Coldharbour Compact.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_the_planemeld": {
+    "duration": 124.15,
+    "file": "Sound/Vo/bard/jamie/The Planemeld.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_jamie_three_hearts_as_one": {
+    "duration": 116.02,
+    "file": "Sound/Vo/bard/jamie/Three Hearts As One.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_joslin_battle_of_glenumbra_moors_f": {
+    "duration": 122.55,
+    "file": "Sound/Vo/bard/joslin/Battle of Glenumbra Moors (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_joslin_ithguleoir_f": {
+    "duration": 84.74,
+    "file": "Sound/Vo/bard/joslin/Ithguleoir (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_joslin_ode_to_queen_ayrenn_f": {
+    "duration": 117.76,
+    "file": "Sound/Vo/bard/joslin/Ode to Queen Ayrenn (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_joslin_over_the_seas_f": {
+    "duration": 119.59,
+    "file": "Sound/Vo/bard/joslin/Over the Seas (F).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_a_cats_serenade": {
+    "duration": 123.35,
+    "file": "Sound/Vo/bard/khajf/A Cats Serenade.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_dancing_among_the_flowers_fine": {
+    "duration": 191.41,
+    "file": "Sound/Vo/bard/khajf/Dancing Among the Flowers Fine.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_sweet_moon_sugar_cane": {
+    "duration": 147.9,
+    "file": "Sound/Vo/bard/khajf/Sweet Moon-Sugar Cane.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_the_gamblers_art": {
+    "duration": 120.08,
+    "file": "Sound/Vo/bard/khajf/The Gamblers Art.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_the_song_of_khunzar_ri": {
+    "duration": 158.68,
+    "file": "Sound/Vo/bard/khajf/The Song of Khunzar-ri.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajf_val_vijah_va_rhook_baandari": {
+    "duration": 116.13,
+    "file": "Sound/Vo/bard/khajf/Val Vijah Va Rhook Baandari.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajm_dancing_among_the_flowers_fine": {
+    "duration": 191.41,
+    "file": "Sound/Vo/bard/khajm/Dancing Among the Flowers Fine.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajm_sweet_moon_sugar_cane": {
+    "duration": 147.9,
+    "file": "Sound/Vo/bard/khajm/Sweet Moon-Sugar Cane.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajm_the_song_of_khunzar_ri": {
+    "duration": 158.7,
+    "file": "Sound/Vo/bard/khajm/The Song of Khunzar-ri.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_khajm_val_vijah_va_rhook_baandari": {
+    "duration": 116.13,
+    "file": "Sound/Vo/bard/khajm/Val Vijah Va Rhook Baandari.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_merthierry_battle_of_glenumbra_moors": {
+    "duration": 122.56,
+    "file": "Sound/Vo/bard/Merthierry/Battle of Glenumbra Moors.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_merthierry_ithguleoir": {
+    "duration": 84.73,
+    "file": "Sound/Vo/bard/Merthierry/Ithguleoir.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_merthierry_ode_to_queen_ayrenn": {
+    "duration": 117.78,
+    "file": "Sound/Vo/bard/Merthierry/Ode to Queen Ayrenn.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_merthierry_over_the_seas": {
+    "duration": 119.59,
+    "file": "Sound/Vo/bard/Merthierry/Over the Seas.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_armiger_marching_song": {
+    "duration": 118.69,
+    "file": "Sound/Vo/bard/nelos/Armiger Marching Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_brave_little_scrib_song": {
+    "duration": 114.93,
+    "file": "Sound/Vo/bard/nelos/Brave Little Scrib Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_red_mountain_drinking_song": {
+    "duration": 105.67,
+    "file": "Sound/Vo/bard/nelos/Red Mountain Drinking Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_six_are_the_walking_ways": {
+    "duration": 148.24,
+    "file": "Sound/Vo/bard/nelos/Six are the Walking Ways.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_song_of_the_word": {
+    "duration": 108.74,
+    "file": "Sound/Vo/bard/nelos/Song of the Word.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_nelos_the_cliff_strider_song": {
+    "duration": 144.36,
+    "file": "Sound/Vo/bard/nelos/The Cliff-Strider Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_1": {
+    "duration": 34.82,
+    "file": "Sound/Vo/bard/poetdf/1.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_2": {
+    "duration": 51.12,
+    "file": "Sound/Vo/bard/poetdf/2.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_3": {
+    "duration": 42.58,
+    "file": "Sound/Vo/bard/poetdf/3.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_4": {
+    "duration": 19.44,
+    "file": "Sound/Vo/bard/poetdf/4.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_5": {
+    "duration": 90.23,
+    "file": "Sound/Vo/bard/poetdf/5.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_poetdf_6": {
+    "duration": 233.25,
+    "file": "Sound/Vo/bard/poetdf/6.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_from_dread_daedra_save_us": {
+    "duration": 128.62,
+    "file": "Sound/Vo/bard/From Dread Daedra Save Us.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_red_diamond": {
+    "duration": 97.7,
+    "file": "Sound/Vo/bard/Red Diamond.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_stagger_sway": {
+    "duration": 91.81,
+    "file": "Sound/Vo/bard/Stagger Sway.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_the_ebonheart_pact": {
+    "duration": 116.92,
+    "file": "Sound/Vo/bard/The Ebonheart Pact.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_the_planemeld": {
+    "duration": 124.09,
+    "file": "Sound/Vo/bard/The Planemeld.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_shared_warrior_goddess": {
+    "duration": 80.12,
+    "file": "Sound/Vo/bard/Warrior Goddess.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_sold_a_threnody_to_lost_love_m": {
+    "duration": 150.94,
+    "file": "Sound/Vo/bard/sold/A Threnody to Lost Love (M).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_sold_frelytte_and_pular_a_love_song_m": {
+    "duration": 170.22,
+    "file": "Sound/Vo/bard/sold/Frelytte and Pular A Love Song (M).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_sold_nord_war_song_m": {
+    "duration": 134.48,
+    "file": "Sound/Vo/bard/sold/Nord War Song (M).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_sold_old_nord_drinking_song_m": {
+    "duration": 118.18,
+    "file": "Sound/Vo/bard/sold/Old Nord Drinking Song (M).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_sold_the_pale_man_m": {
+    "duration": 158.28,
+    "file": "Sound/Vo/bard/sold/The Pale Man (M).mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_tappius_across_the_niben_bar": {
+    "duration": 137.22,
+    "file": "Sound/Vo/bard/Tappius/Across the Niben Bar.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_tappius_imperial_deception_song": {
+    "duration": 112.52,
+    "file": "Sound/Vo/bard/Tappius/Imperial Deception Song.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_tappius_on_topal_bay": {
+    "duration": 170.37,
+    "file": "Sound/Vo/bard/Tappius/On Topal Bay.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  },
+  "bard_tappius_the_liberation_of_leyawiin": {
+    "duration": 167.03,
+    "file": "Sound/Vo/bard/Tappius/The Liberation of Leyawiin.mp3",
+    "playback": "say",
+    "source": "bards-of-bardenfell"
+  }
+}

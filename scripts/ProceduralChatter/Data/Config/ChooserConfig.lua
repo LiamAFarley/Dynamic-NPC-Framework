@@ -1,0 +1,26 @@
+
+
+return {
+    ENTRY_MIN_SECONDS = 0.3,
+    ENTRY_SPREAD_SECONDS = 2.7,
+
+    SWEEP_SECONDS = 10,
+
+    CELL_RECHECK_SECONDS = 1,
+    ROSTER_LOG_SECONDS = 60,
+
+
+    LOOP_DECISIONS = 3,
+    LOOP_SECONDS = 2,
+
+
+    RECENT_HOURS = 2,
+    RECENT_FLOOR = 0.1,
+
+
+    POSE_BONUS = 1.3,
+    TAG_BONUS = 1.8,
+
+
+    POLICY = "urges",
+}

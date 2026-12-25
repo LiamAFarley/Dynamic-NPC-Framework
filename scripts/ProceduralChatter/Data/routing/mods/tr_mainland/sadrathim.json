@@ -1,0 +1,14 @@
+{
+  "buildings": {
+    "Sadrathim, Chapel of Stendarr": {"exits": [
+        {"position": [6819.06, 1122.27, 12392.23]},
+        {"position": [6208, 1376.09, 12392.23]}
+    ]},
+    "Sadrathim, Guard Tower": {"exits": [
+        {"position": [4096, 3904, 15168]}
+    ]},
+    "Sadrathim, Sadras Manor": {"exits": [
+        {"position": [4160, 4032, 15296]}
+    ]}
+  }
+}

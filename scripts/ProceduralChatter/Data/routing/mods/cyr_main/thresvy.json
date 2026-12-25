@@ -1,0 +1,11 @@
+{
+  "buildings": {
+    "Thresvy, Lacorius Estate: Distillery": {"exits": [
+        {"position": [4544, 6120, 14817.74]}
+    ]},
+    "Thresvy, Lacorius Estate: Manor": {"exits": [
+        {"position": [3904, 3735.49, 15969.69]},
+        {"position": [3136, 4201.68, 15969.69]}
+    ]}
+  }
+}

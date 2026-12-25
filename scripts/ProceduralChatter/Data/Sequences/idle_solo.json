@@ -1,0 +1,1104 @@
+{
+  "idle_scratch_head": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Scratch the back of the head with one hand. One of 3 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            },
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_head_0",
+        "mask": 15,
+        "timeout": 9,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_head_1",
+        "mask": 15,
+        "timeout": 9,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v7",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_head_7",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_scratch_arm": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Scratch a forearm, then let the arms hang. One of 3 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            },
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_arm_0",
+        "mask": 15,
+        "timeout": 9,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_arm_2",
+        "mask": 15,
+        "timeout": 8,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_scratch_arm_3",
+        "mask": 15,
+        "timeout": 8,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_over_shoulder": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Glance over a shoulder, then face forward again. One of 5 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v3"
+            },
+            {
+              "weight": 1,
+              "next": "v4"
+            },
+            {
+              "weight": 1,
+              "next": "v5"
+            },
+            {
+              "weight": 1,
+              "next": "v6"
+            },
+            {
+              "weight": 1,
+              "next": "v7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_over_shoulder_3",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v4",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_over_shoulder_4",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v5",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_over_shoulder_5",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v6",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_over_shoulder_6",
+        "mask": 15,
+        "timeout": 12,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v7",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_over_shoulder_7",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_rub_neck": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Rub the back of the neck tiredly. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v4",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_rub_neck_4",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_stroke_chin": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Stroke the chin thoughtfully and nod. One of 3 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            },
+            {
+              "weight": 1,
+              "next": "v5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_stroke_chin_2",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_stroke_chin_3",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v5",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_stroke_chin_5",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_bored_sigh": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Sigh, shrug and look down, bored. One of 3 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_bored_sigh_1",
+        "mask": 15,
+        "timeout": 12,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_bored_sigh_2",
+        "mask": 15,
+        "timeout": 7,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_bored_sigh_3",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_cough": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Cough into a fist. One of 2 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_cough_1",
+        "mask": 15,
+        "timeout": 9,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_cough_3",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_cold_hands": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Blow into cupped hands and rub them together. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_cold_hands_0",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_yawn": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Yawn and cover the mouth with one hand. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_yawn_0",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_noble_cuffs": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Adjust the cuffs of both sleeves. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_noble_cuffs_3",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_noble_nails": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Look over the fingernails of one hand. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_noble_nails_3",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_noble_ring": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Hold a hand out and admire a ring. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_noble_ring_0",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_beggar_shiver": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Hunch, shiver and hug the arms against the cold. One of 1 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_shiver_2",
+        "mask": 15,
+        "timeout": 12,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_beggar_plead": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Hunch and hold out a cupped hand, pleading. One of 5 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            },
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            },
+            {
+              "weight": 1,
+              "next": "v4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_plead_0",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_plead_1",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_plead_2",
+        "mask": 15,
+        "timeout": 12,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_plead_3",
+        "mask": 15,
+        "timeout": 12,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v4",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_beggar_plead_4",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_guard_scan": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Scan the area, turning the upper body left and right. One of 5 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            },
+            {
+              "weight": 1,
+              "next": "v4"
+            },
+            {
+              "weight": 1,
+              "next": "v5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_scan_1",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_scan_2",
+        "mask": 15,
+        "timeout": 14,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_scan_3",
+        "mask": 15,
+        "timeout": 13,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v4",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_scan_4",
+        "mask": 15,
+        "timeout": 14,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v5",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_scan_5",
+        "mask": 15,
+        "timeout": 14,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "idle_guard_shade_eyes": {
+    "schemaVersion": 1,
+    "filler": true,
+    "posture": "stand",
+    "description": "Shade the eyes with one hand and peer into the distance. One of 5 variants at random (xpc_idle_pool).",
+    "roles": {
+      "actor": {
+        "required": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "cancel",
+      "onParticipantMissing": "cancel"
+    },
+    "steps": [
+      {
+        "id": "pick",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            {
+              "weight": 1,
+              "next": "v0"
+            },
+            {
+              "weight": 1,
+              "next": "v1"
+            },
+            {
+              "weight": 1,
+              "next": "v2"
+            },
+            {
+              "weight": 1,
+              "next": "v3"
+            },
+            {
+              "weight": 1,
+              "next": "v4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "v0",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_shade_eyes_0",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v1",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_shade_eyes_1",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v2",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_shade_eyes_2",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v3",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_shade_eyes_3",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "v4",
+        "role": "actor",
+        "action": "animate",
+        "animation": "pcidle_guard_shade_eyes_4",
+        "mask": 15,
+        "timeout": 11,
+        "onFailure": "skip",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_bottom	90	39.778,-7.556,97	-90						Updated from 2026-05-26 BMG bottom-bunk print for the generic yaw-90 family; the export's normalization row was secondary evidence only.	balmora	Balmora
+ab_furn_demidbedbunk03	meshes/oaab/u/de_rm_bed_b03.nif	ab_furn_demidbedbunk03	sleep_top	90	19.778,-7.556,180	-90						Updated from 2026-05-26 BMG top-bunk print for the generic yaw-90 family; top/bottom separation remains a bunk slot property, not global sleep animation normalization.	balmora	Balmora
+active_de_p_bed_10	meshes/f/active_de_bed_10.nif	active_de_p_bed_10	sleep_main	0	17.778,0.444,13	-90						Balmora/Rithleen active_de_p_bed_10 yaw-0 print from 2026-06-08; promoted as a scoped variant because object-owned sleep-surface hits are still weak, so broad global reuse is unsafe.	balmora	Balmora
+active_de_p_bed_10	meshes/f/active_de_bed_10.nif	active_de_p_bed_10	sleep_main	180	2.778,0.444,14	-90						Balmora/Dura gra-Bol active_de_p_bed_10 yaw-180 current print; scoped variant only, not a global safety override.	balmora	Balmora
+active_de_p_bed_28	meshes/f/active_de_bed_28.nif	active_de_p_bed_28	sleep_main	180	4.778,2.444,-5	90						Balmora/Nine Toes hammock yaw-180 current print; scoped variant only, no global hammock safety override.	balmora	Balmora
+
+# 2026-06-09 RC 3.5.1 calibration promotions
+active_de_p_bed_15	meshes/f/active_de_bed_15.nif	active_de_p_bed_15	sleep_b	270	-0.222,82.556,10	90						Repeated Itan/Dralcea double-bed slot B correction; stand-exit warnings ignored for offset promotion	balmora	Balmora
+active_de_p_bed_15	meshes/f/active_de_bed_15.nif	active_de_p_bed_15	sleep_a	270	-0.222,-77.556,5	90						Repeated Itan/Dralcea double-bed slot A correction; stand-exit warnings ignored for offset promotion	balmora	Balmora
+active_de_p_bed_15	meshes/f/active_de_bed_15.nif	active_de_p_bed_15	sleep_b	180	-20.222,87.556,5	90						Repeated Rarayn double-bed slot B correction; stand-exit warnings ignored for offset promotion	balmora	Balmora
+active_de_p_bed_15	meshes/f/active_de_bed_15.nif	active_de_p_bed_15	sleep_a	180	-0.222,-77.556,5	90						Repeated Rarayn double-bed slot A correction; stand-exit warnings ignored for offset promotion	balmora	Balmora
+active_de_pr_bed_27	meshes/f/active_de_bed_27.nif	active_de_pr_bed_27	sleep_b	270	5,90,8.444	90						Vori private double-bed slot B correction	balmora	Balmora
+active_de_pr_bed_27	meshes/f/active_de_bed_27.nif	active_de_pr_bed_27	sleep_a	270	5,-95,8.444	90						Vori private double-bed slot A correction	balmora	Balmora
+active_de_p_bed_05	meshes/f/active_de_bed_05.nif	active_de_p_bed_05	sleep_b	0	-9.578,86.788,9.308	90						Guild of Mages double-bed yaw0 slot B correction	balmora	Balmora
+active_de_p_bed_05	meshes/f/active_de_bed_05.nif	active_de_p_bed_05	sleep_a	0	-4.578,-86.788,11.308	90						Guild of Mages double-bed yaw0 slot A correction	balmora	Balmora
+active_de_p_bed_11	meshes/f/active_de_bed_11.nif	active_de_p_bed_11	sleep_main	90	10,2,11	-90						Hecerinde single-bed yaw90 correction; no-safe-exit ignored for offset promotion	balmora	Balmora
+active_de_p_bed_10	meshes/f/active_de_bed_10.nif	active_de_p_bed_10	sleep_main	270	7.778,0.444,9	-90						Guild of Fighters bed_10 yaw270 correction	balmora	Balmora
+active_de_p_bed_10	meshes/f/active_de_bed_10.nif	active_de_p_bed_10	sleep_main	90	12.778,0.444,12	-90						Guild of Mages private quarters bed_10 yaw90 correction	balmora	Balmora
+active_de_p_bed_04	meshes/f/active_de_bed_04.nif	active_de_p_bed_04	sleep_main	270	-0.222,2.444,10	-90						Guild of Mages bed_04 yaw270 correction; selected latest stable Z	balmora	Balmora
+active_de_p_bed_04	meshes/f/active_de_bed_04.nif	active_de_p_bed_04	sleep_main	0	9.778,2.444,8	-90						Guild of Mages bed_04 yaw0 correction; ignored conflicting later high-Z prints	balmora	Balmora
+
+# 2026-06-09 3.5.1 exterior/perf follow-up promotions
+active_de_bedroll	meshes/f/active_de_bedroll.nif	active_de_bedroll_mesh	sleep_main	0	2.5,0,-55	-90				-5	5	Balmora Morag Tong bedroll yaw0 direct print; scoped to Balmora because Z differs sharply from Karthwasten/Seyda Neen rows.	balmora	Balmora

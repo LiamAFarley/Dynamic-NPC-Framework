@@ -1,0 +1,27 @@
+# Activity Options
+activity_none: "None"
+activity_eating: "Eating"
+activity_sweeping: "Sweeping"
+activity_smithing: "Smithing (Hammer)"
+activity_writing: "Writing (Quill)"
+activity_cleaning: "Cleaning (Sponge)"
+activity_alchemy: "Alchemy"
+activity_beggar: "Beggar"
+activity_cough: "Coughing"
+activity_farmer: "Farming"
+activity_fishing: "Fishing"
+activity_prayer: "Prayer"
+activity_reading: "Reading"
+activity_sitting: "Sitting Idle"
+activity_slave: "Slave Idle"
+
+# Subtitle mode options (used by select renderers)
+None: "None"
+Regular: "Regular"
+Floating: "Floating"
+Both: "Both"
+
+schedule_browser_trigger_name: "Open Schedule Browser"
+schedule_browser_trigger_description: "Search NPCs and view their weekly schedules."
+pose_studio_trigger_name: "Open Pose Studio"
+pose_studio_trigger_description: "Preview props and animations, capture points, and export authoring data."

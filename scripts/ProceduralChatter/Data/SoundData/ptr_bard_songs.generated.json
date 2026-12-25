@@ -1,0 +1,470 @@
+{
+  "ptr_bard_cyrodiil_eso_playlist_across_the_niben_bar": {
+    "duration": 129.54,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_Across_the_Niben_Bar.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_eso_playlist_chim_el_adabal": {
+    "duration": 97.39,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_Chim_El_Adabal.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_eso_playlist_imperial_deception_song": {
+    "duration": 112.78,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_Imperial_Deception_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_eso_playlist_liberation_of_leyawiin": {
+    "duration": 167.63,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_Liberation_of_Leyawiin.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_eso_playlist_may_disaster_turn_away": {
+    "duration": 172.65,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_May_Disaster_Turn_Away.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_eso_playlist_on_topal_bay": {
+    "duration": 168.48,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/eso/Playlist_On_Topal_Bay.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_cyrodiil_free_alessandro_piccinini_chiaccona": {
+    "duration": 104.14,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Alessandro_Piccinini_Chiaccona.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_cesare_negri_il_spagnoletto": {
+    "duration": 184.25,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Cesare_Negri_Il_Spagnoletto.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_cesare_negri_la_cortesia": {
+    "duration": 127.38,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Cesare_Negri_La_Cortesia.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_diego_pisador_pavana_muy_llana": {
+    "duration": 72.18,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Diego_Pisador_Pavana_muy_llana.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_luis_milan_pavana_la_bella_franceschina": {
+    "duration": 53.8,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Luis_Milan_Pavana_La_bella_franceschina.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_robert_ballard_entree_de_luth": {
+    "duration": 61.57,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Robert_Ballard_Entree_de_luth.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_robert_ballard_entree_de_luth_ii": {
+    "duration": 112.1,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Robert_Ballard_Entree_de_luth_II.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_tielman_susato_pavane_bittre_reue_mille_regres": {
+    "duration": 130.75,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Tielman_Susato_Pavane_Bittre_reue_Mille_Regres.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_cyrodiil_free_valderrabano_soneto_del_primer_grado": {
+    "duration": 60.23,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/cyrodiil/free/Valderrabano_Soneto_del_primer_grado.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_generic_eso_from_dread_daedra_save_us_female": {
+    "duration": 128.38,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/From_Dread_Daedra_Save_Us_Female.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_from_dread_daedra_save_us_female_malukah": {
+    "duration": 128.38,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/From_Dread_Daedra_Save_Us_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_from_dread_daedra_save_us_lute": {
+    "duration": 173.55,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/From_Dread_Daedra_Save_Us_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_from_dread_daedra_save_us_male": {
+    "duration": 128.38,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/From_Dread_Daedra_Save_Us_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_playlist_stagger_and_sway": {
+    "duration": 89.91,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Playlist_Stagger_and_Sway.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_playlist_the_coldharbour_compact": {
+    "duration": 126.59,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Playlist_The_Coldharbour_Compact.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_playlist_the_plane_meld": {
+    "duration": 123.0,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Playlist_The_Plane_Meld.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_red_diamond_lute": {
+    "duration": 64.27,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Red_Diamond_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_red_diamond_male": {
+    "duration": 97.29,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Red_Diamond_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_sway_as_we_kiss_female": {
+    "duration": 91.88,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Sway_as_We_Kiss_Female.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_sway_as_we_kiss_female_malukah": {
+    "duration": 91.88,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Sway_as_We_Kiss_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_sway_as_we_kiss_lute": {
+    "duration": 87.92,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Sway_as_We_Kiss_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_sway_as_we_kiss_male": {
+    "duration": 91.88,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/Sway_as_We_Kiss_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_the_planemeld_lute": {
+    "duration": 117.97,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/The_Planemeld_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_generic_eso_the_planemeld_male": {
+    "duration": 124.18,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/generic/eso/The_Planemeld_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_armiger_marching_song": {
+    "duration": 118.02,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Armiger_Marching_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_brave_little_scrib_song": {
+    "duration": 117.26,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Brave_Little_Scrib_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_house_telvanni_song": {
+    "duration": 154.58,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_House_Telvanni_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_red_mountain_drinking_song": {
+    "duration": 104.39,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Red_Mountain_Drinking_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_six_are_the_walking_ways": {
+    "duration": 148.58,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Six_Are_the_Walking_Ways.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_song_of_fate": {
+    "duration": 136.73,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Song_of_Fate.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_song_of_the_word": {
+    "duration": 110.81,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_Song_of_the_Word.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_the_cliff_strider_song": {
+    "duration": 144.74,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_The_Cliff_Strider_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_the_spotted_towers": {
+    "duration": 188.42,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_The_Spotted_Towers.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_playlist_the_waiting_door": {
+    "duration": 176.16,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/Playlist_The_Waiting_Door.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_the_ebonheart_pact_female": {
+    "duration": 116.22,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/The_Ebonheart_Pact_Female.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_the_ebonheart_pact_female_malukah": {
+    "duration": 116.22,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/The_Ebonheart_Pact_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_eso_the_ebonheart_pact_male": {
+    "duration": 116.22,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/eso/The_Ebonheart_Pact_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_morrowind_free_elias_mertel_praeludium_ccvii": {
+    "duration": 111.42,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/free/Elias_Mertel_Praeludium_CCVII.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xli": {
+    "duration": 51.8,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/free/Francesco_da_Milano_Ricercar_XLI.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_morrowind_free_francesco_da_milano_ricercar_xxxi": {
+    "duration": 52.24,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/morrowind/free/Francesco_da_Milano_Ricercar_XXXI.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_skyrim_eso_mourning_the_dead_female_malukah": {
+    "duration": 85.15,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Mourning_the_Dead_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_mourning_the_dead_lute": {
+    "duration": 85.42,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Mourning_the_Dead_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_mourning_the_dead_male": {
+    "duration": 85.15,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Mourning_the_Dead_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_ode_to_the_queen_female_malukah": {
+    "duration": 117.94,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Ode_to_the_Queen_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_ode_to_the_queen_lute": {
+    "duration": 132.97,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Ode_to_the_Queen_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_over_the_seas_and_far_away_female_malukah": {
+    "duration": 119.62,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Over_the_Seas_and_Far_Away_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_over_the_seas_and_far_away_lute": {
+    "duration": 144.27,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Over_the_Seas_and_Far_Away_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_a_threnody_to_lost_love": {
+    "duration": 153.74,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_A_Threnody_to_Lost_Love.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_battle_of_glenumbra_moors": {
+    "duration": 124.32,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Battle_of_Glenumbra_Moors.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_frelytte_and_pular": {
+    "duration": 169.39,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Frelytte_and_Pular.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_hail_to_ancient_spirits": {
+    "duration": 133.56,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Hail_to_Ancient_Spirits.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_hymn_to_kyne": {
+    "duration": 81.42,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Hymn_to_Kyne.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_ithguleoir": {
+    "duration": 85.3,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Ithguleoir.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_nord_war_song": {
+    "duration": 134.82,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Nord_War_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_ode_to_queen_ayrenn": {
+    "duration": 115.74,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Ode_to_Queen_Ayrenn.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_old_nord_drinking_song": {
+    "duration": 117.51,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Old_Nord_Drinking_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_over_the_seas": {
+    "duration": 119.46,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Over_the_Seas.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_reach_hunting_hymn": {
+    "duration": 127.96,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Reach_Hunting_Hymn.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_reach_witch_chant": {
+    "duration": 161.53,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Reach_Witch_Chant.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_red_eagles_song": {
+    "duration": 196.69,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Red_Eagles_Song.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_the_pale_man_comes": {
+    "duration": 157.32,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_The_Pale_Man_Comes.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_playlist_three_hearts_as_one": {
+    "duration": 115.7,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Playlist_Three_Hearts_As_One.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_three_hearts_as_one": {
+    "duration": 146.65,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Three_Hearts_as_One.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_to_freedom_high_rock_female_malukah": {
+    "duration": 122.81,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/To_Freedom_High_Rock_Female_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_to_freedom_high_rock_lute": {
+    "duration": 133.12,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/To_Freedom_High_Rock_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_to_freedom_high_rock_male": {
+    "duration": 122.75,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/To_Freedom_High_Rock_Male.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_warrior_goddess_female": {
+    "duration": 79.88,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Warrior_Goddess_Female.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_warrior_goddess_lute": {
+    "duration": 85.08,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Warrior_Goddess_Lute.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_eso_warrior_goddess_malukah": {
+    "duration": 79.87,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/eso/Warrior_Goddess_Malukah.mp3",
+    "playback": "say",
+    "source": "eso-reference"
+  },
+  "ptr_bard_skyrim_free_anonymous_est_ce_mars": {
+    "duration": 85.64,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/free/Anonymous_Est-ce_Mars.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_skyrim_free_hans_judenkunig_paduana_alla_venetiana": {
+    "duration": 113.44,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/free/Hans_Judenkunig_Paduana_alla_Venetiana.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  },
+  "ptr_bard_skyrim_free_john_sturt_ballet": {
+    "duration": 69.55,
+    "file": "Sound/Vo/ProceduralChatter/BardSongs/skyrim/free/John_Sturt_Ballet.mp3",
+    "playback": "say",
+    "source": "cc-by-3.0"
+  }
+}

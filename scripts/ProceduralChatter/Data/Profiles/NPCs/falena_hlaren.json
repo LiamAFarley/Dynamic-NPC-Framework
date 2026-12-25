@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "falena hlaren": {
+      "displayName": "Falena Hlaren",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (dftelv song folder, ported to bard_song_dftelv): performs in Sadrith Mora, Fara's Hole in the Wall 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Sadrith Mora, Fara's Hole in the Wall",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall",
+              "tag": "Performance",
+              "routine": "bard_song_dftelv",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            },
+            "2-5": {
+              "cell": "Sadrith Mora, Fara's Hole in the Wall"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Sadrith Mora, Fara's Hole in the Wall": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_747741efd1e88a87": {
+      "displayName": "Narsis, Brewers and Fishmongers Hall",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, brewers and fishmongers hall"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

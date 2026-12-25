@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Ald Marak, Kogotel": {"exits": [
+        {"position": [4000, 3392, 13056]}
+    ]},
+    "Ald Marak, Northern Guard Tower": {"exits": [
+        {"position": [4032, 3488, 14576]}
+    ]},
+    "Ald Marak, Southern Guard Tower": {"exits": [
+        {"position": [4032, 3488, 14576]}
+    ]}
+  }
+}

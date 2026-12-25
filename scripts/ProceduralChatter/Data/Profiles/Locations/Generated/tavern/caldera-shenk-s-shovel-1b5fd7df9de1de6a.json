@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_1b5fd7df9de1de6a": {
+      "displayName": "Caldera, Shenk's Shovel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "caldera, shenk's shovel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

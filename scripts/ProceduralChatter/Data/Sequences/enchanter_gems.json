@@ -1,0 +1,144 @@
+{
+  "soul_gem_float": {
+    "schemaVersion": 1,
+    "tags": ["enchanting"],
+    "posture": "both",
+    "description": "Float a soul gem above the palm, standing or seated (Daily Chores gemfloat_dc at speed 0.8, two extra loops, about 59 s). A mysticism flare and sound mark the start and the end, and 40 % of loops flare in the middle.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "gem_petty": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_soulgem_petty.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "gem_lesser": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_soulgem_lesser.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "gem_common": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_soulgem_common.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "gem_grand": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_soulgem_grand.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_gem",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": [
+            { "weight": 1, "next": "float_petty" },
+            { "weight": 1, "next": "float_lesser" },
+            { "weight": 1, "next": "float_common" },
+            { "weight": 1, "next": "float_grand" }
+          ]
+        }
+      },
+      {
+        "id": "float_petty",
+        "role": "worker",
+        "action": "animate",
+        "animation": "gemfloat_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.44, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 1.5, "action": "prop.attach", "ref": "gem_petty" },
+          { "at": 10.25, "every": 17.5, "chance": 40, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 57.19, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "float_lesser",
+        "role": "worker",
+        "action": "animate",
+        "animation": "gemfloat_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.44, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 1.5, "action": "prop.attach", "ref": "gem_lesser" },
+          { "at": 10.25, "every": 17.5, "chance": 40, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 57.19, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "float_common",
+        "role": "worker",
+        "action": "animate",
+        "animation": "gemfloat_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "next": "done",
+        "cues": [
+          { "at": 1.44, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 1.5, "action": "prop.attach", "ref": "gem_common" },
+          { "at": 10.25, "every": 17.5, "chance": 40, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 57.19, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "float_grand",
+        "role": "worker",
+        "action": "animate",
+        "animation": "gemfloat_dc",
+        "loops": 2,
+        "mask": 14,
+        "speed": 0.8,
+        "forceLoop": true,
+        "timeout": 75,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 1.44, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 1.5, "action": "prop.attach", "ref": "gem_grand" },
+          { "at": 10.25, "every": 17.5, "chance": 40, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } },
+          { "at": 57.19, "action": "vfx", "static": "VFX_MysticismCast", "particle": "vfx_myst_flare01.tga", "file": "sound/fx/magic/mystc.wav", "options": { "volume": 0.8 } }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

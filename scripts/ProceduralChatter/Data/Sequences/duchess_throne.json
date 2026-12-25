@@ -1,0 +1,29 @@
+{
+  "duchess_throne": {
+    "schemaVersion": 1,
+    "posture": "both",
+    "description": "Duchess Jandacia holds court: sits the Great Hall throne (claimed by ordinary sitting through the segment's seatPool) until the schedule block ends.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "hold_court",
+        "role": "subject",
+        "action": "wait",
+        "seconds": 60,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90
+      }
+    ]
+  }
+}

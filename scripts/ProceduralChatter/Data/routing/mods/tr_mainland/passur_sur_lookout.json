@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Passur-Sur Lookout": {"exits": [
+        {"position": [4096, 3904, 15744]}
+    ]}
+  }
+}

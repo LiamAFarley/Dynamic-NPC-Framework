@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "nelos onmar": {
+      "displayName": "Nelos Onmar",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (nelos song folder, ported to bard_song_nelos): performs in Pelagiad, Halfway Tavern 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Pelagiad, Halfway Tavern",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Pelagiad, Halfway Tavern",
+              "tag": "Performance",
+              "routine": "bard_song_nelos",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Pelagiad, Halfway Tavern"
+            },
+            "2-5": {
+              "cell": "Pelagiad, Halfway Tavern"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Pelagiad, Halfway Tavern": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

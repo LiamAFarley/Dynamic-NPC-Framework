@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_04e6add2adf4ddff": {
+      "displayName": "Roa Dyr, Lodge",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "roa dyr, lodge"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

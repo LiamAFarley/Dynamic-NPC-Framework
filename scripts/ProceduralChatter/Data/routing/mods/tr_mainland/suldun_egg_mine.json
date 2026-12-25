@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Suldun Egg Mine": {"exits": [
+        {"position": [3783.15, 4203.54, 15083.65]}
+    ]}
+  }
+}

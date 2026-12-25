@@ -1,0 +1,7 @@
+{
+  "buildings": {
+    "Iddunea Lookout": {"exits": [
+        {"position": [4736, 4672, 15680]}
+    ]}
+  }
+}

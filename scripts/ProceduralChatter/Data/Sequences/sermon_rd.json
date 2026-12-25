@@ -1,0 +1,134 @@
+{
+  "sermon_rd": {
+    "warmup": { "minutes": 15 },
+    "teardown": "quick",
+    "audience": {"layout": "nave", "capacity": 8, "roles": ["attendee"], "attendeeRole": "attendee", "open": true},
+    "schemaVersion": 1,
+    "description": "Tribunal sermon (sermons-and-preachers audio set RD). One sermon per cycle run; routinePolicy re-arms until the block ends. First venue: Ald-ruhn, Temple.",
+    "roles": {
+      "preacher": {
+        "required": true
+      }
+    },
+    "targets": {
+      "pulpit": {
+        "selector": {
+          "type": [
+            "Static",
+            "Activator",
+            "Miscellaneous"
+          ],
+          "tag": [
+            "pulpit"
+          ],
+          "maxDistance": 6000
+        },
+        "reserve": true,
+        "slots": {
+          "approach": {
+            "offset": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "posture": "stand"
+          },
+          "pose": {
+            "offset": {
+              "x": 0,
+              "y": 44,
+              "z": 0
+            },
+            "yawFromObject": true,
+            "posture": "stand",
+            "lerpSeconds": 0.6
+          }
+        }
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "dropParticipant"
+    },
+    "steps": [
+      {
+        "id": "book_up",
+        "role": "preacher",
+        "action": "prop.equip",
+        "recordId": "am_book",
+        "timeout": 10,
+        "onFailure": "skip"
+      },
+      {
+        "id": "go_pulpit",
+        "role": "preacher",
+        "action": "moveTo",
+        "target": "pulpit.approach",
+        "timeout": 90,
+        "onFailure": "skip"
+      },
+      {
+        "id": "stand",
+        "role": "preacher",
+        "action": "pose",
+        "target": "pulpit.pose",
+        "posture": "stand",
+        "timeout": 12,
+        "onFailure": "skip"
+      },
+      {
+        "id": "sermon",
+        "action": "parallel",
+        "role": "preacher",
+        "completion": "all",
+        "timeout": 300,
+        "focusRadius": 2000,
+        "steps": [
+          {
+            "id": "preach",
+            "action": "speak",
+            "snippet": "sermon_rd",
+            "chunk": "Sermons",
+            "pick": "cycle"
+          },
+          {
+            "id": "reading",
+            "action": "animate",
+            "animation": "sdppreachbooktalk",
+            "loops": 999,
+            "mask": 14,
+            "durationFrom": "line",
+            "timeout": 300
+          }
+        ],
+        "reaction": {
+          "kind": "sermon_amen",
+          "anim": "spec3",
+          "mask": 14,
+          "duration": 1.5,
+          "zWeight": 4.0,
+          "zBand": 160,
+          "excludeService": true,
+          "listenerActivity": {
+            "animation": "sdpaudiencesitnod",
+            "mask": 14,
+            "loops": 3,
+            "duration": 3.0
+          },
+          "lines": {
+            "snippet": "Sermon_Responses_Tribunal",
+            "chunk": "Responses",
+            "cooldown": "session"
+          },
+          "speakerResponse": {
+            "snippet": "Sermon_Closing_Tribunal",
+            "chunk": "Closings",
+            "delay": 0.6
+          }
+        }
+      }
+    ]
+  }
+}

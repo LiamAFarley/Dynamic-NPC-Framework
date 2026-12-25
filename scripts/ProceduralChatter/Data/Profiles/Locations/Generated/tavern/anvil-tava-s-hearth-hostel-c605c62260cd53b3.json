@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_c605c62260cd53b3": {
+      "displayName": "Anvil, Tava's Hearth Hostel",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "PC_m1_Atke-Lo",
+      "match": {
+        "cells": [
+          "anvil, tava's hearth hostel"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

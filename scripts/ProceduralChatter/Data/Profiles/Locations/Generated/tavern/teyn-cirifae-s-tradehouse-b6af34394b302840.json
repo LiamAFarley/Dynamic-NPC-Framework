@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b6af34394b302840": {
+      "displayName": "Teyn, Cirifae's Tradehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "teyn, cirifae's tradehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

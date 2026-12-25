@@ -1,0 +1,4226 @@
+{
+  "npcs": {
+    "tr_m1_arrell": {
+      "displayName": "Arrell",
+      "description": "Commission scribe. Writes at his desk morning and afternoon.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Imperial Commission",
+      "originCell": "Firewatch, Ember Keep: Imperial Commission",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa263f",
+                "recordId": [
+                  "t_com_furn_bed_04"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa266b",
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-23": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Imperial Commission": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "position": [
+            4733.4,
+            3177.6,
+            15444.6
+          ],
+          "yaw": 5.433,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "11-13",
+                "16-23"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "11-13",
+                "16-23"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "11-13",
+                "16-23"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_oderius_blonia": {
+      "displayName": "Oderius Blonia",
+      "description": "Sole guard of the Imperial Commission. Posted 8-2 with Zan'kir covering the post 2-8 while Oderius is off duty in the barracks and sleeps in a bunk.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Imperial Commission",
+      "originCell": "Firewatch, Ember Keep: Imperial Commission",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false,
+              "allowGuard": true
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "inspect_weapon",
+                  "polish_helm",
+                  "drink_tankard",
+                  "eating_snack",
+                  "eat_soup",
+                  "read_book"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formIds": [
+                  "TR_Mainland.esm:0xa7a06",
+                  "TR_Mainland.esm:0xa7a07",
+                  "TR_Mainland.esm:0xa7a4b",
+                  "TR_Mainland.esm:0xa7b25"
+                ],
+                "recordId": [
+                  "active_com_bunk_01"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "4-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "2-4": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Off duty",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "4-8": {
+              "cell": "Firewatch, Ember Keep: Guard Barracks",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "4:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "8-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "8:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-2": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Post",
+              "segments": [
+                {
+                  "at": "0:15",
+                  "do": {
+                    "free": true
+                  },
+                  "where": {
+                    "position": {
+                      "x": 4704.0,
+                      "y": 3136.0,
+                      "z": 15196.0
+                    },
+                    "yaw": 0.0
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Imperial Commission": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "position": [
+            4704.0,
+            3136.0,
+            15196.0
+          ],
+          "yaw": 0.0,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Guard Barracks": [
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "2-4"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ],
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "study_with_note",
+                "consult_note",
+                "drink_goblet",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "seal_letter",
+                "inspect_helm",
+                "gear_care",
+                "write_notes",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes",
+                "write_letter",
+                "polish_helm",
+                "drink_tankard",
+                "eating_snack",
+                "eat_soup",
+                "read_book"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-2"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_tappemius_vullius": {
+      "displayName": "Tappemius Vullius",
+      "description": "Commission scribe. Writes at his desk from nine, with a later afternoon stint than Arrell.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Imperial Commission",
+      "originCell": "Firewatch, Ember Keep: Imperial Commission",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa263f",
+                "recordId": [
+                  "t_com_furn_bed_04"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa2633",
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:15-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-18": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Records",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "18-23:15": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:15-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Imperial Commission": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "position": [
+            4528.1,
+            3673.0,
+            15444.0
+          ],
+          "yaw": 3.762,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "12-14",
+                "18-23:15"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "12-14",
+                "18-23:15"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "12-14",
+                "18-23:15"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_urelan daranith": {
+      "displayName": "Urelan Daranith",
+      "description": "Commission barrister. Drafts petitions at his desk in the morning and afternoon.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Imperial Commission",
+      "originCell": "Firewatch, Ember Keep: Imperial Commission",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa2676",
+                "recordId": [
+                  "t_com_furn_bed_02"
+                ]
+              }
+            },
+            "ek_desk": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa2630",
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:30-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-11": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "11-14": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "14-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Petitions",
+              "segments": [
+                {
+                  "at": "14:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_desk"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:30": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:30-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:30",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Imperial Commission": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "position": [
+            4691.9,
+            3475.7,
+            15192.0
+          ],
+          "yaw": 6.109,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "11-14",
+                "17-23:30"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "11-14",
+                "17-23:30"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "11-14",
+                "17-23:30"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tr_m1_willam_rilard": {
+      "displayName": "Willam Rilard",
+      "description": "Imperial magistrate. Sits the Commission bench to hear petitions in the morning and takes notes at the bench in the afternoon.",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Imperial Commission",
+      "originCell": "Firewatch, Ember Keep: Imperial Commission",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": false
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "note_taking",
+                  "consult_note",
+                  "read_book",
+                  "write_notes",
+                  "write_letter",
+                  "seal_letter",
+                  "study_with_note",
+                  "drink_goblet"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "ek_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa2672",
+                "recordId": [
+                  "t_com_furn_bed_02"
+                ]
+              }
+            },
+            "ek_bench": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa26ce",
+                "recordId": [
+                  "t_imp_furnr_bench_02"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "23:45-8"
+            ]
+          },
+          "systems": {
+            "sleep": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "8-9": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Morning",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "9-12": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "9:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "12-13": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Midday",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "13-16": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Rulings",
+              "segments": [
+                {
+                  "at": "13:15",
+                  "do": {
+                    "perform": "note_taking"
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "16-17": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Hearings",
+              "segments": [
+                {
+                  "at": "16:15",
+                  "do": {
+                    "free": true
+                  },
+                  "posture": {
+                    "seatPool": "ek_bench"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-23:45": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Evening",
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23:45-24": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:45",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "0-8": {
+              "cell": "Firewatch, Ember Keep: Imperial Commission",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "0:00",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "ek_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: Imperial Commission": {
+          "cell": "Firewatch, Ember Keep: Imperial Commission",
+          "position": [
+            4956.5,
+            3471.3,
+            15192.0
+          ],
+          "yaw": 4.712,
+          "wanderPackage": {
+            "type": "static"
+          }
+        }
+      },
+      "cellEntries": {
+        "Firewatch, Ember Keep: Imperial Commission": [
+          {
+            "when": {
+              "hours": [
+                "12-13",
+                "17-23:45"
+              ]
+            },
+            "systems": {
+              "sit": {
+                "enabled": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-13",
+                "16-23:45"
+              ]
+            },
+            "systems": {
+              "activity": {
+                "enabled": true
+              }
+            },
+            "activities": {
+              "mode": "remove",
+              "remove": [
+                "drink_tankard",
+                "clean_tankard",
+                "mend_garment",
+                "sweep_and_wander",
+                "eating_snack",
+                "eat_soup",
+                "cut_bread_table",
+                "kitchen_prep_session",
+                "stir_cauldron",
+                "stir_held_pot",
+                "count_coins_at_chest",
+                "count_coins_short_at_chest",
+                "inspect_helm",
+                "gear_care",
+                "polish_helm",
+                "inspect_weapon",
+                "read_scripture",
+                "grind_mortar",
+                "pour_potion",
+                "grind_reagents",
+                "take_spell_notes"
+              ]
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "8-9",
+                "12-13",
+                "17-23:45"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": true,
+                "allowInitiate": true
+              }
+            }
+          },
+          {
+            "when": {
+              "hours": [
+                "9-12",
+                "16-17"
+              ]
+            },
+            "systems": {
+              "conversation": {
+                "enabled": true,
+                "allowWalk": false,
+                "allowInitiate": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "stir_pot_counter": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": ["kitchen"],
+    "posture": "stand",
+    "unaware": true,
+    "description": "Stirring a pot stood on a counter: the pot is put down and let go, a ladle taken out and stirred with, then ladle and pot are put away.",
+    "roles": {
+      "cook": {
+        "required": true
+      }
+    },
+    "props": {
+      "pot": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_pot.nif",
+        "bone": "PC Prop 2"
+      },
+      "ladle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "loop": true,
+        "mesh": "meshes/ProceduralChatter/pc_b_ladle.nif",
+        "bone": "PC Prop 1"
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "stand_do",
+      "role": "cook",
+      "action": "animate",
+      "lean": { "upright": true, "pieces": ["setup", { "loop": "loop", "loops": 3, "loopsMax": 7 }, "away"] },
+      "mask": 15,
+      "timeout": 34,
+      "onFailure": "abort",
+      "cues": [
+          {
+            "at": 0.7,
+            "atKey": "cue1",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "pot"
+          },
+          {
+            "at": 5.3,
+            "atKey": "cue2",
+            "piece": "setup",
+            "action": "prop.attach",
+            "ref": "ladle"
+          },
+          {
+            "at": 12.8,
+            "atKey": "cue1",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "ladle"
+          },
+          {
+            "at": 16.55,
+            "atKey": "cue2",
+            "piece": "away",
+            "action": "prop.clear",
+            "ref": "pot"
+          }
+      ],
+      "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "reach": 18.0,
+          "topMin": 34,
+          "fitTolerance": 1.1,
+          "approach": 64,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter",
+            "table"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel",
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pcstirc52"
+            },
+            {
+              "fit": 54,
+              "animation": "pcstirc54"
+            },
+            {
+              "fit": 56,
+              "animation": "pcstirc56"
+            },
+            {
+              "fit": 58,
+              "animation": "pcstirc58"
+            },
+            {
+              "fit": 60,
+              "animation": "pcstirc60"
+            },
+            {
+              "fit": 62,
+              "animation": "pcstirc62"
+            },
+            {
+              "fit": 64,
+              "animation": "pcstirc64"
+            },
+            {
+              "fit": 66,
+              "animation": "pcstirc66"
+            },
+            {
+              "fit": 68,
+              "animation": "pcstirc68"
+            },
+            {
+              "fit": 70,
+              "animation": "pcstirc70"
+            },
+            {
+              "fit": 72,
+              "animation": "pcstirc72"
+            },
+            {
+              "fit": 74,
+              "animation": "pcstirc74"
+            },
+            {
+              "fit": 76,
+              "animation": "pcstirc76"
+            },
+            {
+              "fit": 78,
+              "animation": "pcstirc78"
+            },
+            {
+              "fit": 80,
+              "animation": "pcstirc80"
+            },
+            {
+              "fit": 82,
+              "animation": "pcstirc82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_189350e18648e3e1": {
+      "displayName": "Thresvy, The Blind Watchtower",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "thresvy, the blind watchtower"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

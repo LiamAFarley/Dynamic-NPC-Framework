@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_88d816b89134dc00": {
+      "displayName": "Dragonstar East, Ildgar's Alehouse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "dragonstar east, ildgar's alehouse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

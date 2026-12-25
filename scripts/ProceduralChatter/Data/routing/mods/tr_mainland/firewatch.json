@@ -1,0 +1,35 @@
+{
+  "buildings": {
+    "Firewatch, Census and Excise Office": {"exits": [
+        {"position": [3616, 3216, 14432]}
+    ]},
+    "Firewatch, Drakelight Beacon": {"exits": [
+        {"position": [395.19, -699.22, -510.9]}
+    ]},
+    "Firewatch, Dustmoth Legion Garrison: East Tower": {"exits": [
+        {"position": [5440, 4736, 15616]}
+    ]},
+    "Firewatch, Dustmoth Legion Garrison: West Tower": {"exits": [
+        {"position": [4416, 3776, 14336]}
+    ]},
+    "Firewatch, Eastern Watchtower": {"exits": [
+        {"position": [3744, 3840, 14496]}
+    ]},
+    "Firewatch, Ember Keep: Great Hall": {"exits": [
+        {"position": [9472, 2593, 1985]}
+    ]},
+    "Firewatch, Ember Keep: Guard Barracks": {"exits": [
+        {"position": [3304, 4257, 12640]}
+    ]},
+    "Firewatch, Fort Symmachus": {"exits": [
+        {"position": [3872, 5024, 15680]}
+    ]},
+    "Firewatch, Guild of Mages": {"exits": [
+        {"position": [5530.47, 2421.78, 10840.27]}
+    ]},
+    "Firewatch, Western Watchtower": {"exits": [
+        {"position": [3829.55, 4352, 14912]},
+        {"position": [2816, 4736, 14912]}
+    ]}
+  }
+}

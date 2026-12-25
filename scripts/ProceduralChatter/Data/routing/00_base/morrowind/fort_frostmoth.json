@@ -1,0 +1,17 @@
+{
+  "buildings": {
+    "Fort Frostmoth, Armory": {"exits": [
+        {"position": [-640, 0, 0]}
+    ]},
+    "Fort Frostmoth, Curtain Wall": {"exits": [
+        {"position": [3968, 2176, 14208]},
+        {"position": [4096, 4992, 14720]},
+        {"position": [2176, 4992, 14720]},
+        {"position": [2176, 2688, 14208]},
+        {"position": [2176, 4736, 14208]}
+    ]},
+    "Fort Frostmoth, Imperial Cult Shrine": {"exits": [
+        {"position": [3200, 4096, 16000]}
+    ]}
+  }
+}

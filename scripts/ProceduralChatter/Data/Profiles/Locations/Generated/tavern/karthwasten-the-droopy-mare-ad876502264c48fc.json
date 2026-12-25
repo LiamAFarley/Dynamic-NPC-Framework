@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_ad876502264c48fc": {
+      "displayName": "Karthwasten, The Droopy Mare",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "karthwasten, the droopy mare"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

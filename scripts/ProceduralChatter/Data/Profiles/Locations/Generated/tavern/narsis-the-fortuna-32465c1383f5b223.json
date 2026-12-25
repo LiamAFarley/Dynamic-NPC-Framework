@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_32465c1383f5b223": {
+      "displayName": "Narsis, The Fortuna",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the fortuna"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

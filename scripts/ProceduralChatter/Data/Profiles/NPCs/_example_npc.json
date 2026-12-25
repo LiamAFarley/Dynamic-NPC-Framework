@@ -1,0 +1,27 @@
+{
+  "npcs": {
+    "caius cosades": {
+      "displayName": "Caius Cosades",
+      "inheritsLocationProfiles": true,
+      "entries": [
+        {
+          "when": { "periods": ["night"] },
+          "systems": {
+            "sleep": { "enabled": true, "wakeHour": 8 }
+          }
+        }
+      ],
+      "cellEntries": {
+        "Balmora, South Wall Cornerclub": [
+          {
+            "when": { "hours": ["18-22"] },
+            "activities": {
+              "mode": "replace",
+              "pool": { "eating_snack": { "id": "eating_snack", "sequenceRef": "eating_snack", "frequency": 5.0 } }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

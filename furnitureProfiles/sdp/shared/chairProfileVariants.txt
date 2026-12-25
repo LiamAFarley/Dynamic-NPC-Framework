@@ -1,0 +1,7 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	Notes	YawMinDeg	YawMaxDeg	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+furn_de_r_chair_03	meshes/vasit_furn_de_chair_03.nif	furn_de_r_chair_03	default	0	0	12	2	180	Ald-ruhn/Gnisis visible-model Redoran chair slight-negative-yaw print from repeated 2026-05-25/26 calibration; override context is valid offset evidence.	-30	-10		Ald-ruhn;Gnisis
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	270	0	12	6	165	Saint Laeca/Anvil visible-model common backed chair yaw-270 objectYaw about -131 print; scoped away from the existing -130/-123 row.	-135	-130		Saint Laeca;Anvil
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	180	0	9	9	179	Saint Laeca/Anvil visible-model common backed chair yaw-180 objectYaw about -171 print; split narrowly so it does not replace neighboring rows.	-172	-170		Saint Laeca;Anvil
+# furn_de_p_chair_02	meshes/vasit_furn_de_chair_02.nif	furn_de_p_chair_02	default	0	-25	12	4	165	Gnisis/BMG visible-model padded chair yaw-0 repeated corrected row; replaces the earlier low-Z outlier for normal placement.	-5	15		Gnisis;Balmora	retired 2026-06-08: yaw-offset 165 padded-chair family repeatedly produced visually wrong seats; replaced by 180-style rows from current calibration prints.

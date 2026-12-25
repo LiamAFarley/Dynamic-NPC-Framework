@@ -1,0 +1,2017 @@
+  {
+    "companion": "OR_Vess, KS_Julan",
+    "entries": [
+      {
+        "id": "banter_loc_balmora_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Balmora"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "Look at them. Hlaalu merchants counting coins on the Odai bridge like it's a throne.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_balmora_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "They'd sell their own mothers for a septim. Makes me sick.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_balmora_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They keep the town thriving, s'wit. Without trade you'd be eating ash yams raw.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_balmora_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least ash yams don't stab you in the back for profit.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_balmora_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_balmora_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Balmora"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "South Wall Cornerclub. Bet half the drunks in there are ex-Fighters Guild thugs.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_balmora_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And the other half are Mages Guild apprentices drowning their failed spells.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_balmora_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Mephala's web, I'd rather sleep in a kwama mine than listen to them brag.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_balmora_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You'd fit right in. You've got the loud mouth for it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_balmora_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_ald-ruhn_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Ald-ruhn"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Living inside a dead crab. Only Redorans would think that's honorable.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ald-ruhn_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It's practical. The shell protects against ash storms.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ald-ruhn_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Practical? It stinks like old fish and failure.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ald-ruhn_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "At least it's sturdy. Unlike your Ashlander tents.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ald-ruhn_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_ald-ruhn_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Ald-ruhn"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at all these Redoran strutting around. Think they're better than us Ashlanders.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ald-ruhn_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They follow a code. More than can be said for some.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ald-ruhn_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Their code is just bowing to the Temple. Same as you.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ald-ruhn_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Careful, Julan. The silt strider driver has sharp ears.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ald-ruhn_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_vivec_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Vivec"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at them. Ordinators strutting like they own the sun.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vivec_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They keep the peace. You could learn from their discipline.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vivec_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Peace? They’d crack your skull for looking wrong at a shrine.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vivec_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Respect the Temple, s’wit. We’re standing on Vivec’s grace.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vivec_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_vivec_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Vivec"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "All this water and stone. Smells like dead fish and incense.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vivec_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "That’s the Foreign Quarter. Too many outlanders for your taste?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vivec_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least the ashlands don’t lie. This place feels like a painted mask.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vivec_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It’s civilization. You might try it sometime.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vivec_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_sadrith_mora_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Sadrith Mora"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "These mushroom towers stink worse than a guar’s backside. Smells like Mephala’s own latrine.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_sadrith_mora_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It’s fungus and wizard-priests. You get used to it. I prefer it to Imperial stone.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_sadrith_mora_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least Imperial stone doesn’t make me want to gag every time I breathe.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_sadrith_mora_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The Telvanni value privacy, not sanitation. A fair trade for some.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_sadrith_mora_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_sadrith_mora_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Sadrith Mora"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at that slaver over there. No laws, no guards. Just Telvanni ‘ethics’.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_sadrith_mora_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Sadrith Mora is a free port. The Council does not meddle in commerce.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_sadrith_mora_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Free to enslave. Some freedom. Your beloved Temple turns a blind eye, too.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_sadrith_mora_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "I do not defend slavery, Julan. But change does not come by shouting at mushrooms.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_sadrith_mora_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_seyda_neen_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Seyda Neen"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "This place stinks of imperial ink and wet scribs.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_seyda_neen_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It's a border post. They process outlanders so they don't wander into a kwama nest.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_seyda_neen_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Outlanders. That's all Seyda Neen is good for. A gate to the real Morrowind.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_seyda_neen_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "A gate you walk through the same as them, Ashlander.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_seyda_neen_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_seyda_neen_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Seyda Neen"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "At least the silt strider is honest work. No imperial papers needed.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_seyda_neen_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The striders carry pilgrims to Vivec's temple. They serve the Three.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_seyda_neen_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Pilgrims. Paying their respects to false gods.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_seyda_neen_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They serve Vivec. That is enough.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_seyda_neen_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_gnisis_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Gnisis"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "This egg mine stinks of the Temple's greed.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_gnisis_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It provides work for the village. Almsivi provides.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_gnisis_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Providing chains, more like.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_gnisis_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You see everything through your bitterness.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_gnisis_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_gnisis_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Gnisis"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "The shrine here is modest but devout.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_gnisis_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Modest? It's a shack with a statue of a liar.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_gnisis_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Watch your tongue. The priest is a good man.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_gnisis_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Good man serving bad gods.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_gnisis_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_maar_gan_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Maar Gan"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "The shrine to Vivec's moon journey. Even out here, Almsivi's grace endures.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_maar_gan_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Grace? That's a pretty word for a lie carved in stone.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_maar_gan_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Watch your tongue, Ashlander. This is sacred ground.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_maar_gan_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Sacred to whom? The pilgrims shuffle through like ash-struck scribs.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_maar_gan_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_maar_gan_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Maar Gan"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "You can see the Ghostfence from here. Makes my skin crawl.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_maar_gan_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It holds back the blight. Without it, all of Vvardenfell would be ash.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_maar_gan_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Ash I can handle. It's the Temple's chains I can't stomach.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_maar_gan_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Then be grateful the fence stands, not angry it exists.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_maar_gan_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_molag_mar_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Molag Mar"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at these walls. Temple loves to build cages and call them cities.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_molag_mar_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They’re fortifications, not cages. This place has stood for centuries.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_molag_mar_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Centuries of stuffing Dunmer into stone. Must feel right at home, f’lah.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_molag_mar_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "I’d rather be safe in stone than dead in the ash. You Ashlanders build with tents.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_molag_mar_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_molag_mar_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Molag Mar"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Smell that? Ash, guar dung, and Temple incense. Molag Amur’s breath.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_molag_mar_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Better than the stench of Kwama eggs and Telvanni arrogance in Sadrith Mora.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_molag_mar_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least the Telvanni don’t pretend they’re holy. These priests are worse.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_molag_mar_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Careful, Ashlander. The Ordinators here have sharp ears and sharper halberds.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_molag_mar_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_suran_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Suran",
+          "region": "Ascadian Isles"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "By Azura, it's like breathing soup. How do you city folk stand this heat?",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_suran_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The Tribunal's grace makes the grapes sweet. You Ashlanders would know if you ever stayed put.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_suran_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Sweet grapes and a sweeter lie. Almsivi didn't grow those vines, silt did.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_suran_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "B'Vehk, you'd argue with a kwama if it could think.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_suran_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_suran_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Suran",
+          "region": "Ascadian Isles"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at that House of Earthly Delights. Gold and pleasure just lying around for the taking.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_suran_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It's a place for lonely travelers, not a bandit's dream. Control yourself.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_suran_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Control? I haven't had a good laugh since we passed that silt strider.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_suran_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You'd rather fight bandits in the vineyards than admit Suran has its charms.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_suran_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_ebonheart_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Ebonheart",
+          "region": "Ascadian Isles"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at this fortress. Slapped right on our coast like a brand on a guar’s hide.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ebonheart_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It’s ugly, but it keeps the harbor safe from pirates and slavers.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ebonheart_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Safe for who? Imperial merchants? Ashlanders get nothing from their stone walls.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ebonheart_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "B’Vehk. You’re not wrong. Still, ships mean coin for some of us.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ebonheart_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_ebonheart_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Ebonheart",
+          "region": "Ascadian Isles"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "The East Empire Company. They’d buy their own mothers if the price was right.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ebonheart_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And Dunmer lords sell ebony to them with the same smile.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ebonheart_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least we dig it out of our own ground. They just sit counting coin in those gaudy offices.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_ebonheart_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Mephala’s webs. You’d rather we trade only in ash yams and raw spite?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_ebonheart_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_caldera_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Caldera"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at this place. All straight lines and painted wood. Like the Empire spat out a grid and called it a town.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_caldera_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It is orderly. I find it a relief after the winding warrens of Balmora.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_caldera_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Orderly. B'Vehk, you sound like a census clerk. I'd take a proper Dunmer hovel over this Imperial crate any day.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_caldera_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The crate pays well in ebony. Your hovel offered salt and guar hides.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_caldera_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_caldera_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Caldera"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Have you seen Ghorak Manor? A whole building full of orcs and curiosities. Smells like old milk and bad decisions.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_caldera_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They claim to sell everything. I doubt they have Tribunal scripture, but perhaps a decent sword.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_caldera_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Scripture from orcs? Mephala's webs, you're hopeless. That manor is the only honest place in Caldera.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_caldera_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Honest? You mean loud and unwashed. But I suppose that's your idea of hospitality.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_caldera_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_pelagiad_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Pelagiad"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "That fort looks like a child stacked mud and called it walls.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_pelagiad_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "It's functional. More than I can say for your tent on the ash wastes.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_pelagiad_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least my tent doesn't pretend to be a castle. The Halfway Tavern smells better anyway.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_pelagiad_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You'd drink anywhere there's sujamma. Even an Imperial crib.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_pelagiad_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_pelagiad_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Pelagiad"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Mephala's webs, they've got a slave plantation not a mile from here.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_pelagiad_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The Dunmer have always kept slaves. It's our way.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_pelagiad_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Your way is wrong. Ashlanders don't chain people for profit.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_pelagiad_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Perhaps. But change comes slow when you've built a nation on it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_pelagiad_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_khuul_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Khuul"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at these shacks. Even an Ashlander yurt has more dignity.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_khuul_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Khuul survives on fishing and silt strider trade. Not everyone can live in a canton.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_khuul_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Survives? Barely. Vivec's got gold fountains and these folk haul nets in the cold.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_khuul_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "At least they're free. No Temple tithes here.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_khuul_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_khuul_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Khuul"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "That inn... Thongaar's Rest. Half the dead from the last ash storm are laid out there.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_khuul_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Charming. Reminds me of the ghost fence back home. You Temple types love dead things.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_khuul_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "We honor them. Unlike some who leave their ancestors to the wind.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_khuul_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least our dead don't get pickled in your precious shrines.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_khuul_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_dagon_fel_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Dagon Fel"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Nords and Dunmer living together. Like oil and ash-water.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_dagon_fel_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Better than the Telvanni squabbling over mushrooms. They keep the docks working.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_dagon_fel_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Tch. At least the Nords don't pretend to be holy. No shrines to the false Tribunal.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_dagon_fel_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Watch your tongue. Even here Almsivi's light reaches the forgotten corners.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_dagon_fel_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_dagon_fel_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Dagon Fel"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "I heard there's a Dwemer ruin just north. Ever seen one up close?",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_dagon_fel_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Once. Cold metal and stranger traps. The outlander would love poking around.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_dagon_fel_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Maybe the Deep Ones left something worth reading. Better than freezing out here.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_dagon_fel_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Freezing? This is mild. You Ashlanders need to learn what real cold feels like.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_dagon_fel_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_vos_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Vos",
+          "region": ["Grazelands", "Azura's Coast"]
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Look at that mushroom tower. Aryon's probably fusing kwama eggs with scrib jelly in there.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vos_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "At least the Telvanni don't bow to the Empire. That's more than I can say for most.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vos_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "They bow to nothing but their own egos. Still, beats walking into a Temple canton.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vos_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Careful, Ashlander. I might start agreeing with you, and where would that leave us?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vos_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_loc_vos_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "location": "Vos",
+          "region": ["Grazelands", "Azura's Coast"]
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "Quiet place. Grazelands stretching all the way to the horizon. Reminds me of home before the blight.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vos_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Too quiet. I keep waiting for a netch to start singing or something. Boethiah's teeth, it's dull.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vos_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Some of us appreciate peace. You'd rather be buried in ash and kwama stench?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_loc_vos_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least that's honest. This farming village feels like a painted lie from a temple sermon.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_loc_vos_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_a1_1_findspymaster_01",
+        "type": "conversation",
+        "repeatable": false,
+        "requirements": {
+          "quest": {
+            "id": "A1_1_FindSpymaster",
+            "min": 14
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So our outlander is a Blade. An Imperial spy. Lovely.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a1_1_findspymaster_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Better the Blades than the Legion, f'lah. They work in shadows, not in steel.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a1_1_findspymaster_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Shadows don't make you any less a tool of the Empire.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a1_1_findspymaster_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And Ashlanders are tools of nothing? We all serve something, Julan.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a1_1_findspymaster_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_a1_1_findspymaster_02",
+        "type": "conversation",
+        "repeatable": false,
+        "requirements": {
+          "quest": {
+            "id": "A1_1_FindSpymaster",
+            "min": 14
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "I still wonder if the outlander knows what he's signed on for.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a1_1_findspymaster_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "He knows more than you, maybe. At least he's doing something.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a1_1_findspymaster_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Something for the Empire, you mean. That's not nothing.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a1_1_findspymaster_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "It's his choice. I respect that more than blind faith in a false god.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a1_1_findspymaster_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_a2_2_6thhouse_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "A2_2_6thHouse",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "B'Vehk. The Sixth House is real. I heard the whispers, but I never believed it could be so deep.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a2_2_6thhouse_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Of course it's real. The Temple's been hiding it for centuries, but our outlander dug it up like a bone.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a2_2_6thhouse_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Careful, Ashlander. The Temple has its reasons. You don't know what lurks beneath Red Mountain.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a2_2_6thhouse_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "I know Dagoth Ur is no ghost story. And now so does your precious outlander.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a2_2_6thhouse_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_a2_2_6thhouse_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "A2_2_6thHouse",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So the Temple's great enemy is real, and they've been telling everyone to ignore it. What a joke.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a2_2_6thhouse_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "We did not know the extent. Vivec warned of dangers, but the Sleepers caught us off guard.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a2_2_6thhouse_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Warned? He built a whole Ministry to crush the Mountain. That's not a warning, that's a cover-up.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_a2_2_6thhouse_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You see conspiracy in every shadow. At least now the outlander can face the truth with open eyes.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_a2_2_6thhouse_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_all_hortator_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_All_Hortator",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "That outlander united three Great Houses. I never thought I would see it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_hortator_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Neither did I. How did they not get poisoned by a Telvanni?",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_hortator_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Almsivi protects the Hortator. Even an outlander can wear the mantle.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_hortator_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Almsivi? Please. It is sheer stubbornness and luck. Good for them.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_hortator_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_all_hortator_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_All_Hortator",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Hortator of all Houses. Next they will be named Nerevarine and we will bow.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_hortator_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Do not mock what you do not understand. The Hortator is chosen by tradition.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_hortator_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Tradition the Temple bent to their will. But this outlander broke the mold.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_hortator_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Perhaps that is why they are worthy. The old ways are not always right.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_hortator_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_all_nerevarine_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_All_Nerevarine",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "So the outlander truly bears Moon-and-Star. I never thought I would see that ring worn by a living hand.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_nerevarine_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "And now your precious Temple will have to admit they've been wrong about everything. That should burn.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_nerevarine_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Almsivi's truth is not so fragile, Ashlander. But I admit... this changes much.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_nerevarine_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Changes everything. That ring means the old ways are back. And your false gods had better watch their backs.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_nerevarine_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_all_nerevarine_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_All_Nerevarine",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "I still can't believe the tribes accepted our outlander. Even the Urshilaku, and I'm one of them.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_nerevarine_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The trials were true. Azura chose them, and the spirits confirmed it. Even I cannot deny that.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_nerevarine_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Funny. You spend your whole life serving Vivec, and now you're bowing to an Ashlander prophecy. Mephala's webs, that's rich.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_all_nerevarine_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "I bow to what is proven, not to what is easy. And for the record, I do not bow easily.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_all_nerevarine_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_meetvivec_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_MeetVivec",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "The outlander stood before Almsivi himself and did not falter.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_meetvivec_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Almsivi? That's Vehk the liar. You sound like a Temple priest.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_meetvivec_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Watch your tongue, Ashlander. He is still a god.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_meetvivec_01_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "A god who made the Empire's bed. I'd rather spit.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_meetvivec_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_b8_meetvivec_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "B8_MeetVivec",
+            "min": 50
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So our outlander met the 'god' who hides in his palace. What did you think?",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_meetvivec_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "I think Vivec saw something in them. That is not nothing.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_meetvivec_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "He sees everyone as a tool. You're too trusting.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_b8_meetvivec_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And you're too bitter. Perhaps both can be true.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_b8_meetvivec_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_c3_destroydagoth_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "C3_DestroyDagoth",
+            "min": 20
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So the outlander really did it. Smashed the Heart. I still can't believe it.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_c3_destroydagoth_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Believe it. The Sharmat is gone. Vivec's prophecy held true.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_c3_destroydagoth_01_02.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_q_c3_destroydagoth_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "quest": {
+            "id": "C3_DestroyDagoth",
+            "min": 20
+          }
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "We watched fate unfold inside that mountain. I never thought I would see it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_q_c3_destroydagoth_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Fate? More like luck and Azura's meddling. Same difference.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_q_c3_destroydagoth_02_02.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_hlaalu_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Hlaalu"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Hlaalu? Of course. Might as well join the Empire directly.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_hlaalu_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They keep Morrowind running. You prefer starvation?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_hlaalu_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "I prefer not licking Imperial boots for a few coins.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_hlaalu_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Better than licking ash. Be practical, Ashlander.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_hlaalu_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_hlaalu_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Hlaalu"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "All that gold won't buy honor. Hlaalu trades in souls.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_hlaalu_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And Redoran trades in pride. Both have their uses.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_hlaalu_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least Redoran don't grovel to the Cyrodiils.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_hlaalu_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "No, they just starve in their strongholds. Choose your poison.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_hlaalu_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_redoran_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Redoran"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Redoran? You picked the Temple's lapdogs. I should have guessed.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_redoran_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Redoran honors duty and tradition. There is worse company.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_redoran_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "They kiss Vivec's feet same as the rest. I'll keep my distance.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_redoran_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Your prejudice is showing, Ashlander. Try to be civil.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_redoran_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_redoran_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Redoran"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "At least Redoran knows how to fight. But they still grovel before the false gods.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_redoran_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Watch your tongue. Faith is not a crime.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_redoran_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Neither is speaking truth. But fine, I'll bite my cheek.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_redoran_02_03.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_telvanni_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Telvanni"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "Telvanni? Those mushroom-dwelling n'wah? They'll sell us to the Empire for a spell.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_telvanni_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "They are powerful, Julan. We need allies, not more enemies.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_telvanni_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Powerful? They're slavers who think they're gods. Same as your precious Temple.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_telvanni_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "B'Vehk. At least they don't pretend to be holy. But watch your tongue.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_telvanni_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_telvanni_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Telvanni"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "Joining Telvanni is a practical choice. Their mages know secrets we'll need.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_telvanni_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Secrets? Like how to stab someone in the back with magic? I've seen their kind.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_telvanni_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "You see treachery everywhere, Ashlander. Sometimes a wizard is just a wizard.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_telvanni_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "And sometimes a guar is just a guar, but it'll still trample you if you're not careful.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_telvanni_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_imperial_legion_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Imperial Legion"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "An Imperial uniform? After everything we've seen? Azura's star, you're a sellsword now.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_imperial_legion_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The Legions keep order. You'd prefer bandit rule and ash storms?",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_imperial_legion_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "I'd prefer you didn't bow to the same Empire that crushed us. But fine, wear their colors.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_imperial_legion_01_03.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_imperial_legion_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Imperial Legion"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "The Legions have reach. If our outlander wants influence, this is one way to get it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_imperial_legion_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Influence? You mean a boot on our necks. Typical city Dunmer thinking.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_imperial_legion_02_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And typical Ashlander thinking to burn every bridge before crossing it.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_imperial_legion_02_03.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "At least I know which side I'm on. Not both.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_imperial_legion_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_temple_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Temple"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So the outlander joined the Temple. What a waste of a good blade.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_temple_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The Temple guides Morrowind's soul. Not every path is a battle, Ashlander.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_temple_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Guide? They've led us to a golden lie. But fine, let them pray. I'll keep my axe sharp.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_temple_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Your axe won't heal the land. Sometimes faith is the sharpest tool.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_temple_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_temple_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Temple"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "I bet they're already kissing Vivec's feet. Disgusting.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_temple_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Vivec protects us from the Sharmat. Even you owe him gratitude.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_temple_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Gratitude? He's the reason we're in this mess. Azura's star, I need a drink.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_temple_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Drink then. But don't confuse your resentment with truth.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_temple_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_fighters_guild_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Fighters Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "The Fighters Guild. A practical choice, if uninspired. At least it pays better than ditch-digging.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_fighters_guild_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Practical? It's the Empire's leash on Morrowind. You just signed up to fetch crates for some fat Hlaalu merchant.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_fighters_guild_01_02.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Better than starving in the ash wastes, Ashlander. Not all of us can live on moon sugar and spite.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_fighters_guild_01_03.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_fighters_guild_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Fighters Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "So our outlander's a hired sword now. Hope you're ready to play nursemaid to guild egos.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_fighters_guild_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "The guild has order, rules, a chain of command. More than I can say for your Urshilaku raiders.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_fighters_guild_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Order? You mean bending over for whatever Imperial scribe signs your pay. Boethiah's teeth, I'd rather wrestle a netch.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_fighters_guild_02_03.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_mages_guild_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Mages Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "The Mages Guild? Boethiah's teeth, you're an Imperial puppet now.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_mages_guild_01_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Hardly a puppet. It's a place to learn without joining the Telvanni.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_mages_guild_01_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Telvanni are mad, but at least they're Dunmer. These outlanders stole magic from nowhere.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_mages_guild_01_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "And Ashlanders stole it from spirits. Let them learn what they will.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_mages_guild_01_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_mages_guild_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Mages Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "KS_Julan",
+            "text": "I'll wager they'll set you to scrubbing floors before teaching anything useful.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_mages_guild_02_01.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "Patience. Even a kwama farmer starts with the smallest egg.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_mages_guild_02_02.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "You sound like a wise woman. But wise women don't bow to Cyrodiil.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_mages_guild_02_03.mp3"
+          },
+          {
+            "speaker": "OR_Vess",
+            "text": "I bow to no one. But I will use their resources to become stronger.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_mages_guild_02_04.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_thieves_guild_01",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Thieves Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "Joining the Thieves Guild. That is... pragmatic, I suppose.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_thieves_guild_01_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Pragmatic? N'wah, it's just another brand of corruption. At least it's not the Temple.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_thieves_guild_01_02.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      },
+      {
+        "id": "banter_f_thieves_guild_02",
+        "type": "conversation",
+        "repeatable": true,
+        "requirements": {
+          "faction": "Thieves Guild"
+        },
+        "participants": [
+          "OR_Vess",
+          "KS_Julan"
+        ],
+        "lines": [
+          {
+            "speaker": "OR_Vess",
+            "text": "Our outlander clearly values gold over honor.",
+            "sound": "Sound/Vo/ProceduralChatter/arvesa/banter_f_thieves_guild_02_01.mp3"
+          },
+          {
+            "speaker": "KS_Julan",
+            "text": "Honor is a luxury the poor can't afford. You'd know that if you ever went hungry.",
+            "sound": "Sound/Vo/ProceduralChatter/julan/banter_f_thieves_guild_02_02.mp3"
+          }
+        ],
+        "companion": "OR_Vess"
+      }
+    ]
+  }

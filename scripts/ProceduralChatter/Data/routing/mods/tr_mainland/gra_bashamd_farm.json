@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Gra-Bashamd Farm, Windmill": {"exits": [
+        {"position": [4288, 4864, 15680]},
+        {"position": [4288, 4352, 15680]}
+    ]}
+  }
+}

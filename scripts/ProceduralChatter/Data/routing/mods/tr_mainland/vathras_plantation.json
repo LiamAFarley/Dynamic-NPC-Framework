@@ -1,0 +1,20 @@
+{
+  "buildings": {
+    "Vathras Plantation, Feles Modril's House": {"exits": [
+        {"position": [0, -1152, 0]}
+    ]},
+    "Vathras Plantation, Guard Tower": {"exits": [
+        {"position": [64, -128, 0]}
+    ]},
+    "Vathras Plantation, Vathras Manor": {"exits": [
+        {"position": [64, -192, 64]},
+        {"position": [-192, -192, 64]},
+        {"position": [512, -896, 320]}
+    ]},
+    "Vathras Plantation, Warehouse": {"exits": [
+        {"position": [2432, 3776, 15552]},
+        {"position": [2240, 4352, 14784]},
+        {"position": [2432, 4288, 15040]}
+    ]}
+  }
+}

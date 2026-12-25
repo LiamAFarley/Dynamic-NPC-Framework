@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_9f464d4eb8dc2b08": {
+      "displayName": "Armun Pass Outpost, The Guar With No Name",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "armun pass outpost, the guar with no name"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

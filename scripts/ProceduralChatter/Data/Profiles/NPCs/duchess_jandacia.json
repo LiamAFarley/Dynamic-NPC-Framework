@@ -1,0 +1,808 @@
+{
+  "npcs": {
+    "tr_m1_duchess_jandacia": {
+      "displayName": "Duchess Perulia Jandacia",
+      "description": "Ember Keep demo: throne 9-17 (Great Hall), bath 17-19, reading 19-23, bedtime 23:00 (dresser, undress) and sleep 23:15-6, morning 6-7 (dress at the dresser, take her amulet from the footlocker, then wander at her Ducal Chambers spot), wander her Ducal Chambers spot 7-9 before walking down to the throne. Moves between the keep's interiors through its doors (lock-aware door chain).",
+      "inheritsLocationProfiles": true,
+      "homeCell": "Firewatch, Ember Keep: Great Hall",
+      "originCell": "Firewatch, Ember Keep: Great Hall",
+      "entries": [
+        {
+          "systems": {
+            "schedule": {
+              "enabled": true
+            },
+            "sit": {
+              "enabled": false
+            },
+            "sleep": {
+              "enabled": true
+            },
+            "activity": {
+              "enabled": false
+            },
+            "conversation": {
+              "enabled": false,
+              "allowWalk": false,
+              "allowInitiate": false
+            },
+            "sequence": {
+              "enabled": true,
+              "lead": {
+                "allow": [
+                  "duchess_throne",
+                  "duchess_reading",
+                  "duchess_bath",
+                  "duchess_bedtime",
+                  "duchess_morning"
+                ]
+              },
+              "participate": {
+                "allow": [
+                  "duchess_throne",
+                  "duchess_reading",
+                  "duchess_bath",
+                  "duchess_bedtime",
+                  "duchess_morning"
+                ]
+              }
+            }
+          },
+          "interactionSlots": {
+            "duchess_throne": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa7821",
+                "recordId": [
+                  "t_imp_furnr_chairwide_01"
+                ],
+                "model": [
+                  "meshes/pc/f/pc_furn_r_chair_p_01.nif"
+                ]
+              }
+            },
+            "duchess_reading_chair": {
+              "selector": {
+                "type": [
+                  "Static"
+                ],
+                "formId": "TR_Mainland.esm:0xa25b9",
+                "recordId": [
+                  "t_imp_furnr_chair_05"
+                ],
+                "model": [
+                  "meshes/tr/f/tr_furn_com_chair_05.nif"
+                ]
+              }
+            },
+            "duchess_bed": {
+              "selector": {
+                "type": [
+                  "Activator"
+                ],
+                "formId": "TR_Mainland.esm:0xa251b",
+                "recordId": [
+                  "active_com_bed_06"
+                ],
+                "model": [
+                  "meshes/f/furn_com_bed_06.nif"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "when": {
+            "hours": [
+              "9-17",
+              "19-23"
+            ]
+          },
+          "systems": {
+            "sit": {
+              "enabled": true
+            }
+          }
+        }
+      ],
+      "schedule": {
+        "mode": "replace",
+        "default": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "graceDuration": 1,
+          "travelDuration": 1.5
+        },
+        "patch": {
+          "Sunday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Monday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Tuesday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Wednesday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Thursday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Friday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          },
+          "Saturday": {
+            "9-17": {
+              "cell": "Firewatch, Ember Keep: Great Hall",
+              "tag": "Throne",
+              "segments": [
+                {
+                  "at": "9:00",
+                  "do": {
+                    "perform": "duchess_throne"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_throne"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "17-19": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Bath",
+              "segments": [
+                {
+                  "at": "17:00",
+                  "do": {
+                    "perform": "duchess_bath"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "19-23": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Reading",
+              "segments": [
+                {
+                  "at": "19:00",
+                  "do": {
+                    "perform": "duchess_reading"
+                  },
+                  "posture": {
+                    "seatPool": "duchess_reading_chair"
+                  },
+                  "layers": {
+                    "startAfter": "seated"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "23-6": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Sleep",
+              "segments": [
+                {
+                  "at": "23:00",
+                  "do": {
+                    "perform": "duchess_bedtime"
+                  },
+                  "teardown": "delayed"
+                },
+                {
+                  "at": "23:15",
+                  "do": {
+                    "sleep": true
+                  },
+                  "posture": {
+                    "bedPool": "duchess_bed"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            },
+            "6-7": {
+              "cell": "Firewatch, Ember Keep: Ducal Chambers",
+              "tag": "Morning",
+              "segments": [
+                {
+                  "at": "6:00",
+                  "do": {
+                    "perform": "duchess_morning"
+                  }
+                }
+              ],
+              "graceDuration": 1,
+              "travelDuration": 1.5
+            }
+          }
+        }
+      },
+      "nativePositions": {
+        "Firewatch, Ember Keep: High Halls": {
+          "cell": "Firewatch, Ember Keep: High Halls",
+          "position": [
+            -1216.2,
+            2243.2,
+            -767.0
+          ],
+          "yaw": 0.103,
+          "wanderPackage": {
+            "type": "wander",
+            "radius": 512
+          }
+        },
+        "Firewatch, Ember Keep: Ducal Chambers": {
+          "cell": "Firewatch, Ember Keep: Ducal Chambers",
+          "position": [
+            84.0,
+            -142.2,
+            129.1
+          ],
+          "yaw": -1.512,
+          "wanderPackage": {
+            "type": "wander",
+            "radius": 256
+          }
+        }
+      }
+    }
+  }
+}

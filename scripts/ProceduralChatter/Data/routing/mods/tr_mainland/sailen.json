@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Sailen, Idroso Menas' House": {"exits": [
+        {"position": [3520, 4561.18, 15168]}
+    ]},
+    "Sailen, The Toiling Guar": {"exits": [
+        {"position": [3792, 4144, 11648]}
+    ]}
+  }
+}

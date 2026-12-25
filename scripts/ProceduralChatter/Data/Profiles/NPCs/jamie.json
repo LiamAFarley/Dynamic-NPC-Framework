@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "jamie": {
+      "displayName": "Jamie",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (jamie song folder, ported to bard_song_jamie): performs in Suran, Suran Tradehouse 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Suran, Suran Tradehouse",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Suran, Suran Tradehouse",
+              "tag": "Performance",
+              "routine": "bard_song_jamie",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Suran, Suran Tradehouse"
+            },
+            "2-5": {
+              "cell": "Suran, Suran Tradehouse"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Suran, Suran Tradehouse": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

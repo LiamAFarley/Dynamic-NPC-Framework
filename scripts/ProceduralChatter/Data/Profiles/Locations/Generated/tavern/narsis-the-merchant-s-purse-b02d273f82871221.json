@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_b02d273f82871221": {
+      "displayName": "Narsis, The Merchant's Purse",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "narsis, the merchant's purse"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "block_reading": {
+    "schemaVersion": 1,
+    "description": "Read a book, standing or in the scheduled seat, until the schedule block ends (Daily Chores reading1_dc).",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "posture": "both",
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Book.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "reading1_dc",
+        "loops": 3,
+        "mask": 14,
+        "forceLoop": true,
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 90,
+        "onFailure": "skip",
+        "cues": [
+          { "at": 13.3, "every": 15.967, "action": "sound", "file": "sound/AM_BookSound.wav" }
+        ]
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

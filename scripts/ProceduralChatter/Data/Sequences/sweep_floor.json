@@ -1,0 +1,119 @@
+{
+  "sweep_floor": {
+    "schemaVersion": 1,
+    "description": "Sweep the floor with a broom until the schedule block ends, around where the run began: three 20 s passes of Daily Chores sweep2_dc with a 4 s short wander between them, then a walk back to the start, repeated.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "broom": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_BroomShield.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_broom",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "broom",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "group",
+        "repeat": {
+          "until": "scheduleBlockEnd"
+        },
+        "timeout": 150,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "sweep2_dc",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30,
+            "cues": [
+              { "at": 0.733, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 2.667, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 4.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 6.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 8.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } }
+            ]
+          },
+          {
+            "action": "wander",
+            "seconds": 4,
+            "distance": 250,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "sweep2_dc",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30,
+            "cues": [
+              { "at": 0.733, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 2.667, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 4.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 6.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 8.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } }
+            ]
+          },
+          {
+            "action": "wander",
+            "seconds": 4,
+            "distance": 250,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "sweep2_dc",
+            "mask": 15,
+            "forceLoop": true,
+            "duration": 20,
+            "timeout": 30,
+            "cues": [
+              { "at": 0.733, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 2.667, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 4.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 6.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } },
+              { "at": 8.333, "every": 9.667, "action": "sound", "file": "sound/AM_BroomSound.wav", "options": { "volume": 0.7 } }
+            ]
+          },
+          {
+            "action": "moveTo",
+            "return": true,
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "id": "put_down_broom",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "broom",
+        "clearStep": "take_broom",
+        "timeout": 3,
+        "onFailure": "skip"
+      }
+    ]
+  }
+}

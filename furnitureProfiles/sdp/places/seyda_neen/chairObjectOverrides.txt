@@ -1,0 +1,7 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	WidthOffset	DepthOffset	HeightOffset	YawOffset	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/chairObjectOverrides.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_imp_furnm_chair01brown	meshes/pc/f/pc_f_com_m_chair_brown.nif	t_imp_furnm_chair01brown	default	180	0	-15	-32	-180	13.7297	1341.546	-23.395	150	170	Seyda Neen Census and Excise Quarters scaled placed chair override refreshed from 2026-06-03 08:21 print; objectScale=1.2400000095367; profile-space offset is normalized and runtime reapplies object scale once.	seyda_neen	Seyda Neen
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	180	7	2	10	180	-274.353	1087.616	297.135			Census Warehouse scaled placed-chair override from 2026-06-03 10:48 print; objectScale=1.1000000238419, so this stays object-scoped.	seyda_neen	Seyda Neen
+furn_com_rm_chair_03	meshes/vasit_furn_com_chair_03.nif	furn_com_rm_chair_03	default	270	0	-3	6	180	-348.492	928.656	298.247			Census Warehouse scaled placed-chair override from 2026-06-03 10:48 print; objectScale=1.1700000762939, so this stays object-scoped.	seyda_neen	Seyda Neen
+furn_com_rm_chair_03	meshes/f/furn_com_chair_03.nif	furn_com_rm_chair_03	default		5	2	165	-222.207	-214.309	418.391			Arrille Tradehouse upper-floor chair; sit slightly further back

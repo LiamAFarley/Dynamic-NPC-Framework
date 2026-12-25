@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Savrethi Distillery, House": {"exits": [
+        {"position": [5120, 1664, 16960]}
+    ]},
+    "Savrethi Distillery, Offices": {"exits": [
+        {"position": [3840, 3968, 15616]}
+    ]}
+  }
+}

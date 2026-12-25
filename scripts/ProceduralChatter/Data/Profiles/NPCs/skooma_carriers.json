@@ -1,0 +1,309 @@
+{
+  "pools": {
+    "skooma_carrier_night": {
+      "type": "activities",
+      "entries": {
+        "carrier_smoke_skooma": {
+          "id": "carrier_smoke_skooma",
+          "sequenceRef": "smoke_skooma",
+          "description": "Smokes skooma, seated or standing, late at night (23:00-05:00).",
+          "frequency": 0.6,
+          "posture": "both",
+          "location": "interior",
+          "enabled": true,
+          "timeWindows": {
+            "night": true
+          }
+        }
+      }
+    }
+  },
+  "npcs": {
+    "sky_ire_kw_idah": {
+      "displayName": "Idah",
+      "cellEntries": {
+        "Karthwasten, The Dancing Saber: Den": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "sky_ire_kw_kordo": {
+      "displayName": "Kordo",
+      "cellEntries": {
+        "Karthwasten, The Dancing Saber": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "sky_qre_dse1_jadiir": {
+      "displayName": "Jadiir",
+      "cellEntries": {
+        "Dragonstar East, Shadowkey Tavern": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "sky_qre_kwtg_jdiir": {
+      "displayName": "J'Diir",
+      "cellEntries": {
+        "Karthwasten, The Dancing Saber": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m2_gadela sadralo": {
+      "displayName": "Gadela Sadralo",
+      "cellEntries": {
+        "Tel Muthada, The Note In Your Eye": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_alomon_juspethe": {
+      "displayName": "Alomon Juspethe",
+      "cellEntries": {
+        "Teyn, Cirifae's Tradehouse": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_eberys vendu": {
+      "displayName": "Eberys Vendu",
+      "cellEntries": {
+        "Bal Foyen, Cat-Catchers' Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_garvyn erendi": {
+      "displayName": "Garvyn Erendi",
+      "cellEntries": {
+        "Bal Foyen, Cat-Catchers' Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_hartvrage": {
+      "displayName": "Hartvrage the Hard",
+      "cellEntries": {
+        "Bal Foyen, Cat-Catchers' Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_mirranzij": {
+      "displayName": "Brass-Claws Mirranzij",
+      "cellEntries": {
+        "Teyn, Cirifae's Tradehouse": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_olmu irathi": {
+      "displayName": "Olmu Irathi",
+      "cellEntries": {
+        "Bal Foyen, Cat-Catchers' Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m4_talms_bedas": {
+      "displayName": "Talms Bedas",
+      "cellEntries": {
+        "Bal Foyen, Cat-Catchers' Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_almise andrelo": {
+      "displayName": "Almise Andrelo",
+      "cellEntries": {
+        "Hlan Oek, Morning Sun Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_antoine cassel": {
+      "displayName": "Antoine Cassel",
+      "cellEntries": {
+        "Narsis, The Fortuna": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_endryn ralvas": {
+      "displayName": "Endryn Ralvas",
+      "cellEntries": {
+        "Narsis, The Fortuna": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_evylu valen": {
+      "displayName": "Evylu Valen",
+      "cellEntries": {
+        "Narsis, Council Club": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_fevus hedoren": {
+      "displayName": "Fevus Hedoren",
+      "cellEntries": {
+        "Narsis, The Fortuna: Private Rooms": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_furenis andavel": {
+      "displayName": "Furenis Andavel",
+      "cellEntries": {
+        "Narsis, The Fortuna: Storage": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_ilvel mundrethi": {
+      "displayName": "Ilvel Mundrethi",
+      "cellEntries": {
+        "Narsis, The Fortuna": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_rolasa serethi": {
+      "displayName": "Rolasa Serethi",
+      "cellEntries": {
+        "Narsis, Backwater Cornerclub": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "tr_m7_telare evos": {
+      "displayName": "Telare Evos",
+      "cellEntries": {
+        "Narsis, The Fortuna: Private Rooms": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    },
+    "wulf": {
+      "displayName": "Wulf",
+      "cellEntries": {
+        "Ghostgate, Tower of Dusk": [
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "skooma_carrier_night"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

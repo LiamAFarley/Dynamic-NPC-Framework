@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	StationType	SlotName	YawBucket90	LocalOffset	FacingYawDeg	Radius	Flags	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/stationProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+furn_de_lecturn	meshes/f/furn_de_lecturn.nif	lectern_presenter	lectern	presenter	90	0,100,0	0	260	trainerOrFactionRankOnly						Ossuary 2026-05-31 print; yaw-scoped Dunmer lecturn presenter side without fighting Balmora yaw-180 placement.	ossuary	Ossuary

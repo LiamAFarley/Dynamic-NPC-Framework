@@ -1,0 +1,8 @@
+{
+  "buildings": {
+    "Necrom, Temple Pathway": {"exits": [
+        {"position": [1952, 2661.34, 1312]},
+        {"position": [1952, -156, 2103.23]}
+    ]}
+  }
+}

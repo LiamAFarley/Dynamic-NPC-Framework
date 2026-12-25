@@ -1,0 +1,830 @@
+{
+  "eat_meat_fork": {
+    "schemaVersion": 1,
+    "tags": ["food"],
+    "consumes": {
+      "role": "diner",
+      "kinds": [
+        "meal"
+      ]
+    },
+    "posture": "both",
+    "unaware": true,
+    "description": "Meat eaten with a fork at a table: a plate with a piece of meat is set down and let go, a fork taken out; three mouthfuls are taken off the meat on it, which is smaller after each and gone after the last; fork and plate are put away.",
+    "roles": {
+      "diner": {
+        "required": true
+      }
+    },
+    "props": {
+      "plate": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_plate.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "food_leg": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      },
+      "food_leg_74": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_74.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      },
+      "food_leg_50": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_50.nif",
+        "bone": "PC Prop 2",
+        "loop": true
+      },
+      "fork": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_fork.nif",
+        "bone": "PC Prop 3",
+        "loop": true
+      },
+      "food_leg_bite": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_food_leg_bite.nif",
+        "bone": "PC Prop 4",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "teardown": {
+      "sections": [
+        { "from": "eat_pickup", "through": "eat_bite3", "to": "eat_putdown" }
+      ]
+    },
+    "steps": [
+      {
+        "id": "eat_fetch",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 13,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_fetch",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          }
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.attach",
+            "ref": "plate",
+            "persist": true
+          }
+        ],
+        "seatLean": "in"
+      },
+      {
+        "id": "eat_pickup",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 10,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_pickup",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "fork",
+            "persist": true
+          }
+        ]
+      },
+      {
+        "id": "eat_bite",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_74",
+            "persist": true,
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "eat_sit_back",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_rest",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "eat_lean_in",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_bite2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_74",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_50",
+            "persist": true,
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "eat_sit_back2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_sit_back",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_rest2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 30,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_rest",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "loops": 0,
+        "loopsMax": 1,
+        "forceLoop": true,
+        "keepPlaying": true
+      },
+      {
+        "id": "eat_lean_in2",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_lean_in",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        }
+      },
+      {
+        "id": "eat_bite3",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 11,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_bite",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.attach",
+            "ref": "food_leg_bite",
+            "persist": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_50",
+            "lastPass": true
+          },
+          {
+            "at": 0,
+            "atKey": "cue2",
+            "action": "prop.clear",
+            "ref": "food_leg_bite"
+          }
+        ],
+        "repeat": {
+          "count": 1,
+          "countMax": 3
+        }
+      },
+      {
+        "id": "eat_putdown",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 9,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_putdown",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "fork"
+          }
+        ]
+      },
+      {
+        "id": "eat_stow",
+        "role": "diner",
+        "action": "animate",
+        "mask": 14,
+        "timeout": 12,
+        "onFailure": "skip",
+        "fitVariants": {
+          "probe": "top",
+          "ahead": 22,
+          "topMin": 15,
+          "topMax": 45,
+          "mode": "atOrAbove",
+          "fitTolerance": 8,
+          "exclude": [
+            "chair",
+            "stool",
+            "bench"
+          ],
+          "reachBeyond": 0,
+          "variantGrid": {
+            "fits": [
+              20,
+              22,
+              26,
+              34,
+              36
+            ],
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "animation": "pc_meat_table{fit}e{edge}_stow",
+            "leanSpots": [
+              "20e28",
+              "22e28",
+              "26e28",
+              "34e28",
+              "36e28"
+            ]
+          },
+          "sameAs": "eat_fetch"
+        },
+        "cues": [
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "plate"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_74"
+          },
+          {
+            "at": 0,
+            "atKey": "cue1",
+            "action": "prop.clear",
+            "ref": "food_leg_50"
+          }
+        ],
+        "seatLean": "out",
+        "next": "done"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

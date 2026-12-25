@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Felms Ithul, Guar-Knacker's Keel": {"exits": [
+        {"position": [4075.12, 4215.08, 14762.49]}
+    ]},
+    "Felms Ithul, Lighthouse": {"exits": [
+        {"position": [3904, 3531.69, 14464]}
+    ]},
+    "Felms Ithul, Slave Shack": {"exits": [
+        {"position": [4465.69, 4887.17, 14886.73]}
+    ]}
+  }
+}

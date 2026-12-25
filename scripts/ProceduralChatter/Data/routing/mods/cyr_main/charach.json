@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Charach, Abecean Trading Company: Tower": {"exits": [
+        {"position": [4224, 3936, 14592]}
+    ]},
+    "Charach, Abecean Trading Company: Warehouse": {"exits": [
+        {"position": [4192, 3976, 15014.57]}
+    ]},
+    "Charach, Sunset Hotel": {"exits": [
+        {"position": [2368, -3001.75, 98.82]}
+    ]}
+  }
+}

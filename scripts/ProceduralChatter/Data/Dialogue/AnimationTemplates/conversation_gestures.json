@@ -1,0 +1,60 @@
+{
+  "AnimationTemplates": {
+    "greet": [
+      {
+        "anim": "pcdc_greet_01"
+      },
+      {
+        "anim": "pcdc_greet_02"
+      },
+      {
+        "anim": "pcdc_greet_03"
+      },
+      {
+        "anim": "pcdc_greet_04"
+      },
+      {
+        "anim": "pcdc_greet_05"
+      }
+    ],
+    "talk": [
+      {
+        "anim": "pcdc_talk_01"
+      },
+      {
+        "anim": "pcdc_talk_02"
+      },
+      {
+        "anim": "pcdc_talk_03"
+      },
+      {
+        "anim": "pcdc_talk_04"
+      },
+      {
+        "anim": "pcdc_talk_05"
+      },
+      {
+        "anim": "pcdc_talk_06"
+      },
+      {
+        "anim": "pcdc_talk_07"
+      },
+      {
+        "anim": "pcdc_talk_08"
+      },
+      {
+        "anim": "pcdc_talk_09"
+      }
+    ],
+    "thumbsup": [
+      {
+        "anim": "thumbs1"
+      }
+    ],
+    "thumbsdown": [
+      {
+        "anim": "thumbs2"
+      }
+    ]
+  }
+}

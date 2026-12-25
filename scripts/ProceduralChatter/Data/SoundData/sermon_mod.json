@@ -1,0 +1,494 @@
+{
+  "sermon_rd_01": {
+    "duration": 178.52,
+    "file": "Sound/Vo/srmns/(1).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_02": {
+    "duration": 185.36,
+    "file": "Sound/Vo/srmns/(2).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_03": {
+    "duration": 173.09,
+    "file": "Sound/Vo/srmns/(3).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_04": {
+    "duration": 192.71,
+    "file": "Sound/Vo/srmns/(4).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_05": {
+    "duration": 176.85,
+    "file": "Sound/Vo/srmns/(5).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_06": {
+    "duration": 156.06,
+    "file": "Sound/Vo/srmns/(6).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_07": {
+    "duration": 138.03,
+    "file": "Sound/Vo/srmns/(7).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_08": {
+    "duration": 178.94,
+    "file": "Sound/Vo/srmns/(8).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_09": {
+    "duration": 169.67,
+    "file": "Sound/Vo/srmns/(9).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_10": {
+    "duration": 153.84,
+    "file": "Sound/Vo/srmns/(10).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_11": {
+    "duration": 204.3,
+    "file": "Sound/Vo/srmns/(11).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_12": {
+    "duration": 168.28,
+    "file": "Sound/Vo/srmns/(12).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_13": {
+    "duration": 196.78,
+    "file": "Sound/Vo/srmns/(13).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_14": {
+    "duration": 190.01,
+    "file": "Sound/Vo/srmns/(14).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_15": {
+    "duration": 107.76,
+    "file": "Sound/Vo/srmns/(15).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_16": {
+    "duration": 187.3,
+    "file": "Sound/Vo/srmns/(16).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_17": {
+    "duration": 172.46,
+    "file": "Sound/Vo/srmns/(17).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_18": {
+    "duration": 148.43,
+    "file": "Sound/Vo/srmns/(18).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_19": {
+    "duration": 104.83,
+    "file": "Sound/Vo/srmns/(19).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_20": {
+    "duration": 190.8,
+    "file": "Sound/Vo/srmns/(20).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_21": {
+    "duration": 102.92,
+    "file": "Sound/Vo/srmns/(21).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_22": {
+    "duration": 186.62,
+    "file": "Sound/Vo/srmns/(22).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_23": {
+    "duration": 196.55,
+    "file": "Sound/Vo/srmns/(23).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_24": {
+    "duration": 101.9,
+    "file": "Sound/Vo/srmns/(24).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_25": {
+    "duration": 180.82,
+    "file": "Sound/Vo/srmns/(25).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_26": {
+    "duration": 172.64,
+    "file": "Sound/Vo/srmns/(26).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_27": {
+    "duration": 178.91,
+    "file": "Sound/Vo/srmns/(27).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_28": {
+    "duration": 103.63,
+    "file": "Sound/Vo/srmns/(28).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_29": {
+    "duration": 188.47,
+    "file": "Sound/Vo/srmns/(29).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_30": {
+    "duration": 98.98,
+    "file": "Sound/Vo/srmns/(30).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_31": {
+    "duration": 194.64,
+    "file": "Sound/Vo/srmns/(31).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_32": {
+    "duration": 189.07,
+    "file": "Sound/Vo/srmns/(32).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_33": {
+    "duration": 98.27,
+    "file": "Sound/Vo/srmns/(33).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_34": {
+    "duration": 191.27,
+    "file": "Sound/Vo/srmns/(34).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_35": {
+    "duration": 214.52,
+    "file": "Sound/Vo/srmns/(35).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_rd_36": {
+    "duration": 162.98,
+    "file": "Sound/Vo/srmns/(36).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_01": {
+    "duration": 178.52,
+    "file": "Sound/Vo/srmns/36 (1).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_02": {
+    "duration": 185.36,
+    "file": "Sound/Vo/srmns/36 (2).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_03": {
+    "duration": 173.09,
+    "file": "Sound/Vo/srmns/36 (3).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_04": {
+    "duration": 192.71,
+    "file": "Sound/Vo/srmns/36 (4).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_05": {
+    "duration": 176.85,
+    "file": "Sound/Vo/srmns/36 (5).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_06": {
+    "duration": 156.06,
+    "file": "Sound/Vo/srmns/36 (6).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_07": {
+    "duration": 138.03,
+    "file": "Sound/Vo/srmns/36 (7).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_08": {
+    "duration": 178.94,
+    "file": "Sound/Vo/srmns/36 (8).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_09": {
+    "duration": 169.67,
+    "file": "Sound/Vo/srmns/36 (9).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_vc_10": {
+    "duration": 153.84,
+    "file": "Sound/Vo/srmns/36 (10).mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_01": {
+    "duration": 180.61,
+    "file": "Sound/Vo/srmns/S1.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_02": {
+    "duration": 177.48,
+    "file": "Sound/Vo/srmns/S2.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_03": {
+    "duration": 163.76,
+    "file": "Sound/Vo/srmns/S3.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_04": {
+    "duration": 183.28,
+    "file": "Sound/Vo/srmns/S4.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_05": {
+    "duration": 165.98,
+    "file": "Sound/Vo/srmns/S5.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_06": {
+    "duration": 153.84,
+    "file": "Sound/Vo/srmns/S6.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_07": {
+    "duration": 129.12,
+    "file": "Sound/Vo/srmns/S7.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_08": {
+    "duration": 177.42,
+    "file": "Sound/Vo/srmns/S8.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_09": {
+    "duration": 165.9,
+    "file": "Sound/Vo/srmns/S9.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_10": {
+    "duration": 151.93,
+    "file": "Sound/Vo/srmns/S10.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_11": {
+    "duration": 197.96,
+    "file": "Sound/Vo/srmns/S11.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_12": {
+    "duration": 170.32,
+    "file": "Sound/Vo/srmns/S12.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_13": {
+    "duration": 190.85,
+    "file": "Sound/Vo/srmns/S13.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_14": {
+    "duration": 179.04,
+    "file": "Sound/Vo/srmns/S14.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_15": {
+    "duration": 105.38,
+    "file": "Sound/Vo/srmns/S15.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_16": {
+    "duration": 188.29,
+    "file": "Sound/Vo/srmns/S16.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_17": {
+    "duration": 164.7,
+    "file": "Sound/Vo/srmns/S17.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_18": {
+    "duration": 143.2,
+    "file": "Sound/Vo/srmns/S18.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_19": {
+    "duration": 99.92,
+    "file": "Sound/Vo/srmns/S19.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_20": {
+    "duration": 196.23,
+    "file": "Sound/Vo/srmns/S20.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_21": {
+    "duration": 106.63,
+    "file": "Sound/Vo/srmns/S21.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_22": {
+    "duration": 178.39,
+    "file": "Sound/Vo/srmns/S22.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_23": {
+    "duration": 100.7,
+    "file": "Sound/Vo/srmns/S23.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_24": {
+    "duration": 182.8,
+    "file": "Sound/Vo/srmns/S24.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_25": {
+    "duration": 174.34,
+    "file": "Sound/Vo/srmns/S25.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_26": {
+    "duration": 188.94,
+    "file": "Sound/Vo/srmns/S26.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_27": {
+    "duration": 104.18,
+    "file": "Sound/Vo/srmns/S27.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_28": {
+    "duration": 196.88,
+    "file": "Sound/Vo/srmns/S28.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_29": {
+    "duration": 107.44,
+    "file": "Sound/Vo/srmns/S29.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_30": {
+    "duration": 187.12,
+    "file": "Sound/Vo/srmns/S30.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_31": {
+    "duration": 185.21,
+    "file": "Sound/Vo/srmns/S31.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_32": {
+    "duration": 98.8,
+    "file": "Sound/Vo/srmns/S32.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_33": {
+    "duration": 186.44,
+    "file": "Sound/Vo/srmns/S33.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_34": {
+    "duration": 144.48,
+    "file": "Sound/Vo/srmns/S34.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_35": {
+    "duration": 216.24,
+    "file": "Sound/Vo/srmns/S35.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  },
+  "sermon_dfn_36": {
+    "duration": 153.31,
+    "file": "Sound/Vo/srmns/S36.mp3",
+    "playback": "say",
+    "source": "sermons-and-preachers"
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "npcs": {
+    "ajira": {
+      "displayName": "Ajira",
+      "description": "Attends the Balmora Mages Guild lecture (lecture_mg_balmora) every day 14:00-16:00.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Guild of Mages",
+        "patch": {
+          "Sunday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "estirdalin": {
+      "displayName": "Estirdalin",
+      "description": "Attends the Balmora Mages Guild lecture (lecture_mg_balmora) every day 14:00-16:00.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Guild of Mages",
+        "patch": {
+          "Sunday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "marayn dren": {
+      "displayName": "Marayn Dren",
+      "description": "Attends the Balmora Mages Guild lecture (lecture_mg_balmora) every day 14:00-16:00.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Guild of Mages",
+        "patch": {
+          "Sunday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "galbedir": {
+      "displayName": "Galbedir",
+      "description": "Attends the Balmora Mages Guild lecture (lecture_mg_balmora) every day 14:00-16:00.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Balmora, Guild of Mages",
+        "patch": {
+          "Sunday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Monday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Tuesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Wednesday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Thursday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Friday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          },
+          "Saturday": {
+            "14-16": {
+              "cell": "Balmora, Guild of Mages",
+              "segments": [
+                {
+                  "at": "14:00",
+                  "do": {
+                    "perform": "lecture_mg_balmora",
+                    "role": "attendee"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

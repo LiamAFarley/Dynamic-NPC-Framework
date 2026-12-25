@@ -1,0 +1,19 @@
+{
+  "buildings": {
+    "Oran Plantation, Eastern Tower": {"exits": [
+        {"position": [192, 192, 0]}
+    ]},
+    "Oran Plantation, Northern Tower": {"exits": [
+        {"position": [3776.1, 4412.41, 15424]}
+    ]},
+    "Oran Plantation, South-Western Tower": {"exits": [
+        {"position": [4160, 4096, 15680]}
+    ]},
+    "Oran Plantation, Southern Tower": {"exits": [
+        {"position": [-128, 256, 0]}
+    ]},
+    "Oran Plantation, Tamynu Farays' House": {"exits": [
+        {"position": [5184, 2560, 15424]}
+    ]}
+  }
+}

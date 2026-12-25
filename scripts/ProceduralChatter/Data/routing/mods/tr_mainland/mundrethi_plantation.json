@@ -1,0 +1,10 @@
+{
+  "buildings": {
+    "Mundrethi Plantation, Manor": {"exits": [
+        {"position": [5696, 3584, 14380.53]}
+    ]},
+    "Mundrethi Plantation, Workers' House": {"exits": [
+        {"position": [6335.72, 4354.52, 16440.29]}
+    ]}
+  }
+}

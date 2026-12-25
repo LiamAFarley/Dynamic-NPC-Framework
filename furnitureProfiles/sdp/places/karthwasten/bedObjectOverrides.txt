@@ -1,0 +1,4 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedObjectOverrides.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_nor_furnm_bed_01	meshes/sky/f/sky_act_furn_n_m_bd01.nif	t_nor_furnm_bed_01	sleep_main	0	-4.578,3.212,-43.692	-90	5364.087	1944.731	15444.999			Karthwasten Nordic bed yaw-0 object-scoped correction refreshed from 2026-05-31 17:13 print; treats the conflicting bed export as placement-specific rather than overwriting the shared Nordic bed row.	karthwasten	Karthwasten

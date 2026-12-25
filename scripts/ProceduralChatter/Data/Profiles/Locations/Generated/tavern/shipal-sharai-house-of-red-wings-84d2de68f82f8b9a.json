@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_84d2de68f82f8b9a": {
+      "displayName": "Shipal-Sharai, House of Red Wings",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "shipal-sharai, house of red wings"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

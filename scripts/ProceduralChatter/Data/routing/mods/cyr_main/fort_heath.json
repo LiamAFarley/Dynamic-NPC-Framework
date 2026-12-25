@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "Fort Heath, Chapel Tower": {"exits": [
+        {"position": [4029.19, 3716.51, 8614.03]}
+    ]},
+    "Fort Heath, Gate Tower": {"exits": [
+        {"position": [5120, 4480, 9380.97]}
+    ]},
+    "Fort Heath, General Quarters": {"exits": [
+        {"position": [4096.31, 4035.58, 12899.78]}
+    ]}
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "gear_care": {
+    "schemaVersion": 1,
+    "tags": ["gear"],
+    "posture": "both",
+    "description": "Bounded gear care: weapon check then helm polish in one run, 14 s each. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/SpongeW.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "blade": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/Silver_dagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      },
+      "helm": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolishIron.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "polish_cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmCloth.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_sponge",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_blade",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "blade",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "inspect",
+        "role": "worker",
+        "action": "animate",
+        "animation": "itemidle2_dc",
+        "loops": 0,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 29,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_blade",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "blade",
+        "clearStep": "take_blade",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_sponge",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "sponge",
+        "clearStep": "take_sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_helm",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "helm",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_polish_cloth",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "polish_cloth",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "polish",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolishiron_dc",
+        "mask": 14,
+        "forceLoop": true,
+        "duration": 14,
+        "timeout": 29,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_polish_cloth",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "polish_cloth",
+        "clearStep": "take_polish_cloth",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_helm",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "helm",
+        "clearStep": "take_helm",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "polish_helm": {
+    "schemaVersion": 1,
+    "tags": ["gear"],
+    "posture": "both",
+    "description": "Bounded helm polish: polishes a helm with a cloth for 20 s, then puts both away. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "helm": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmPolishIron.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "polish_cloth": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_HelmCloth.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_helm",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "helm",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_polish_cloth",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "polish_cloth",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "polish",
+        "role": "worker",
+        "action": "animate",
+        "animation": "helmpolishiron_dc",
+        "loops": 0,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_polish_cloth",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "polish_cloth",
+        "clearStep": "take_polish_cloth",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_helm",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "helm",
+        "clearStep": "take_helm",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "inspect_weapon": {
+    "schemaVersion": 1,
+    "tags": ["gear"],
+    "posture": "both",
+    "description": "Bounded weapon check: holds a dagger and cloth and inspects the blade for 20 s, then puts both away. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/SpongeW.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "blade": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/Silver_dagger.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_sponge",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_blade",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "blade",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "inspect",
+        "role": "worker",
+        "action": "animate",
+        "animation": "itemidle2_dc",
+        "loops": 2,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_blade",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "blade",
+        "clearStep": "take_blade",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_sponge",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "sponge",
+        "clearStep": "take_sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "write_notes": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "description": "Bounded note taking, standing in place: writes in a book with a quill for 20 s, then puts both away.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellBook.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellQuill.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_quill",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "write",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 0,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_quill",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "quill",
+        "clearStep": "take_quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

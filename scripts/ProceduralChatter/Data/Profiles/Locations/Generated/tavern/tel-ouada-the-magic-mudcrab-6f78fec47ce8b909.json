@@ -1,0 +1,28 @@
+{
+  "locations": {
+    "general_tavern_6f78fec47ce8b909": {
+      "displayName": "Tel Ouada, The Magic Mudcrab",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "keeper": "TR_m1_Olanasa_Wenil",
+      "match": {
+        "cells": [
+          "tel ouada, the magic mudcrab"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

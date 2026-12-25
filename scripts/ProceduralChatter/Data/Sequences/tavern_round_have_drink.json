@@ -1,0 +1,1923 @@
+{
+  "tavern_round_have_drink": {
+    "unaware": true,
+    "schemaVersion": 1,
+    "tags": [
+      "drink"
+    ],
+    "interruptsSolo": true,
+    "consumes": {
+      "role": "asker",
+      "servedBy": "publican",
+      "shares": {
+        "drink": 0.4
+      }
+    },
+    "description": "Full pipeline scene (profile-gated). A customer sitting at a bar with room for somebody behind it (the seat's `serveAt`, form `bar`) stays there: the publican comes across from them, takes the coins and gives the drink over the bar (pc_x_bar_*, one clip per hold), and the drink goes straight to the bar's top. Anybody else, a standing customer or a sitter who stands up, walks onto the shared exchange stand-off (28 x the pair's summed body reach, round a counter when one is in the way; the publican stays at the post), asks for another round while paying with the paired coin clips (pc_give_low / pc_receive_low), then gets a tankard, goblet or stock bottle (rolled once per run). The publican draws the order up from their own side (pc_x_<item>_fetch) and hands it over with pc_x_<item>_give/take at each actor's own height ratio, the prop changing hands on the contact key. Every take blends into one carry per item set (pc_<item>_carry: tankard, bottle, goblet). Walking back to a seat with a table, the carry blends into the raise hold for that table's height band (pc_<item>_raise_low/mid/high, seatOverlay bands keyed by the placement step's fit), held over whatever entry clip the seat plays; each placement clip (pc_<item>_table<top>e<edge>_settle) starts on that hold. Without a table the seated hold stays (pc_<item>_seated_hold, the goblet's pc_goblet_hold). Drinks come from one step template, fitted_drink, one row per vessel: the customer sips at a fitted table, seated without a table, at a fitted counter (tankard, bottles) or standing. Every stock bottle shares one bottle clip set: each mesh is scaled uniformly to a 16.3-unit height (props transform). Each drink loops a hold of 7-11 s and a sip five to seven times. The asker orders a drink in any window that allows drinking (consumes); food is its own order, tavern_round_have_food, and food with a tankard another, tavern_round_have_meal.",
+    "roles": {
+      "asker": {
+        "required": true
+      },
+      "publican": {
+        "required": true,
+        "resolve": {
+          "service": "publican",
+          "maxDistance": 4096
+        }
+      }
+    },
+    "props": {
+      "tankard": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_b_tankard.nif",
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "goblet": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_wood_cup_01.nif",
+        "transform": {
+          "translation": [
+            6.863634,
+            1.399327,
+            2.505133
+          ],
+          "rotation": [
+            1.876307,
+            3.376571,
+            -155.262139
+          ],
+          "scale": 0.999996
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "coins_give": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_give.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "coins_receive": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_coins_receive.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "potion_local_brew_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_local_brew_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.690957
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "potion_local_liquor_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_local_liquor_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.690957
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "potion_comberry_wine_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_comberry_wine_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.622743
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "potion_comberry_brandy_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_comberry_brandy_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.622743
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "potion_cyro_whiskey_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_cyro_whiskey_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.1791
+          ],
+          "scale": 1.000404
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "potion_cyro_brandy_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/n/potion_cyro_brandy_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.764607
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_01": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_01.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.520109
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_02": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_02.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.510064
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_04": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_04.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.455939
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_05": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_05.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.1317
+          ],
+          "scale": 0.483301
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_06": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_06.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.510064
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_08": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_08.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.1317
+          ],
+          "scale": 0.483301
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_09": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_09.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.520109
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_10": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_10.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.455939
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_11": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_11.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.510064
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_13": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_13.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.520109
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_14": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_14.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.1317
+          ],
+          "scale": 0.483301
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      },
+      "misc_com_bottle_15": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/m/misc_com_bottle_15.nif",
+        "transform": {
+          "translation": [
+            0.0,
+            0.0,
+            -8.15
+          ],
+          "scale": 0.455939
+        },
+        "bone": "PC Prop 1",
+        "loop": true
+      }
+    },
+    "stepTemplates": {
+      "fitted_drink": {
+        "branch": "pick_vessel",
+        "consumes": [
+          "drink"
+        ],
+        "rows": [
+          {
+            "key": "tankard",
+            "weight": 6,
+            "prop": "tankard",
+            "item": "tankard",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "tankard",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76],
+            "standItem": "tankard",
+            "exchange": "tankard",
+            "passMask": 14,
+            "seatedHold": "pc_tankard_seated_hold",
+            "seatedSip": "pc_tankard_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 4.8
+            },
+            "seatedStow": "pc_tankard_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "tankard": "PC Prop 1"
+            }
+          },
+          {
+            "key": "potion_local_brew_01",
+            "weight": 0.15,
+            "prop": "potion_local_brew_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 5.7
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_local_brew_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "potion_local_liquor_01",
+            "weight": 0.15,
+            "prop": "potion_local_liquor_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 5.7
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_local_liquor_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "potion_comberry_wine_01",
+            "weight": 0.15,
+            "prop": "potion_comberry_wine_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 5.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_comberry_wine_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "potion_comberry_brandy_01",
+            "weight": 0.15,
+            "prop": "potion_comberry_brandy_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 5.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_comberry_brandy_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "potion_cyro_whiskey_01",
+            "weight": 0.15,
+            "prop": "potion_cyro_whiskey_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 4.3
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_cyro_whiskey_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "potion_cyro_brandy_01",
+            "weight": 0.15,
+            "prop": "potion_cyro_brandy_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.3
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "potion_cyro_brandy_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_01",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_01",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_01": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_02",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_02",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.4
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_02": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_04",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_04",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_04": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_05",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_05",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_05": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_06",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_06",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.4
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_06": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_08",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_08",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_08": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_09",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_09",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_09": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_10",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_10",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_10": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_11",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_11",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.4
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_11": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_13",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_13",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_13": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_14",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_14",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 2.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_14": "PC Prop 3"
+            }
+          },
+          {
+            "key": "misc_com_bottle_15",
+            "weight": 0.15,
+            "prop": "misc_com_bottle_15",
+            "item": "bottle",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "tableItem": "bottle",
+            "counterFits": [54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94],
+            "standItem": "bottle_order",
+            "exchange": "bottle",
+            "passMask": 14,
+            "seatedHold": "pc_bottle_seated_hold",
+            "seatedSip": "pc_bottle_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "counter_drink",
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 3.2
+            },
+            "seatedStow": "pc_bottle_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "misc_com_bottle_15": "PC Prop 3"
+            }
+          },
+          {
+            "key": "goblet",
+            "weight": 2,
+            "prop": "goblet",
+            "entrySet": "xpc_seated_tankard",
+            "edges": [
+              16,
+              22,
+              28
+            ],
+            "exchange": "goblet",
+            "passMask": 14,
+            "item": "goblet",
+            "tableItem": "goblet",
+            "counterFits": [],
+            "standItem": "goblet",
+            "seatedHold": "pc_goblet_seated_hold",
+            "seatedSip": "pc_goblet_seated_sip",
+            "holdMask": 10,
+            "tableMask": 14,
+            "holdLoops": 0,
+            "holdLoopsMax": 1,
+            "standing": "stand_sips",
+            "omit": [
+              "counter_drink",
+              "counter_stow"
+            ],
+            "placement": {
+              "right": 5,
+              "ahead": 11,
+              "minAhead": 23,
+              "footprint": 4.7
+            },
+            "seatedStow": "pc_goblet_seated_stow",
+            "leanSpots": [],
+            "carryMask": 10,
+            "serveBones": {
+              "goblet": "PC Prop 2"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "id": "{key}_place",
+            "role": "asker",
+            "action": "branch",
+            "choose": {
+              "type": "form",
+              "branches": [
+                {
+                  "form": "bar",
+                  "next": "{key}_bar_serve"
+                },
+                {
+                  "next": "{key}_fetch"
+                }
+              ]
+            }
+          },
+          {
+            "id": "{key}_bar_serve",
+            "focus": false,
+            "role": "publican",
+            "action": "parallel",
+            "timeout": 12,
+            "onFailure": "skip",
+            "steps": [
+              {
+                "id": "{key}_bar_serve_line",
+                "action": "speak",
+                "snippet": "Tavern_Round_Serve",
+                "chunk": "Serve",
+                "timeout": 10
+              },
+              {
+                "id": "{key}_bar_serve_pass",
+                "action": "animate",
+                "animation": "pc_x_bar_vessel_give",
+                "mask": 15,
+                "timeout": 6,
+                "cues": [
+                  {
+                    "at": 0.42,
+                    "atKey": "attach",
+                    "action": "prop.attach",
+                    "ref": "{row.prop}",
+                    "persist": true
+                  },
+                  {
+                    "at": 1.5,
+                    "atKey": "contact",
+                    "action": "prop.clear",
+                    "ref": "{row.prop}"
+                  }
+                ],
+                "propBones": "{row.serveBones}"
+              }
+            ]
+          },
+          {
+            "id": "{key}_bar_take",
+            "role": "asker",
+            "action": "animate",
+            "animation": "pc_x_bar_{row.exchange}_take",
+            "mask": 14,
+            "timeout": 6,
+            "onFailure": "skip",
+            "cues": [
+              {
+                "at": 1.5,
+                "atKey": "contact",
+                "action": "prop.attach",
+                "ref": "{row.prop}",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "{key}_bar_served",
+            "action": "barrier",
+            "waitFor": [
+              "{key}_bar_serve",
+              "{key}_bar_take"
+            ],
+            "quorum": "all",
+            "timeout": 20,
+            "onTimeout": "abort",
+            "next": "{key}_table_settle"
+          },
+          {
+            "id": "{key}_fetch",
+            "role": "publican",
+            "action": "animate",
+            "animation": "pc_x_{row.exchange}_fetch",
+            "mask": "{row.passMask}",
+            "timeout": 5,
+            "onFailure": "skip",
+            "cues": [
+              {
+                "at": 1.05,
+                "atKey": "attach",
+                "action": "prop.attach",
+                "ref": "{row.prop}",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "{key}_face_publican",
+            "role": "asker",
+            "action": "orient",
+            "toward": "publican",
+            "timeout": 8,
+            "onFailure": "skip"
+          },
+          {
+            "id": "{key}_met",
+            "action": "barrier",
+            "waitFor": [
+              "{key}_face_publican",
+              "{key}_fetch"
+            ],
+            "quorum": "all",
+            "timeout": 12,
+            "onTimeout": "skip"
+          },
+          {
+            "id": "{key}_serve",
+            "focus": false,
+            "role": "publican",
+            "action": "parallel",
+            "timeout": 12,
+            "onFailure": "skip",
+            "steps": [
+              {
+                "id": "{key}_serve_line",
+                "action": "speak",
+                "snippet": "Tavern_Round_Serve",
+                "chunk": "Serve",
+                "timeout": 10
+              },
+              {
+                "id": "{key}_serve_pass",
+                "action": "animate",
+                "animation": "pc_x_{row.exchange}_give_{ratio}",
+                "heightRatio": {
+                  "partner": "asker"
+                },
+                "mask": "{row.passMask}",
+                "timeout": 6,
+                "cues": [
+                  {
+                    "at": 1.25,
+                    "atKey": "contact",
+                    "action": "prop.clear",
+                    "ref": "{row.prop}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "{key}_take",
+            "role": "asker",
+            "action": "animate",
+            "animation": "pc_x_{row.exchange}_take_{ratio}",
+            "heightRatio": {
+              "partner": "publican"
+            },
+            "mask": "{row.passMask}",
+            "timeout": 6,
+            "onFailure": "skip",
+            "cues": [
+              {
+                "at": 1.25,
+                "atKey": "contact",
+                "action": "prop.attach",
+                "ref": "{row.prop}",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "id": "{key}_walk_back",
+            "role": "asker",
+            "action": "moveTo",
+            "return": true,
+            "timeout": 60,
+            "onFailure": "skip",
+            "animation": "pc_{row.item}_carry",
+            "mask": "{row.carryMask}",
+            "blendDuration": 0.6,
+            "keepOverlay": true,
+            "loops": 999,
+            "forceLoop": true,
+            "departTurn": true
+          },
+          {
+            "id": "{key}_pick_form",
+            "role": "asker",
+            "action": "branch",
+            "choose": {
+              "type": "form",
+              "branches": [
+                {
+                  "form": "seated",
+                  "next": "{key}_take_seat"
+                },
+                {
+                  "next": "{key}_handoff_done"
+                }
+              ]
+            }
+          },
+          {
+            "id": "{key}_take_seat",
+            "role": "asker",
+            "action": "pose",
+            "posture": "sit",
+            "seat": "held",
+            "timeout": 25,
+            "onFailure": "skip",
+            "animation": "{row.seatedHold}",
+            "mask": "{row.holdMask}",
+            "seatOverlay": {
+              "bands": {
+                "fitStep": "{key}_table_settle",
+                "groups": {
+                  "20": "pc_{row.item}_raise_low",
+                  "22": "pc_{row.item}_raise_low",
+                  "26": "pc_{row.item}_raise_mid",
+                  "34": "pc_{row.item}_raise_high",
+                  "36": "pc_{row.item}_raise_high"
+                }
+              }
+            }
+          },
+          {
+            "id": "{key}_handoff_done",
+            "action": "barrier",
+            "waitFor": [
+              "{key}_serve",
+              "{key}_take"
+            ],
+            "quorum": "all",
+            "timeout": 20,
+            "onTimeout": "abort"
+          },
+          {
+            "id": "{key}_publican_face_back",
+            "role": "publican",
+            "action": "orient",
+            "restore": true,
+            "timeout": 8,
+            "onFailure": "skip"
+          },
+          {
+            "id": "{key}_pick_posture",
+            "role": "asker",
+            "action": "branch",
+            "choose": {
+              "type": "posture",
+              "branches": [
+                {
+                  "posture": "sit",
+                  "next": "{key}_table_settle"
+                },
+                {
+                  "next": "{key}_{row.standing}"
+                }
+              ]
+            }
+          },
+          {
+            "id": "{key}_table_settle",
+            "role": "asker",
+            "action": "animate",
+            "mask": "{row.tableMask}",
+            "timeout": 6,
+            "onFailure": "{key}_seated_sips",
+            "fitVariants": {
+              "probe": "top",
+              "mode": "atOrAbove",
+              "spineOffsets": "{row.entrySet}",
+              "variantGrid": {
+                "fits": [
+                  20,
+                  22,
+                  26,
+                  34,
+                  36
+                ],
+                "edges": "{row.edges}",
+                "animation": "pc_{row.tableItem}_table{fit}e{edge}_settle",
+                "leanSpots": "{row.leanSpots}"
+              },
+              "fitTolerance": 8,
+              "reachBeyond": 0,
+              "placement": "{row.placement}"
+            },
+            "seatLean": "in"
+          },
+          {
+            "id": "{key}_table_sips",
+            "role": "asker",
+            "action": "group",
+            "onFailure": "skip",
+            "repeat": {
+              "count": 5,
+              "countMax": 7
+            },
+            "steps": [
+              {
+                "id": "{key}_table_hold",
+                "action": "animate",
+                "mask": "{row.tableMask}",
+                "loops": "{row.holdLoops}",
+                "loopsMax": "{row.holdLoopsMax}",
+                "forceLoop": true,
+                "keepPlaying": true,
+                "timeout": 14,
+                "fitVariants": {
+                  "probe": "top",
+                  "mode": "atOrAbove",
+                  "spineOffsets": "{row.entrySet}",
+                  "variantGrid": {
+                    "fits": [
+                      20,
+                      22,
+                      26,
+                      34,
+                      36
+                    ],
+                    "edges": "{row.edges}",
+                    "animation": "pc_{row.tableItem}_table{fit}e{edge}_hold"
+                  },
+                  "sameAs": "{key}_table_settle",
+                  "fitTolerance": 8,
+                  "reachBeyond": 0
+                }
+              },
+              {
+                "id": "{key}_table_sip",
+                "action": "animate",
+                "mask": "{row.tableMask}",
+                "timeout": 8,
+                "fitVariants": {
+                  "probe": "top",
+                  "mode": "atOrAbove",
+                  "spineOffsets": "{row.entrySet}",
+                  "variantGrid": {
+                    "fits": [
+                      20,
+                      22,
+                      26,
+                      34,
+                      36
+                    ],
+                    "edges": "{row.edges}",
+                    "animation": "pc_{row.tableItem}_table{fit}e{edge}_sip"
+                  },
+                  "sameAs": "{key}_table_settle",
+                  "fitTolerance": 8,
+                  "reachBeyond": 0
+                }
+              }
+            ],
+            "next": "{key}_table_stow"
+          },
+          {
+            "id": "{key}_table_stow",
+            "role": "asker",
+            "action": "animate",
+            "mask": "{row.tableMask}",
+            "timeout": 6,
+            "onFailure": "{key}_clear_{key}",
+            "next": "{key}_clear_{key}",
+            "cues": [
+              {
+                "at": 2.21,
+                "atKey": "clear",
+                "action": "prop.clear",
+                "ref": "{row.prop}"
+              }
+            ],
+            "fitVariants": {
+              "probe": "top",
+              "mode": "atOrAbove",
+              "spineOffsets": "{row.entrySet}",
+              "variantGrid": {
+                "fits": [
+                  20,
+                  22,
+                  26,
+                  34,
+                  36
+                ],
+                "edges": "{row.edges}",
+                "animation": "pc_{row.tableItem}_table{fit}e{edge}_stow",
+                "leanSpots": "{row.leanSpots}"
+              },
+              "sameAs": "{key}_table_settle",
+              "fitTolerance": 8,
+              "reachBeyond": 0
+            },
+            "seatLean": "out"
+          },
+          {
+            "id": "{key}_seated_sips",
+            "role": "asker",
+            "action": "group",
+            "onFailure": "skip",
+            "repeat": {
+              "count": 5,
+              "countMax": 7
+            },
+            "steps": [
+              {
+                "id": "{key}_seated_hold",
+                "action": "animate",
+                "animation": "{row.seatedHold}",
+                "mask": "{row.holdMask}",
+                "loops": "{row.holdLoops}",
+                "forceLoop": true,
+                "keepPlaying": true,
+                "timeout": 14,
+                "loopsMax": "{row.holdLoopsMax}"
+              },
+              {
+                "id": "{key}_seated_sip",
+                "action": "animate",
+                "animation": "{row.seatedSip}",
+                "mask": "{row.holdMask}",
+                "timeout": 8
+              }
+            ],
+            "next": "{key}_seated_stow"
+          },
+          {
+            "id": "{key}_seated_stow",
+            "role": "asker",
+            "action": "animate",
+            "animation": "{row.seatedStow}",
+            "mask": "{row.holdMask}",
+            "timeout": 4,
+            "onFailure": "{key}_clear_{key}",
+            "next": "{key}_clear_{key}",
+            "cues": [
+              {
+                "at": 0.81,
+                "atKey": "clear",
+                "action": "prop.clear",
+                "ref": "{row.prop}"
+              }
+            ]
+          },
+          {
+            "id": "{key}_counter_drink",
+            "role": "asker",
+            "action": "animate",
+            "mask": 15,
+            "timeout": 54,
+            "onFailure": "{key}_stand_sips",
+            "next": "{key}_counter_stow",
+            "fitVariants": {
+              "probe": "edge",
+              "mode": "nearest",
+              "reach": 18,
+              "topMin": 34,
+              "fitTolerance": 1.1,
+              "approach": 64,
+              "stay": true,
+              "match": [
+                "_bar_",
+                "demidbar",
+                "counter",
+                "table"
+              ],
+              "exclude": [
+                "barstool",
+                "barrel",
+                "chair",
+                "stool",
+                "bench"
+              ],
+              "variantGrid": {
+                "fits": "{row.counterFits}",
+                "animation": "pc_{row.tableItem}_counter{fit}"
+              }
+            }
+          },
+          {
+            "id": "{key}_counter_stow",
+            "role": "asker",
+            "action": "animate",
+            "mask": 15,
+            "timeout": 6,
+            "onFailure": "{key}_clear_{key}",
+            "next": "{key}_clear_{key}",
+            "cues": [
+              {
+                "at": 2.21,
+                "atKey": "clear",
+                "action": "prop.clear",
+                "ref": "{row.prop}"
+              }
+            ],
+            "fitVariants": {
+              "probe": "edge",
+              "mode": "nearest",
+              "reach": 18,
+              "topMin": 34,
+              "fitTolerance": 1.1,
+              "approach": 64,
+              "stay": true,
+              "match": [
+                "_bar_",
+                "demidbar",
+                "counter",
+                "table"
+              ],
+              "exclude": [
+                "barstool",
+                "barrel",
+                "chair",
+                "stool",
+                "bench"
+              ],
+              "variantGrid": {
+                "fits": "{row.counterFits}",
+                "animation": "pc_{row.tableItem}_counter{fit}_stow"
+              },
+              "sameAs": "{key}_counter_drink"
+            }
+          },
+          {
+            "id": "{key}_stand_sips",
+            "role": "asker",
+            "action": "group",
+            "onFailure": "skip",
+            "repeat": {
+              "count": 5,
+              "countMax": 7
+            },
+            "steps": [
+              {
+                "id": "{key}_stand_hold",
+                "action": "animate",
+                "animation": "pc_{row.standItem}_hold",
+                "mask": 14,
+                "timeout": 14,
+                "loops": "{row.holdLoops}",
+                "forceLoop": true,
+                "keepPlaying": true,
+                "loopsMax": "{row.holdLoopsMax}"
+              },
+              {
+                "id": "{key}_stand_sip",
+                "action": "animate",
+                "animation": "pc_{row.standItem}_sip",
+                "mask": 14,
+                "timeout": 8
+              }
+            ],
+            "next": "{key}_stand_stow"
+          },
+          {
+            "id": "{key}_stand_stow",
+            "role": "asker",
+            "action": "animate",
+            "animation": "pc_{row.standItem}_stow",
+            "mask": 14,
+            "timeout": 4,
+            "onFailure": "{key}_clear_{key}",
+            "next": "{key}_clear_{key}",
+            "cues": [
+              {
+                "at": 0.81,
+                "atKey": "clear",
+                "action": "prop.clear",
+                "ref": "{row.prop}"
+              }
+            ]
+          },
+          {
+            "id": "{key}_clear_{key}",
+            "role": "asker",
+            "action": "prop.clear",
+            "ref": "{row.prop}",
+            "clearStep": "{key}_take",
+            "timeout": 5
+          },
+          {
+            "id": "{key}_end",
+            "action": "branch",
+            "choose": {
+              "type": "weighted",
+              "branches": [
+                {
+                  "weight": 1,
+                  "next": "asker_face_back"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "id": "order_place",
+        "role": "asker",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "bar",
+              "next": "bar_come_across"
+            },
+            {
+              "next": "publican_face"
+            }
+          ]
+        }
+      },
+      {
+        "id": "bar_come_across",
+        "role": "publican",
+        "action": "moveTo",
+        "anchor": "asker",
+        "across": true,
+        "timeout": 45,
+        "onFailure": "abort"
+      },
+      {
+        "id": "bar_across",
+        "action": "barrier",
+        "waitFor": [
+          "bar_come_across"
+        ],
+        "quorum": "all",
+        "timeout": 50,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "bar_pay",
+        "focus": false,
+        "role": "asker",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "bar_pay_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_Order",
+            "chunk": "Order",
+            "timeout": 10
+          },
+          {
+            "id": "bar_pay_pass",
+            "action": "animate",
+            "animation": "pc_x_bar_coins_give",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.5,
+                "atKey": "attach",
+                "action": "prop.attach",
+                "ref": "coins_give"
+              },
+              {
+                "at": 1.75,
+                "atKey": "contact",
+                "action": "prop.clear",
+                "ref": "coins_give"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bar_receive",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_x_bar_coins_take",
+        "mask": 15,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.75,
+            "atKey": "contact",
+            "action": "prop.attach",
+            "ref": "coins_receive"
+          },
+          {
+            "at": 2.6,
+            "atKey": "stow",
+            "action": "prop.clear",
+            "ref": "coins_receive"
+          }
+        ]
+      },
+      {
+        "id": "bar_paid",
+        "action": "barrier",
+        "waitFor": [
+          "bar_pay",
+          "bar_receive"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort",
+        "next": "pick_vessel"
+      },
+      {
+        "id": "publican_face",
+        "role": "publican",
+        "action": "orient",
+        "toward": "asker",
+        "onMeet": true,
+        "timeout": 60
+      },
+      {
+        "id": "walk_to_publican",
+        "role": "asker",
+        "action": "moveTo",
+        "anchor": "publican",
+        "arriveDistance": 20,
+        "timeout": 60,
+        "onFailure": "abort",
+        "meet": {
+          "spacing": 32
+        }
+      },
+      {
+        "id": "face_publican",
+        "role": "asker",
+        "action": "orient",
+        "toward": "publican",
+        "timeout": 8
+      },
+      {
+        "id": "approach_done",
+        "action": "barrier",
+        "waitFor": [
+          "face_publican",
+          "publican_face"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "pay_give",
+        "focus": false,
+        "role": "asker",
+        "action": "parallel",
+        "timeout": 12,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "id": "pay_line",
+            "action": "speak",
+            "snippet": "Tavern_Round_Order",
+            "chunk": "Order",
+            "timeout": 10
+          },
+          {
+            "id": "pay_pass",
+            "action": "animate",
+            "animation": "pc_give_low",
+            "mask": 8,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.42,
+                "action": "prop.attach",
+                "ref": "coins_give"
+              },
+              {
+                "at": 1.21,
+                "action": "prop.clear",
+                "ref": "coins_give"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "publican_receive",
+        "role": "publican",
+        "action": "animate",
+        "animation": "pc_receive_low",
+        "mask": 8,
+        "timeout": 10,
+        "onFailure": "skip",
+        "cues": [
+          {
+            "at": 1.21,
+            "action": "prop.attach",
+            "ref": "coins_receive"
+          },
+          {
+            "at": 1.92,
+            "action": "prop.clear",
+            "ref": "coins_receive"
+          }
+        ]
+      },
+      {
+        "id": "pay_done",
+        "action": "barrier",
+        "waitFor": [
+          "pay_give",
+          "publican_receive"
+        ],
+        "quorum": "all",
+        "timeout": 20,
+        "onTimeout": "abort"
+      },
+      {
+        "id": "pick_vessel",
+        "action": "branch",
+        "choose": {
+          "type": "weighted",
+          "branches": []
+        }
+      },
+      {
+        "template": "fitted_drink"
+      },
+      {
+        "id": "asker_face_back",
+        "role": "asker",
+        "action": "orient",
+        "restore": true,
+        "timeout": 8,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

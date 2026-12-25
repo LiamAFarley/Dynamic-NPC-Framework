@@ -1,0 +1,444 @@
+{
+  "grind_mortar": {
+    "schemaVersion": 1,
+    "tags": ["alchemy"],
+    "posture": "both",
+    "tableForm": "mortar_long",
+    "description": "Bounded mortar work: lifts a mortar at the hip, retrieves berries from a pocket, deposits them, crushes with a pestle, grinds in circles and puts both away. No surface is used. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "mortar": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_mortar_pocket_l.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "berries_hand": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_berries_pocket_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      },
+      "berries_bowl": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_berries_pocket_mortar.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "pestle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_pestle_mortar_work_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "work",
+        "role": "subject",
+        "action": "group",
+        "timeout": 90,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_mortar_lift",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.25,
+                "action": "prop.attach",
+                "ref": "mortar",
+                "persist": true
+              },
+              {
+                "at": 1.0,
+                "action": "prop.attach",
+                "ref": "berries_hand",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_ingredient_hold",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_add",
+            "mask": 14,
+            "timeout": 8,
+            "cues": [
+              {
+                "at": 1.08,
+                "action": "prop.clear",
+                "ref": "berries_hand"
+              },
+              {
+                "at": 1.1,
+                "action": "prop.attach",
+                "ref": "berries_bowl",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_work_enter",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.05,
+                "action": "prop.attach",
+                "ref": "pestle",
+                "persist": true
+              },
+              {
+                "at": 2.33,
+                "action": "prop.clear",
+                "ref": "berries_bowl"
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_crush",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_circle",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 14
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_work_hold",
+            "loops": 0,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_mortar_work_exit",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 2.25,
+                "action": "prop.clear",
+                "ref": "pestle"
+              },
+              {
+                "at": 2.58,
+                "action": "prop.clear",
+                "ref": "mortar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "pour_potion": {
+    "schemaVersion": 1,
+    "tags": ["alchemy"],
+    "posture": "both",
+    "tableForm": "mix_potions",
+    "description": "Bounded pour: lifts a beaker in the left hand and a potion bottle in the right, holds them, tilts the bottle over the beaker, rights it and puts both away. No surface and no liquid. Works standing or from the seat the actor already occupies.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "props": {
+      "beaker": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_beaker_pour_l.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "bottle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_potion_pour_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "steps": [
+      {
+        "id": "work",
+        "role": "subject",
+        "action": "group",
+        "timeout": 60,
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "pc_pour_lift",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 0.25,
+                "action": "prop.attach",
+                "ref": "beaker",
+                "persist": true
+              },
+              {
+                "at": 0.35,
+                "action": "prop.attach",
+                "ref": "bottle",
+                "persist": true
+              }
+            ]
+          },
+          {
+            "action": "animate",
+            "animation": "pc_pour_hold",
+            "loops": 1,
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_pour_tilt",
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_pour_work",
+            "loops": 2,
+            "mask": 14,
+            "timeout": 12
+          },
+          {
+            "action": "animate",
+            "animation": "pc_pour_upright",
+            "mask": 14,
+            "timeout": 8
+          },
+          {
+            "action": "animate",
+            "animation": "pc_pour_lower",
+            "mask": 14,
+            "timeout": 10,
+            "cues": [
+              {
+                "at": 2.08,
+                "action": "prop.clear",
+                "ref": "beaker"
+              },
+              {
+                "at": 2.17,
+                "action": "prop.clear",
+                "ref": "bottle"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "grind_reagents": {
+    "schemaVersion": 1,
+    "tags": ["alchemy"],
+    "posture": "both",
+    "tableForm": "mortar_long",
+    "description": "Bounded reagent grinding, standing or from the seat the actor already occupies: mortar and pestle in hand, the Daily Chores alchemy idle for 20 s, then both put away.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "mortar": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Mortar.nif",
+        "bone": "Shield Bone",
+        "loop": true
+      },
+      "pestle": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_Pestle.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_mortar",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "mortar",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_pestle",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "pestle",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "alchemyidle1_dc",
+        "loops": 2,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_pestle",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "pestle",
+        "clearStep": "take_pestle",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_mortar",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "mortar",
+        "clearStep": "take_mortar",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  },
+  "take_spell_notes": {
+    "schemaVersion": 1,
+    "tags": ["desk"],
+    "posture": "both",
+    "tableForm": "write_book_table",
+    "description": "Bounded spell note taking from a seat the actor already occupies: a spell book and quill for 20 s, then both put away.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "book": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellBook.nif",
+        "bone": "Bip01 L Hand",
+        "loop": true
+      },
+      "quill": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/AM_SpellQuill.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_book",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "take_quill",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "work",
+        "role": "worker",
+        "action": "animate",
+        "animation": "spellnote_dc",
+        "loops": 0,
+        "mask": 14,
+        "forceLoop": true,
+        "timeout": 35,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_quill",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "quill",
+        "clearStep": "take_quill",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_book",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "book",
+        "clearStep": "take_book",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

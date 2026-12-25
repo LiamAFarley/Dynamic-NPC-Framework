@@ -1,0 +1,174 @@
+{
+  "npcs": {
+    "iratian albarnian": {
+      "displayName": "Iratian Albarnian",
+      "inheritsLocationProfiles": true,
+      "description": "Bards of Bardenfell performer (tappius song folder, ported to bard_song_tappius): performs in Caldera, Shenk's Shovel 14:00-02:00, cycling songs with the shared bard behaviour from bard_common.",
+      "schedule": {
+        "mode": "patch",
+        "displayDefaultCell": "Caldera, Shenk's Shovel",
+        "patch": {
+          "Sunday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Monday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Tuesday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Wednesday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Thursday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Friday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          },
+          "Saturday": {
+            "14-2": {
+              "cell": "Caldera, Shenk's Shovel",
+              "tag": "Performance",
+              "routine": "bard_song_tappius",
+              "routinePolicy": {"every": 2, "intermission": "bard_tip", 
+                "cycle": true,
+                "role": "bard",
+                "onLateArrival": "start_at_entry",
+                "atBlockEnd": "cancel",
+                "intro": "bard_set_intro"
+              }
+            },
+            "5-14": {
+              "cell": "Caldera, Shenk's Shovel"
+            },
+            "2-5": {
+              "cell": "Caldera, Shenk's Shovel"
+            }
+          }
+        }
+      },
+      "inheritsNpcProfiles": [
+        "bard_common"
+      ],
+      "cellEntries": {
+        "Caldera, Shenk's Shovel": [
+          {
+            "activities": {
+              "mode": "patch",
+              "patch": {
+                "eating_snack": {
+                  "timeWindows": {
+                    "night": true
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

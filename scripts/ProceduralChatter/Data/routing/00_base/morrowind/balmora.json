@@ -1,0 +1,32 @@
+{
+  "buildings": {
+    "Balmora, Dorisa Darvel: Bookseller": {"exits": [
+        {"position": [-640, 64, 0]}
+    ]},
+    "Balmora, Guild of Fighters": {"exits": [
+        {"position": [320, 384, 0]},
+        {"position": [320, 384, 256]}
+    ]},
+    "Balmora, Karlirah's House": {"exits": [
+        {"position": [512, -128, 128]}
+    ]},
+    "Balmora, Milie Hastien: Fine Clothier": {"exits": [
+        {"position": [-256, 384, 128]}
+    ]},
+    "Balmora, Nalcarya of White Haven: Fine Alchemist": {"exits": [
+        {"position": [0, 384, 128]}
+    ]},
+    "Balmora, South Wall Cornerclub": {"exits": [
+        {"position": [-128, 0, 128]}
+    ]},
+    "Balmora, The Razor Hole": {"exits": [
+        {"position": [-128, -128, -128]}
+    ]},
+    "Balmora, Western Guard Tower North": {"exits": [
+        {"position": [3840, 3968, 15360]}
+    ]},
+    "Balmora, Western Guard Tower South": {"exits": [
+        {"position": [3712, 4096, 15616]}
+    ]}
+  }
+}

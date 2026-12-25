@@ -1,0 +1,86 @@
+{
+  "clean_with_sponge": {
+    "schemaVersion": 1,
+    "tags": ["cleaning"],
+    "description": "Household cleaning with a sponge that moves, like sweep_and_wander: takes the sponge, scrubs in place (Daily Chores clean7_dc at speed 1.2, two plays, about 17 s), takes a 4 s short wander, scrubs and wanders again, walks back to where the run began and puts the sponge away.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/dailytasks/CleanerSponge.nif",
+        "bone": "Weapon Bone",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "take_sponge",
+        "role": "worker",
+        "action": "prop.attach",
+        "ref": "sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "chores",
+        "role": "worker",
+        "action": "group",
+        "timeout": 60,
+        "repeat": {
+          "count": 2
+        },
+        "onFailure": "skip",
+        "steps": [
+          {
+            "action": "animate",
+            "animation": "clean7_dc",
+            "loops": 1,
+            "mask": 15,
+            "speed": 1.2,
+            "forceLoop": true,
+            "timeout": 30
+          },
+          {
+            "action": "wander",
+            "seconds": 4,
+            "distance": 250,
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "id": "walk_back",
+        "role": "worker",
+        "action": "moveTo",
+        "return": true,
+        "timeout": 45,
+        "onFailure": "skip"
+      },
+      {
+        "id": "put_down_sponge",
+        "role": "worker",
+        "action": "prop.clear",
+        "ref": "sponge",
+        "clearStep": "take_sponge",
+        "timeout": 3,
+        "onFailure": "skip"
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "wipe_counter": {
+    "schemaVersion": 1,
+    "pose": "lean",
+    "tags": [
+      "cleaning"
+    ],
+    "unaware": true,
+    "description": "Wipe the counter leaned on, from the held lean and back into it: the sponge is taken at the hip on the way in (pc_wipe_<top>_fromlean), the wipe loops (pc_wipe_<top>_work) and it is put away on the way out (pc_wipe_<top>_tolean). The lean spot, and the one counter height the actor leans at, come from the start (Managers/LeanGlobal); with no lean spot in reach it is not offered.",
+    "roles": {
+      "worker": {
+        "required": true
+      }
+    },
+    "props": {
+      "sponge": {
+        "backend": "vfx",
+        "kind": "meshList",
+        "mesh": "meshes/ProceduralChatter/pc_sponge_counter_r.nif",
+        "bone": "Bip01 R Hand",
+        "loop": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": true,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "pick_form",
+        "role": "worker",
+        "action": "branch",
+        "choose": {
+          "type": "form",
+          "branches": [
+            {
+              "form": "lean",
+              "next": "wipe"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wipe",
+        "role": "worker",
+        "action": "animate",
+        "lean": {
+          "work": "_work"
+        },
+        "loops": 7,
+        "mask": 15,
+        "timeout": 75,
+        "onFailure": "abort",
+        "cues": [
+          {
+            "at": 0.625,
+            "atKey": "attach_sponge",
+            "action": "prop.attach",
+            "ref": "sponge"
+          },
+          {
+            "at": 0.625,
+            "atKey": "release_sponge",
+            "action": "prop.clear",
+            "ref": "sponge"
+          }
+        ],
+        "next": "done",
+        "fitVariants": {
+          "probe": "edge",
+          "mode": "nearest",
+          "fitTolerance": 1.1,
+          "match": [
+            "_bar_",
+            "demidbar",
+            "counter"
+          ],
+          "exclude": [
+            "barstool",
+            "barrel"
+          ],
+          "variants": [
+            {
+              "fit": 52,
+              "animation": "pc_wipe_52"
+            },
+            {
+              "fit": 54,
+              "animation": "pc_wipe_54"
+            },
+            {
+              "fit": 56,
+              "animation": "pc_wipe_56"
+            },
+            {
+              "fit": 58,
+              "animation": "pc_wipe_58"
+            },
+            {
+              "fit": 60,
+              "animation": "pc_wipe_60"
+            },
+            {
+              "fit": 62,
+              "animation": "pc_wipe_62"
+            },
+            {
+              "fit": 64,
+              "animation": "pc_wipe_64"
+            },
+            {
+              "fit": 66,
+              "animation": "pc_wipe_66"
+            },
+            {
+              "fit": 68,
+              "animation": "pc_wipe_68"
+            },
+            {
+              "fit": 70,
+              "animation": "pc_wipe_70"
+            },
+            {
+              "fit": 72,
+              "animation": "pc_wipe_72"
+            },
+            {
+              "fit": 74,
+              "animation": "pc_wipe_74"
+            },
+            {
+              "fit": 76,
+              "animation": "pc_wipe_76"
+            },
+            {
+              "fit": 78,
+              "animation": "pc_wipe_78"
+            },
+            {
+              "fit": 80,
+              "animation": "pc_wipe_80"
+            },
+            {
+              "fit": 82,
+              "animation": "pc_wipe_82"
+            }
+          ]
+        }
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

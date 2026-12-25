@@ -1,0 +1,27 @@
+{
+  "locations": {
+    "general_tavern_9e37c79ef069e9ce": {
+      "displayName": "Bal Foyen, The Dancing Cup",
+      "entries": [
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_social"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "general_tavern_ordering"
+          }
+        }
+      ],
+      "match": {
+        "cells": [
+          "bal foyen, the dancing cup"
+        ]
+      },
+      "venueType": "tavern"
+    }
+  }
+}

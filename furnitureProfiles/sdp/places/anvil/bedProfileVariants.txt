@@ -1,0 +1,5 @@
+RecordID	Model	ProfileID	SlotName	YawBucket90	SleepRootLocalOffset	SleepPoseYawDeg	ObjectX	ObjectY	ObjectZ	YawMinDeg	YawMaxDeg	Notes	PlaceKey	CellPrefix
+# Scoped rows split from sdp_furnitureProfiles/bedProfileVariants.txt.
+# PlaceKey/CellPrefix constrain where this row is eligible; Safety Gate and clearance still run independently.
+t_com_furn_bed_03	meshes/tr/f/tr_act_de_bed_06.nif	t_com_furn_bed_03	sleep_main	0	11.576,5.212,-30	-90						Anvil Conservatory yaw-0 print refreshed from 2026-05-31 17:15; physical placement gets the bed-slot correction instead of leaving it as a repeated calibration-only row.	anvil	Anvil
+t_com_furn_bed_02	meshes/tr/f/tr_act_de_bed_05.nif	t_com_furn_bed_02	sleep_main	180	-3.424,2.212,-18	-90						Anvil Conservatory 2026-05-31 17:16 under-bed correction; physical yaw-180 row owns the bed-slot placement and removes the stale low Z.	anvil	Anvil

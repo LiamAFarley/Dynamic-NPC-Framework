@@ -1,0 +1,1133 @@
+{
+ "smith_sword": {
+  "unaware": true,
+  "schemaVersion": 1,
+  "excludeBeast": true,
+  "roles": {
+   "smith": {
+    "required": true
+   }
+  },
+  "inventoryPolicy": "disabled",
+  "allowConversation": false,
+  "recovery": {
+   "onReload": "resume",
+   "onParticipantMissing": "suspend"
+  },
+  "tags": [
+   "smithing",
+   "gear"
+  ],
+  "description": "Walk to an anvil (furn_anvil00), square up 50 from its long side, draw a one-handed sword up and lay it across the face, take the hammer from the hip and hammer it in three rounds of 4 to 8 blows, a brow wipe after each, then put the hammer away and take the sword back. The variant is the anvil top's height (50 to 70 by 4). One sword mesh is drawn per run.",
+  "targets": {
+   "anvil": {
+    "keys": [
+     "furn_anvil00"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": true,
+    "stand": {
+     "offset": {
+      "x": -66.0,
+      "y": 8.5,
+      "z": 0.0
+     },
+     "yawOffset": 1.5708,
+     "lerpSeconds": 0.6
+    }
+   }
+  },
+  "props": {
+   "sword": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "bone": "PC Prop 1",
+    "loop": true,
+    "meshes": [
+     "meshes/w/w_iron_longsword.nif",
+     "meshes/w/w_huntsman_longsword.nif",
+     "meshes/w/w_longsword_crystal.nif",
+     "meshes/w/w_longsword_daedric.nif",
+     "meshes/w/w_longsword_ebony.nif",
+     "meshes/w/w_longsword_silver.nif",
+     "meshes/w/w_broadsword_ebony.nif",
+     "meshes/w/w_broadsword_iron.nif",
+     "meshes/w/w_broadsword_leafblade.nif",
+     "meshes/w/w_nordic_broadsword.nif",
+     "meshes/w/w_saber_iron.nif",
+     "meshes/w/w_adamantium_shortsword.nif",
+     "meshes/w/w_dwemer_shortsword.nif",
+     "meshes/w/w_iron_shortsword.nif",
+     "meshes/w/w_shortsword00.nif",
+     "meshes/w/w_shortsword_chitin.nif",
+     "meshes/w/w_shortsword_daedric.nif",
+     "meshes/w/w_shortsword_ebony.nif",
+     "meshes/w/w_silver_shortsword.nif"
+    ],
+    "pickMeshOnce": true
+   },
+   "hammer": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "mesh": "meshes/dailytasks/AM_SmithHammerProp.nif",
+    "bone": "Bip01 R Hand",
+    "loop": true
+   }
+  },
+  "steps": [
+   {
+    "id": "to_anvil",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "anvil.approach",
+    "timeout": 60,
+    "onFailure": "abort"
+   },
+   {
+    "id": "square_up",
+    "role": "smith",
+    "action": "pose",
+    "target": "anvil.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort"
+   },
+   {
+    "id": "set_up",
+    "role": "smith",
+    "action": "animate",
+    "fitVariants": {
+     "mode": "nearest",
+     "match": [
+      "anvil"
+     ],
+     "lookLen": 160,
+     "topMax": 100,
+     "fitTolerance": 2.1,
+     "stepTolerance": 99,
+     "variants": [
+      {
+       "fit": 50,
+       "animation": "pc_smith_sword50_in"
+      },
+      {
+       "fit": 54,
+       "animation": "pc_smith_sword54_in"
+      },
+      {
+       "fit": 58,
+       "animation": "pc_smith_sword58_in"
+      },
+      {
+       "fit": 62,
+       "animation": "pc_smith_sword62_in"
+      },
+      {
+       "fit": 66,
+       "animation": "pc_smith_sword66_in"
+      },
+      {
+       "fit": 70,
+       "animation": "pc_smith_sword70_in"
+      }
+     ]
+    },
+    "mask": 15,
+    "timeout": 10,
+    "onFailure": "abort",
+    "cues": [
+     {
+      "at": 0.0,
+      "action": "prop.attach",
+      "ref": "sword",
+      "persist": true
+     },
+     {
+      "at": 2.15,
+      "action": "prop.attach",
+      "ref": "hammer",
+      "persist": true
+     }
+    ]
+   },
+   {
+    "id": "work",
+    "role": "smith",
+    "action": "group",
+    "repeat": {
+     "count": 3
+    },
+    "steps": [
+     {
+      "id": "hammer",
+      "role": "smith",
+      "action": "animate",
+      "fitVariants": {
+       "mode": "nearest",
+       "match": [
+        "anvil"
+       ],
+       "lookLen": 160,
+       "topMax": 100,
+       "fitTolerance": 2.1,
+       "stepTolerance": 99,
+       "variants": [
+        {
+         "fit": 50,
+         "animation": "pc_smith_sword50"
+        },
+        {
+         "fit": 54,
+         "animation": "pc_smith_sword54"
+        },
+        {
+         "fit": 58,
+         "animation": "pc_smith_sword58"
+        },
+        {
+         "fit": 62,
+         "animation": "pc_smith_sword62"
+        },
+        {
+         "fit": 66,
+         "animation": "pc_smith_sword66"
+        },
+        {
+         "fit": 70,
+         "animation": "pc_smith_sword70"
+        }
+       ]
+      },
+      "loops": 3,
+      "loopsMax": 7,
+      "mask": 15,
+      "timeout": 15,
+      "cues": [
+       {
+        "action": "sound",
+        "file": "sound/AM_SmithSound.wav",
+        "options": {
+         "volume": 0.4
+        },
+        "at": 0.967,
+        "every": 1.2
+       }
+      ]
+     },
+     {
+      "id": "wipe",
+      "role": "smith",
+      "action": "animate",
+      "fitVariants": {
+       "mode": "nearest",
+       "match": [
+        "anvil"
+       ],
+       "lookLen": 160,
+       "topMax": 100,
+       "fitTolerance": 2.1,
+       "stepTolerance": 99,
+       "variants": [
+        {
+         "fit": 50,
+         "animation": "pc_smith_sword50_wipe"
+        },
+        {
+         "fit": 54,
+         "animation": "pc_smith_sword54_wipe"
+        },
+        {
+         "fit": 58,
+         "animation": "pc_smith_sword58_wipe"
+        },
+        {
+         "fit": 62,
+         "animation": "pc_smith_sword62_wipe"
+        },
+        {
+         "fit": 66,
+         "animation": "pc_smith_sword66_wipe"
+        },
+        {
+         "fit": 70,
+         "animation": "pc_smith_sword70_wipe"
+        }
+       ]
+      },
+      "mask": 15,
+      "timeout": 6
+     }
+    ],
+    "onFailure": "skip"
+   },
+   {
+    "id": "finish",
+    "role": "smith",
+    "action": "animate",
+    "fitVariants": {
+     "mode": "nearest",
+     "match": [
+      "anvil"
+     ],
+     "lookLen": 160,
+     "topMax": 100,
+     "fitTolerance": 2.1,
+     "stepTolerance": 99,
+     "variants": [
+      {
+       "fit": 50,
+       "animation": "pc_smith_sword50_out"
+      },
+      {
+       "fit": 54,
+       "animation": "pc_smith_sword54_out"
+      },
+      {
+       "fit": 58,
+       "animation": "pc_smith_sword58_out"
+      },
+      {
+       "fit": 62,
+       "animation": "pc_smith_sword62_out"
+      },
+      {
+       "fit": 66,
+       "animation": "pc_smith_sword66_out"
+      },
+      {
+       "fit": 70,
+       "animation": "pc_smith_sword70_out"
+      }
+     ]
+    },
+    "mask": 15,
+    "timeout": 8,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.85,
+      "action": "prop.clear",
+      "ref": "hammer",
+      "clearStep": "set_up"
+     },
+     {
+      "at": 2.95,
+      "action": "prop.clear",
+      "ref": "sword",
+      "clearStep": "set_up"
+     }
+    ]
+   },
+   {
+    "id": "done",
+    "action": "release",
+    "timeout": 5
+   }
+  ]
+ },
+ "smith_cuirass": {
+  "unaware": true,
+  "schemaVersion": 1,
+  "excludeBeast": true,
+  "roles": {
+   "smith": {
+    "required": true
+   }
+  },
+  "inventoryPolicy": "disabled",
+  "allowConversation": false,
+  "recovery": {
+   "onReload": "resume",
+   "onParticipantMissing": "suspend"
+  },
+  "tags": [
+   "smithing",
+   "gear"
+  ],
+  "description": "As smith_sword with an iron cuirass laid on its back across the face, the waist toward the smith, the left hand on the waist rim through the hammering.",
+  "targets": {
+   "anvil": {
+    "keys": [
+     "furn_anvil00"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": true,
+    "stand": {
+     "offset": {
+      "x": -66.0,
+      "y": 8.5,
+      "z": 0.0
+     },
+     "yawOffset": 1.5708,
+     "lerpSeconds": 0.6
+    }
+   }
+  },
+  "props": {
+   "cuirass": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "bone": "PC Prop 1",
+    "loop": true,
+    "mesh": "meshes/a/a_iron_cuirass_gnd.nif"
+   },
+   "hammer": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "mesh": "meshes/dailytasks/AM_SmithHammerProp.nif",
+    "bone": "Bip01 R Hand",
+    "loop": true
+   }
+  },
+  "steps": [
+   {
+    "id": "to_anvil",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "anvil.approach",
+    "timeout": 60,
+    "onFailure": "abort"
+   },
+   {
+    "id": "square_up",
+    "role": "smith",
+    "action": "pose",
+    "target": "anvil.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort"
+   },
+   {
+    "id": "set_up",
+    "role": "smith",
+    "action": "animate",
+    "fitVariants": {
+     "mode": "nearest",
+     "match": [
+      "anvil"
+     ],
+     "lookLen": 160,
+     "topMax": 100,
+     "fitTolerance": 2.1,
+     "stepTolerance": 99,
+     "variants": [
+      {
+       "fit": 50,
+       "animation": "pc_smith_cuirass50_in"
+      },
+      {
+       "fit": 54,
+       "animation": "pc_smith_cuirass54_in"
+      },
+      {
+       "fit": 58,
+       "animation": "pc_smith_cuirass58_in"
+      },
+      {
+       "fit": 62,
+       "animation": "pc_smith_cuirass62_in"
+      },
+      {
+       "fit": 66,
+       "animation": "pc_smith_cuirass66_in"
+      },
+      {
+       "fit": 70,
+       "animation": "pc_smith_cuirass70_in"
+      }
+     ]
+    },
+    "mask": 15,
+    "timeout": 10,
+    "onFailure": "abort",
+    "cues": [
+     {
+      "at": 0.0,
+      "action": "prop.attach",
+      "ref": "cuirass",
+      "persist": true
+     },
+     {
+      "at": 2.15,
+      "action": "prop.attach",
+      "ref": "hammer",
+      "persist": true
+     }
+    ]
+   },
+   {
+    "id": "work",
+    "role": "smith",
+    "action": "group",
+    "repeat": {
+     "count": 3
+    },
+    "steps": [
+     {
+      "id": "hammer",
+      "role": "smith",
+      "action": "animate",
+      "fitVariants": {
+       "mode": "nearest",
+       "match": [
+        "anvil"
+       ],
+       "lookLen": 160,
+       "topMax": 100,
+       "fitTolerance": 2.1,
+       "stepTolerance": 99,
+       "variants": [
+        {
+         "fit": 50,
+         "animation": "pc_smith_cuirass50"
+        },
+        {
+         "fit": 54,
+         "animation": "pc_smith_cuirass54"
+        },
+        {
+         "fit": 58,
+         "animation": "pc_smith_cuirass58"
+        },
+        {
+         "fit": 62,
+         "animation": "pc_smith_cuirass62"
+        },
+        {
+         "fit": 66,
+         "animation": "pc_smith_cuirass66"
+        },
+        {
+         "fit": 70,
+         "animation": "pc_smith_cuirass70"
+        }
+       ]
+      },
+      "loops": 3,
+      "loopsMax": 7,
+      "mask": 15,
+      "timeout": 15,
+      "cues": [
+       {
+        "action": "sound",
+        "file": "sound/AM_SmithSound.wav",
+        "options": {
+         "volume": 0.4
+        },
+        "at": 0.967,
+        "every": 1.2
+       }
+      ]
+     },
+     {
+      "id": "wipe",
+      "role": "smith",
+      "action": "animate",
+      "fitVariants": {
+       "mode": "nearest",
+       "match": [
+        "anvil"
+       ],
+       "lookLen": 160,
+       "topMax": 100,
+       "fitTolerance": 2.1,
+       "stepTolerance": 99,
+       "variants": [
+        {
+         "fit": 50,
+         "animation": "pc_smith_cuirass50_wipe"
+        },
+        {
+         "fit": 54,
+         "animation": "pc_smith_cuirass54_wipe"
+        },
+        {
+         "fit": 58,
+         "animation": "pc_smith_cuirass58_wipe"
+        },
+        {
+         "fit": 62,
+         "animation": "pc_smith_cuirass62_wipe"
+        },
+        {
+         "fit": 66,
+         "animation": "pc_smith_cuirass66_wipe"
+        },
+        {
+         "fit": 70,
+         "animation": "pc_smith_cuirass70_wipe"
+        }
+       ]
+      },
+      "mask": 15,
+      "timeout": 6
+     }
+    ],
+    "onFailure": "skip"
+   },
+   {
+    "id": "finish",
+    "role": "smith",
+    "action": "animate",
+    "fitVariants": {
+     "mode": "nearest",
+     "match": [
+      "anvil"
+     ],
+     "lookLen": 160,
+     "topMax": 100,
+     "fitTolerance": 2.1,
+     "stepTolerance": 99,
+     "variants": [
+      {
+       "fit": 50,
+       "animation": "pc_smith_cuirass50_out"
+      },
+      {
+       "fit": 54,
+       "animation": "pc_smith_cuirass54_out"
+      },
+      {
+       "fit": 58,
+       "animation": "pc_smith_cuirass58_out"
+      },
+      {
+       "fit": 62,
+       "animation": "pc_smith_cuirass62_out"
+      },
+      {
+       "fit": 66,
+       "animation": "pc_smith_cuirass66_out"
+      },
+      {
+       "fit": 70,
+       "animation": "pc_smith_cuirass70_out"
+      }
+     ]
+    },
+    "mask": 15,
+    "timeout": 8,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.85,
+      "action": "prop.clear",
+      "ref": "hammer",
+      "clearStep": "set_up"
+     },
+     {
+      "at": 2.95,
+      "action": "prop.clear",
+      "ref": "cuirass",
+      "clearStep": "set_up"
+     }
+    ]
+   },
+   {
+    "id": "done",
+    "action": "release",
+    "timeout": 5
+   }
+  ]
+ },
+ "forge_bellows": {
+  "unaware": true,
+  "schemaVersion": 1,
+  "excludeBeast": true,
+  "roles": {
+   "smith": {
+    "required": true
+   }
+  },
+  "inventoryPolicy": "disabled",
+  "allowConversation": false,
+  "recovery": {
+   "onReload": "resume",
+   "onParticipantMissing": "suspend"
+  },
+  "tags": [
+   "smithing",
+   "gear"
+  ],
+  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, take the hand bellows in both hands low in front, lift it to the mouth and pump it into the fire (five rounds of four pumps), then put it away.",
+  "targets": {
+   "forge": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": true,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": -138.0,
+      "z": 0.0
+     },
+     "yawOffset": 0.0,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   },
+   "forge_far": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": false,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": 138.0,
+      "z": 0.0
+     },
+     "yawOffset": 3.1416,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   }
+  },
+  "props": {
+   "bellows": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "bone": "PC Prop 1",
+    "loop": true,
+    "mesh": "meshes/m/misc_bellows10.nif"
+   }
+  },
+  "steps": [
+   {
+    "id": "to_forge",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge.approach",
+    "timeout": 60,
+    "onFailure": "to_forge_far"
+   },
+   {
+    "id": "square_up",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort",
+    "next": "work"
+   },
+   {
+    "id": "to_forge_far",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge_far.approach",
+    "timeout": 60,
+    "onFailure": "abort"
+   },
+   {
+    "id": "square_up_far",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge_far.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort"
+   },
+   {
+    "id": "work",
+    "role": "smith",
+    "action": "animate",
+    "animation": "pc_forge_bellows",
+    "loops": 4,
+    "mask": 15,
+    "timeout": 24.2,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.35,
+      "action": "prop.attach",
+      "ref": "bellows"
+     },
+     {
+      "at": 18.85,
+      "action": "prop.clear",
+      "ref": "bellows"
+     }
+    ]
+   },
+   {
+    "id": "done",
+    "action": "release",
+    "timeout": 5
+   }
+  ]
+ },
+ "forge_poker": {
+  "unaware": true,
+  "schemaVersion": 1,
+  "excludeBeast": true,
+  "roles": {
+   "smith": {
+    "required": true
+   }
+  },
+  "inventoryPolicy": "disabled",
+  "allowConversation": false,
+  "recovery": {
+   "onReload": "resume",
+   "onParticipantMissing": "suspend"
+  },
+  "tags": [
+   "smithing",
+   "gear"
+  ],
+  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, take the poker at the right hip, lift it out to the side, thrust it one-handed into the mouth and work the coals, then put it away. The poker mesh is OAAB's.",
+  "targets": {
+   "forge": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": true,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": -138.0,
+      "z": 0.0
+     },
+     "yawOffset": 0.0,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   },
+   "forge_far": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": false,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": 138.0,
+      "z": 0.0
+     },
+     "yawOffset": 3.1416,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   }
+  },
+  "props": {
+   "poker": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "bone": "PC Prop 1",
+    "loop": true,
+    "mesh": "meshes/oaab/w/fireplace_poker.nif"
+   }
+  },
+  "steps": [
+   {
+    "id": "to_forge",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge.approach",
+    "timeout": 60,
+    "onFailure": "to_forge_far"
+   },
+   {
+    "id": "square_up",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort",
+    "next": "work"
+   },
+   {
+    "id": "to_forge_far",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge_far.approach",
+    "timeout": 60,
+    "onFailure": "abort"
+   },
+   {
+    "id": "square_up_far",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge_far.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort"
+   },
+   {
+    "id": "work",
+    "role": "smith",
+    "action": "animate",
+    "animation": "pc_forge_poker",
+    "loops": 2,
+    "mask": 15,
+    "timeout": 22.6,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.35,
+      "action": "prop.attach",
+      "ref": "poker"
+     },
+     {
+      "at": 17.25,
+      "action": "prop.clear",
+      "ref": "poker"
+     }
+    ]
+   },
+   {
+    "id": "done",
+    "action": "release",
+    "timeout": 5
+   }
+  ]
+ },
+ "forge_heat_sword": {
+  "unaware": true,
+  "schemaVersion": 1,
+  "excludeBeast": true,
+  "roles": {
+   "smith": {
+    "required": true
+   }
+  },
+  "inventoryPolicy": "disabled",
+  "allowConversation": false,
+  "recovery": {
+   "onReload": "resume",
+   "onParticipantMissing": "suspend"
+  },
+  "tags": [
+   "smithing",
+   "gear"
+  ],
+  "targets": {
+   "forge": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": true,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": -138.0,
+      "z": 0.0
+     },
+     "yawOffset": 0.0,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   },
+   "forge_far": {
+    "keys": [
+     "furn_de_forge_01"
+    ],
+    "area": {
+     "radius": 2000,
+     "zBand": 200
+    },
+    "visits": {
+     "min": 1,
+     "max": 1
+    },
+    "reserve": false,
+    "stand": {
+     "offset": {
+      "x": 0.0,
+      "y": 138.0,
+      "z": 0.0
+     },
+     "yawOffset": 3.1416,
+     "lerpSeconds": 0.6,
+     "maxShift": 24
+    }
+   }
+  },
+  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, lay an iron longsword in the fire (pc_putdown_hip_l), wait while it heats, and take it back out into the same hand (loot1, torso and arms).",
+  "props": {
+   "sword_l": {
+    "backend": "vfx",
+    "kind": "meshList",
+    "bone": "Bip01 L Hand",
+    "loop": true,
+    "mesh": "meshes/w/w_iron_longsword.nif",
+    "transform": {
+     "translation": [
+      6.082,
+      1.3,
+      -3.722
+     ],
+     "rotation": [
+      -90.0,
+      0.0,
+      110.42
+     ]
+    }
+   }
+  },
+  "steps": [
+   {
+    "id": "to_forge",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge.approach",
+    "timeout": 60,
+    "onFailure": "to_forge_far"
+   },
+   {
+    "id": "square_up",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort",
+    "next": "work"
+   },
+   {
+    "id": "to_forge_far",
+    "role": "smith",
+    "action": "moveTo",
+    "target": "forge_far.approach",
+    "timeout": 60,
+    "onFailure": "abort"
+   },
+   {
+    "id": "square_up_far",
+    "role": "smith",
+    "action": "pose",
+    "target": "forge_far.pose",
+    "posture": "stand",
+    "lerpSeconds": 0.6,
+    "timeout": 8,
+    "onFailure": "abort"
+   },
+   {
+    "id": "work",
+    "role": "smith",
+    "action": "prop.attach",
+    "ref": "sword_l",
+    "timeout": 3
+   },
+   {
+    "id": "put_in",
+    "role": "smith",
+    "action": "animate",
+    "animation": "pc_putdown_hip_l",
+    "mask": 15,
+    "timeout": 6,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.83,
+      "action": "prop.clear",
+      "ref": "sword_l",
+      "clearStep": "work"
+     }
+    ]
+   },
+   {
+    "id": "heat",
+    "role": "smith",
+    "action": "wait",
+    "seconds": 6,
+    "secondsMax": 10,
+    "onFailure": "skip"
+   },
+   {
+    "id": "take_out",
+    "role": "smith",
+    "action": "animate",
+    "animation": "loot1",
+    "mask": 14,
+    "timeout": 10,
+    "onFailure": "skip",
+    "cues": [
+     {
+      "at": 0.3,
+      "action": "prop.attach",
+      "ref": "sword_l",
+      "persist": true
+     }
+    ]
+   },
+   {
+    "id": "hold",
+    "role": "smith",
+    "action": "wait",
+    "seconds": 2,
+    "onFailure": "skip"
+   },
+   {
+    "id": "done",
+    "action": "release",
+    "timeout": 5
+   }
+  ]
+ }
+}
