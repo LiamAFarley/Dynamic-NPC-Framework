@@ -32,13 +32,13 @@ The songs of Bards of Bardenfell and the voices of Dynamic Conversations are ins
    - `Dynamic_NPC_Framework_Animations_and_Meshes_1.zip` (99 MB)
    - `Dynamic_NPC_Framework_Songs_and_Extra_Voices_1.zip` (274 MB)
 
-   Banjo Kazooie voices: unpack `Dynamic_NPC_Framework_Chatter_Voices_1.zip` (2,177 MB) after and let it overwrite.
+   Banjo Kazooie voices: unpack `Dynamic_NPC_Framework_Chatter_Voices_1.zip` (2,177 MB) after and let it overwrite all the audio. You'll need to download the voice extra voice pack for music but you can probably skip the core voices.
+   
 2. In the launcher, Data Files, Data Directories: add the folders of the required mods, then this one **below all of them**.
 3. Under Content Files turn on `UIToolkit.omwscripts`, `Dynamic_NPC_Framework_Props.esp` and `Dynamic_NPC_Framework.omwscripts`.
-4. Leave the `.omwscripts` and plugins of all the other required mods **off**: `odaihtn.omwscripts`, `Daily Chores.omwscripts`, `Eating Habits.omwscripts`, the plugins of Sermons and Preachers. Only their files are used. Turned on, they
-   would steer the same people.
-5. Settings, Visuals, Animations: turn on **Use additional animation sources**, or nobody is animated. **Smooth animation transitions** is worth having too. In `settings.cfg`:
+4. Leave the `.omwscripts` and plugins of all the other required mods **off**: `odaihtn.omwscripts`, `Daily Chores.omwscripts`, `Eating Habits.omwscripts`, the plugins of Sermons and Preachers. Only their files are used, incompatible if you actually enable the scripts.
 
+5. Settings, Visuals, Animations: turn on **Use additional animation sources** and **Smooth animation transitions**, the usual.
    ```
    [Game]
    use additional anim sources = true
@@ -47,13 +47,21 @@ The songs of Bards of Bardenfell and the voices of Dynamic Conversations are ins
 
 Unless notified updates will be to this code and not the asset files, follow the discord for asset updates. I can additionally post dates at which assets are updated on this github.
 
+## Specific Features:
+- Exterior NPCs get generated schedules that send them to religious places, taverns, their homes, and stores
+- Animated and aligned activities: NPCs now can use and place objects for their activities, they buy food and set it down on the table, they pick up objects while shopping and inspect them, they lean on tables, Merchants hand over the goods to NPCs, publicans hand over drinks, and much much more.
+- Animated furniture interactions: NPCs pull out chairs to get in, climb over benches and stools, turn around to sit down. No more rough lerps. Same deal with beds including bunk beds.
+- Quest reactive blacklists: Now NPCs activities and schedules for all main game and PTR content should be properly disabled for specific quest stages or follower status.
+- Quest reactive dialogue: A plethora of new dialogue that reacts to almost all the major quests in the main game and PTR. It's mostly garbage lol. It's meant to test how having like thousands of dialogue options and quest states works.
+- NPC Profiles: You can author complex schedules from defining what activities or furniture interactions are enabled in any particular cell. You can also manually defined out specific complex sequences of activities or actions instead of just altering pools. Set specific chairs or beds.  
+
 ## Performance
 
 Performance varies, a ton of complex scripts have certain limitations. I address these by baking as much stuff as possible so it has a one time cost. Loading NPCs with a ton of scripts and loading a ton of animations is still expensive.
 
 | When | How long | Why |
 |---|---|---|
-| Idle in Balmora | 0.4 ms on average (Rubic0n), 0.6 ms with OpenMW's own LuaJIT | People decide, plan and walk. |
+| Idle in Balmora | 0.4 ms on average (Rubic0n), 0.6 ms with OpenMW's own LuaJIT | People decide, plan and walk. Peaks in regular gameplay don't go above 3ms 99 percent of the time on my PC. Max frames tend to rarely be above 5 ms. |
 | Start of the game, loading a save | behind the loading screen, then a short fade from black hiding similar costs to interior visits | All schedules, scenes, lines and seat measurements are read once. |
 | First visit to an interior | up to 60 ms, in the first two frames, under the loading screen | Its chairs, beds, counters, doors and standing places are baked. Results are cheaply loaded again in the future. |
 | New people come into the loaded area or walking into new NPC full cells| 8 to 23 ms for a dozen people, on top of what OpenMW itself needs for the new cells | Each of them starts a script. I don't have a good way of handling relatively instant reactions for stuff and loading all the required NPC scripts. |
