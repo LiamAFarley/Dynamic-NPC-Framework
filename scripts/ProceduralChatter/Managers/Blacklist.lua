@@ -61,7 +61,6 @@ local userLists = {
     npcBlacklist = {},
     furnitureBlacklist = {},
     cellBlacklist = {},
-    furnitureWhitelist = {},
 }
 
 local function splitList(raw, sepPattern)
@@ -79,7 +78,6 @@ local function parseUserLists()
     userLists.furnitureBlacklist = splitList(settingsBlacklist:get("02_UserFurnitureBlacklist") or "", ",;|\n")
 
     userLists.cellBlacklist = splitList(settingsBlacklist:get("03_UserCellBlacklist") or "", ";|\n")
-    userLists.furnitureWhitelist = splitList(settingsBlacklist:get("04_UserFurnitureWhitelist") or "", ",;|\n")
 end
 
 parseUserLists()
@@ -226,7 +224,7 @@ end
 
 
 
-function Blacklist.applyUserListStrings(npcBlacklist, furnitureBlacklist, cellBlacklist, furnitureWhitelist)
+function Blacklist.applyUserListStrings(npcBlacklist, furnitureBlacklist, cellBlacklist)
     ensureBlacklistDataLoaded()
     local changed = false
     local function apply(name, raw, sep)
@@ -238,7 +236,6 @@ function Blacklist.applyUserListStrings(npcBlacklist, furnitureBlacklist, cellBl
     apply("npcBlacklist", npcBlacklist, ",;|\n")
     apply("furnitureBlacklist", furnitureBlacklist, ",;|\n")
     apply("cellBlacklist", cellBlacklist, ";|\n")
-    apply("furnitureWhitelist", furnitureWhitelist, ",;|\n")
     rebuildBannedIds()
     if changed then Blacklist.actorRevision = Blacklist.actorRevision + 1 end
     return changed
@@ -603,8 +600,8 @@ function Blacklist.isFurnitureWhitelisted(recordId, model)
     ensureBlacklistDataLoaded()
     local rid = recordId and string.lower(tostring(recordId)) or ""
     local mdl = model and string.lower(tostring(model)) or ""
-    if rid ~= "" and (FURNITURE_WHITELISTS[rid] or userLists.furnitureWhitelist[rid]) then return true end
-    if mdl ~= "" and (FURNITURE_WHITELISTS[mdl] or userLists.furnitureWhitelist[mdl]) then return true end
+    if rid ~= "" and FURNITURE_WHITELISTS[rid] then return true end
+    if mdl ~= "" and FURNITURE_WHITELISTS[mdl] then return true end
     return false
 end
 
@@ -1015,8 +1012,7 @@ function Blacklist.dumpPolicyForCell(cell, context)
                 tostring(reason)))
         end
     end
-    print(string.format("[BlacklistPolicy] user cell entries=%d furniture whitelist entries=%d",
-        countMap(userLists.cellBlacklist), countMap(userLists.furnitureWhitelist)))
+    print(string.format("[BlacklistPolicy] user cell entries=%d", countMap(userLists.cellBlacklist)))
 end
 
 

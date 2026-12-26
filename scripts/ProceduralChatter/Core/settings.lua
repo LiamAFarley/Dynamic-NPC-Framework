@@ -37,9 +37,8 @@ I.Settings.registerGroup({
         {
             key = "02_AudioEnabled",
             renderer = "checkbox",
-            name = "Enable Audio",
-            description =
-            "If disabled, conversations will be text-only (using calculated durations). Useful for prototyping.",
+            name = "Voices",
+            description = "If disabled, conversations are subtitles only.",
             default = true,
         },
         {
@@ -113,9 +112,8 @@ I.Settings.registerGroup({
         {
             key = "13_LineRepeatCooldownHours",
             renderer = "number",
-            name = "Dialogue Snippet Repeat Cooldown (game hours)",
-            description =
-            "In-game hours before the same non-generic snippet line can play again. Applies to smalltalk, rumors, and future snippet categories. Greetings, goodbyes, and generic fallback lines are exempt.",
+            name = "Same Talk Again After (game hours)",
+            description = "In-game hours before the same small talk or rumour can be heard again. Greetings, goodbyes and short answers are exempt.",
             default = 24,
             min = 0,
             max = 168,
@@ -151,7 +149,7 @@ I.Settings.registerGroup({
             key = "01_CompanionDialogueEnabled",
             renderer = "checkbox",
             name = "Enable Companion Dialogue",
-            description = "Allow declared companions to speak custom voiced lines and banter with each other.",
+            description = "Companions with a dialogue file (Julan and Arvesa have one) comment on places and quests and talk to each other.",
             default = true,
         },
         {
@@ -204,7 +202,7 @@ I.Settings.registerGroup({
     key = "05_Settings_Blacklist_Whitelist",
     page = "ProceduralChatter",
     l10n = "ProceduralChatter",
-    name = "Blacklist & Whitelist",
+    name = "Exclusions",
     permanentStorage = true,
     settings = {
         {
@@ -219,7 +217,7 @@ I.Settings.registerGroup({
             key = "02_UserFurnitureBlacklist",
             renderer = "textLine",
             name = "Furniture Blacklist",
-            description = "Record IDs or model paths of furniture that should never be used for sitting/sleeping.",
+            description = "Record IDs or model paths of furniture nobody should sit or sleep on.",
             default = "",
         },
         {
@@ -231,26 +229,19 @@ I.Settings.registerGroup({
             default = "",
         },
         {
-            key = "04_UserFurnitureWhitelist",
-            renderer = "textLine",
-            name = "Furniture Whitelist",
-            description = "Record IDs or model paths that are allowed for whitelistOnly furniture profiles.",
-            default = "",
-        },
-        {
             key = "05_VerifiedLocationsOnly",
             renderer = "checkbox",
-            name = "Verified Locations Only for Fallback Profiles",
+            name = "Unmeasured Chairs Only In Checked Towns",
             description =
-            "When enabled, unprofiled furniture only generates fallback sitting in verified cells. Author-defined profiles still work everywhere.",
+            "Chairs from mods this one has no measurements for are used with a guessed position. On: only in the towns that were checked. Off: everywhere, and some people will sit badly.",
             default = true,
         },
         {
             key = "06_AllowModMerchants",
             renderer = "checkbox",
-            name = "Allow Mod Merchants To Sit And Walk",
+            name = "Merchants From Other Mods Leave Their Counter",
             description =
-            "Merchants from mods have no authored shop hours, so by default they never sit or walk to conversations/activities. Enable to let them behave like other NPCs. Publicans and transit NPCs stay blocked.",
+            "Shops of Morrowind, its expansions, Tamriel Rebuilt and Project Tamriel are known to this mod; merchants of any other mod stay at their counter. On: they sit, walk and talk like everybody else, also while you want to buy something.",
             default = false,
         },
     }
@@ -275,4 +266,30 @@ I.Settings.registerGroup({
           default = SCHEDULE_BROWSER_BINDING_ID,
           argument = { key = "PC_ScheduleBrowser", type = "trigger" } },
     },
+})
+
+I.Settings.registerGroup({
+    key = "08_Settings_Troubleshooting",
+    page = "ProceduralChatter",
+    l10n = "ProceduralChatter",
+    name = "Troubleshooting",
+    permanentStorage = true,
+    settings = {
+        {
+            key = "01_DebugLogging",
+            renderer = "checkbox",
+            name = "Debug Logging",
+            description =
+            "Writes everything the mod does to openmw.log, for a bug report. It costs frame time: leave it off otherwise. Load a save after changing it.",
+            default = false,
+        },
+        {
+            key = "02_PutBack",
+            renderer = "checkbox",
+            name = "Put Everything Back And Switch Off",
+            description =
+            "Everybody returns to where they belong, whatever the mod changed is undone, and it stays switched off. The dead stay dead, and people a quest has moved stay there. Close the menu and wait for the message; then save, and the mod can be removed. Untick to start afresh.",
+            default = false,
+        },
+    }
 })

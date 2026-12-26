@@ -5,6 +5,7 @@ require("scripts.ProceduralChatter.Shared.FastIteration").install()
 
 
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 local UrgeConfig = require("scripts.ProceduralChatter.Data.Config.UrgeConfig")
 local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
 local originalPrint = print
@@ -500,12 +501,14 @@ local scriptHandlers = {
             local door = loadHint:get("door")
             if door ~= lastDoor then
                 lastDoor = door
-                ScreenFade.beforeDoor()
+                if not SettingsSync.get("switchedOff") then ScreenFade.beforeDoor() end
             end
             playerUpdate(dt)
             Timing:stop("update", t)
         end,
-        onTeleported = ScreenFade.teleported,
+        onTeleported = function()
+            if not SettingsSync.get("switchedOff") then ScreenFade.teleported() end
+        end,
         onSave = onSave,
         onLoad = onLoad,
         onQuestUpdate = function(questId)
@@ -515,6 +518,18 @@ local scriptHandlers = {
         end,
     },
     eventHandlers = {
+        PC_PutBackProgress = function(data)
+            if data.begun then return ScreenFade.fadeOut(0) end
+            ScreenFade.fadeIn(0.5)
+            local text = "Dynamic NPC Framework is switched off (Options, Scripts, Troubleshooting)."
+            if data.done then
+                text = "Dynamic NPC Framework: everybody is back and the mod is switched off. Save now if you want to remove it."
+                if data.missing > 0 then
+                    text = text .. " Not put back: " .. data.missing .. ", see openmw.log."
+                end
+            end
+            require("openmw.ui").showMessage(text)
+        end,
         PC_TimeStepperFinished = function(data)
             if data and data.rejected then
                 print("[ProceduralChatter] Stepped wait request was rejected; releasing hold.")

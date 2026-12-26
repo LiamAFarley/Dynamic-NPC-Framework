@@ -1,30 +1,34 @@
 
-if table.size == nil then
+
+if not (table.size and table.clear and table.new and table.getKey and table.removevalue) then
     local own = {}
     for name, value in pairs(table) do own[name] = value end
 
-    function own.size(t)
+    own.size = own.size or function(t)
         local count = 0
         for _ in pairs(t) do count = count + 1 end
         return count
     end
 
-    function own.removevalue(t, value)
+    own.clear = own.clear or function(t)
+        for key in pairs(t) do t[key] = nil end
+    end
+
+    own.new = own.new or function() return {} end
+
+    own.getKey = own.getKey or function(t, value)
+        for key, v in pairs(t) do
+            if v == value then return key end
+        end
+    end
+
+    own.removevalue = own.removevalue or function(t, value)
         for i, v in ipairs(t) do
             if v == value then
                 own.remove(t, i)
                 break
             end
         end
-    end
-
-    function own.new(n, m)
-        local t = {}
-        for i = 1, n do
-            t[i] = {}
-            for j = 1, m do t[i][j] = {} end
-        end
-        return t
     end
 
     table = own

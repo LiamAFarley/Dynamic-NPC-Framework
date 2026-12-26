@@ -5,6 +5,7 @@ require("scripts.ProceduralChatter.Shared.FastIteration").install()
 
 
 local ScheduleConfig           = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 require("scripts.ProceduralChatter.Shared.WorkCounters").on = ScheduleConfig.DEBUG_MODE == true
 local Timing = require("scripts.ProceduralChatter.Shared.FrameTiming").new("global",
     ScheduleConfig.DEBUG_MODE == true or ScheduleConfig.FRAME_TIMING == true)
@@ -167,12 +168,15 @@ local FurnitureBakeEnumerator = require("scripts.ProceduralChatter.Spatial.Furni
 local FramePlayer = require("scripts.ProceduralChatter.Shared.FramePlayer")
 local BeastClips = require("scripts.ProceduralChatter.Managers.BeastClips")
 local GlobalEvents = require("scripts.ProceduralChatter.Core.Global.Events")
+local PutBack = require("scripts.ProceduralChatter.Managers.PutBack")
+local wipeEverything
 
 
 local function onUpdate(dt)
     Timing:begin()
     local t = Timing:start()
     FramePlayer.begin()
+    if PutBack.update(GlobalSettings.isPutBackWanted(), wipeEverything) then return end
 
     local cell = FramePlayer.cell()
     local room, visit = require('scripts.ProceduralChatter.Spatial.RoomView').preparePlayerCell(cell, "entered")
@@ -348,6 +352,7 @@ end
 
 local function onActorActive(actor)
     require('scripts.ProceduralChatter.Shared.ActorIndex').onActive(actor)
+    if PutBack.isRunning() then return PutBack.onActorActive(actor) end
     SequenceManager.onActorPresence(actor.id)
     if types.NPC.objectIsInstance(actor) then
         require('scripts.ProceduralChatter.Chooser.Chooser').noteActive(actor.id)
@@ -464,6 +469,11 @@ local function resetRuntimeStateAfterSaveLoad(savedHolder)
 
 
 
+end
+
+wipeEverything = function()
+    SaveState.clearGlobalSaveRuntime()
+    resetRuntimeStateAfterSaveLoad()
 end
 
 local function onSave()

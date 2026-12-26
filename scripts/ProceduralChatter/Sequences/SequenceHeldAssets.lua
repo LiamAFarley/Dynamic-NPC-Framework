@@ -234,6 +234,24 @@ function HeldAssets.reconcile(releaseSeat)
     end
 end
 
+
+
+function HeldAssets.returnAll(load)
+    for npcId in pairs(eachRecord()) do HeldAssets.releaseOwner(npcId) end
+    for k, entry in pairs(section:asTable()) do
+        local name = tostring(k)
+        if name:sub(1, #RESTOCK) == RESTOCK then
+            local obj = resolve(entry.objectId)
+            if not obj then
+                load(entry.cellKey)
+                obj = resolve(entry.objectId)
+            end
+            if obj and tostring(obj.recordId) == tostring(entry.recordId) then obj.enabled = true end
+            section:set(name, nil)
+        end
+    end
+end
+
 function HeldAssets.list()
     local out = {}
     for npcId, record in pairs(eachRecord()) do

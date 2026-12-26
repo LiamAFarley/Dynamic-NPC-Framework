@@ -496,7 +496,7 @@ function GlobalEvents.create(context)
             local changed = false
             if data ~= nil then
                 changed = Blacklist.applyUserListStrings(data.npcBlacklist, data.furnitureBlacklist,
-                    data.cellBlacklist, data.furnitureWhitelist)
+                    data.cellBlacklist)
                 if data.verifiedLocationsOnly ~= nil
                     and FurnitureProfiles.applyVerifiedLocationsOnly(data.verifiedLocationsOnly) then
                     changed = true
@@ -522,6 +522,9 @@ function GlobalEvents.create(context)
             })
         end,
 
+        PC_PutBackDone                      = function(ev)
+            require('scripts.ProceduralChatter.Managers.PutBack').onAnswer(ev)
+        end,
         PC_ActorInactive                    = function(ev)
             require('scripts.ProceduralChatter.Shared.ActorIndex').onInactive(ev and ev.npc, ev and ev.at)
             if ev and ev.npc then

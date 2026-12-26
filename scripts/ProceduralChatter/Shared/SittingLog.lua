@@ -4,33 +4,16 @@
 
 
 
-
-
 local SittingLog = {}
 
 local originalPrint = print
 local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
+local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
 
-local LEVELS = {
-    none = 0,
-    error = 1,
-    warn = 2,
-    info = 3,
-    debug = 4,
-}
-
-SittingLog.currentLevel = LEVELS.info
-
-local function levelValue(level)
-    return LEVELS[level] or LEVELS.info
-end
-
-function SittingLog.setLevel(level)
-    SittingLog.currentLevel = levelValue(level)
-end
+local ALWAYS = { error = true, warn = true }
 
 function SittingLog.isEnabled(level)
-    return levelValue(level) <= (SittingLog.currentLevel or LEVELS.info)
+    return ScheduleConfig.DEBUG_MODE or ALWAYS[level] == true
 end
 
 local function logAt(level, msg, ...)

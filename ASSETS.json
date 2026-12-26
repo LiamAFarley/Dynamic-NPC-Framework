@@ -19,5 +19,12 @@
   "sha1": "d28ee030b825c641e7dc319c811cff8e9139ec89",
   "files": 4360,
   "megabytes": 274
+ },
+ "Chatter_Voices": {
+  "zip": "Dynamic_NPC_Framework_Chatter_Voices_1.zip",
+  "number": 1,
+  "sha1": "6667bd3fb5c0379034b34e9834c85789082d3b34",
+  "files": 58720,
+  "megabytes": 2177
  }
 }

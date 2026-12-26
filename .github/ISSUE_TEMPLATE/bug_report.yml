@@ -1,0 +1,41 @@
+name: Bug report
+description: Something looks or works wrong
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Who, where and at what time of day in the game. A screenshot helps with anything you can see.
+      placeholder: "Arrille stood on his counter in Seyda Neen, Arrille's Tradehouse, at about 20:00, after I had waited two hours there."
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options: ["Yes, every time", "Sometimes", "Only once so far"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The second line of VERSION.txt in the mod's folder.
+      placeholder: "2026-12-25, 71db21b13"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mod list
+      description: The data= and content= lines of your openmw.cfg (Documents/My Games/OpenMW).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: openmw.log
+      description: Drag the file Documents/My Games/OpenMW/openmw.log in here, before you start the game again, for that overwrites it. If you can repeat the fault, do it with Options, Scripts, Dynamic NPC Framework, Troubleshooting, Debug Logging on. Zip it above 25 MB.
+    validations:
+      required: true

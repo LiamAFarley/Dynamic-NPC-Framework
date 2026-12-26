@@ -1,5 +1,5 @@
 {
-  "__README__": "Plan 02 subsystem policy. These keys are merged additively with blacklist.json; do not duplicate per-file defaults here unless they are truly subsystem-specific. actorBlacklists / actorWhitelists / exclusiveWhitelists / cellBlacklists / cellWhitelists use deep merge; furnitureWhitelists uses map merge.",
+  "__README__": "Rules by context. These keys are merged additively with blacklist.json; do not duplicate per-file defaults here unless they are truly subsystem-specific. actorBlacklists / actorWhitelists / exclusiveWhitelists / cellBlacklists / cellWhitelists use deep merge; furnitureWhitelists uses map merge.",
   "actorBlacklists": {
     "sit": {
       "classes": {

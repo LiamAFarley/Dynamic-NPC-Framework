@@ -5,6 +5,7 @@ require("scripts.ProceduralChatter.Shared.FastIteration").install()
 
 
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
 local originalPrint = print
 _G.PC_ORIGINAL_PRINT = _G.PC_ORIGINAL_PRINT or originalPrint

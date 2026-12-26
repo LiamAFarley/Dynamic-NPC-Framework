@@ -8,12 +8,12 @@ require("scripts.ProceduralChatter.Shared.FastIteration").install()
 
 
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
 local originalPrint = print
 _G.PC_ORIGINAL_PRINT = originalPrint
 _G.print = function(...)
-    if (ScheduleConfig.DEBUG_MODE or (ScheduleConfig.LOG_LEVEL or 0) >= (ScheduleConfig.LOG_LEVEL_INFO or 3))
-        and not ArrivalDiagnostics.isQuietCaptureActive() then
+    if ScheduleConfig.DEBUG_MODE and not ArrivalDiagnostics.isQuietCaptureActive() then
         originalPrint(...)
     end
 end
@@ -36,6 +36,7 @@ local getSilenceFile = require("scripts.ProceduralChatter.Shared.SilenceAudio").
 
 local settingsCompanion = storage.playerSection("02_Settings_Companion_Dialogue")
 local settingsGeneral = storage.playerSection("01_Settings_Chatter_General")
+local settingsTroubleshooting = storage.playerSection("08_Settings_Troubleshooting")
 local playedStore = storage.playerSection("PC_CompanionDialoguePlayed")
 local cooldownStore = storage.playerSection("PC_CompanionDialogueCooldowns")
 
@@ -57,6 +58,7 @@ local pendingLoad = nil
 local markStale = async:callback(function() stale = true end)
 settingsCompanion:subscribe(markStale)
 settingsGeneral:subscribe(markStale)
+settingsTroubleshooting:subscribe(markStale)
 
 local function rollInterval()
     local low, high = settings.intervalMin, settings.intervalMax
@@ -67,6 +69,7 @@ end
 local function refresh()
     stale = false
     settings.enabled = settingsCompanion:get("01_CompanionDialogueEnabled") ~= false
+        and settingsTroubleshooting:get("02_PutBack") ~= true
     settings.intervalMin = settingsCompanion:get("02_CompanionIntervalMin") or 10
     settings.intervalMax = settingsCompanion:get("03_CompanionIntervalMax") or 30
     settings.subtitleMode = string.lower(settingsCompanion:get("04_CompanionSubtitleMode") or "both")

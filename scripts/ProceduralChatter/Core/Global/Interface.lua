@@ -13,7 +13,6 @@ local GeneratedScheduleManager = require("scripts.ProceduralChatter.Schedule.Gen
 local Utils                    = require("scripts.ProceduralChatter.Shared.Utils")
 local PCIntentStore            = require("scripts.ProceduralChatter.State.HTN.PCIntentStore")
 local FurnitureProfiles        = require("scripts.ProceduralChatter.Data.Furniture.FurnitureProfiles")
-local SittingLog               = require("scripts.ProceduralChatter.Shared.SittingLog")
 local JSONScheduleManager      = require("scripts.ProceduralChatter.Schedule.JSONScheduleManager")
 local PositionRecorder         = require("scripts.ProceduralChatter.Debug.PositionRecorder")
 local FurnitureRegistry        = require("scripts.ProceduralChatter.Shared.FurnitureRegistry")
@@ -69,7 +68,7 @@ function GlobalInterface.create()
         end,
         dumpFurnitureProfileDiagnostics = function()
             print(FurnitureProfiles.getDiagnostics())
-            if (SittingLog.currentLevel or 0) >= 4 then
+            if ScheduleConfig.DEBUG_MODE then
                 local diag = FurnitureProfiles.getProfileLoadDiagnostics()
                 if diag and diag.files then
                     print("[FurnitureProfileDiagnostics] Per-file accept/reject details:")

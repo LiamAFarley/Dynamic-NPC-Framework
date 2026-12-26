@@ -7,6 +7,7 @@ require("scripts.ProceduralChatter.Shared.SessionDataCache").allowGlobalRead()
 local Block = require("scripts.ProceduralChatter.State.BehaviorBlock")
 
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
 local originalPrint = print
 _G.print = function(...)

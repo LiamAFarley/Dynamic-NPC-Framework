@@ -34,6 +34,12 @@ function BeastClips.follow(player, cell)
 end
 
 
+function BeastClips.remove()
+    if holder and holder:isValid() and holder.count > 0 then holder:remove() end
+    holder = nil
+end
+
+
 function BeastClips.saved()
     return holder
 end

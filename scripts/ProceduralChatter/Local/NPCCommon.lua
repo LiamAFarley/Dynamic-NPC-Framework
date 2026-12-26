@@ -143,6 +143,13 @@ function NPCCommon.restoreHello()
 end
 
 
+function NPCCommon.restoreHelloNow()
+    local state = helloState[self.id]
+    if state then state.count = 1 end
+    NPCCommon.restoreHello()
+end
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
 local GenerationConfig = require('scripts.ProceduralChatter.Data.Config.ScheduleGenerationConfig')
-local SittingLog = require("scripts.ProceduralChatter.Shared.SittingLog")
+local DebugSwitch = require("scripts.ProceduralChatter.Shared.DebugSwitch")
 local compatibilitySettings = require('openmw.storage').globalSection('PC_ExternalAiSettings')
 local lastPublishedCompatibility = nil
 
@@ -18,6 +18,7 @@ local lastAppliedActivitiesEnabled = nil
 local lastAppliedScheduleMovementEnabled = nil
 local lastAppliedGeneratedSchedulesEnabled = nil
 local lastChatterEnabled = true
+local putBackWanted = false
 
 local DEBUG_SETTING_FIELDS = {
     sittingEnabled = "sittingEnabled",
@@ -25,7 +26,6 @@ local DEBUG_SETTING_FIELDS = {
     activitiesEnabled = "activitiesEnabled",
     scheduleMovementEnabled = "scheduleMovementEnabled",
     generatedSchedulesEnabled = "generatedSchedulesEnabled",
-    logLevel = "logLevel",
     externalAiTakeoverEnabled = "externalAiTakeoverEnabled",
     spatialObservationLearning = "spatialObservationLearning",
     spatialBackgroundFurniture = "spatialBackgroundFurniture",
@@ -159,23 +159,6 @@ function GlobalSettings.applyPresentation()
     if enableDoor ~= nil then ScheduleConfig.ENABLE_DOOR_SOUNDS = enableDoor end
     if cooldownDoor ~= nil then ScheduleConfig.DOOR_SOUND_COOLDOWN = cooldownDoor end
 
-    local lvl = getCachedSetting("logLevel")
-    if lvl then
-        SittingLog.setLevel(lvl)
-        local numericLevel = 2
-        if lvl == "none" then
-            numericLevel = 0
-        elseif lvl == "error" then
-            numericLevel = 1
-        elseif lvl == "warn" then
-            numericLevel = 2
-        elseif lvl == "info" then
-            numericLevel = 3
-        elseif lvl == "debug" then
-            numericLevel = 4
-        end
-        ScheduleConfig.LOG_LEVEL = numericLevel
-    end
     local extAi = getCachedSetting("externalAiTakeoverEnabled") == true
     if ScheduleConfig.EXTERNAL_AI_TAKEOVER_ENABLED ~= extAi then
         ScheduleConfig.EXTERNAL_AI_TAKEOVER_ENABLED = extAi
@@ -207,9 +190,16 @@ function GlobalSettings.resetRuntimeState()
     lastAppliedGeneratedSchedulesEnabled = nil
 end
 
+
+function GlobalSettings.isPutBackWanted()
+    return putBackWanted
+end
+
 function GlobalSettings.onUpdated(data)
     applyDebugSettings(data)
     if data == nil then return end
+    putBackWanted = data.putBack == true
+    DebugSwitch.publish(data.debugLogging)
     local moving = ScheduleConfig.SCHEDULE_ENABLED and ScheduleConfig.SCHEDULE_MOVEMENT_ENABLED
     if data.sleepEnabled ~= nil then ScheduleConfig.SLEEP_MANAGER_ENABLED = data.sleepEnabled end
     if data.sittingEnabled ~= nil then ScheduleConfig.SITTING_GLOBAL_ENABLED = data.sittingEnabled end

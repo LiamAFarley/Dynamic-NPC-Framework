@@ -83,16 +83,15 @@ return {
 
 
 
+
     DEBUG_MODE                              = false,
 
 
     FRAME_TIMING                            = false,
-    LOG_LEVEL_NONE                          = 0,
     LOG_LEVEL_ERROR                         = 1,
     LOG_LEVEL_WARN                          = 2,
     LOG_LEVEL_INFO                          = 3,
     LOG_LEVEL_DEBUG                         = 4,
-    LOG_LEVEL                               = 2,
     ACTIVITY_MANAGER_ENABLED                = false,
     SLEEP_MANAGER_ENABLED                   = false,
     SITTING_GLOBAL_ENABLED                  = false,

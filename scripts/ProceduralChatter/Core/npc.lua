@@ -6,6 +6,7 @@ require("scripts.ProceduralChatter.Shared.FastIteration").install()
 
 
 local ScheduleConfig      = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
+require("scripts.ProceduralChatter.Shared.DebugSwitch").read()
 local ArrivalDiagnostics  = require("scripts.ProceduralChatter.Debug.ArrivalDiagnostics")
 local originalPrint       = print
 _G.PC_ORIGINAL_PRINT      = originalPrint
@@ -83,7 +84,10 @@ local POSE_HOLD_SWEEP_INTERVAL = 0.5
 
 local selfId = self.id
 
+local PutBackLocal = require("scripts.ProceduralChatter.Local.PutBackLocal")
+
 local function onUpdate(dt)
+    if PutBackLocal.update() then return end
     FrameMemo.begin()
     EquipmentPresentation.recover()
     CompatibilityObserver.update()
@@ -350,6 +354,7 @@ local scriptHandlers = {
         end,
         PC_Dress                     = function(data) PropManager.dress(data.recordIds) end,
         PC_NightClothes              = BedArmour.nightClothesCame,
+        PC_PutBack                   = PutBackLocal.onRequest,
         PropManager_UnequipConfirm   = function(data)
             PropManager.onUnequipConfirm(data)
         end,

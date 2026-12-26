@@ -16,6 +16,7 @@ local world = require('openmw.world')
 
 local DoorAccess = require('scripts.ProceduralChatter.Shared.DoorAccess')
 local PCLog = require('scripts.ProceduralChatter.Shared.PCLog')
+local CellIdentity = require('scripts.ProceduralChatter.Shared.CellIdentity')
 
 local DoorKeys = {}
 
@@ -73,7 +74,8 @@ function DoorKeys.provision(actor, doors)
             relocks():set(doorKey(door), held)
             wakeAt = math.min(wakeAt, now + RELOCK_AFTER)
         elseif types.Lockable.isLocked(door) then
-            relocks():set(doorKey(door), { level = types.Lockable.getLockLevel(door), needAt = now })
+            relocks():set(doorKey(door), { level = types.Lockable.getLockLevel(door), needAt = now,
+                cell = CellIdentity.key(door.cell) })
             wakeAt = math.min(wakeAt, now + RELOCK_AFTER)
             if entitled then types.Lockable.unlock(door) end
             PCLog.info("[DoorKeys] %s door=%s %s for npc=%s", entitled and "unlocked" or "key walk through",
@@ -178,6 +180,27 @@ function DoorKeys.onUpdate(now)
         end
     end
     wakeAt = nextAt
+end
+
+
+
+function DoorKeys.lockAll(load, atOnce)
+    local Observation = require('scripts.ProceduralChatter.Shared.ScheduleObservation')
+    local allLocked = true
+    for id, entry in pairs(relocks():asTable()) do
+        load(entry.cell)
+        local door = world.getObjectByFormId("FormId:" .. id:gsub("^FormId:", ""))
+        if not (door and door:isValid()) then
+            PCLog.warn("[DoorKeys] door %s in \"%s\" is not to be found and stays unlocked", id, tostring(entry.cell))
+        elseif types.Door.isClosed(door) or atOnce or not Observation.isCellLoaded(CellIdentity.key(door.cell)) then
+            types.Lockable.lock(door, tonumber(entry.level))
+            relocks():set(id, nil)
+        else
+            if types.Door.isOpen(door) then types.Door.activateDoor(door, false) end
+            allLocked = false
+        end
+    end
+    return allLocked
 end
 
 

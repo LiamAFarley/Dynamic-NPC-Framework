@@ -362,7 +362,9 @@ function Requirements.check(actor, target, reqs, debugId, forceLog, silent)
         local hour = TimeService.getHour()
         local minH = reqs.time.min
         local maxH = reqs.time.max
-        if hour < minH or hour >= maxH then
+        local inside = hour >= minH and hour < maxH
+        if minH > maxH then inside = hour >= minH or hour < maxH end
+        if not inside then
             logReq(
                 string.format("Rejected (Time: hour=%.1f, required=[%s,%s))", hour, tostring(minH), tostring(maxH)))
             return false

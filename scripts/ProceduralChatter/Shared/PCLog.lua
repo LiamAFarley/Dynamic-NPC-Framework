@@ -11,30 +11,9 @@ local ArrivalDiagnostics = require("scripts.ProceduralChatter.Debug.ArrivalDiagn
 
 
 
+local WARN = ScheduleConfig.LOG_LEVEL_WARN
 local G = _G or _ENV or {}
 local originalPrint = G.PC_ORIGINAL_PRINT or print
-
-
-
-
-
-
-
-
-
-
-
-
-
-local function getLogLevel()
-
-
-
-
-
-
-    return ScheduleConfig.LOG_LEVEL
-end
 
 function PCLog.isEnabled(level)
 
@@ -44,12 +23,7 @@ function PCLog.isEnabled(level)
     if ArrivalDiagnostics.isQuietCaptureActive() then
         return false
     end
-
-
-    if ScheduleConfig.DEBUG_MODE then
-        return true
-    end
-    return getLogLevel() >= level
+    return ScheduleConfig.DEBUG_MODE or level <= WARN
 end
 
 function PCLog.log(level, fmt, ...)
@@ -61,7 +35,6 @@ function PCLog.log(level, fmt, ...)
         originalPrint(fmt)
     end
 end
-
 
 
 function PCLog.always(fmt, ...)

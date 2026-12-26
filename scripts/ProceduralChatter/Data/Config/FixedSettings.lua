@@ -4,7 +4,6 @@ return {
     ["02_SittingEnabled"] = true,
     ["03_ActivitiesEnabled"] = true,
     ["04_ScheduleMovementEnabled"] = true,
-    ["05_LogLevel"] = "warn",
     ["06_ExternalCompatibilityEnabled"] = false,
     ["07_GeneratedSchedulesEnabled"] = true,
     ["19_SpatialObservationLearningEnabled"] = true,
