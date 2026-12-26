@@ -47,7 +47,7 @@ The songs of Bards of Bardenfell and the voices of Dynamic Conversations are ins
 
 Unless notified updates will be to this code and not the asset files, follow the discord for asset updates. I can additionally post dates at which assets are updated on this github.
 
-If your using a save that was running the previous version clean your save with Procedural_Chatter_Cleanup.zip before loading it with this mod. The steps are in its README.txt.
+**If you're using a save that was running the previous version clean your save with Procedural_Chatter_Cleanup.zip before loading it with this mod. The steps are in its README.txt.**
 
 ## Specific Features:
 - Exterior NPCs get generated schedules that send them to religious places, taverns, their homes, and stores
