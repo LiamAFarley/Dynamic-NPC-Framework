@@ -87,6 +87,16 @@ Under **Troubleshooting**:
 
 Schedules, scenes, lines, companions and exclusions are JSON files, and any mod can bring its own: [docs/ADDING_CONTENT.md](docs/ADDING_CONTENT.md).
 
-## Inside
+## Acknowledgements / credits
 
 Files of Sit Down, Please!, OpenMW Lua Parry, Animated Morrowind, OAAB_Data, RR Mod Series, the Comberry Bush and Ingredient Replacer, Bards of Bardenfell and Dynamic Conversations. Thanks to their authors.
+
+- Savakaarlsang and Max Yari: SitDownPlease
+- Tauer: Dynamic Conversations MWSE
+- FoxUnder: Daily Chores, Eating Habits dependencies.
+- SaintJ: a block used for sparring 
+- S9T9K: Demo voice assets
+- dubiousNPC: Dubious_animation_Repo
+- Animated Morrowind: Props and a few animations
+- Ewoklord: additional province dialogue
+- Von Djangos/Von Wolfe: original dialogue and immersion mods that inspired this, + bard/sermon mods this directly loads from.
