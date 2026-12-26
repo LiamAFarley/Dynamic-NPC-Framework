@@ -13,7 +13,7 @@ Complex scheduling system for OpenMW 0.52 lua. Supports dynamically generated sc
 
 | Mod | Notes |
 |---|---|
-| [Rubicon either sandboxed or undsandboxed is fine (http://nexusmods.com/morrowind/mods/58557)] | enables required table extensions for FluadHTN.
+| [Rubicon either sandboxed or undsandboxed is fine](http://nexusmods.com/morrowind/mods/58557) | enables required table extensions for FluadHTN.
 | [FluadHTN - The AI Framework](https://www.nexusmods.com/morrowind/mods/52111) | **Load it before this mod**, which patches a few small things in it since the current version has issues in OpenMW. |
 | [Daily Chores](https://www.nexusmods.com/morrowind/mods/60161) | Latest version |
 | [Eating Habits](https://www.nexusmods.com/morrowind/mods/59350) | |
