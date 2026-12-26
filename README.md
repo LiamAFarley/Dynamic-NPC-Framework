@@ -47,6 +47,8 @@ The songs of Bards of Bardenfell and the voices of Dynamic Conversations are ins
 
 Unless notified updates will be to this code and not the asset files, follow the discord for asset updates. I can additionally post dates at which assets are updated on this github.
 
+If your using a save that was running the previous version clean your save with Procedural_Chatter_Cleanup.zip before loading it with this mod. The steps are in its README.txt.
+
 ## Specific Features:
 - Exterior NPCs get generated schedules that send them to religious places, taverns, their homes, and stores
 - Animated and aligned activities: NPCs now can use and place objects for their activities, they buy food and set it down on the table, they pick up objects while shopping and inspect them, they lean on tables, Merchants hand over the goods to NPCs, publicans hand over drinks, and much much more.
@@ -76,7 +78,7 @@ where anybody is supposed to be from both generated and manually created schedul
 
 Under **Troubleshooting**:
 
-- **Debug Logging** writes everything the mod does to `openmw.log`. It is off by default and costs frame time, so turn it off again after use. Warnings and errors are always written.
+- Debug logging is on by default since this is an alpha stage where bugs are likely. Performance is better with it off you can change it in settings
 - **Put Everything Back And Switch Off** sends everybody back to where the game had them, undoes what the mod changed and keeps it switched off. Should leave quest moved NPCs, dead, and disabled NPCs alone.
 
 ## Bugs

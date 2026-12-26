@@ -281,7 +281,7 @@ I.Settings.registerGroup({
             name = "Debug Logging",
             description =
             "Writes everything the mod does to openmw.log, for a bug report. It costs frame time: leave it off otherwise. Load a save after changing it.",
-            default = false,
+            default = true,
         },
         {
             key = "02_PutBack",
