@@ -59,7 +59,7 @@ Unless notified updates will be to this code and not the asset files, follow the
 
 Performance varies, a ton of complex scripts have certain limitations. I address these by baking as much stuff as possible so it has a one time cost. Loading NPCs with a ton of scripts and loading a ton of animations is still expensive.
 
-| When | How long | Why |
+| Scenario | Latency | Reason |
 |---|---|---|
 | Idle in Balmora | 0.4 ms on average (Rubic0n), 0.6 ms with OpenMW's own LuaJIT | People decide, plan and walk. Peaks in regular gameplay don't go above 3ms 99 percent of the time on my PC. Max frames tend to rarely be above 5 ms. |
 | Start of the game, loading a save | behind the loading screen, then a short fade from black hiding similar costs to interior visits | All schedules, scenes, lines and seat measurements are read once. |
