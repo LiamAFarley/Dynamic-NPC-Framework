@@ -409,6 +409,9 @@
       "DC_generic_processus_rumor": {
         "priority": 5,
         "conditions": {
+          "region": [
+            "morrowind"
+          ],
           "raceSexPairs": [
             {
               "race": "dark elf"
@@ -520,7 +523,8 @@
             "!imperial legion"
           ],
           "region": [
-            "!cyrodiil"
+            "!cyrodiil",
+            "!skyrim"
           ],
           "target": {
             "faction": [
@@ -935,7 +939,8 @@
             "!thieves guild"
           ],
           "region": [
-            "!cyrodiil"
+            "!cyrodiil",
+            "!skyrim"
           ],
           "target": {
             "faction": [
@@ -1014,7 +1019,8 @@
             "!imperial legion"
           ],
           "region": [
-            "!cyrodiil"
+            "!cyrodiil",
+            "!skyrim"
           ],
           "target": {
             "faction": [

@@ -59,6 +59,7 @@
       "Rumor_Ghostfence": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Temple",
           "quest": [
             {
@@ -107,6 +108,7 @@
       "Rumor_ImperialTaxes": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Imperial Legion",
           "race": "!Imperial"
         },
@@ -192,6 +194,7 @@
       "Rumor_MoragTong": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "race": "Dark Elf"
         },
         "chunks": {
@@ -234,6 +237,7 @@
       "Rumor_Ordinators": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Temple"
         },
         "chunks": {
@@ -276,6 +280,7 @@
       "Rumor_HlaaluCorruption": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Hlaalu",
           "race": "Dark Elf"
         },
@@ -319,6 +324,7 @@
       "Rumor_RedoranHonor": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Redoran",
           "quest": [
             {
@@ -367,6 +373,7 @@
       "Rumor_TelvanniMadness": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "faction": "!Telvanni"
         },
         "chunks": {
@@ -457,6 +464,7 @@
       "Rumor_NerevarineWhispers": {
         "priority": 4,
         "conditions": {
+          "region": "Morrowind",
           "quest": [
             {
               "id": "b8_all_nerevarine",
@@ -766,6 +774,7 @@
       "Rumor_OutlandersVvardenfell": {
         "priority": 5,
         "conditions": {
+          "region": "Morrowind",
           "race": "Dark Elf"
         },
         "chunks": {
@@ -929,7 +938,9 @@
       },
       "Generic_LongWalk": {
         "priority": 3,
-        "conditions": {},
+        "conditions": {
+          "region": "Morrowind"
+        },
         "chunks": {
           "Intro": {
             "speaker": 1,
@@ -1305,7 +1316,9 @@
       },
       "Generic_NewsFromAfar": {
         "priority": 2,
-        "conditions": {},
+        "conditions": {
+          "region": "Morrowind"
+        },
         "chunks": {
           "Intro": {
             "speaker": 1,

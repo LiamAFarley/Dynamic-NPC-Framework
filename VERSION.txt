@@ -1,2 +1,2 @@
 Dynamic NPC Framework, test release
-2026-12-26, 95d01d88d
+2026-12-27, 72714f769

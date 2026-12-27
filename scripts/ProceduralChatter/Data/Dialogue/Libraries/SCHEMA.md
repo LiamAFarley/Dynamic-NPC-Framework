@@ -43,7 +43,7 @@ In a talk's `conditions`, and directly on a line. All that are given must hold.
 
 | Key | Value |
 |---|---|
-| `race`, `faction`, `region` | A name or a list of which one will do. `"!name"` forbids. `region` takes a region (`"West Gash Region"`) or a province (`"morrowind"`). |
+| `race`, `faction`, `region` | A name or a list of which one will do. `"!name"` forbids. `region` takes a region (`"West Gash Region"`) or a province (`"morrowind"`). A rumour about what only one province has needs it. Which province a place of another land mod lies in, that mod says in `Data/Provinces/<its name>.json`: `{ "skyrim": { "regions": [cell region ids], "places": [names of its insides, up to the first comma] } }`; without it everything outside two small boxes counts as Morrowind. |
 | `class` | A class or a list. `"commoner"` lets everybody through; `"thief"` is a member of the Thieves Guild. |
 | `gender` | `"m"` or `"f"` |
 | `raceSexPairs` | `[ { "race": "dark elf" }, { "race": "imperial", "gender": "m" } ]`: one of them. |

@@ -5,6 +5,7 @@ local WorkCounters = require("scripts.ProceduralChatter.Shared.WorkCounters")
 local FrameTiming = require("scripts.ProceduralChatter.Shared.FrameTiming")
 local util  = require("openmw.util")
 local Context = require("scripts.ProceduralChatter.Shared.Context")
+local JsonMergeLoader = require("scripts.ProceduralChatter.Data.Loaders.JsonMergeLoader")
 
 local RegionResolver = {}
 
@@ -22,6 +23,28 @@ local PROVINCE_BOXES = {
     },
 
 }
+
+
+
+
+
+
+local PROVINCE_FOLDER = "scripts/ProceduralChatter/Data/Provinces/"
+local provinceOf
+
+local function declared(kind, name)
+    if not provinceOf then
+        provinceOf = { regions = {}, places = {} }
+        JsonMergeLoader.scan(PROVINCE_FOLDER, function(data)
+            for province, lists in pairs(data) do
+                for key, names in pairs(provinceOf) do
+                    for _, entry in ipairs(lists[key] or {}) do names[entry:lower()] = province:lower() end
+                end
+            end
+        end)
+    end
+    return name and provinceOf[kind][name:lower()]
+end
 
 
 
@@ -263,13 +286,14 @@ function RegionResolver.getActorRegionInfo(actor)
             specificRegion = regionName
         end
 
-
-        local pos = actor.position
-        province = getProvinceFromPosition(pos)
+        province = declared("regions", regionName) or getProvinceFromPosition(actor.position)
     else
 
         local cellName = cell.name or ""
         local cityPrefix = getCityPrefix(cellName)
+        local ofPlace = declared("places", cityPrefix)
+        if ofPlace then return nil, ofPlace end
+        local known
         if cityPrefix then
             local cityInfo = CITY_TO_REGION[cityPrefix]
             if cityInfo then
@@ -291,6 +315,7 @@ function RegionResolver.getActorRegionInfo(actor)
                 if specificRegion then
                     return specificRegion, province
                 end
+                known = cityInfo.province
             end
         end
 
@@ -304,17 +329,11 @@ function RegionResolver.getActorRegionInfo(actor)
 
 
             local gridPos = getPositionFromGrid(extCell)
-            if gridPos then
-                province = getProvinceFromPosition(gridPos)
-            else
-                local pos = actor.position
-                province = getProvinceFromPosition(pos)
-            end
+            province = known or declared("regions", regionName) or getProvinceFromPosition(gridPos or actor.position)
         else
 
 
-            local pos = actor.position
-            province = getProvinceFromPosition(pos)
+            province = known or getProvinceFromPosition(actor.position)
             specificRegion = nil
         end
     end
