@@ -750,6 +750,101 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_smithing_sweep_and_wander": {
+          "id": "vendor_smithing_sweep_and_wander",
+          "sequenceRef": "sweep_and_wander",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_clean_with_sponge": {
+          "id": "vendor_smithing_clean_with_sponge",
+          "sequenceRef": "clean_with_sponge",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        }
+      }
+    },
+    "vendor_counter_smithing_anvil_forge_bellows": {
+      "type": "activities",
+      "entries": {
+        "vendor_smithing_polish_helmet": {
+          "id": "vendor_smithing_polish_helmet",
+          "sequenceRef": "polish_helmet",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_helm": {
+          "id": "vendor_smithing_inspect_helm",
+          "sequenceRef": "inspect_helm",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_boot": {
+          "id": "vendor_smithing_inspect_boot",
+          "sequenceRef": "inspect_boot",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_cuirass": {
+          "id": "vendor_smithing_inspect_cuirass",
+          "sequenceRef": "inspect_cuirass",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_weapon": {
+          "id": "vendor_smithing_inspect_weapon",
+          "sequenceRef": "inspect_weapon",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_smith_sword": {
+          "id": "vendor_smithing_smith_sword",
+          "sequenceRef": "smith_sword",
+          "frequency": 0.35,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_smith_cuirass": {
+          "id": "vendor_smithing_smith_cuirass",
+          "sequenceRef": "smith_cuirass",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_forge_heat_sword": {
+          "id": "vendor_smithing_forge_heat_sword",
+          "sequenceRef": "forge_heat_sword",
+          "frequency": 0.15,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
         "vendor_smithing_forge_bellows": {
           "id": "vendor_smithing_forge_bellows",
           "sequenceRef": "forge_bellows",
@@ -788,7 +883,102 @@
         }
       }
     },
-    "vendor_counter_smithing_forge_stall": {
+    "vendor_counter_smithing_forge_bellows": {
+      "type": "activities",
+      "entries": {
+        "vendor_smithing_polish_helmet": {
+          "id": "vendor_smithing_polish_helmet",
+          "sequenceRef": "polish_helmet",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_helm": {
+          "id": "vendor_smithing_inspect_helm",
+          "sequenceRef": "inspect_helm",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_boot": {
+          "id": "vendor_smithing_inspect_boot",
+          "sequenceRef": "inspect_boot",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_cuirass": {
+          "id": "vendor_smithing_inspect_cuirass",
+          "sequenceRef": "inspect_cuirass",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_weapon": {
+          "id": "vendor_smithing_inspect_weapon",
+          "sequenceRef": "inspect_weapon",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_forge_heat_sword": {
+          "id": "vendor_smithing_forge_heat_sword",
+          "sequenceRef": "forge_heat_sword",
+          "frequency": 0.15,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_forge_bellows": {
+          "id": "vendor_smithing_forge_bellows",
+          "sequenceRef": "forge_bellows",
+          "frequency": 0.15,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_forge_poker": {
+          "id": "vendor_smithing_forge_poker",
+          "sequenceRef": "forge_poker",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_sweep_and_wander": {
+          "id": "vendor_smithing_sweep_and_wander",
+          "sequenceRef": "sweep_and_wander",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_clean_with_sponge": {
+          "id": "vendor_smithing_clean_with_sponge",
+          "sequenceRef": "clean_with_sponge",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        }
+      }
+    },
+    "vendor_counter_smithing_forge_bellows_stall": {
       "type": "activities",
       "entries": {
         "vendor_smithing_polish_helmet": {
@@ -1036,6 +1226,109 @@
       }
     },
     "vendor_counter_smithing_mending_anvil_forge": {
+      "type": "activities",
+      "entries": {
+        "vendor_smithing_polish_helmet": {
+          "id": "vendor_smithing_polish_helmet",
+          "sequenceRef": "polish_helmet",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_helm": {
+          "id": "vendor_smithing_inspect_helm",
+          "sequenceRef": "inspect_helm",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_boot": {
+          "id": "vendor_smithing_inspect_boot",
+          "sequenceRef": "inspect_boot",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_cuirass": {
+          "id": "vendor_smithing_inspect_cuirass",
+          "sequenceRef": "inspect_cuirass",
+          "frequency": 0.1,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_inspect_weapon": {
+          "id": "vendor_smithing_inspect_weapon",
+          "sequenceRef": "inspect_weapon",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_smith_sword": {
+          "id": "vendor_smithing_smith_sword",
+          "sequenceRef": "smith_sword",
+          "frequency": 0.35,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_smith_cuirass": {
+          "id": "vendor_smithing_smith_cuirass",
+          "sequenceRef": "smith_cuirass",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_forge_heat_sword": {
+          "id": "vendor_smithing_forge_heat_sword",
+          "sequenceRef": "forge_heat_sword",
+          "frequency": 0.15,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_sweep_and_wander": {
+          "id": "vendor_smithing_sweep_and_wander",
+          "sequenceRef": "sweep_and_wander",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_clean_with_sponge": {
+          "id": "vendor_smithing_clean_with_sponge",
+          "sequenceRef": "clean_with_sponge",
+          "frequency": 0.2,
+          "enabled": true,
+          "posture": "stand",
+          "standUp": true,
+          "location": "interior"
+        },
+        "vendor_mending_mend_garment": {
+          "id": "vendor_mending_mend_garment",
+          "sequenceRef": "mend_garment",
+          "frequency": 0.3,
+          "enabled": true,
+          "posture": "both",
+          "location": "interior"
+        }
+      }
+    },
+    "vendor_counter_smithing_mending_anvil_forge_bellows": {
       "type": "activities",
       "entries": {
         "vendor_smithing_polish_helmet": {
@@ -1640,7 +1933,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -5301,6 +5594,9 @@
                     "inspect_boot",
                     "inspect_cuirass",
                     "inspect_weapon",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -5316,7 +5612,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing"
+              "pool": "vendor_counter_smithing_forge_bellows"
             }
           }
         ]
@@ -6973,6 +7269,9 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -6988,7 +7287,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -7375,7 +7674,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -7759,7 +8058,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -9254,6 +9553,9 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -9269,7 +9571,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -9592,6 +9894,9 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
+                    "forge_bellows",
+                    "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -9607,7 +9912,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -9804,7 +10109,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -12351,7 +12656,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -14113,7 +14418,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_forge_stall"
+              "pool": "vendor_counter_smithing_forge_bellows_stall"
             }
           }
         ]
@@ -15065,7 +15370,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -15543,7 +15848,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_forge_stall"
+              "pool": "vendor_counter_smithing_forge_bellows_stall"
             }
           }
         ]
@@ -15836,7 +16141,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -15937,7 +16242,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_mending_anvil_forge"
+              "pool": "vendor_counter_smithing_mending_anvil_forge_bellows"
             }
           }
         ]
@@ -16802,7 +17107,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -17469,7 +17774,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -17570,7 +17875,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -18003,7 +18308,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -18477,7 +18782,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -20252,7 +20557,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_mending_anvil_forge"
+              "pool": "vendor_counter_smithing_mending_anvil_forge_bellows"
             }
           }
         ]
@@ -20446,7 +20751,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -20789,7 +21094,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -22302,6 +22607,7 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -22317,7 +22623,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil"
+              "pool": "vendor_counter_smithing_anvil_forge"
             }
           }
         ]
@@ -23382,7 +23688,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]
@@ -24025,6 +24331,7 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
                     "sweep_and_wander",
                     "clean_with_sponge"
                   ]
@@ -24040,7 +24347,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil"
+              "pool": "vendor_counter_smithing_anvil_forge"
             }
           }
         ]
@@ -24842,6 +25149,7 @@
                     "inspect_weapon",
                     "smith_sword",
                     "smith_cuirass",
+                    "forge_heat_sword",
                     "sweep_and_wander",
                     "clean_with_sponge",
                     "mend_garment"
@@ -24858,7 +25166,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_mending_anvil"
+              "pool": "vendor_counter_smithing_mending_anvil_forge"
             }
           }
         ]
@@ -25196,7 +25504,7 @@
             },
             "activities": {
               "mode": "replace",
-              "pool": "vendor_counter_smithing_anvil_forge"
+              "pool": "vendor_counter_smithing_anvil_forge_bellows"
             }
           }
         ]

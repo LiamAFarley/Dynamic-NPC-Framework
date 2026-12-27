@@ -520,7 +520,8 @@ local function scaledStand(obj, stand)
     if not offset or (obj.scale or 1) == 1 then return stand end
     local copy = {}
     for k, v in pairs(stand) do copy[k] = v end
-    copy.offset = offset * obj.scale
+
+    copy.offset = { x = offset.x * obj.scale, y = offset.y * obj.scale, z = offset.z * obj.scale }
     return copy
 end
 
@@ -739,15 +740,16 @@ local function collectCandidates(targetDef, keys, area, center, cell)
                     seen[id] = true
                     byId[id] = obj
 
-                    local stands = type(key) == "table" and type(key.stands) == "table" and key.stands
-                        or { stand or false }
+
+                    local own = type(key) == "table" and key or nil
+                    local stands = own and own.stands or { own and own.stand or stand or false }
                     for i, standSpec in ipairs(stands) do
                         local entry = {
                             x = pos.x, y = pos.y, z = pos.z,
                             standNear = true,
                             face = { x = pos.x, y = pos.y, z = pos.z },
                             objectId = id,
-                            reservationId = stands == key.stands and (id .. "#" .. i) or id,
+                            reservationId = own and stands == own.stands and (id .. "#" .. i) or id,
                             recordId = tostring(obj.recordId or ""),
                             model = model,
                             scale = obj.scale,
@@ -756,7 +758,8 @@ local function collectCandidates(targetDef, keys, area, center, cell)
                         if standSpec then
 
                             local p = slotPoint(obj, scaledStand(obj, standSpec))
-                            entry.x, entry.y, entry.z = p.x, p.y, p.z
+                            local reach = tonumber(standSpec.reach) or 0
+                            entry.x, entry.y, entry.z = p.x - math.sin(p.yaw) * reach, p.y - math.cos(p.yaw) * reach, p.z
                             entry.yaw = p.yaw
                             entry.lerpSeconds = p.lerpSeconds
                             entry.keepHeight = true

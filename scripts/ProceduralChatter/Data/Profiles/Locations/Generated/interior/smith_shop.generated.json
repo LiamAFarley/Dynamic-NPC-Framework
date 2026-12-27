@@ -47,6 +47,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -2480,6 +2486,24 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -3096,6 +3120,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_cuirass"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
           }
         },
         {
@@ -6461,6 +6491,24 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -6815,6 +6863,24 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -6924,6 +6990,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_scholar"
           }
         },
@@ -7022,6 +7094,24 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_heat_sword"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_bellows"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_venue_smithy__obj_forge_poker"
           }
         },
         {

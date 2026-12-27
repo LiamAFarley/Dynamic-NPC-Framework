@@ -690,6 +690,27 @@ function SequenceCompiler.compile(id, def)
             if tspec.order ~= nil and not (tspec.order == "stroll" and type(tspec.keys) == "table") then
                 err(id, "target '" .. tname .. "' order must be \"stroll\", on a keys target")
             end
+            local function checkStand(stand, what)
+                if stand.offset ~= nil then
+                    local pos = position(stand.offset)
+                    if not pos then
+                        err(id, "target '" .. tname .. "' " .. what .. " has malformed offset")
+                    else
+                        stand.offset = pos
+                    end
+                end
+                for _, field in ipairs({ "yawOffset", "reach", "lerpSeconds", "maxShift" }) do
+                    if stand[field] ~= nil and not tonumber(stand[field]) then
+                        err(id, "target '" .. tname .. "' " .. what .. "." .. field .. " must be a number")
+                    end
+                end
+                local rise = stand.rise
+                if rise ~= nil and (type(rise) ~= "table"
+                        or (rise.min ~= nil and not tonumber(rise.min))
+                        or (rise.max ~= nil and not tonumber(rise.max))) then
+                    err(id, "target '" .. tname .. "' " .. what .. ".rise must be { min, max } numbers")
+                end
+            end
             local keys = tspec.keys
             if keys ~= nil and type(keys) ~= "table" then
                 err(id, "target '" .. tname .. "' keys must be an array")
@@ -710,6 +731,13 @@ function SequenceCompiler.compile(id, def)
                     if type(key) == "table" and key.placedTolerance ~= nil
                         and not (key.placedAt ~= nil and isNum(key.placedTolerance) and key.placedTolerance > 0) then
                         err(id, "target '" .. tname .. "' key " .. tostring(ki) .. " placedTolerance must be a positive number beside placedAt")
+                    end
+                    if type(key) == "table" and key.stand ~= nil then
+                        if type(key.stand) ~= "table" or key.stands ~= nil then
+                            err(id, "target '" .. tname .. "' key " .. tostring(ki) .. " stand must be an object, without stands")
+                        else
+                            checkStand(key.stand, "key " .. tostring(ki) .. " stand")
+                        end
                     end
                     if type(key) == "table" and key.stands ~= nil and key.placedAt == nil then
                         err(id, "target '" .. tname .. "' key " .. tostring(ki) .. " stands need the placedAt of the checked reference")
@@ -780,25 +808,7 @@ function SequenceCompiler.compile(id, def)
                 if type(stand) ~= "table" or type(tspec.keys) ~= "table" then
                     err(id, "target '" .. tname .. "' stand must be an object on a keys target")
                 else
-                    if stand.offset ~= nil then
-                        local pos = position(stand.offset)
-                        if not pos then
-                            err(id, "target '" .. tname .. "' stand has malformed offset")
-                        else
-                            stand.offset = pos
-                        end
-                    end
-                    for _, field in ipairs({ "yawOffset", "lerpSeconds", "maxShift" }) do
-                        if stand[field] ~= nil and not tonumber(stand[field]) then
-                            err(id, "target '" .. tname .. "' stand." .. field .. " must be a number")
-                        end
-                    end
-                    local rise = stand.rise
-                    if rise ~= nil and (type(rise) ~= "table"
-                            or (rise.min ~= nil and not tonumber(rise.min))
-                            or (rise.max ~= nil and not tonumber(rise.max))) then
-                        err(id, "target '" .. tname .. "' stand.rise must be { min, max } numbers")
-                    end
+                    checkStand(stand, "stand")
                 end
             end
             if tspec.sides ~= nil then

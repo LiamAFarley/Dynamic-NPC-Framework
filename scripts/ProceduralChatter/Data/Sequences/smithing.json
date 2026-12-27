@@ -665,11 +665,62 @@
    "smithing",
    "gear"
   ],
-  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, take the hand bellows in both hands low in front, lift it to the mouth and pump it into the fire (five rounds of four pumps), then put it away.",
+  "description": "Walk to a forge, square up before its mouth, take the hand bellows in both hands low in front, lift it to the mouth and pump it into the fire (five rounds of four pumps), then put it away.",
   "targets": {
    "forge": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -683,9 +734,10 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": -138.0,
+      "y": -77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 0.0,
      "lerpSeconds": 0.6,
      "maxShift": 24
@@ -693,7 +745,58 @@
    },
    "forge_far": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -707,9 +810,10 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": 138.0,
+      "y": 77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 3.1416,
      "lerpSeconds": 0.6,
      "maxShift": 24
@@ -811,11 +915,62 @@
    "smithing",
    "gear"
   ],
-  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, take the poker at the right hip, lift it out to the side, thrust it one-handed into the mouth and work the coals, then put it away. The poker mesh is OAAB's.",
+  "description": "Walk to a forge, square up before its mouth, take the poker at the right hip, lift it out to the side, thrust it one-handed into the mouth and work the coals, then put it away. The poker mesh is OAAB's.",
   "targets": {
    "forge": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -829,9 +984,10 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": -138.0,
+      "y": -77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 0.0,
      "lerpSeconds": 0.6,
      "maxShift": 24
@@ -839,7 +995,58 @@
    },
    "forge_far": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -853,9 +1060,10 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": 138.0,
+      "y": 77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 3.1416,
      "lerpSeconds": 0.6,
      "maxShift": 24
@@ -960,7 +1168,93 @@
   "targets": {
    "forge": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_de_sethla_f_forge_01",
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": 25.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": [
+       "t_imp_legioncyr_f_forge_01",
+       "t_imp_legioncyr_f_forge_02",
+       "t_imp_legionmw_f_forge_01",
+       "t_imp_legionmw_f_forge_02",
+       "t_imp_legionsky_f_forge_01",
+       "t_imp_legionsky_f_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -64.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -974,9 +1268,10 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": -138.0,
+      "y": -77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 0.0,
      "lerpSeconds": 0.6,
      "maxShift": 24
@@ -984,7 +1279,93 @@
    },
    "forge_far": {
     "keys": [
-     "furn_de_forge_01"
+     "furn_de_forge_01",
+     {
+      "recordId": [
+       "t_nor_set_forge_01",
+       "t_nor_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": -77.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24,
+       "rise": {
+        "max": -10
+       }
+      }
+     },
+     {
+      "recordId": [
+       "t_com_set_forge_01",
+       "t_com_set_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 58.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_imp_setgc_i_forge_01",
+      "stand": {
+       "offset": {
+        "x": 15.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": "t_de_sethla_f_forge_01",
+      "stand": {
+       "offset": {
+        "x": 0.0,
+        "y": 25.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": 0.0,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     },
+     {
+      "recordId": [
+       "t_imp_legioncyr_f_forge_01",
+       "t_imp_legioncyr_f_forge_02",
+       "t_imp_legionmw_f_forge_01",
+       "t_imp_legionmw_f_forge_02",
+       "t_imp_legionsky_f_forge_01",
+       "t_imp_legionsky_f_forge_02"
+      ],
+      "stand": {
+       "offset": {
+        "x": 64.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "reach": 61.0,
+       "yawOffset": -1.5708,
+       "lerpSeconds": 0.6,
+       "maxShift": 24
+      }
+     }
     ],
     "area": {
      "radius": 2000,
@@ -998,16 +1379,17 @@
     "stand": {
      "offset": {
       "x": 0.0,
-      "y": 138.0,
+      "y": 77.0,
       "z": 0.0
      },
+     "reach": 61.0,
      "yawOffset": 3.1416,
      "lerpSeconds": 0.6,
      "maxShift": 24
     }
    }
   },
-  "description": "Walk to a forge (furn_de_forge_01), square up at an open mouth end, lay an iron longsword in the fire (pc_putdown_hip_l), wait while it heats, and take it back out into the same hand (loot1, torso and arms).",
+  "description": "Walk to a forge, square up before its mouth, lay an iron longsword in the fire (pc_putdown_hip_l), wait while it heats, and take it back out into the same hand (loot1, torso and arms).",
   "props": {
    "sword_l": {
     "backend": "vfx",

@@ -15260,6 +15260,2426 @@
         }
       ],
       "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_hf_f_hf_furn_rga_r_barstl_nif_8bc7a6bc_g3_075bef5f1a8d74a2",
+      "model": "meshes/hf/f/hf_furn_rga_r_barstl.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 10.107119,
+            "y": 0.012909,
+            "z": 11.086667
+          },
+          "yaw": 90.0,
+          "anchor": {
+            "x": 7.389461003611726e-06,
+            "y": 0.012908542932601345,
+            "z": 11.086667
+          },
+          "poseDelta": {
+            "x": -4.5706739803606575e-07,
+            "y": 10.107111610538997,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_oaab_u_com_m_chr_brown_nif_93397236_g3_e2d029cf4b147328",
+      "model": "meshes/oaab/u/com_m_chr_brown.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": -0.836778,
+            "z": -2.373681
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_oaab_u_com_m_chr_green_nif_90e3d16d_g3_a854f375a7021db7",
+      "model": "meshes/oaab/u/com_m_chr_green.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": -0.836778,
+            "z": -2.373681
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_oaab_u_com_m_chr_grey_nif_bbbf7261_g3_5d2430cbb9189418",
+      "model": "meshes/oaab/u/com_m_chr_grey.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": -0.836778,
+            "z": -2.373681
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_oaab_u_com_m_pew_nif_df76113a_g3_9f7ffff289ec2078",
+      "model": "meshes/oaab/u/com_m_pew.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 0.0,
+            "y": -3.477334,
+            "z": 12.006097
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 0.0,
+            "y": -6.9249396443413715,
+            "z": 12.006097
+          },
+          "poseDelta": {
+            "x": -4.222099217065009e-16,
+            "y": -3.4476056443413716,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_pc_f_pc_furn_impr_bnch_01_nif_82cb5b9f_g3_37033245ec716fb6",
+      "model": "meshes/pc/f/pc_furn_impr_bnch_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 21.105856,
+            "y": 5.279178,
+            "z": 28.884937
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 21.105856,
+            "y": -0.09592421995572989,
+            "z": 28.884937
+          },
+          "poseDelta": {
+            "x": -6.582601728758617e-16,
+            "y": -5.37510221995573,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -21.105857,
+            "y": 5.279178,
+            "z": 28.884937
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -21.105857,
+            "y": -0.09592421995572989,
+            "z": 28.884937
+          },
+          "poseDelta": {
+            "x": -6.582601728758617e-16,
+            "y": -5.37510221995573,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_pc_f_pc_furn_impr_chr_01_nif_bfdec830_g3_565f7eaebd7b17e8",
+      "model": "meshes/pc/f/pc_furn_impr_chr_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": -2.232291,
+            "z": 30.799969
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_pc_f_pc_furn_r_recliner_01_nif_2d4416ff_g3_60cbca81e6bc94d5",
+      "model": "meshes/pc/f/pc_furn_r_recliner_01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 17.415346,
+            "y": 0.049394,
+            "z": 25.746215
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 17.415346,
+            "y": 0.049394,
+            "z": 25.246215
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_pc_f_pc_furn_r_recliner_02_nif_e1f3e6ee_g3_237fafa23b08a220",
+      "model": "meshes/pc/f/pc_furn_r_recliner_02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 18.217554,
+            "y": -0.297333,
+            "z": 25.857212
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 18.217554,
+            "y": -0.297333,
+            "z": 25.357212
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_pc_f_pc_furn_str_pew_01_nif_69986107_g3_70b7062f23985029",
+      "model": "meshes/pc/f/pc_furn_str_pew_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 40.000004,
+            "y": -8.854894,
+            "z": 35.508579
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 40.000004,
+            "y": -4.759674480387437,
+            "z": 35.508579
+          },
+          "poseDelta": {
+            "x": 5.015197476499287e-16,
+            "y": 4.095219519612563,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -39.999991,
+            "y": -8.854894,
+            "z": 35.508579
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -39.999991,
+            "y": -4.759674480387437,
+            "z": 35.508579
+          },
+          "poseDelta": {
+            "x": 5.015197476499287e-16,
+            "y": 4.095219519612563,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd01_nif_a7a996b7_g3_7c8fc859ff01871f",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.711258
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd02_nif_77875f96_g3_80822f1d9f6d9bed",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd03_nif_4ae68052_g3_87eedb5ca59183fd",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd03.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -23.11054
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -23.11054
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd04_nif_dca0b355_g3_8249ad555e6d3878",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd04.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -28.04631
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd05_nif_7aa1b10b_g3_fe48401dedb52505",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd05.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "bunk",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_bottom",
+          "root": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.711258
+          }
+        },
+        {
+          "slotId": "sleep_top",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.675457
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.175457
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd06_nif_905474fc_g3_182f45bf566e0d84",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd06.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.711258
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd07_nif_434d258e_g3_62d5bd8271dbff7c",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd07.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd08_nif_78c0ef7b_g3_1f184f10714aeb74",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd08.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -23.11054
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -23.11054
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd09_nif_f2e7199d_g3_59deb20d3d1e7558",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd09.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -28.04631
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd10_nif_042d8a19_g3_9507cb0750b25291",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd10.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "bunk",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_bottom",
+          "root": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.711258
+          }
+        },
+        {
+          "slotId": "sleep_top",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.675457
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.175457
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd11_nif_5d801853_g3_0c6c387b8e140afd",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd11.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.711258
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd12_nif_4f0926a0_g3_fa2f2fb907ddb5fb",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd12.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd13_nif_3e83d71e_g3_e5e3c8bfb5f488eb",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd13.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -23.11054
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -23.11054
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd14_nif_0441b5a9_g3_a71d88115398309f",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd14.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -28.04631
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd15_nif_6fa003f5_g3_a2b29341637d82e9",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd15.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "bunk",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_bottom",
+          "root": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.711258
+          }
+        },
+        {
+          "slotId": "sleep_top",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.675457
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.175457
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd16_nif_ed9f6569_g3_b73d6926da233d7a",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd16.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": -22.711258
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd17_nif_ad2ee415_g3_056efd3b73caa24e",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd17.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.340394,
+            "y": -0.145345,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd18_nif_49e2400e_g3_7cc1bd34ad652212",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd18.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": -29.962605,
+            "z": -23.11054
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -22.61054
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.405254,
+            "y": 30.037395,
+            "z": -23.11054
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd19_nif_5f7103de_g3_07c30eccdff22da3",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd19.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": -29.889335,
+            "z": -28.04631
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -27.54631
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 30.82108,
+            "y": 30.110665,
+            "z": -28.04631
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_n_m_bd20_nif_d4019d6b_g3_5c3430ef3eb12081",
+      "model": "meshes/sky/f/sky_act_furn_n_m_bd20.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "bunk",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_bottom",
+          "root": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.211258
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.389657,
+            "y": -0.012147,
+            "z": -22.711258
+          }
+        },
+        {
+          "slotId": "sleep_top",
+          "root": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.675457
+          },
+          "yaw": 270.0,
+          "support": {
+            "x": 14.387304,
+            "y": -0.011923,
+            "z": 57.175457
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_orc_b_01_nif_1caccc59_g3_2fc62aefa9cf235d",
+      "model": "meshes/sky/f/sky_act_furn_orc_b_01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -2.988934
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -3.488934
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_orc_b_02_nif_fe7f562e_g3_f466954f18d1141b",
+      "model": "meshes/sky/f/sky_act_furn_orc_b_02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -2.988934
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -3.488934
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_act_furn_orc_b_03_nif_0ad072c8_g3_03844eadda50ff37",
+      "model": "meshes/sky/f/sky_act_furn_orc_b_03.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -2.988934
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": 0.005651,
+            "y": -56.620543,
+            "z": -3.488934
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_alt_thrn_01_nif_498900e5_g3_863d8f8951f6de62",
+      "model": "meshes/sky/f/sky_furn_alt_thrn_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": -39.352845,
+            "z": 36.347321
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_com_be_01_nif_1a24e895_g3_5186312f97c00c06",
+      "model": "meshes/sky/f/sky_furn_com_be_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 26.681432,
+            "y": 4.835121,
+            "z": 20.813911
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 26.681432,
+            "y": 0.0,
+            "z": 20.813911
+          },
+          "poseDelta": {
+            "x": -5.92131545614015e-16,
+            "y": -4.835121,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -26.681432,
+            "y": 4.835121,
+            "z": 20.813911
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -26.681432,
+            "y": 0.0,
+            "z": 20.813911
+          },
+          "poseDelta": {
+            "x": -5.92131545614015e-16,
+            "y": -4.835121,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_com_be_02_nif_1d6a4abc_g3_aaea5045e497d25e",
+      "model": "meshes/sky/f/sky_furn_com_be_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -9e-06,
+            "y": 7.059921,
+            "z": 17.106707
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -9e-06,
+            "y": 0.0,
+            "z": 17.106707
+          },
+          "poseDelta": {
+            "x": -8.6459096548831815e-16,
+            "y": -7.059921,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_com_be_03_nif_80db93dc_g3_de6747fd638e571f",
+      "model": "meshes/sky/f/sky_furn_com_be_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 26.26779,
+            "y": 0.578896,
+            "z": 18.148354
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 26.26779,
+            "y": 0.23795461248727934,
+            "z": 18.148354
+          },
+          "poseDelta": {
+            "x": -4.175327789143107e-17,
+            "y": -0.34094138751272063,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -27.63756,
+            "y": 0.578896,
+            "z": 18.148354
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -27.63756,
+            "y": 0.23795461248727934,
+            "z": 18.148354
+          },
+          "poseDelta": {
+            "x": -4.175327789143107e-17,
+            "y": -0.34094138751272063,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_ex_b_01_01_nif_a8ea373f_g3_6cdc0df76fac3fb4",
+      "model": "meshes/sky/f/sky_furn_ex_b_01_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 26.894702,
+            "y": -0.754306,
+            "z": 16.727179
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 26.894702,
+            "y": 0.5021751278046231,
+            "z": 16.727179
+          },
+          "poseDelta": {
+            "x": 1.5387455913549884e-16,
+            "y": 1.2564811278046233,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -25.912681,
+            "y": -0.754306,
+            "z": 16.727179
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -25.912681,
+            "y": 0.5021751278046231,
+            "z": 16.727179
+          },
+          "poseDelta": {
+            "x": 1.5387455913549884e-16,
+            "y": 1.2564811278046233,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_ex_st_01_01_nif_022aa1a5_g3_b8f011e951f4ea05",
+      "model": "meshes/sky/f/sky_furn_ex_st_01_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.399576,
+            "y": -0.754304,
+            "z": 16.704893
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 0.3995759264222257,
+            "y": 0.2986570941832338,
+            "z": 16.704893
+          },
+          "poseDelta": {
+            "x": -7.35777741332507e-08,
+            "y": 1.0529610941832337,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_farm_be_01_nif_4722c26e_g3_d1a16db7d0a6a086",
+      "model": "meshes/sky/f/sky_furn_farm_be_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 20.749132,
+            "y": 4.867601,
+            "z": 28.526024
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 20.749132,
+            "y": 0.023370005067430564,
+            "z": 28.526024
+          },
+          "poseDelta": {
+            "x": -5.932471982274569e-16,
+            "y": -4.844230994932569,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -18.610277,
+            "y": 4.867601,
+            "z": 28.526024
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -18.610277,
+            "y": 0.023370005067430564,
+            "z": 28.526024
+          },
+          "poseDelta": {
+            "x": -5.932471982274569e-16,
+            "y": -4.844230994932569,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_b_01_01_nif_80464711_g3_254419caa5817e66",
+      "model": "meshes/sky/f/sky_furn_n_b_01_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -0.44149,
+            "y": -4.92011,
+            "z": 26.889708
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -0.44149,
+            "y": -5.078086277591242,
+            "z": 26.889708
+          },
+          "poseDelta": {
+            "x": -1.9346514269332838e-17,
+            "y": -0.1579762775912421,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_b_02_01_nif_b84303de_g3_9d5f102fb0b1a3d5",
+      "model": "meshes/sky/f/sky_furn_n_b_02_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -0.442132,
+            "y": -4.92011,
+            "z": 31.494411
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -0.442132,
+            "y": -5.077840255800702,
+            "z": 31.494411
+          },
+          "poseDelta": {
+            "x": -1.9316385289502227e-17,
+            "y": -0.15773025580070144,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_l_be_03_nif_be916bf8_g3_4a5bfc189d83ff86",
+      "model": "meshes/sky/f/sky_furn_n_l_be_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 30.457643,
+            "y": 3.815448,
+            "z": 28.871889
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 30.457643,
+            "y": 0.010750823978286873,
+            "z": 28.871889
+          },
+          "poseDelta": {
+            "x": -4.659410218339965e-16,
+            "y": -3.804697176021713,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -25.369424,
+            "y": 3.815448,
+            "z": 28.871889
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -25.369424,
+            "y": 0.010750823978286873,
+            "z": 28.871889
+          },
+          "poseDelta": {
+            "x": -4.659410218339965e-16,
+            "y": -3.804697176021713,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_l_cr_01_nif_65598bb0_g3_893c2203c4721284",
+      "model": "meshes/sky/f/sky_furn_n_l_cr_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": -0.1944,
+            "y": 7.456083,
+            "z": 37.889599
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_l_cr_02_nif_79958688_g3_0823043186bccfa8",
+      "model": "meshes/sky/f/sky_furn_n_l_cr_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.120945,
+            "y": 5.348829,
+            "z": 37.397762
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_st_01_01_nif_cbecc6e8_g3_336f21b3b479429c",
+      "model": "meshes/sky/f/sky_furn_n_st_01_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": -12.744021,
+            "y": -14.63878,
+            "z": 53.356663
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_st_01_02_nif_3374144d_g3_b3d63f77d6d7d4c1",
+      "model": "meshes/sky/f/sky_furn_n_st_01_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": -12.043209,
+            "y": -14.638776,
+            "z": 53.356663
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_st_01_03_nif_12c24775_g3_04aa8cd7c2395cae",
+      "model": "meshes/sky/f/sky_furn_n_st_01_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": -11.790458,
+            "y": -12.801435,
+            "z": 53.356651
+          },
+          "yaw": 180.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_01_01_nif_778d4c06_g3_fe6b107b47e866ba",
+      "model": "meshes/sky/f/sky_furn_n_sts_01_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 1.959904,
+            "y": -6.998891,
+            "z": 33.337509
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 1.9599037186541224,
+            "y": 0.6889769743684668,
+            "z": 33.337509
+          },
+          "poseDelta": {
+            "x": -2.813458767647371e-07,
+            "y": 7.6878679743684675,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_01_02_nif_8c68778c_g3_bb977b417a5785f1",
+      "model": "meshes/sky/f/sky_furn_n_sts_01_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 1.959904,
+            "y": -6.998891,
+            "z": 33.337509
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 1.9599037186541224,
+            "y": 0.6889769743684668,
+            "z": 33.337509
+          },
+          "poseDelta": {
+            "x": -2.813458767647371e-07,
+            "y": 7.6878679743684675,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_01_03_nif_a59e6ee6_g3_aae86282c9642f3f",
+      "model": "meshes/sky/f/sky_furn_n_sts_01_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 1.959904,
+            "y": -6.998891,
+            "z": 33.337509
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 1.9599037186541224,
+            "y": 0.6889769743684668,
+            "z": 33.337509
+          },
+          "poseDelta": {
+            "x": -2.813458767647371e-07,
+            "y": 7.6878679743684675,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_02_01_nif_99373244_g3_725a45fd7f912e1e",
+      "model": "meshes/sky/f/sky_furn_n_sts_02_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 3.769387,
+            "y": -4.526439,
+            "z": 33.34029
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 3.769386543789926,
+            "y": 0.9601116038322381,
+            "z": 33.34029
+          },
+          "poseDelta": {
+            "x": -4.562100734903912e-07,
+            "y": 5.486550603832238,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_02_02_nif_438403b1_g3_38de4d15122add1b",
+      "model": "meshes/sky/f/sky_furn_n_sts_02_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 3.769387,
+            "y": -4.526439,
+            "z": 33.34029
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 3.769386543789926,
+            "y": 0.9601116038322381,
+            "z": 33.34029
+          },
+          "poseDelta": {
+            "x": -4.562100734903912e-07,
+            "y": 5.486550603832238,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_sts_02_03_nif_034bebe8_g3_b96ee0fc8fc38a2c",
+      "model": "meshes/sky/f/sky_furn_n_sts_02_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "stool",
+      "bedType": null,
+      "facingPolicy": "free",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 3.769387,
+            "y": -4.526439,
+            "z": 33.34029
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 3.769386543789926,
+            "y": 0.9601116038322381,
+            "z": 33.34029
+          },
+          "poseDelta": {
+            "x": -4.562100734903912e-07,
+            "y": 5.486550603832238,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_01_nif_be1eaa2b_g3_e4641aac613bc06c",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_02_nif_b72d57f0_g3_70380c65bc415efd",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_03_nif_da50ff7a_g3_3134150b89b484e4",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_03.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.328685,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 45.118079
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.671315,
+            "y": -10.221734,
+            "z": 44.618079
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_04_nif_7ae839c1_g3_3f8933597e0a263d",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_04.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_05_nif_9e30d6af_g3_0440221e7881787b",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_05.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bd_06_nif_9215df44_g3_a9205505890c829d",
+      "model": "meshes/sky/f/sky_furn_n_u_bd_06.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "double",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_left",
+          "root": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": -30.365037,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        },
+        {
+          "slotId": "sleep_right",
+          "root": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 45.112772
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 29.634963,
+            "y": -7.493817,
+            "z": 44.612772
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_be_01_nif_df299369_g3_6f634a922a041442",
+      "model": "meshes/sky/f/sky_furn_n_u_be_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 39.706564,
+            "y": 3.556075,
+            "z": 28.31918
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 39.706564,
+            "y": 0.0005543225927899975,
+            "z": 28.31918
+          },
+          "poseDelta": {
+            "x": -4.3542570168889686e-16,
+            "y": -3.55552067740721,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -39.706125,
+            "y": 3.556075,
+            "z": 28.31918
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -39.706125,
+            "y": 0.0005543225927899975,
+            "z": 28.31918
+          },
+          "poseDelta": {
+            "x": -4.3542570168889686e-16,
+            "y": -3.55552067740721,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_be_02_nif_cec86ba2_g3_0aa3814ca8b2cbef",
+      "model": "meshes/sky/f/sky_furn_n_u_be_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -29.710245,
+            "y": -4.145054,
+            "z": 28.300734
+          },
+          "yaw": 0.0
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": 29.798094,
+            "y": -4.145054,
+            "z": 28.300734
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_be_03_nif_ec848a16_g3_14a00511b6f898a1",
+      "model": "meshes/sky/f/sky_furn_n_u_be_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -0.108296,
+            "y": -4.145054,
+            "z": 28.478619
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_be_04_nif_dadf8d02_g3_b715b7d9db817ac1",
+      "model": "meshes/sky/f/sky_furn_n_u_be_04.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 26.007433,
+            "y": 4.145054,
+            "z": 26.242901
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 26.007433,
+            "y": -0.0012671796058146801,
+            "z": 26.242901
+          },
+          "poseDelta": {
+            "x": -5.077778960841139e-16,
+            "y": -4.146321179605815,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -26.00748,
+            "y": 4.145054,
+            "z": 26.242901
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -26.00748,
+            "y": -0.0012671796058146801,
+            "z": 26.242901
+          },
+          "poseDelta": {
+            "x": -5.077778960841139e-16,
+            "y": -4.146321179605815,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_be_05_nif_40baf6a1_g3_f34b9c9617a5a449",
+      "model": "meshes/sky/f/sky_furn_n_u_be_05.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": 26.844137,
+            "y": 3.556075,
+            "z": 28.300734
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": 26.844137,
+            "y": -0.0005849696218690878,
+            "z": 28.300734
+          },
+          "poseDelta": {
+            "x": -4.3556522474529443e-16,
+            "y": -3.556659969621869,
+            "z": 0
+          }
+        },
+        {
+          "slotId": "seat_b",
+          "root": {
+            "x": -26.841624,
+            "y": 3.556075,
+            "z": 28.300734
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -26.841624,
+            "y": -0.0005849696218690878,
+            "z": 28.300734
+          },
+          "poseDelta": {
+            "x": -4.3556522474529443e-16,
+            "y": -3.556659969621869,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bs_01_nif_03f4d336_g3_91517a7b4132e71f",
+      "model": "meshes/sky/f/sky_furn_n_u_bs_01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.981695
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.481695
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bs_02_nif_dda094eb_g3_da02c8a01c744e28",
+      "model": "meshes/sky/f/sky_furn_n_u_bs_02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.981695
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.481695
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_bs_03_nif_7bc651fb_g3_61bd259e2099550c",
+      "model": "meshes/sky/f/sky_furn_n_u_bs_03.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "single",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.981695
+          },
+          "yaw": 0.0,
+          "support": {
+            "x": 1.058897,
+            "y": -10.401715,
+            "z": 44.481695
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_cr_01_nif_1ba4e054_g3_c7ee779c48bcce27",
+      "model": "meshes/sky/f/sky_furn_n_u_cr_01.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": 3.926837,
+            "z": 28.612505
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_cr_02_nif_ed8ce48c_g3_06b4636d4057e4e8",
+      "model": "meshes/sky/f/sky_furn_n_u_cr_02.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "backed_chair",
+      "bedType": null,
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "default",
+          "root": {
+            "x": 0.0,
+            "y": 4.172395,
+            "z": 29.004486
+          },
+          "yaw": 0.0
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sky_f_sky_furn_n_u_cr_03_nif_c547bea2_g3_de86d4ed81ea2d6b",
+      "model": "meshes/sky/f/sky_furn_n_u_cr_03.nif",
+      "interactionType": "sit",
+      "source": "authored",
+      "seatType": "bench",
+      "bedType": null,
+      "facingPolicy": "two_sided",
+      "slots": [
+        {
+          "slotId": "seat_a",
+          "root": {
+            "x": -1e-05,
+            "y": 4.145054,
+            "z": 26.242901
+          },
+          "yaw": 180.0,
+          "anchor": {
+            "x": -1e-05,
+            "y": -0.000521789291643632,
+            "z": 26.242901
+          },
+          "poseDelta": {
+            "x": -5.076866120978774e-16,
+            "y": -4.145575789291644,
+            "z": 0
+          }
+        }
+      ],
+      "referenceAnimation": "pcdbssit5"
+    },
+    {
+      "profileId": "pc_solver_sum_f_sum_furn_he_hamm_01_nif_354a288b_g3_95853c574d74ebfe",
+      "model": "meshes/sum/f/sum_furn_he_hamm_01.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "hammock",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 79.027894
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 78.527894
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sum_f_sum_furn_he_hamm_02_nif_1606fa03_g3_143f23190dfbaa8f",
+      "model": "meshes/sum/f/sum_furn_he_hamm_02.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "hammock",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 79.027894
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 78.527894
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
+    },
+    {
+      "profileId": "pc_solver_sum_f_sum_furn_he_hamm_03_nif_20045f6b_g3_e9090e7a9a2830ea",
+      "model": "meshes/sum/f/sum_furn_he_hamm_03.nif",
+      "interactionType": "sleep",
+      "source": "authored",
+      "seatType": null,
+      "bedType": "hammock",
+      "facingPolicy": "fixed",
+      "slots": [
+        {
+          "slotId": "sleep_main",
+          "root": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 79.027894
+          },
+          "yaw": 180.0,
+          "support": {
+            "x": -0.433174,
+            "y": 12.830489,
+            "z": 78.527894
+          }
+        }
+      ],
+      "referenceAnimation": "slee8"
     }
   ]
 }

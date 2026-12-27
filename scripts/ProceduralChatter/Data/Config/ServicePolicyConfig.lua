@@ -17,5 +17,7 @@ return {
         ["tr_mainland.esm"] = true,
         ["cyr_main.esm"] = true,
         ["sky_main.esm"] = true,
+
+        ["procedural_tamriel.esm"] = true,
     },
 }
