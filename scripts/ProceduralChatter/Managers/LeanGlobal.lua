@@ -17,6 +17,7 @@ local WorkSpots = require("scripts.ProceduralChatter.Shared.WorkSpots")
 local SeatRoutes = require("scripts.ProceduralChatter.Managers.SeatRoutes")
 local SurfaceFit = require("scripts.ProceduralChatter.Shared.SurfaceFit")
 local SpatialIdentity = require("scripts.ProceduralChatter.Spatial.SpatialIdentity")
+local ChooserConfig = require("scripts.ProceduralChatter.Data.Config.ChooserConfig")
 local ScheduleConfig = require("scripts.ProceduralChatter.Data.Config.ScheduleConfig")
 local LeanShape = require("scripts.ProceduralChatter.Shared.LeanShape")
 local Actor = require('openmw.types').Actor
@@ -449,6 +450,16 @@ function LeanGlobal.requestLeave(npcId, opts)
 end
 
 
+function LeanGlobal.endRested(npcId)
+    local hold = PCIntentStore.getKey(npcId, "leanHold")
+    if not (hold and hold.phase == "settled" and hold.restSince) or hold.runId or hold.setup
+        or core.getSimulationTime() - hold.restSince < ChooserConfig.LEAN_REST_SECONDS then
+        return false
+    end
+    return LeanGlobal.requestLeave(npcId, { reason = "rested" })
+end
+
+
 
 function LeanGlobal.drop(npcId, reason, endingRunId)
     local hold = PCIntentStore.getKey(npcId, "leanHold")
@@ -496,7 +507,10 @@ function LeanGlobal.unbind(npcId, returnAnchor, runId)
     if hold.runId or hold.roleId or hold.setup or runId then
         local free = copy(hold)
         free.runId, free.roleId, free.setup = nil, nil, nil
-        if runId then free.returnAnchor, free.lastRunId = returnAnchor, runId end
+        if runId then
+            free.returnAnchor, free.lastRunId = returnAnchor, runId
+            free.restSince = core.getSimulationTime()
+        end
         PCIntentStore.setSilent(npcId, "leanHold", free)
     end
     return key
@@ -619,6 +633,9 @@ function LeanGlobal.onCompleted(ev)
     elseif ev.reason == "left" and matchesLeave(hold, ev) then
         finish(npcId, hold, "left")
         replySetup(hold, npcId, true, "left")
+        if hold.leave.reason == "rested" and not hold.setup then
+            require("scripts.ProceduralChatter.Managers.SequenceManager").writeLeanReturn(npcId, hold)
+        end
         if not hold.setup then require("scripts.ProceduralChatter.Chooser.Endings").ended(npcId, "lean_left") end
     end
 end

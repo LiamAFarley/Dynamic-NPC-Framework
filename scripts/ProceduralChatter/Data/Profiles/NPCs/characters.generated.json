@@ -5619,7 +5619,7 @@
                 "id": "chr_mend_garment",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "mend_garment",
                 "timeWindows": {
                   "afternoon": true,
@@ -5635,7 +5635,7 @@
                 "id": "chr_sew_at_seat",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "sew_at_seat",
                 "timeWindows": {
                   "afternoon": true,
@@ -10447,7 +10447,7 @@
                 "id": "chr_mend_garment",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "mend_garment",
                 "timeWindows": {
                   "afternoon": true,
@@ -13237,7 +13237,7 @@
                 "id": "chr_mend_garment",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "mend_garment",
                 "timeWindows": {
                   "afternoon": true,
@@ -31179,7 +31179,7 @@
                 "id": "chr_mend_garment",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "mend_garment",
                 "timeWindows": {
                   "afternoon": true,
@@ -31210,7 +31210,7 @@
                 "id": "chr_sew_at_seat",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "sew_at_seat",
                 "timeWindows": {
                   "afternoon": true,
@@ -31264,7 +31264,7 @@
                 "id": "chr_sew_at_seat",
                 "location": "interior",
                 "meets": "work",
-                "posture": "both",
+                "posture": "sit",
                 "sequenceRef": "sew_at_seat",
                 "timeWindows": {
                   "afternoon": true,

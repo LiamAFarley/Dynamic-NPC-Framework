@@ -140,6 +140,16 @@ function SeatEntryPlan.choose(npc, data)
 end
 
 
+local function idleGrid(npc, data)
+    if not data or authoredPose(data) then return nil end
+    local grid = data.entry and data.entry.height
+    if grid then return grid end
+    local height = seatHeight(data)
+    if not (height and height > 0) then return nil end
+    return SeatClipVariants.pick(SeatClipVariants.effectiveHeight(height, actor(npc).height))
+end
+
+
 
 function SeatEntryPlan.spineOffset(npc, data, setName)
     local clips = SessionDataCache.getReadonly("seatClips")
@@ -148,12 +158,9 @@ function SeatEntryPlan.spineOffset(npc, data, setName)
     local idle = data and data.animationId or SeatEntryPlan.BASE_IDLE
     local idleOffset = tonumber(allowed.offsets[idle:lower()])
     if idleOffset then return idleOffset end
-    local plan = SeatEntryPlan.fromEntry(npc, data)
-    if not plan then return 0 end
-
-
-    local reference = plan.set.back[plan.height]
-    return tonumber(allowed.offsets[plan.enter]) or (reference and tonumber(allowed.offsets[reference.enter])) or 0
+    local grid = idleGrid(npc, data)
+    local reference = grid and clips[actor(npc).skeleton].back[grid]
+    return reference and tonumber(allowed.offsets[reference.enter]) or 0
 end
 
 
@@ -221,14 +228,8 @@ end
 
 
 function SeatEntryPlan.idleGroup(npc, data, name)
-    if not data or authoredPose(data) then return nil end
-    local grid = data.entry and data.entry.height
-    if not grid then
-        local height = seatHeight(data)
-        if not (height and height > 0) then return nil end
-        grid = SeatClipVariants.pick(SeatClipVariants.effectiveHeight(height, actor(npc).height))
-        if not grid then return nil end
-    end
+    local grid = idleGrid(npc, data)
+    if not grid then return nil end
     local group = SeatClipVariants.group(name or IDLE_NAME, grid)
     return (animation.hasAnimation(npc) and animation.hasGroup(npc, group)) and group or nil
 end

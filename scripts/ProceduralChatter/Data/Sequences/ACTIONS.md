@@ -368,9 +368,13 @@ match. Stale results are logged and ignored.
   handoff to the next fitted step; a reload re-picks it when the step resumes).
   A spec may narrow either limit (0 turns it off), never widen it.
   `spineOffsets: "<overlay set>"` (with `probe: "top"`) subtracts the set's
-  `seatedSpineOffsets` value for the entry clip the sitter came in by (the
-  seat intent's `entry`; 0 without one) from the measured height, for clips
-  authored over that set's reference spine. `variantGrid: { "fits": [...],
+  `seatedSpineOffsets` value for the seated idle the sitter plays from the
+  measured height, for clips authored over that set's reference spine: on a
+  low seat the upper body, and all it holds, sits lower than on the seat the
+  clip was made on. The value follows the seat's height, with or without an
+  entry clip, and is 0 on the base idle. Every upright table clip needs it.
+  A leaned variant is measured without it (the seat lean holds the upper body
+  at one height on every seat). `variantGrid: { "fits": [...],
   "edges"?: [...], "animation": "name{fit}e{edge}" }` is expanded by the
   compiler into `variants` (fits x edges), so a 27-cell table grid is one
   line; `sameAs` steps take the grid of their own phase.

@@ -17,6 +17,7 @@ local HeldSeat = require("scripts.ProceduralChatter.Sequences.SequenceHeldSeat")
 local Utils = require("scripts.ProceduralChatter.Shared.Utils")
 local SurfaceFit = require("scripts.ProceduralChatter.Shared.SurfaceFit")
 local SequenceConsumption = require("scripts.ProceduralChatter.Sequences.SequenceConsumption")
+local DoorGeometry = require("scripts.ProceduralChatter.Shared.DoorGeometry")
 local SequenceTeardown = require("scripts.ProceduralChatter.Sequences.SequenceTeardown")
 local SequenceBranchFit = require("scripts.ProceduralChatter.Sequences.SequenceBranchFit")
 local SequenceForms = require("scripts.ProceduralChatter.Sequences.SequenceForms")
@@ -80,6 +81,9 @@ end
 local POSE_SECONDS = { rank = 5, stand = 60, seat = 120, lean = 90, unlean = 20 }
 
 local RESERVE_SECONDS = 600
+
+
+local BAR_REACH = 600
 
 local function sortedKeys(map)
     local keys = {}
@@ -690,6 +694,15 @@ function M.new(deps)
     end
 
 
+    local function servedFromPost(def, participants, at)
+        local serverId = participants[def.consumes.servedBy].npcId
+        local server = actorFor(serverId)
+        local post = resolveReturnAnchor(serverId, server) or server.position
+        return math.abs(post.z - at.z) <= DoorGeometry.FLOOR_BAND
+            and (post.x - at.x) ^ 2 + (post.y - at.y) ^ 2 <= BAR_REACH ^ 2
+    end
+
+
 
 
 
@@ -741,12 +754,16 @@ function M.new(deps)
                 forms[roleId] = (seated and not (spec.leaveSeat == true and roleId == leadRole)) and "seated"
                     or "standing"
 
+
                 local seat = forms[roleId] == "seated" and PCIntentStore.getKey(npcId, "assignedSeat")
                 if seat and seat.serveAt and NPCState.isSitting(npcId) then
-                    if SequenceForms.servesAtBar(def, roleId) then
-                        forms[roleId] = "bar"
-                    elseif SequenceConsumption.served(def) and def.consumes.role == roleId then
-                        return nil, "served_at_bar:" .. tostring(roleId)
+                    local orders = SequenceConsumption.served(def) and def.consumes.role == roleId
+                    if not orders or servedFromPost(def, participants, seat.serveAt) then
+                        if SequenceForms.servesAtBar(def, roleId) then
+                            forms[roleId] = "bar"
+                        elseif orders then
+                            return nil, "served_at_bar:" .. tostring(roleId)
+                        end
                     end
                 end
 

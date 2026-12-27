@@ -538,11 +538,6 @@
                 "next": "End"
               },
               {
-                "text": "Saint Jiub should do something about them.",
-                "id": "Rumor_CliffRacers_Reply_02",
-                "next": "End"
-              },
-              {
                 "type": "Generic",
                 "pool": "Agreement",
                 "next": "End"

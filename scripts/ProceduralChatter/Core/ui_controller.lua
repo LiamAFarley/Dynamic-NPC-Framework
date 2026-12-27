@@ -23,6 +23,8 @@ local async = require('openmw.async')
 local storage = require('openmw.storage')
 local anim = require('openmw.animation')
 local nearby = require('openmw.nearby')
+local PCIntentStore = require("scripts.ProceduralChatter.State.HTN.PCIntentStore")
+local Posture = require("scripts.ProceduralChatter.HTN.Utils.Posture")
 
 
 
@@ -292,7 +294,8 @@ local function subtitleFrame(dt)
 
 
             if now - sub.sittingCheckedAt >= 0.5 then
-                sub.sitting = anim.isPlaying(sub.actor, 'pcdbssit5')
+
+                sub.sitting = Posture.isSeated({ npc = sub.actor, intent = PCIntentStore.get(sub.actor.id) })
                     or anim.isPlaying(sub.actor, 'dbssit5')
                     or anim.isPlaying(sub.actor, 'dbssit6')
                     or anim.isPlaying(sub.actor, 'sdpvasitting6')
@@ -383,6 +386,7 @@ local scriptHandlers = {
     engineHandlers = {
         onFrame = Timing.on and timedFrame or onFrame,
         onTeleported = function() teleported = true end,
+        onLoad = PCIntentStore.invalidateAll,
     },
     eventHandlers = {
         ProceduralChatter_ShowSubtitle = showSubtitle,

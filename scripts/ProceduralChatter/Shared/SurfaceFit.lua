@@ -165,8 +165,10 @@ local function pickAtOrAbove(variants, measured, spec, firstFit)
         end
         if fit and forward and not placementFits(spec.placement, measured, ve, forward) then forward = nil end
         if fit and forward then
-            local lift = math.min(liftMax, math.max(0, measured.fit - fit))
-            local float = fit - (measured.fit - lift)
+
+            local top = v.lean and measured.tableFit or measured.fit
+            local lift = math.min(liftMax, math.max(0, top - fit))
+            local float = fit - (top - lift)
             if float >= -HEIGHT_EPSILON and float <= fitTol then
                 if firstFit then return v end
                 ve = ve or 0

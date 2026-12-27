@@ -361,6 +361,7 @@ function Start.carryOut(npc, weighed, context, cell, validCount)
         PCLog.debug("[Chooser] nothing npc=%s valid=%d reason=no_startable", tostring(npc.recordId), validCount)
     end
 
+    if context.isLeaning and not companySeconds and LeanGlobal.endRested(id) then return end
     local tRest = FrameTiming.mark()
     Rest.begin(npc, companySeconds or weighed.restSeconds, companySeconds and "company", way == "rest")
     Roster.row(npc).wants = wantsOf(weighed)

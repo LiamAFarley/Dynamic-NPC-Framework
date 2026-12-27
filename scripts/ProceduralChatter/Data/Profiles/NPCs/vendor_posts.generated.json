@@ -74,6 +74,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_alchemy_lean_at_counter": {
+          "id": "vendor_alchemy_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -132,6 +141,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_alchemy_lean_at_counter": {
+          "id": "vendor_alchemy_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -192,6 +210,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_books_lean_at_counter": {
+          "id": "vendor_books_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -232,6 +259,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_books_lean_at_counter": {
+          "id": "vendor_books_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -291,6 +327,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_clothing_lean_at_counter": {
+          "id": "vendor_clothing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -352,12 +397,21 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_clothing_lean_at_counter": {
+          "id": "vendor_clothing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
+        },
         "vendor_mending_mend_garment": {
           "id": "vendor_mending_mend_garment",
           "sequenceRef": "mend_garment",
           "frequency": 0.3,
           "enabled": true,
-          "posture": "both",
+          "posture": "sit",
           "location": "interior"
         }
       }
@@ -399,6 +453,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_clothing_lean_at_counter": {
+          "id": "vendor_clothing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -468,6 +531,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_enchanting_lean_at_counter": {
+          "id": "vendor_enchanting_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -517,6 +589,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_enchanting_lean_at_counter": {
+          "id": "vendor_enchanting_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -585,6 +666,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -671,6 +761,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -766,6 +865,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -880,6 +988,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -975,6 +1092,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -1052,6 +1178,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -1121,12 +1256,21 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
+        },
         "vendor_mending_mend_garment": {
           "id": "vendor_mending_mend_garment",
           "sequenceRef": "mend_garment",
           "frequency": 0.3,
           "enabled": true,
-          "posture": "both",
+          "posture": "sit",
           "location": "interior"
         }
       }
@@ -1215,12 +1359,21 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
+        },
         "vendor_mending_mend_garment": {
           "id": "vendor_mending_mend_garment",
           "sequenceRef": "mend_garment",
           "frequency": 0.3,
           "enabled": true,
-          "posture": "both",
+          "posture": "sit",
           "location": "interior"
         }
       }
@@ -1318,12 +1471,21 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
+        },
         "vendor_mending_mend_garment": {
           "id": "vendor_mending_mend_garment",
           "sequenceRef": "mend_garment",
           "frequency": 0.3,
           "enabled": true,
-          "posture": "both",
+          "posture": "sit",
           "location": "interior"
         }
       }
@@ -1439,12 +1601,21 @@
           "standUp": true,
           "location": "interior"
         },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
+        },
         "vendor_mending_mend_garment": {
           "id": "vendor_mending_mend_garment",
           "sequenceRef": "mend_garment",
           "frequency": 0.3,
           "enabled": true,
-          "posture": "both",
+          "posture": "sit",
           "location": "interior"
         }
       }
@@ -1495,6 +1666,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_smithing_lean_at_counter": {
+          "id": "vendor_smithing_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -1582,6 +1762,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_trade_lean_at_counter": {
+          "id": "vendor_trade_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -1649,6 +1838,15 @@
           "enabled": true,
           "posture": "stand",
           "standUp": true,
+          "location": "interior"
+        },
+        "vendor_trade_lean_at_counter": {
+          "id": "vendor_trade_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
           "location": "interior"
         }
       }
@@ -1727,6 +1925,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_valuables_lean_at_counter": {
+          "id": "vendor_valuables_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     },
@@ -1786,6 +1993,15 @@
           "posture": "stand",
           "standUp": true,
           "location": "interior"
+        },
+        "vendor_valuables_lean_at_counter": {
+          "id": "vendor_valuables_lean_at_counter",
+          "sequenceRef": "lean_at_counter",
+          "frequency": 0.25,
+          "enabled": true,
+          "posture": "stand",
+          "fromStanding": true,
+          "location": "interior"
         }
       }
     }
@@ -1818,6 +2034,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -1867,7 +2084,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -1919,7 +2137,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -1967,7 +2186,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2015,7 +2235,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2063,7 +2284,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2109,7 +2331,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2158,7 +2381,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2241,7 +2465,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2290,7 +2515,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2337,7 +2563,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2385,7 +2612,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2434,7 +2662,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2481,6 +2710,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -2530,7 +2760,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2577,6 +2808,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -2625,7 +2857,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2672,6 +2905,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -2719,7 +2953,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2767,6 +3002,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -2815,7 +3051,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2862,6 +3099,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -2908,7 +3146,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -2953,7 +3192,8 @@
                     "inspect_helm",
                     "inspect_boot",
                     "inspect_cuirass",
-                    "inspect_weapon"
+                    "inspect_weapon",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3001,7 +3241,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3050,7 +3291,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3096,7 +3338,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3144,7 +3387,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3193,7 +3437,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3240,7 +3485,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3287,6 +3533,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -3336,7 +3583,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3383,6 +3631,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -3432,7 +3681,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3481,7 +3731,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3527,7 +3778,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3576,7 +3828,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3626,6 +3879,7 @@
                     "smith_cuirass",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -3674,7 +3928,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3722,7 +3977,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3770,7 +4026,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3817,7 +4074,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3866,7 +4124,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3914,7 +4173,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -3963,7 +4223,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4012,7 +4273,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4060,6 +4322,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -4108,7 +4371,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4156,7 +4420,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4204,7 +4469,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4253,7 +4519,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4299,7 +4566,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4347,7 +4615,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4396,7 +4665,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4443,7 +4713,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4492,7 +4763,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4541,7 +4813,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4588,7 +4861,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4637,7 +4911,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4685,6 +4960,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -4734,7 +5010,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4781,6 +5058,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -4828,6 +5106,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -4875,7 +5154,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4924,7 +5204,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -4972,7 +5253,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5019,6 +5301,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -5068,7 +5351,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5117,7 +5401,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5164,7 +5449,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5211,7 +5497,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5259,7 +5546,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5308,7 +5596,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5356,7 +5645,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5403,7 +5693,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5452,7 +5743,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5501,7 +5793,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5548,7 +5841,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5598,7 +5892,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5644,7 +5939,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5691,7 +5987,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5738,7 +6035,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5785,7 +6083,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5834,7 +6133,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5881,7 +6181,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5930,7 +6231,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -5977,6 +6279,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -6022,7 +6325,8 @@
                     "inspect_helm",
                     "inspect_boot",
                     "inspect_cuirass",
-                    "inspect_weapon"
+                    "inspect_weapon",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6071,7 +6375,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6117,7 +6422,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6166,7 +6472,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6213,7 +6520,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6262,7 +6570,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6311,7 +6620,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6359,7 +6669,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6407,7 +6718,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6456,7 +6768,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6505,7 +6818,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6554,7 +6868,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6602,7 +6917,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6651,7 +6967,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6698,7 +7015,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6747,7 +7065,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6794,7 +7113,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6841,7 +7161,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6888,7 +7209,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6937,7 +7259,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -6984,7 +7307,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7032,7 +7356,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7080,7 +7405,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7127,7 +7453,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7174,6 +7501,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -7221,7 +7549,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7273,7 +7602,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7322,7 +7652,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7368,7 +7699,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7415,7 +7747,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7463,7 +7796,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7512,7 +7846,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7559,7 +7894,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7608,7 +7944,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7660,7 +7997,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7708,6 +8046,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -7757,7 +8096,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7803,7 +8143,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "study_parchment",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7850,7 +8191,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7897,7 +8239,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7943,7 +8286,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -7992,7 +8336,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8044,7 +8389,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8090,7 +8436,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8137,7 +8484,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8184,7 +8532,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8229,7 +8578,8 @@
                     "enchant_item",
                     "study_spell_notes",
                     "write_book_table",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8276,7 +8626,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8322,7 +8673,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "study_parchment",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8369,7 +8721,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8416,7 +8769,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8463,6 +8817,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -8510,7 +8865,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8558,7 +8914,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8607,7 +8964,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8654,7 +9012,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8703,7 +9062,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8750,7 +9110,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8798,7 +9159,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8845,7 +9207,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8892,7 +9255,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8937,7 +9301,8 @@
                     "inspect_helm",
                     "inspect_boot",
                     "inspect_cuirass",
-                    "inspect_weapon"
+                    "inspect_weapon",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -8984,7 +9349,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9033,7 +9399,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9080,7 +9447,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9127,7 +9495,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9176,7 +9545,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9221,7 +9591,8 @@
                     "inspect_helm",
                     "inspect_boot",
                     "inspect_cuirass",
-                    "inspect_weapon"
+                    "inspect_weapon",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9268,7 +9639,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9312,7 +9684,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9360,7 +9733,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9408,7 +9782,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9457,7 +9832,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9505,7 +9881,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9557,7 +9934,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9606,7 +9984,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9652,7 +10031,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9700,7 +10080,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9749,7 +10130,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9797,7 +10179,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9846,7 +10229,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9898,7 +10282,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9947,7 +10332,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -9994,7 +10380,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10043,7 +10430,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10095,7 +10483,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10143,7 +10532,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10192,7 +10582,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10240,7 +10631,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10289,7 +10681,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10336,7 +10729,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10385,7 +10779,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10432,7 +10827,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10481,7 +10877,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10530,7 +10927,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10579,7 +10977,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10628,7 +11027,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10676,7 +11076,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10723,7 +11124,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10770,6 +11172,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -10817,7 +11220,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10867,6 +11271,7 @@
                     "smith_cuirass",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -10916,7 +11321,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -10964,6 +11370,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -11012,7 +11419,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11059,7 +11467,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11108,7 +11517,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11156,7 +11566,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11202,7 +11613,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11251,7 +11663,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11298,7 +11711,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11347,7 +11761,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11395,7 +11810,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11439,7 +11855,8 @@
                     "read_book",
                     "study_parchment",
                     "compare_paper_book",
-                    "write_book_table"
+                    "write_book_table",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11486,6 +11903,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -11532,7 +11950,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11580,7 +11999,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11628,7 +12048,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11677,7 +12098,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11725,7 +12147,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11774,7 +12197,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11823,7 +12247,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11871,7 +12296,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -11919,6 +12345,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -11967,6 +12394,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12017,6 +12445,7 @@
                     "smith_cuirass",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12064,6 +12493,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12111,6 +12541,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12156,7 +12587,8 @@
                     "inspect_helm",
                     "inspect_boot",
                     "inspect_cuirass",
-                    "inspect_weapon"
+                    "inspect_weapon",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12204,7 +12636,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12250,7 +12683,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12298,7 +12732,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12346,7 +12781,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12395,7 +12831,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12442,7 +12879,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12492,6 +12930,7 @@
                     "smith_cuirass",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12541,7 +12980,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12590,7 +13030,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12642,7 +13083,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12688,7 +13130,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12735,6 +13178,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -12782,7 +13226,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12830,7 +13275,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12877,7 +13323,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12925,7 +13372,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -12971,7 +13419,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13020,7 +13469,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13068,7 +13518,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13117,7 +13568,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13163,7 +13615,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13211,7 +13664,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13259,6 +13713,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -13307,7 +13762,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13356,7 +13812,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13404,7 +13861,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13451,7 +13909,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13498,6 +13957,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -13545,6 +14005,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -13594,7 +14055,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13641,7 +14103,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13690,7 +14153,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13737,6 +14201,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -13781,7 +14246,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13829,7 +14295,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13878,7 +14345,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13926,7 +14394,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -13975,7 +14444,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14024,7 +14494,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14072,7 +14543,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14119,7 +14591,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14168,7 +14641,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14214,7 +14688,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14261,7 +14736,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14309,7 +14785,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14356,7 +14833,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14404,7 +14882,8 @@
                     "inspect_weapon",
                     "forge_heat_sword",
                     "forge_bellows",
-                    "forge_poker"
+                    "forge_poker",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14449,7 +14928,8 @@
                     "enchant_item",
                     "study_spell_notes",
                     "write_book_table",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14497,7 +14977,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14543,7 +15024,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14590,7 +15072,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14637,7 +15120,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14686,7 +15170,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14733,7 +15218,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14782,7 +15268,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14829,7 +15316,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14876,7 +15364,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14925,7 +15414,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -14973,6 +15463,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -15018,7 +15509,8 @@
                     "enchant_item",
                     "study_spell_notes",
                     "write_book_table",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15065,7 +15557,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15114,7 +15607,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15162,7 +15656,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15211,7 +15706,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15258,7 +15754,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15304,7 +15801,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15356,7 +15854,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15403,7 +15902,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15452,7 +15952,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15500,7 +16001,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15549,7 +16051,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15598,7 +16101,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15642,7 +16146,8 @@
                     "read_book",
                     "study_parchment",
                     "compare_paper_book",
-                    "write_book_table"
+                    "write_book_table",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15690,6 +16195,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -15737,6 +16243,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -15786,7 +16293,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15834,7 +16342,8 @@
                     "inspect_weapon",
                     "forge_heat_sword",
                     "forge_bellows",
-                    "forge_poker"
+                    "forge_poker",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15883,7 +16392,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15932,7 +16442,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -15981,7 +16492,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16028,7 +16540,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16075,7 +16588,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16127,7 +16641,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16175,7 +16690,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16228,6 +16744,7 @@
                     "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -16275,7 +16792,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16324,7 +16842,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16373,7 +16892,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16422,7 +16942,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16470,7 +16991,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16518,7 +17040,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16565,7 +17088,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16609,7 +17133,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16655,7 +17180,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "study_parchment",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16702,7 +17228,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16750,7 +17277,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16798,7 +17326,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16847,7 +17376,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16896,7 +17426,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16945,7 +17476,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -16994,7 +17526,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17041,7 +17574,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17093,7 +17627,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17137,7 +17672,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17184,6 +17720,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -17231,7 +17768,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17278,7 +17816,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17327,7 +17866,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17375,7 +17915,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17424,7 +17965,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17472,7 +18014,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17519,7 +18062,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17568,7 +18112,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17615,6 +18160,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -17659,7 +18205,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17708,7 +18255,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17760,7 +18308,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17809,7 +18358,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17861,7 +18411,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17909,7 +18460,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -17958,7 +18510,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18005,7 +18558,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18053,7 +18607,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18100,7 +18655,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18147,6 +18703,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -18195,7 +18752,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18242,7 +18800,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18294,7 +18853,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18341,7 +18901,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18389,7 +18950,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18437,7 +18999,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18483,7 +19046,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "study_parchment",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18530,7 +19094,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18576,7 +19141,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18623,7 +19189,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18669,7 +19236,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18716,6 +19284,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -18768,7 +19337,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18817,7 +19387,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18864,7 +19435,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18910,7 +19482,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -18957,7 +19530,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19004,7 +19578,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19052,6 +19627,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -19100,7 +19676,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19146,7 +19723,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19195,7 +19773,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19244,7 +19823,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19291,7 +19871,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19339,7 +19920,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19388,7 +19970,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19435,6 +20018,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -19483,6 +20067,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -19530,7 +20115,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19579,7 +20165,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19627,7 +20214,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19675,7 +20263,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19724,7 +20313,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19772,7 +20362,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19819,6 +20410,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -19866,7 +20458,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -19913,6 +20506,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -19960,7 +20554,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20006,7 +20601,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20055,7 +20651,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20104,7 +20701,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20152,7 +20750,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20201,7 +20800,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20249,7 +20849,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20298,7 +20899,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20345,6 +20947,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -20394,7 +20997,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20443,7 +21047,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20490,6 +21095,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -20543,6 +21149,7 @@
                     "forge_poker",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -20590,7 +21197,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20638,7 +21246,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20685,7 +21294,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20737,7 +21347,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20786,7 +21397,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20835,7 +21447,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20884,7 +21497,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20932,7 +21546,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -20979,7 +21594,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21028,7 +21644,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21080,7 +21697,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21129,7 +21747,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21178,7 +21797,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21227,7 +21847,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21275,7 +21896,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21321,7 +21943,8 @@
                     "pour_potion",
                     "mortar_long",
                     "mix_potions",
-                    "study_parchment"
+                    "study_parchment",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21367,7 +21990,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21415,7 +22039,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21462,7 +22087,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21509,7 +22135,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21556,7 +22183,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21604,7 +22232,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21652,7 +22281,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21701,7 +22331,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21750,7 +22381,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21797,7 +22429,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21845,7 +22478,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21892,6 +22526,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -21940,7 +22575,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -21987,6 +22623,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -22035,7 +22672,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22083,7 +22721,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22131,7 +22770,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22179,7 +22819,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22228,7 +22869,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22276,7 +22918,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22325,7 +22968,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22372,6 +23016,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -22419,7 +23064,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22463,7 +23109,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22510,7 +23157,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22559,7 +23207,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22609,7 +23258,8 @@
                     "smith_cuirass",
                     "forge_heat_sword",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22658,7 +23308,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22707,7 +23358,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22755,7 +23407,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22804,7 +23457,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22851,7 +23505,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22898,7 +23553,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22947,7 +23603,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -22994,7 +23651,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23042,7 +23700,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23091,7 +23750,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23138,7 +23798,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23186,7 +23847,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23233,6 +23895,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -23281,7 +23944,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23330,7 +23994,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23379,7 +24044,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23428,7 +24094,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23477,7 +24144,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23526,7 +24194,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23573,6 +24242,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -23622,7 +24292,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23674,7 +24345,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23722,7 +24394,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23769,7 +24442,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23815,7 +24489,8 @@
                     "count_coins_purse",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23863,7 +24538,8 @@
                     "study_parchment",
                     "compare_paper_book",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23912,7 +24588,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -23958,7 +24635,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "study_parchment",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24004,7 +24682,8 @@
                     "compare_paper_book",
                     "write_book_table",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24051,6 +24730,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -24098,7 +24778,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24142,7 +24823,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24189,7 +24871,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24236,7 +24919,8 @@
                     "write_book_table",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24283,7 +24967,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24333,7 +25018,8 @@
                     "smith_cuirass",
                     "forge_heat_sword",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24380,7 +25066,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24429,7 +25116,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24477,7 +25165,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24526,7 +25215,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24575,7 +25265,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24619,7 +25310,8 @@
                     "study_parchment",
                     "count_coin_stack",
                     "count_coins_purse",
-                    "compare_paper_book"
+                    "compare_paper_book",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24668,7 +25360,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24717,7 +25410,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24766,7 +25460,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24815,7 +25510,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24862,6 +25558,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -24909,7 +25606,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -24956,7 +25654,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25005,7 +25704,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25054,7 +25754,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25101,7 +25802,8 @@
                     "inspect_cuirass",
                     "inspect_weapon",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25152,6 +25854,7 @@
                     "forge_heat_sword",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -25199,6 +25902,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -25248,7 +25952,8 @@
                     "smith_sword",
                     "smith_cuirass",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25295,7 +26000,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25344,7 +26050,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25391,6 +26098,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -25438,7 +26146,8 @@
                     "inspect_item",
                     "count_coins_purse",
                     "compare_paper_book",
-                    "stamp_paper"
+                    "stamp_paper",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25490,7 +26199,8 @@
                     "forge_bellows",
                     "forge_poker",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25538,7 +26248,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25586,6 +26297,7 @@
                     "inspect_weapon",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -25634,7 +26346,8 @@
                     "mix_potions",
                     "study_parchment",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {
@@ -25681,6 +26394,7 @@
                     "compare_paper_book",
                     "sweep_and_wander",
                     "clean_with_sponge",
+                    "lean_at_counter",
                     "mend_garment"
                   ]
                 },
@@ -25730,7 +26444,8 @@
                     "compare_paper_book",
                     "stamp_paper",
                     "sweep_and_wander",
-                    "clean_with_sponge"
+                    "clean_with_sponge",
+                    "lean_at_counter"
                   ]
                 },
                 "participate": {

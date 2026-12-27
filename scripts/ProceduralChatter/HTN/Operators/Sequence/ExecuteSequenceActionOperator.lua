@@ -17,6 +17,7 @@ local PCIntentStore = require("scripts.ProceduralChatter.State.HTN.PCIntentStore
 local BareHead = require("scripts.ProceduralChatter.Local.BareHead")
 local SequenceKeptOverlay = require("scripts.ProceduralChatter.Local.SequenceKeptOverlay")
 local EngineSimulation = require("scripts.ProceduralChatter.Local.EngineSimulation")
+local LeanPose = require("scripts.ProceduralChatter.Local.LeanPose")
 
 local ExecuteSequenceActionOperator = mc.class("ExecuteSequenceActionOperator", IOperator)
 
@@ -100,6 +101,9 @@ function ExecuteSequenceActionOperator:Start(ctx)
     end
 
     if payload.restoreBase then SequenceKeptOverlay.restoreBase(payload.restoreBase, action.runId) end
+
+
+    if not payload.lean then LeanPose.keepHold() end
 
     local ok, startErr = handler:start(ctx, payload)
     if not ok then

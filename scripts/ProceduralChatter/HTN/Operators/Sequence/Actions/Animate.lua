@@ -208,7 +208,8 @@ function Animate:start(ctx, payload, link)
         and runFits[tostring(payload.runId) .. ":" .. tostring(fit.sameAs)] or nil
     if remembered then
         local variant, seatOffset = SurfaceProbe.pick(fit.variants or {},
-            { fit = remembered.fit, step = 0, edge = remembered.edge, reach = remembered.reach }, fit)
+            { fit = remembered.fit, tableFit = remembered.tableFit, step = 0, edge = remembered.edge,
+                reach = remembered.reach }, fit)
         if not variant then return nil, "no_fit" end
         group = variant.animation
         self.pickedLean = variant.lean == true
@@ -245,8 +246,8 @@ function Animate:start(ctx, payload, link)
 
         local ownId = tostring(payload.actionId):match("([^:]+)$")
 
-        runFits[tostring(payload.runId) .. ":" .. tostring(ownId)] = { fit = measured.fit, edge = measured.edge,
-            reach = measured.reach }
+        runFits[tostring(payload.runId) .. ":" .. tostring(ownId)] = { fit = measured.fit,
+            tableFit = measured.tableFit, edge = measured.edge, reach = measured.reach }
         runFitCount = runFitCount + 1
         if measured.shift and math.abs(measured.shift) > 0.5 then
             local face = util.vector3(math.sin(measured.yaw), math.cos(measured.yaw), 0)

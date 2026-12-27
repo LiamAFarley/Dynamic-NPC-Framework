@@ -16,7 +16,7 @@
   "eat_soup_outdoors": {
     "id": "eat_soup_outdoors",
     "location": "exterior",
-    "enabled": true,
+    "enabled": false,
     "guard": false,
     "frequency": 0.3,
     "posture": "both",

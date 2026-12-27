@@ -14,7 +14,7 @@
     "enabled": true,
     "location": "interior",
     "posture": "stand",
-    "frequency": 0.12,
+    "frequency": 0.01,
     "fromStanding": true,
     "guard": false,
     "sequenceRef": "lean_at_counter"

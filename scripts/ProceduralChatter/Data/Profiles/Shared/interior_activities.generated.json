@@ -2778,7 +2778,7 @@
         },
         "lean_at_counter": {
           "enabled": true,
-          "frequency": 0.12,
+          "frequency": 0.01,
           "fromStanding": true,
           "guard": false,
           "id": "lean_at_counter",
@@ -3300,7 +3300,7 @@
           "id": "role_servant_mend_garment",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "mend_garment",
           "timeWindows": {
@@ -3318,7 +3318,7 @@
           "id": "role_servant_sew_at_seat",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "sew_at_seat",
           "timeWindows": {
@@ -3578,7 +3578,7 @@
           "id": "ven_home_mend_garment",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "mend_garment",
           "timeWindows": {
@@ -3618,7 +3618,7 @@
           "id": "ven_home_sew_at_seat",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "sew_at_seat",
           "timeWindows": {
@@ -3886,7 +3886,7 @@
           "id": "ven_mending_shop_mend_garment",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "mend_garment",
           "timeWindows": {
@@ -3903,7 +3903,7 @@
           "id": "ven_mending_shop_sew_at_seat",
           "location": "interior",
           "meets": "work",
-          "posture": "both",
+          "posture": "sit",
           "residentOnly": true,
           "sequenceRef": "sew_at_seat",
           "timeWindows": {
@@ -4291,6 +4291,26 @@
             "dawn": true,
             "evening": true,
             "morning": true
+          }
+        },
+        "ven_tavern_lean_at_counter": {
+          "class": [
+            "publican",
+            "t_glb_publican"
+          ],
+          "enabled": true,
+          "frequency": 0.3,
+          "fromStanding": true,
+          "group": "house",
+          "guard": false,
+          "id": "ven_tavern_lean_at_counter",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "lean_at_counter",
+          "timeWindows": {
+            "afternoon": true,
+            "evening": true,
+            "night": true
           }
         },
         "ven_tavern_polish_tankard": {

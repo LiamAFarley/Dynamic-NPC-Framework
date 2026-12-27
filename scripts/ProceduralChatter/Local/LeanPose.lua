@@ -111,6 +111,11 @@ function LeanPose.playHold()
 end
 
 
+function LeanPose.keepHold()
+    if applied and applied.stage == "hold" then LeanPose.playHold() end
+end
+
+
 function LeanPose.cancelClips(height)
     height = height or (applied and applied.height)
     if not height then return end

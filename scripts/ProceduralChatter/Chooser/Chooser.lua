@@ -174,7 +174,9 @@ local function finish(d)
         end
         nothing(npc, 0, "no_valid_entries")
 
-        if Offer.nothingThisHour(d.considered, d.rejectCounts) then return standDown(npc, "nothing_on_offer") end
+        if not d.context.isLeaning and Offer.nothingThisHour(d.considered, d.rejectCounts) then
+            return standDown(npc, "nothing_on_offer")
+        end
 
         return Start.carryOut(npc, Policy.weigh(npc, {}, d.context), d.context, d.cell, 0)
     end
@@ -398,15 +400,19 @@ local function rebuild(reason)
     cellKey = rosterCell
 
 
+
     local entry = reason == "entered_cell"
+    local outdoors = cell.isExterior
+    local restMin = outdoors and ChooserConfig.EXTERIOR_ENTRY_MIN_SECONDS or ChooserConfig.ENTRY_MIN_SECONDS
+    local restSpread = outdoors and ChooserConfig.EXTERIOR_ENTRY_SPREAD_SECONDS or ChooserConfig.ENTRY_SPREAD_SECONDS
     for _, npc in ipairs(ActivityNpcUtils.collectCellNpcs(cell)) do
         Roster.row(npc)
 
         Urges.ensure(npc.id)
         local id = npc.id
-        if entry and fresh[id] and not queued[id] and not owed[id] and not Returns.held(id)
+        if (outdoors or entry and fresh[id]) and not queued[id] and not owed[id] and not Returns.held(id)
             and not Roster.hasWalkRest(id) and not ownerOf(npc) then
-            Rest.begin(npc, ChooserConfig.ENTRY_MIN_SECONDS + math.random() * ChooserConfig.ENTRY_SPREAD_SECONDS, "entry")
+            Rest.begin(npc, restMin + math.random() * restSpread, "entry")
         else
             enqueue(id)
         end

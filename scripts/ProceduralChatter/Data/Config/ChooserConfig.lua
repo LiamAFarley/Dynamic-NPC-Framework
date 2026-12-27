@@ -4,6 +4,9 @@ return {
     ENTRY_MIN_SECONDS = 0.3,
     ENTRY_SPREAD_SECONDS = 2.7,
 
+    EXTERIOR_ENTRY_MIN_SECONDS = 5,
+    EXTERIOR_ENTRY_SPREAD_SECONDS = 85,
+
     SWEEP_SECONDS = 10,
 
     CELL_RECHECK_SECONDS = 1,
@@ -20,6 +23,8 @@ return {
 
     POSE_BONUS = 1.3,
     TAG_BONUS = 1.8,
+
+    LEAN_REST_SECONDS = 30,
 
 
     POLICY = "urges",

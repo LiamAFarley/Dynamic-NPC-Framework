@@ -107,6 +107,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -165,6 +166,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -207,6 +209,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -264,6 +267,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -306,6 +310,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -352,6 +357,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -394,6 +400,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -451,6 +458,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -493,6 +501,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -539,6 +548,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -581,6 +591,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -631,6 +642,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
@@ -673,6 +685,7 @@
           "topMin": 15,
           "topMax": 45,
           "mode": "atOrAbove",
+          "spineOffsets": "xpc_seated_tankard",
           "fitTolerance": 8,
           "exclude": [
             "chair",
