@@ -228,11 +228,6 @@ local function getRecordId(actor)
     return string.lower(actor.recordId)
 end
 
-local function getCellName(actor)
-    if not actor then return nil end
-    return actor.cell and actor.cell.name or nil
-end
-
 local function copyCandidate(item)
     if type(item) ~= "table" then return item end
     local out = {}
@@ -263,49 +258,52 @@ local function rebuildSeenFromPools(pools)
     return seen
 end
 
-local baseExteriorCityMap = nil
 
-local function getActorExteriorKey(actor)
-    local cell = actor and actor.cell or nil
-    if not cell then return nil end
-    local isExterior = cell.isExterior
-    if not isExterior then return nil end
-    local gx, gy = cell.gridX, cell.gridY
-    if gx == nil or gy == nil then return nil end
-    return string.format("exterior: %d, %d", gx, gy)
-end
+local function settlementOf(cellName)
+    if cellName == "" then return nil end
+    local lowerCell = lower(cellName)
 
-local function buildBaseExteriorCityMap()
-    if baseExteriorCityMap then return baseExteriorCityMap end
-    baseExteriorCityMap = {}
-    return baseExteriorCityMap
-end
-
-function Collector.getCityForActor(actor)
-    local cellName = getCellName(actor)
-    if cellName and cellName ~= "" then
-        local lowerCell = lower(cellName)
-
-        if Blacklist.isStreetCell(cellName) then return displayCityName(lowerCell:match("^(.-),%s")) end
-        if Blacklist.isInCity(cellName) or Blacklist.isCellWhitelisted(cellName) then
-            return cellName
-        end
-        local prefix = lowerCell:match("^(.-),%s")
-        if prefix and Blacklist.isInCity(prefix) then
-            return displayCityName(prefix)
-        end
-        if prefix and Blacklist.isCellWhitelisted(prefix) then
-            return displayCityName(prefix)
-        end
-    end
-    local exteriorKey = getActorExteriorKey(actor)
-    if exteriorKey then
-        local mappedCity = buildBaseExteriorCityMap()[exteriorKey]
-        if mappedCity and mappedCity ~= "" then
-            return mappedCity
-        end
+    if Blacklist.isStreetCell(cellName) then return displayCityName(lowerCell:match("^(.-),%s")) end
+    if Blacklist.isInCity(cellName) or Blacklist.isCellWhitelisted(cellName) then return cellName end
+    local prefix = lowerCell:match("^(.-),%s")
+    if prefix and (Blacklist.isInCity(prefix) or Blacklist.isCellWhitelisted(prefix)) then
+        return displayCityName(prefix)
     end
     return nil
+end
+
+
+local AROUND = { { -1, 0 }, { 1, 0 }, { 0, -1 }, { 0, 1 }, { -1, -1 }, { -1, 1 }, { 1, -1 }, { 1, 1 } }
+local _cellsAround = {}
+
+
+local function cellsAround(cell)
+    local cells = _cellsAround[cell.id]
+    if cells then return cells end
+    cells = {}
+    if cell.isExterior and Blacklist.isGridCellWhitelisted(cell.gridX, cell.gridY) then
+        local world = require("openmw.world")
+        for i, step in ipairs(AROUND) do
+            cells[i] = world.getExteriorCell(cell.gridX + step[1], cell.gridY + step[2], cell)
+        end
+    end
+    _cellsAround[cell.id] = cells
+    return cells
+end
+
+
+
+function Collector.getCityForActor(actor)
+    local cell = actor and actor.cell
+    if not cell then return nil end
+    local city = settlementOf(cell.name)
+    if city then return city end
+    local around = cellsAround(cell)
+    for _, other in ipairs(around) do
+        city = settlementOf(other.name)
+        if city then return city end
+    end
+    return #around > 0 and string.format("Exterior: %d, %d", cell.gridX, cell.gridY) or nil
 end
 
 
@@ -376,10 +374,14 @@ end
 local function scanDoors(actor, pools, seen)
     if not actor.cell then return end
     local doors = {}
-    for _, door in ipairs(venueDoors(actor.cell)) do
-        doors[#doors + 1] = { name = door.name, class = door.class,
-            distance = (door.position - actor.position):length() }
+    local function addDoorsOf(cell)
+        for _, door in ipairs(venueDoors(cell)) do
+            doors[#doors + 1] = { name = door.name, class = door.class,
+                distance = (door.position - actor.position):length() }
+        end
     end
+    addDoorsOf(actor.cell)
+    for _, cell in ipairs(cellsAround(actor.cell)) do addDoorsOf(cell) end
     if Blacklist.isStreetCell(actor.cell.name) then
         for _, door in ipairs(streetDoors(actor.cell)) do doors[#doors + 1] = door end
     end
@@ -609,7 +611,7 @@ function Collector.classifyVenueType(cellName)
 end
 
 function Collector.resetRuntimeState()
-    _cityPoolCache, _cellDoorCache, _streetDoorCache = {}, {}, {}
+    _cityPoolCache, _cellDoorCache, _streetDoorCache, _cellsAround = {}, {}, {}, {}
 end
 require("scripts.ProceduralChatter.Shared.RuntimeReset").register(
     'ScheduleDestinationCollector.resetRuntimeState', Collector.resetRuntimeState)

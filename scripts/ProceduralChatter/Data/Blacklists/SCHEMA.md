@@ -44,7 +44,8 @@ Nothing lifts these: `bannedIds`, enemies (fight 80 or more), companions, the th
 | `cellBlacklists` | By context like people, with `names` (interiors), `namePrefixes` and `gridCells` (`"-3,-2": true`). |
 | `cellWhitelists` | Exceptions to `cellBlacklists`, same shape. |
 | `streetCells` | Interiors people live around like a street, with their quarter: `"vivec, hlaalu plaza": "hlaalu"`. |
-| `namedCellWhitelist`, `gridCellWhitelist`, `cityCells` | The settlements: their people get generated schedules. |
+| `namedCellWhitelist`, `cityCells` | The settlements, by name: their people get generated schedules. |
+| `gridCellWhitelist` | The same for any outdoor cell, by its coordinates: `[ { "x": -1, "y": -7 } ]`. It needs no name. Its people also use the taverns, shops and temples in the cells around it. |
 | `safeShelterKeywords`, `religiousKeywords`, `militaryKeywords`, `shopKeywords` | Parts of a cell name that make it a tavern, temple, barracks or shop. |
 | `safeShelterExactCells`, `religiousExactCells`, `templeExactCells`, `imperialShrineExactCells`, `militaryExactCells`, `shopExactCells` | The same by full cell name. |
 | `verifiedCellNames`, `verifiedGridCells` | Checked towns: chairs without measurements are used there (setting "Unmeasured Chairs Only In Checked Towns"). |

@@ -149,6 +149,7 @@ local HAS_EXCLUSIVE = {}
 local FURNITURE_WHITELISTS = {}
 local VERIFIED_CELL_NAMES = {}
 local VERIFIED_GRID_CELL_SET = {}
+local GRID_CELL_WHITELIST_SET = {}
 local CITY_CELLS = {}
 local STREET_CELLS = {}
 
@@ -193,6 +194,7 @@ local function ensureBlacklistDataLoaded()
     FURNITURE_WHITELISTS = Compiled.furnitureWhitelists or {}
     VERIFIED_CELL_NAMES = Compiled.verifiedCellNames or {}
     VERIFIED_GRID_CELL_SET = Compiled.verifiedGridCellSet or {}
+    GRID_CELL_WHITELIST_SET = Compiled.gridCellWhitelistSet or {}
     CITY_CELLS = Compiled.cityCells or {}
     STREET_CELLS = Compiled.streetCells or {}
 
@@ -822,6 +824,12 @@ function Blacklist.isCellWhitelisted(cellName)
         return NAMED_CELL_WHITELIST_LOWER[cityPrefix] == true
     end
     return false
+end
+
+
+function Blacklist.isGridCellWhitelisted(gridX, gridY)
+    ensureBlacklistDataLoaded()
+    return GRID_CELL_WHITELIST_SET[gridKey(gridX, gridY)] == true
 end
 
 
