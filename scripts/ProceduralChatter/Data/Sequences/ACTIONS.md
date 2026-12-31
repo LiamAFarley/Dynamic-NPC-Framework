@@ -95,7 +95,11 @@ match. Stale results are logged and ignored.
   point next to the object (the reachable candidate closest to the actor, or,
   with `closeUp: true` on the step, the one closest to the object, the shorter
   walk between near-equal ones; pair it with a small `arriveDistance`, since the
-  default 64 already counts a neighbouring ware as reached) and
+  default 64 already counts a neighbouring ware as reached; or, with
+  `around: { "min", "max" }` on the step, a place that far from the object's middle
+  on any side from which that middle can be seen from chest height and nobody stands,
+  the nearest ring first and the walker's own side of it: a fire, wherever it burns.
+  With no such place the step fails) and
   turns to face the object centre on arrival, so a repeated
   `group { moveTo browse.next, ... }` visits the queued objects in turn. A
   browse entry with no reachable standing point fails as
@@ -236,7 +240,7 @@ match. Stale results are logged and ignored.
   uniformly between `duration` and `durationMax` at dispatch), `exits` (boolean;
   Daily Chores loops carry `exitN` text keys and `<group>xN` groups that go from
   that key's pose back to idle: a duration cut waits for the next `exitN` key,
-  plays its exit and completes when the exit ends; no key within 1.5 s, or an
+  plays its exit and completes when the exit ends; no key within 4 s, or an
   exit group that never starts, ends the step as a plain cut), `finishLoop`
   (boolean, needs a `duration`, not with `exits`: at the cut looping is turned
   off and the clip plays on to its stop key, so a work loop ends on its loop

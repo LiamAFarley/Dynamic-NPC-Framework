@@ -630,6 +630,7 @@ function M.new(deps)
                     payload.maxShift = tonumber(point.maxShift)
                     payload.standPoint = point.keepHeight == true
                     payload.closeUp = step.closeUp == true or nil
+                    payload.around = step.around
                 end
                 if point.snapToNavmesh then payload.snapToNavmesh = true end
 

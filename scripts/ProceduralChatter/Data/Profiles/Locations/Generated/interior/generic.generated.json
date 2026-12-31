@@ -35,6 +35,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -408,6 +414,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_mage"
           }
         },
@@ -550,6 +562,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -901,6 +919,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_mage"
           }
         }
@@ -1050,6 +1074,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1216,6 +1246,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1605,6 +1641,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_alchemist"
           }
         },
@@ -1988,6 +2030,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -2424,6 +2472,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -3108,6 +3162,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_warrior"
           }
         }
@@ -3514,6 +3574,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -4374,6 +4440,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_mending_shop"
           }
         },
@@ -4810,6 +4882,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_mage"
           }
         }
@@ -4908,6 +4986,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5189,6 +5273,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_warrior"
           }
         },
@@ -5375,6 +5465,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_priest"
           }
         }
@@ -5416,6 +5512,12 @@
             "mode": "add",
             "pool": "interior_idles"
           }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
         }
       ],
       "match": {
@@ -5454,6 +5556,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5549,6 +5657,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_pilgrim__house"
           }
         }
@@ -5589,6 +5703,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5640,6 +5760,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6081,6 +6207,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_rogue"
           }
         }
@@ -6166,6 +6298,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6500,6 +6638,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_rogue"
           }
         },
@@ -6700,6 +6844,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -7411,6 +7561,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_alchemist"
           }
         },
@@ -7469,6 +7625,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -7823,6 +7985,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -8386,6 +8554,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_warrior"
           }
         }
@@ -8678,6 +8852,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -9332,6 +9512,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_warrior"
           }
         }
@@ -9776,6 +9962,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_devotion__obj_pray_at_shrine"
           }
         },
@@ -9968,6 +10160,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_mage"
           }
         },
@@ -10058,6 +10256,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_alchemist"
           }
         }
@@ -10103,6 +10307,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_warrior"
           }
         }
@@ -10143,6 +10353,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {

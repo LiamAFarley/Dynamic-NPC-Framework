@@ -1,0 +1,115 @@
+{
+  "warm_hands": {
+    "schemaVersion": 1,
+    "posture": "stand",
+    "description": "Walk to a burning fire nearby (a hearth, a fire pit, a campfire), stand 100 to 160 units from it on any side the flames can be seen from, and hold the hands out to it for a minute or two. A fire without such a place (a flame up on a wall) is passed over for the next nearest, three at most. Daily Chores' warmhands_dc, left through the exit group of the loop key it is on. One person per fire.",
+    "roles": {
+      "subject": {
+        "required": true
+      }
+    },
+    "targets": {
+      "fire": {
+        "keys": [
+          {
+            "type": "Light",
+            "model": [
+              "meshes/l/light_fire.nif",
+              "meshes/l/light_fire_nosmoke.nif",
+              "meshes/l/light_logpile10.nif",
+              "meshes/l/light_pitfire00.nif",
+              "meshes/l/furn_de_firepit_f.nif",
+              "meshes/l/furn_de_firepit_f_01.nif"
+            ],
+            "recordExcludes": [
+              "tomb",
+              "ghost",
+              "lighthouse",
+              "sotha",
+              "firenosmoke77",
+              "fire_i3-591",
+              "tt_fire"
+            ]
+          }
+        ],
+        "area": {
+          "radius": 1000,
+          "zBand": 200
+        },
+        "visits": {
+          "min": 3,
+          "max": 3
+        },
+        "order": "stroll",
+        "reserve": true
+      }
+    },
+    "inventoryPolicy": "disabled",
+    "allowConversation": false,
+    "recovery": {
+      "onReload": "resume",
+      "onParticipantMissing": "suspend"
+    },
+    "steps": [
+      {
+        "id": "to_fire",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "fire.next",
+        "around": {
+          "min": 100,
+          "max": 160
+        },
+        "arriveDistance": 36,
+        "timeout": 60,
+        "onFailure": "to_fire_2",
+        "next": "warm"
+      },
+      {
+        "id": "to_fire_2",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "fire.next",
+        "around": {
+          "min": 100,
+          "max": 160
+        },
+        "arriveDistance": 36,
+        "timeout": 60,
+        "onFailure": "to_fire_3",
+        "next": "warm"
+      },
+      {
+        "id": "to_fire_3",
+        "role": "subject",
+        "action": "moveTo",
+        "target": "fire.next",
+        "around": {
+          "min": 100,
+          "max": 160
+        },
+        "arriveDistance": 36,
+        "timeout": 60,
+        "next": "warm"
+      },
+      {
+        "id": "warm",
+        "role": "subject",
+        "action": "animate",
+        "animation": "warmhands_dc",
+        "loops": 999,
+        "speed": 0.8,
+        "mask": 14,
+        "duration": 40,
+        "durationMax": 120,
+        "exits": true,
+        "timeout": 135
+      },
+      {
+        "id": "done",
+        "action": "release",
+        "timeout": 5
+      }
+    ]
+  }
+}

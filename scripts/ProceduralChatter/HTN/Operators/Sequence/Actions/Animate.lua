@@ -40,7 +40,7 @@ local NATURAL_END = 0.99
 
 
 
-local EXIT_KEY_WAIT = 1.5
+local EXIT_KEY_WAIT = 4
 local EXIT_START_GRACE = 0.3
 
 

@@ -124,6 +124,63 @@ function NavPath.closeTo(actor, point)
     return best
 end
 
+local AROUND_STEP = 25
+
+local AROUND_BELOW, AROUND_ABOVE = 130, 40
+local AROUND_ROOM = 45
+local HAND_HEIGHT = 85
+
+
+local SEEN_WITHIN = 30
+local SEEN_ABOVE = { 0, 20, 40 }
+
+local function flat(a, b)
+    local dx, dy = a.x - b.x, a.y - b.y
+    return math.sqrt(dx * dx + dy * dy)
+end
+
+local function inSight(actor, spot, point)
+    local from = spot + util.vector3(0, 0, HAND_HEIGHT * actor.scale)
+    for _, up in ipairs(SEEN_ABOVE) do
+        local aim = point + util.vector3(0, 0, up)
+        local ray = nearby.castRay(from, aim, { ignore = actor, collisionType = nearby.COLLISION_TYPE.World })
+        if not ray.hit or (ray.hitPos - aim):length() <= SEEN_WITHIN then return true end
+    end
+    return false
+end
+
+local function roomAt(actor, spot)
+    for _, other in ipairs(nearby.actors) do
+        if other.id ~= actor.id and flat(other.position, spot) < AROUND_ROOM then return false end
+    end
+    return true
+end
+
+
+
+function NavPath.around(actor, point, min, max)
+    local half = util.vector3(20, 20, 160)
+    for radius = min, max, AROUND_STEP do
+        local ring = {}
+        for i = 0, 15 do
+            local angle = (i / 16) * math.pi * 2
+            local at = NavPath.nearest(actor, util.vector3(point.x + math.cos(angle) * radius,
+                point.y + math.sin(angle) * radius, point.z), half)
+            if at and at.z <= point.z + AROUND_ABOVE and at.z >= point.z - AROUND_BELOW
+                and flat(at, point) >= min - 15 then
+                ring[#ring + 1] = { at = at, walk = (at - actor.position):length() }
+            end
+        end
+        table.sort(ring, function(a, b) return a.walk < b.walk end)
+        for _, spot in ipairs(ring) do
+            if roomAt(actor, spot.at) and inSight(actor, spot.at, point) and NavPath.length(actor, spot.at) then
+                return spot.at
+            end
+        end
+    end
+    return nil
+end
+
 
 
 

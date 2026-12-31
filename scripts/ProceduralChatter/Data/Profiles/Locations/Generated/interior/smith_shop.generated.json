@@ -35,6 +35,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -524,6 +530,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -615,6 +627,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -837,6 +855,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -1012,6 +1036,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -1134,6 +1164,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1357,6 +1393,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1586,6 +1628,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -1780,6 +1828,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -2100,6 +2154,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -2679,6 +2739,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -2915,6 +2981,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -3108,6 +3180,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -3312,6 +3390,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -3548,6 +3632,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -4326,6 +4416,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -4423,6 +4519,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -4766,6 +4868,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -4971,6 +5079,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -5075,6 +5189,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5401,6 +5521,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -5618,6 +5744,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5877,6 +6009,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -6005,6 +6143,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6395,6 +6539,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_class_smith"
           }
         },
@@ -6474,6 +6624,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6851,6 +7007,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_smithy__obj_smith_sword"
           }
         },
@@ -7094,6 +7256,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {

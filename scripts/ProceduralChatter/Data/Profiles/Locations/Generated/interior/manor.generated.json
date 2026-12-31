@@ -245,6 +245,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -311,6 +317,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -868,6 +880,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -1108,6 +1126,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -1265,6 +1289,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -1346,6 +1376,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1439,6 +1475,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -1761,6 +1803,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -1839,6 +1887,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -2035,6 +2089,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -2204,6 +2264,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -2264,6 +2330,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -2829,6 +2901,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -3018,6 +3096,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -3499,6 +3583,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -3856,6 +3946,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -4047,6 +4143,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -4200,6 +4302,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -5378,6 +5486,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -5946,6 +6060,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -6052,6 +6172,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6285,6 +6411,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -6495,6 +6627,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -6536,6 +6674,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -6820,6 +6964,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -6959,6 +7109,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -7006,6 +7162,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -7370,6 +7532,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -7723,6 +7891,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -7835,6 +8009,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -8173,6 +8353,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -8238,6 +8424,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -8291,6 +8483,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -8426,6 +8624,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -8615,6 +8819,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -8849,6 +9059,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -9245,6 +9461,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -9410,6 +9632,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -9488,6 +9716,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -9974,6 +10208,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -10248,6 +10488,12 @@
           "activities": {
             "mode": "add",
             "pool": "interior_idles"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
           }
         },
         {
@@ -11415,6 +11661,12 @@
         {
           "activities": {
             "mode": "add",
+            "pool": "interior_generic__obj_warm_hands"
+          }
+        },
+        {
+          "activities": {
+            "mode": "add",
             "pool": "interior_venue_home"
           }
         },
@@ -12149,6 +12401,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12227,6 +12485,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12246,6 +12510,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12294,6 +12564,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -12313,6 +12589,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12372,6 +12654,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -12396,6 +12684,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -12415,6 +12709,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12474,6 +12774,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -12499,6 +12805,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12564,6 +12876,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12588,6 +12906,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12607,6 +12931,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12696,6 +13026,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12715,6 +13051,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -12744,6 +13086,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           }
@@ -12763,6 +13111,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -13184,6 +13538,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -13233,6 +13593,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -13893,6 +14259,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -13977,6 +14349,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -14002,6 +14380,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -14152,6 +14536,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -14422,6 +14812,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -14441,6 +14837,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -14506,6 +14908,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -14555,6 +14963,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -14722,6 +15136,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -14747,6 +15167,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -14825,6 +15251,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -15366,6 +15798,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -15475,6 +15913,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -15852,6 +16296,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -15966,6 +16416,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16021,6 +16477,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -16140,6 +16602,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16165,6 +16633,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -16255,6 +16729,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -16464,6 +16944,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16489,6 +16975,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -16662,6 +17154,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16746,6 +17244,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16771,6 +17275,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {
@@ -16836,6 +17346,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_servant"
             }
           }
@@ -16884,6 +17400,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16914,6 +17436,12 @@
           {
             "activities": {
               "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
               "pool": "interior_role_noble"
             }
           },
@@ -16939,6 +17467,12 @@
             "activities": {
               "mode": "add",
               "pool": "interior_idles"
+            }
+          },
+          {
+            "activities": {
+              "mode": "add",
+              "pool": "interior_generic__obj_warm_hands"
             }
           },
           {

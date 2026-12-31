@@ -106,7 +106,7 @@ local KNOWN_STEP_KEYS = {
     forceLoop = true, blendDuration = true, priority = true,
     restore = true, keepPlaying = true, steps = true,
     startKey = true, stopKey = true, stance = true, rootTrack = true,
-    lockPose = true, standNear = true, closeUp = true, fitVariants = true, durationMax = true, loopsMax = true, exits = true, finishLoop = true, weaponVariants = true, equipBest = true, lean = true,
+    lockPose = true, standNear = true, closeUp = true, around = true, fitVariants = true, durationMax = true, loopsMax = true, exits = true, finishLoop = true, weaponVariants = true, equipBest = true, lean = true,
     meet = true, across = true, heightRatio = true, seatOverlay = true, propBones = true, baseLayer = true, rootTrackScale = true,
     standAt = true, animationChoices = true, seatLean = true,
     equipmentPresentation = true, chance = true, secondsMax = true, hours = true,
@@ -1527,6 +1527,12 @@ function SequenceCompiler.compile(id, def)
                     validateStepCues(step, sid)
                     if step.closeUp ~= nil and (action ~= "moveTo" or not step.target or type(step.closeUp) ~= "boolean") then
                         err(id, "step '" .. sid .. "' closeUp is a boolean on a moveTo with a target")
+                    end
+                    if step.around ~= nil and (action ~= "moveTo" or not step.target or step.closeUp
+                            or type(step.around) ~= "table" or type(step.around.min) ~= "number"
+                            or type(step.around.max) ~= "number" or step.around.min <= 0
+                            or step.around.max < step.around.min) then
+                        err(id, "step '" .. sid .. "' around is { min, max } on a moveTo with a target, without closeUp")
                     end
                     local extrasErr = animateExtrasError(step, action, tonumber(step.timeout))
                     if extrasErr then err(id, "step '" .. sid .. "' " .. extrasErr) end

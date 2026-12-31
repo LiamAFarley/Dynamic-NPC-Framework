@@ -382,9 +382,14 @@ function MoveTo:_resolveAndBegin(ctx, payload)
                     tonumber(face.y) or self.dest.y,
                     tonumber(face.z) or self.dest.z)
             end
-            local standing = payload.closeUp and NavPath.closeTo(selfActor, self.dest)
-                or NavPath.nearestReachable(selfActor, self.dest,
-                    { preferClosest = true, pointFirst = payload.standPoint == true })
+            local standing
+            if payload.around then
+                standing = NavPath.around(selfActor, self.dest, payload.around.min, payload.around.max)
+            else
+                standing = payload.closeUp and NavPath.closeTo(selfActor, self.dest)
+                    or NavPath.nearestReachable(selfActor, self.dest,
+                        { preferClosest = true, pointFirst = payload.standPoint == true })
+            end
             if not standing then
                 return nil, "destination_unreachable"
             end

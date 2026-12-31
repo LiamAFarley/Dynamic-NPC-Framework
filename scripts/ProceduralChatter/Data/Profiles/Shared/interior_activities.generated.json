@@ -2428,6 +2428,28 @@
       },
       "type": "activities"
     },
+    "interior_generic__obj_warm_hands": {
+      "entries": {
+        "gen_warm_hands": {
+          "enabled": true,
+          "excludeClass": [
+            "slave"
+          ],
+          "excludeService": [
+            "publican",
+            "trader"
+          ],
+          "frequency": 0.4,
+          "group": "place",
+          "guard": false,
+          "id": "gen_warm_hands",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "warm_hands"
+        }
+      },
+      "type": "activities"
+    },
     "interior_guard_duty": {
       "entries": {
         "grd_duty_inspect_weapon": {
@@ -2596,6 +2618,24 @@
           "meets": "work",
           "posture": "both",
           "sequenceRef": "remove_own_helmet",
+          "timeWindows": {
+            "evening": true
+          }
+        }
+      },
+      "type": "activities"
+    },
+    "interior_guard_off__obj_warm_hands": {
+      "entries": {
+        "grd_off_warm_hands": {
+          "enabled": true,
+          "frequency": 0.4,
+          "group": "duty",
+          "guard": true,
+          "id": "grd_off_warm_hands",
+          "location": "interior",
+          "posture": "stand",
+          "sequenceRef": "warm_hands",
           "timeWindows": {
             "evening": true
           }

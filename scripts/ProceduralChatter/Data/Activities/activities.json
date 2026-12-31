@@ -36,6 +36,18 @@
     "timeWindows": { "morning": true, "afternoon": true },
     "sequenceRef": "shore_fishing"
   },
+  "warm_hands": {
+      "id": "warm_hands",
+      "location": "exterior",
+      "enabled": true,
+      "guard": false,
+      "excludeService": ["publican", "trader"],
+      "excludeClass": ["slave", "t_glb_slave"],
+      "frequency": 0.4,
+      "posture": "stand",
+      "sequenceRef": "warm_hands",
+      "description": "Warm the hands at a fire that burns nearby."
+  },
   "idle_scratch_head": {
       "id": "idle_scratch_head",
       "location": "both",
