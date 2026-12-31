@@ -1,0 +1,114 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-hlaalu-1",
+ "made": "tr-hlaalu",
+ "initialVariant": "ald_iuval",
+ "members": [
+  "caravan_tr_hlaalu_1_merchant",
+  "caravan_tr_hlaalu_1_guard_a",
+  "caravan_tr_hlaalu_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_hlaalu_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_tr_hlaalu_1_animal",
+   "spots": {
+    "ald_iuval": {
+     "cell": "Exterior: 3, -42",
+     "position": [
+      25573.9,
+      -337616.8,
+      810.9
+     ],
+     "yaw": -1.84
+    },
+    "hlerynhul": {
+     "cell": "Exterior: 1, -45",
+     "position": [
+      14007.0,
+      -360532.8,
+      1478.9
+     ],
+     "yaw": 1.59
+    },
+    "idathren": {
+     "cell": "Exterior: 5, -34",
+     "position": [
+      42726.8,
+      -277461.8,
+      416.4
+     ],
+     "yaw": -3.021
+    },
+    "othmura": {
+     "cell": "Exterior: 2, -40",
+     "position": [
+      24005.3,
+      -319543.2,
+      343.6
+     ],
+     "yaw": -2.454
+    },
+    "shipal_sharai": {
+     "cell": "Exterior: 1, -49",
+     "position": [
+      15172.0,
+      -400045.9,
+      1536.0
+     ],
+     "yaw": 0.0
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Wednesday",
+   "hour": 12.0,
+   "fromVariant": "ald_iuval",
+   "variant": "shipal_sharai",
+   "route": "caravan-tr-hlaalu-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Thursday",
+   "hour": 12.5,
+   "fromVariant": "shipal_sharai",
+   "variant": "othmura",
+   "route": "caravan-tr-hlaalu-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Friday",
+   "hour": 13.0,
+   "fromVariant": "othmura",
+   "variant": "hlerynhul",
+   "route": "caravan-tr-hlaalu-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Saturday",
+   "hour": 8.0,
+   "fromVariant": "hlerynhul",
+   "variant": "idathren",
+   "route": "caravan-tr-hlaalu-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 10.0,
+   "fromVariant": "idathren",
+   "variant": "ald_iuval",
+   "route": "caravan-tr-hlaalu-1-5"
+  }
+ ],
+ "revision": "06431a2c2800"
+}

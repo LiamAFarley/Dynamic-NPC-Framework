@@ -1,0 +1,200 @@
+{
+ "schemaVersion": 1,
+ "id": "haul-sky-haul-1",
+ "made": "sky-haul",
+ "initialVariant": "blackstone_mine",
+ "members": [
+  "haul_sky_haul_1_worker",
+  "haul_sky_haul_1_guard"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "haul_sky_haul_1_worker",
+ "requires": [
+  "Tamriel_Data.esm",
+  "Sky_Main.esm"
+ ],
+ "animals": [
+  {
+   "record": "haul_sky_haul_1_animal",
+   "spots": {
+    "blackstone_mine": {
+     "cell": "Exterior: -102, 1",
+     "position": [
+      -830844.9,
+      11157.1,
+      3199.8
+     ],
+     "yaw": 1.012
+    },
+    "dragonstar_east": {
+     "cell": "Exterior: -113, 12",
+     "position": [
+      -923857.4,
+      102150.7,
+      4784.0
+     ],
+     "yaw": -2.863
+    },
+    "karthgad": {
+     "cell": "Exterior: -102, 11",
+     "position": [
+      -829636.0,
+      97675.3,
+      3116.2
+     ],
+     "yaw": 3.142
+    },
+    "karthwasten": {
+     "cell": "Exterior: -105, 5",
+     "position": [
+      -852356.6,
+      46932.3,
+      2549.2
+     ],
+     "yaw": 2.973
+    },
+    "ruari": {
+     "cell": "Exterior: -102, 2",
+     "position": [
+      -834178.7,
+      16725.0,
+      3389.0
+     ],
+     "yaw": -2.246
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Thursday",
+   "hour": 3.25,
+   "fromVariant": "blackstone_mine",
+   "variant": "karthwasten",
+   "route": "haul-sky-haul-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Thursday",
+   "hour": 10.25,
+   "fromVariant": "karthwasten",
+   "variant": "dragonstar_east",
+   "route": "haul-sky-haul-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Friday",
+   "hour": 3.25,
+   "fromVariant": "dragonstar_east",
+   "variant": "karthgad",
+   "route": "haul-sky-haul-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 13.75,
+   "fromVariant": "karthgad",
+   "variant": "blackstone_mine",
+   "route": "haul-sky-haul-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 2.0,
+   "fromVariant": "blackstone_mine",
+   "variant": "karthwasten",
+   "route": "haul-sky-haul-1-1"
+  },
+  {
+   "id": "leg6",
+   "day": "Saturday",
+   "hour": 9.0,
+   "fromVariant": "karthwasten",
+   "variant": "dragonstar_east",
+   "route": "haul-sky-haul-1-2"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 2.0,
+   "fromVariant": "dragonstar_east",
+   "variant": "karthgad",
+   "route": "haul-sky-haul-1-3"
+  },
+  {
+   "id": "leg8",
+   "day": "Sunday",
+   "hour": 12.5,
+   "fromVariant": "karthgad",
+   "variant": "blackstone_mine",
+   "route": "haul-sky-haul-1-4"
+  },
+  {
+   "id": "leg9",
+   "day": "Monday",
+   "hour": 0.75,
+   "fromVariant": "blackstone_mine",
+   "variant": "karthwasten",
+   "route": "haul-sky-haul-1-1"
+  },
+  {
+   "id": "leg10",
+   "day": "Monday",
+   "hour": 7.75,
+   "fromVariant": "karthwasten",
+   "variant": "dragonstar_east",
+   "route": "haul-sky-haul-1-2"
+  },
+  {
+   "id": "leg11",
+   "day": "Tuesday",
+   "hour": 0.75,
+   "fromVariant": "dragonstar_east",
+   "variant": "karthgad",
+   "route": "haul-sky-haul-1-3"
+  },
+  {
+   "id": "leg12",
+   "day": "Tuesday",
+   "hour": 11.25,
+   "fromVariant": "karthgad",
+   "variant": "blackstone_mine",
+   "route": "haul-sky-haul-1-4"
+  },
+  {
+   "id": "leg13",
+   "day": "Tuesday",
+   "hour": 23.5,
+   "fromVariant": "blackstone_mine",
+   "variant": "ruari",
+   "route": "haul-sky-haul-1-5"
+  },
+  {
+   "id": "leg14",
+   "day": "Wednesday",
+   "hour": 0.75,
+   "fromVariant": "ruari",
+   "variant": "karthgad",
+   "route": "haul-sky-haul-1-6"
+  },
+  {
+   "id": "leg15",
+   "day": "Wednesday",
+   "hour": 13.0,
+   "fromVariant": "karthgad",
+   "variant": "karthwasten",
+   "route": "haul-sky-haul-1-7"
+  },
+  {
+   "id": "leg16",
+   "day": "Wednesday",
+   "hour": 20.25,
+   "fromVariant": "karthwasten",
+   "variant": "blackstone_mine",
+   "route": "haul-sky-haul-1-8"
+  }
+ ],
+ "revision": "81bea7dec505"
+}

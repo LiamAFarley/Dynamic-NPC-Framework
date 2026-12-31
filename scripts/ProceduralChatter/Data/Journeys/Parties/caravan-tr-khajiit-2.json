@@ -1,0 +1,104 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-khajiit-2",
+ "made": "tr-khajiit",
+ "initialVariant": "darvonis",
+ "members": [
+  "caravan_tr_khajiit_2_merchant",
+  "caravan_tr_khajiit_2_guard_a",
+  "caravan_tr_khajiit_2_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_khajiit_2_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_tr_khajiit_2_animal",
+   "spots": {
+    "darvonis": {
+     "cell": "Exterior: 22, -17",
+     "position": [
+      185754.2,
+      -139062.1,
+      171.1
+     ],
+     "yaw": -2.899
+    },
+    "marog": {
+     "cell": "Exterior: 23, -13",
+     "position": [
+      194362.2,
+      -102056.6,
+      1751.6
+     ],
+     "yaw": 2.713
+    },
+    "supai_caravanserai": {
+     "cell": "Exterior: 27, -15",
+     "position": [
+      224708.0,
+      -118997.3,
+      1169.1
+     ],
+     "yaw": 0.0
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Saturday",
+   "hour": 12.0,
+   "fromVariant": "darvonis",
+   "variant": "supai_caravanserai",
+   "route": "caravan-tr-khajiit-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Sunday",
+   "hour": 8.0,
+   "fromVariant": "supai_caravanserai",
+   "variant": "marog",
+   "route": "caravan-tr-khajiit-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 7.5,
+   "fromVariant": "marog",
+   "variant": "darvonis",
+   "route": "caravan-tr-khajiit-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Wednesday",
+   "hour": 8.0,
+   "fromVariant": "darvonis",
+   "variant": "supai_caravanserai",
+   "route": "caravan-tr-khajiit-2-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Thursday",
+   "hour": 7.5,
+   "fromVariant": "supai_caravanserai",
+   "variant": "marog",
+   "route": "caravan-tr-khajiit-2-2"
+  },
+  {
+   "id": "leg6",
+   "day": "Friday",
+   "hour": 10.0,
+   "fromVariant": "marog",
+   "variant": "darvonis",
+   "route": "caravan-tr-khajiit-2-3"
+  }
+ ],
+ "revision": "0c71ef22dc78"
+}

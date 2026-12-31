@@ -110,6 +110,12 @@ local function entryAt(view, i)
     return entry
 end
 
+
+
+local function isMade(entry)
+    return entry.id:sub(1, 1) == "@"
+end
+
 local function verdictTable(cell)
     local gen, verifiedOnly = FurnitureProfiles.getCacheGeneration(), FurnitureProfiles.isVerifiedLocationsOnly()
     if verdicts.gen ~= gen or verdicts.verifiedOnly ~= verifiedOnly then
@@ -161,8 +167,8 @@ local function classify(view)
     if any then
         for i = 1, #view.objects do
             local verdict = view.recOf[i].verdict
-            if verdict.any then
-                local entry = entryAt(view, i)
+            local entry = verdict.any and entryAt(view, i)
+            if entry and not isMade(entry) then
                 if verdict.seat then push(classes, "seats", entry) end
                 if verdict.bed then push(classes, "beds", entry) end
                 if verdict.bar then push(classes, "bars", entry) end
@@ -400,7 +406,10 @@ function RoomView.byRecord(view, recordId, folded)
     end
     if #recs > 1 then table.sort(indices) end
     local out = {}
-    for k, i in ipairs(indices) do out[k] = entryAt(view, i) end
+    for _, i in ipairs(indices) do
+        local entry = entryAt(view, i)
+        if not isMade(entry) then out[#out + 1] = entry end
+    end
     return out
 end
 
@@ -445,7 +454,10 @@ function RoomView.matching(view, prefilter)
     end
     if recs > 1 then table.sort(indices) end
     hit = {}
-    for k, i in ipairs(indices) do hit[k] = entryAt(view, i) end
+    for _, i in ipairs(indices) do
+        local entry = entryAt(view, i)
+        if not isMade(entry) then hit[#hit + 1] = entry end
+    end
     view.matches[prefilter] = hit
     return hit
 end

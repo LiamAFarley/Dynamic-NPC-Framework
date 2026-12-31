@@ -4,6 +4,7 @@
 
 
 
+
 local core = require('openmw.core')
 local ui = require('openmw.ui')
 local util = require('openmw.util')
@@ -15,7 +16,7 @@ local BLACK_TEXTURE = 'textures/ProceduralChatter/black.png'
 local element
 local alpha = 0
 local ramp
-local lastSim = 0
+local lastTime = 0
 
 
 local LOAD_FRAMES, LOAD_FADE_SECONDS = 3, 0.3
@@ -47,7 +48,7 @@ end
 
 local function startRamp(to, seconds)
     ramp = { from = alpha, to = to, seconds = seconds, elapsed = 0 }
-    lastSim = core.getSimulationTime()
+    lastTime = core.getRealTime()
 end
 
 function ScreenFade.fadeOut(seconds)
@@ -118,9 +119,9 @@ function ScreenFade.onUpdate(cell)
         return
     end
     if not ramp then return end
-    local now = core.getSimulationTime()
-    ramp.elapsed = ramp.elapsed + (now - lastSim)
-    lastSim = now
+    local now = core.getRealTime()
+    ramp.elapsed = ramp.elapsed + (now - lastTime)
+    lastTime = now
     local t = ramp.seconds > 0 and math.min(1, ramp.elapsed / ramp.seconds) or 1
     alpha = ramp.from + (ramp.to - ramp.from) * t
     if t < 1 then

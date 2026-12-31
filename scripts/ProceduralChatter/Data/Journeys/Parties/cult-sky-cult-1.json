@@ -1,0 +1,108 @@
+{
+ "schemaVersion": 1,
+ "id": "cult-sky-cult-1",
+ "made": "sky-cult",
+ "initialVariant": "karthwasten",
+ "members": [
+  "cult_sky_cult_1_priest",
+  "cult_sky_cult_1_lay_a"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "cult_sky_cult_1_priest",
+ "requires": [
+  "Tamriel_Data.esm",
+  "Sky_Main.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Sunday",
+   "hour": 16.75,
+   "fromVariant": "karthwasten",
+   "variant": "taurus_hall",
+   "route": "cult-sky-cult-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Monday",
+   "hour": 11.5,
+   "fromVariant": "taurus_hall",
+   "variant": "dragonstar_east",
+   "route": "cult-sky-cult-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Monday",
+   "hour": 16.5,
+   "fromVariant": "dragonstar_east",
+   "variant": "karthwasten",
+   "route": "cult-sky-cult-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 12.5,
+   "fromVariant": "karthwasten",
+   "variant": "taurus_hall",
+   "route": "cult-sky-cult-1-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Wednesday",
+   "hour": 7.25,
+   "fromVariant": "taurus_hall",
+   "variant": "karthwasten",
+   "route": "cult-sky-cult-1-4"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 2.0,
+   "fromVariant": "karthwasten",
+   "variant": "dragonstar_east",
+   "route": "cult-sky-cult-1-5"
+  },
+  {
+   "id": "leg7",
+   "day": "Thursday",
+   "hour": 22.0,
+   "fromVariant": "dragonstar_east",
+   "variant": "taurus_hall",
+   "route": "cult-sky-cult-1-6"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 3.0,
+   "fromVariant": "taurus_hall",
+   "variant": "karthwasten",
+   "route": "cult-sky-cult-1-4"
+  },
+  {
+   "id": "leg9",
+   "day": "Friday",
+   "hour": 21.75,
+   "fromVariant": "karthwasten",
+   "variant": "dragonstar_east",
+   "route": "cult-sky-cult-1-5"
+  },
+  {
+   "id": "leg10",
+   "day": "Saturday",
+   "hour": 17.75,
+   "fromVariant": "dragonstar_east",
+   "variant": "taurus_hall",
+   "route": "cult-sky-cult-1-6"
+  },
+  {
+   "id": "leg11",
+   "day": "Saturday",
+   "hour": 22.5,
+   "fromVariant": "taurus_hall",
+   "variant": "karthwasten",
+   "route": "cult-sky-cult-1-4"
+  }
+ ],
+ "revision": "e0b68e07a0de"
+}

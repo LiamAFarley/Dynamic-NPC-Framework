@@ -44,6 +44,11 @@ local function requireDomain()
     return PCDomainBuilder
 end
 
+
+function NPCHTNController.setDomain(builder)
+    PCDomainBuilder = builder
+end
+
 function NPCHTNController.primeDomain()
     if htnDomain then return end
     domainFactory = require("scripts.sb_htn.interface").interface.Factory.DefaultFactory:new()

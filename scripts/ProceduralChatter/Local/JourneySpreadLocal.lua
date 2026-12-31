@@ -17,7 +17,8 @@ function JourneySpreadLocal.onRequest(data)
     local options = NavPath.options(self)
     local half = types.Actor.getPathfindingAgentBounds(self).halfExtents
 
-    local clear = 2 * math.max(half.x, half.y)
+    local person = math.max(half.x, half.y)
+    local own = data.radius or person
     local found = {}
     for _, p in ipairs(data.points) do
         local spot = util.vector3(p.x, p.y, p.z)
@@ -27,6 +28,7 @@ function JourneySpreadLocal.onRequest(data)
             local free = true
             for _, actor in ipairs(nearby.actors) do
                 local q = actor.position
+                local clear = own + (data.radius and types.Creature.objectIsInstance(actor) and data.radius or person)
                 if actor.id ~= self.id and (q.x - hit.x) ^ 2 + (q.y - hit.y) ^ 2 < clear * clear then
                     free = false
                     break

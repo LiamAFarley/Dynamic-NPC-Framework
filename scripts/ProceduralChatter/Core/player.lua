@@ -242,6 +242,12 @@ local function playerUpdate(dt)
     ConversationManager.setEnabled(true)
 
 
+
+    if not PlayerUIModeManager.isWaitActive() and not PlayerUIModeManager.isDialogueActive() then
+        ConversationManager.update(dt)
+    end
+
+
     if systemStartupTimer < 5.0 then
         systemStartupTimer = systemStartupTimer + dt
         if systemStartupTimer % 1.0 < dt then
@@ -258,11 +264,6 @@ local function playerUpdate(dt)
     if lastEnabled ~= true then
         lastEnabled = true
         core.sendGlobalEvent("PC_UpdateSettings", { enabled = true })
-    end
-
-
-    if not PlayerUIModeManager.isWaitActive() and not PlayerUIModeManager.isDialogueActive() then
-        ConversationManager.update(dt)
     end
 
 
@@ -518,6 +519,15 @@ local scriptHandlers = {
         end,
     },
     eventHandlers = {
+        PC_JourneySpawnProbe = function(data)
+            require("scripts.ProceduralChatter.Local.JourneySpawnProbe").onRequest(data)
+        end,
+        PC_PitchProbe = function(data)
+            require("scripts.ProceduralChatter.Local.PitchProbe").onRequest(data)
+        end,
+        PC_JourneyTalk = function(data)
+            ConversationManager.startConversation(data.initiator, data.target, ScheduleConfig.CONVERSATION_WALKING_ARRIVAL_DIST)
+        end,
         PC_PutBackProgress = function(data)
             if data.begun then return ScreenFade.fadeOut(0) end
             ScreenFade.fadeIn(0.5)
@@ -573,12 +583,11 @@ local scriptHandlers = {
             resetConversationScanCadence(true)
         end,
 
+
         PC_PlayerCellEntered = function(_data)
             lastCell = self.cell
             systemStartupTimer = 0
             ConversationHistory.clear()
-            PlayerUIModeManager.clearAllSubtitles()
-            ConversationManager.cancelAll("cell_change")
             resetConversationScanCadence(true)
             local armNow = core.getSimulationTime()
             lastTalkAt = armNow

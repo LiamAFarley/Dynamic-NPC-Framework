@@ -18,6 +18,8 @@ local function dbg(fmt, ...)
 end
 
 local wasHostile = false
+
+local animal = nil
 local hostilityClearTimer = 0
 local HOSTILITY_CLEAR_DELAY = 10.0
 
@@ -38,8 +40,32 @@ function NPCHostility.isRuntimeHostileNow()
     return false
 end
 
+function NPCHostility.watchAnimal()
+    animal = true
+end
+
+
+local function targetIds()
+    local out = {}
+    for _, target in ipairs(ai.getTargets("Combat") or {}) do out[#out + 1] = target.id end
+    return out
+end
+
+local function leavePose()
+    if animal then return nil end
+    PoseHold.releaseAll()
+    return require("scripts.ProceduralChatter.Local.LeanPose").combatExit()
+end
+
 function NPCHostility.wasHostile()
     return wasHostile
+end
+
+
+function NPCHostility.onInactive()
+    wasHostile = false
+    hostilityClearTimer = 0
+    hostilityCheckTimer = HOSTILITY_CHECK_INTERVAL
 end
 
 function NPCHostility.update(dt)
@@ -56,7 +82,7 @@ function NPCHostility.update(dt)
 
         if NPCState.isHostile(self.id) and not wasHostile and not isHostileNow then
             dbg("NPC %s reconciling stale hostile intent -> PC_HostilityCleared", self.recordId)
-            core.sendGlobalEvent("PC_HostilityCleared", { actor = self.object, npcId = self.id })
+            core.sendGlobalEvent("PC_HostilityCleared", { actor = self.object, npcId = self.id, animal = animal })
         end
     end
 
@@ -65,13 +91,12 @@ function NPCHostility.update(dt)
             if not wasHostile then
                 dbg("NPC %s entered hostility!", self.recordId)
                 wasHostile = true
-                PoseHold.releaseAll()
-                local leanExitToken = require("scripts.ProceduralChatter.Local.LeanPose").combatExit()
+                local leanExitToken = leavePose()
 
 
 
                 core.sendGlobalEvent("PC_HostilityStarted", { actor = self.object, npcId = self.id,
-                    leanExitToken = leanExitToken })
+                    leanExitToken = leanExitToken, targets = targetIds(), animal = animal })
             end
             hostilityClearTimer = 0
         elseif wasHostile then
@@ -79,7 +104,7 @@ function NPCHostility.update(dt)
             if hostilityClearTimer >= HOSTILITY_CLEAR_DELAY then
                 wasHostile = false
                 hostilityClearTimer = 0
-                core.sendGlobalEvent("PC_HostilityCleared", { actor = self.object, npcId = self.id })
+                core.sendGlobalEvent("PC_HostilityCleared", { actor = self.object, npcId = self.id, animal = animal })
             end
         end
     end

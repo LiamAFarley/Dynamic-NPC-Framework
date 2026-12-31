@@ -1,0 +1,252 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-legion-chain-1",
+ "made": "legion-chain",
+ "initialVariant": "hlerynhul",
+ "members": [
+  "patrol_legion_chain_1_guard_a",
+  "patrol_legion_chain_1_guard_b",
+  "patrol_legion_chain_1_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Wednesday",
+   "hour": 6.75,
+   "fromVariant": "hlerynhul",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 16.75,
+   "fromVariant": "stormgate_pass",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Wednesday",
+   "hour": 21.5,
+   "fromVariant": "riverkeep",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Thursday",
+   "hour": 2.25,
+   "fromVariant": "stormgate_pass",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Thursday",
+   "hour": 12.25,
+   "fromVariant": "hlerynhul",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 19.25,
+   "fromVariant": "riverkeep",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Thursday",
+   "hour": 21.25,
+   "fromVariant": "narsis",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 4.75,
+   "fromVariant": "hlerynhul",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-1"
+  },
+  {
+   "id": "leg9",
+   "day": "Friday",
+   "hour": 14.75,
+   "fromVariant": "stormgate_pass",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-8"
+  },
+  {
+   "id": "leg10",
+   "day": "Friday",
+   "hour": 20.0,
+   "fromVariant": "narsis",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-9"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 22.0,
+   "fromVariant": "riverkeep",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-3"
+  },
+  {
+   "id": "leg12",
+   "day": "Saturday",
+   "hour": 2.75,
+   "fromVariant": "stormgate_pass",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-4"
+  },
+  {
+   "id": "leg13",
+   "day": "Saturday",
+   "hour": 12.75,
+   "fromVariant": "hlerynhul",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-10"
+  },
+  {
+   "id": "leg14",
+   "day": "Saturday",
+   "hour": 20.25,
+   "fromVariant": "narsis",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-11"
+  },
+  {
+   "id": "leg15",
+   "day": "Sunday",
+   "hour": 1.5,
+   "fromVariant": "stormgate_pass",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-2"
+  },
+  {
+   "id": "leg16",
+   "day": "Sunday",
+   "hour": 6.25,
+   "fromVariant": "riverkeep",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-6"
+  },
+  {
+   "id": "leg17",
+   "day": "Sunday",
+   "hour": 8.25,
+   "fromVariant": "narsis",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-11"
+  },
+  {
+   "id": "leg18",
+   "day": "Sunday",
+   "hour": 13.5,
+   "fromVariant": "stormgate_pass",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-2"
+  },
+  {
+   "id": "leg19",
+   "day": "Sunday",
+   "hour": 18.25,
+   "fromVariant": "riverkeep",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-6"
+  },
+  {
+   "id": "leg20",
+   "day": "Sunday",
+   "hour": 20.25,
+   "fromVariant": "narsis",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-7"
+  },
+  {
+   "id": "leg21",
+   "day": "Monday",
+   "hour": 3.75,
+   "fromVariant": "hlerynhul",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-1"
+  },
+  {
+   "id": "leg22",
+   "day": "Monday",
+   "hour": 13.75,
+   "fromVariant": "stormgate_pass",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-2"
+  },
+  {
+   "id": "leg23",
+   "day": "Monday",
+   "hour": 18.5,
+   "fromVariant": "riverkeep",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-12"
+  },
+  {
+   "id": "leg24",
+   "day": "Tuesday",
+   "hour": 1.5,
+   "fromVariant": "hlerynhul",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-5"
+  },
+  {
+   "id": "leg25",
+   "day": "Tuesday",
+   "hour": 8.5,
+   "fromVariant": "riverkeep",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-6"
+  },
+  {
+   "id": "leg26",
+   "day": "Tuesday",
+   "hour": 10.5,
+   "fromVariant": "narsis",
+   "variant": "stormgate_pass",
+   "route": "patrol-legion-chain-1-11"
+  },
+  {
+   "id": "leg27",
+   "day": "Tuesday",
+   "hour": 15.75,
+   "fromVariant": "stormgate_pass",
+   "variant": "riverkeep",
+   "route": "patrol-legion-chain-1-2"
+  },
+  {
+   "id": "leg28",
+   "day": "Tuesday",
+   "hour": 20.75,
+   "fromVariant": "riverkeep",
+   "variant": "narsis",
+   "route": "patrol-legion-chain-1-6"
+  },
+  {
+   "id": "leg29",
+   "day": "Tuesday",
+   "hour": 23.0,
+   "fromVariant": "narsis",
+   "variant": "hlerynhul",
+   "route": "patrol-legion-chain-1-7"
+  }
+ ],
+ "revision": "96bfee238029"
+}

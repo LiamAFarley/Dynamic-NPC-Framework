@@ -1,0 +1,262 @@
+{
+ "schemaVersion": 1,
+ "id": "haul-eggs-1",
+ "made": "haul-eggs",
+ "initialVariant": "shulk_egg_mine",
+ "members": [
+  "haul_eggs_1_worker",
+  "haul_eggs_1_guard"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "haul_eggs_1_worker",
+ "requires": [],
+ "animals": [
+  {
+   "record": "haul_eggs_1_animal",
+   "spots": {
+    "ald_ruhn": {
+     "cell": "Exterior: -3, 6",
+     "position": [
+      -17424.0,
+      52280.0,
+      1815.0
+     ],
+     "yaw": 1.567
+    },
+    "balmora": {
+     "cell": "Exterior: -3, -2",
+     "position": [
+      -19494.6,
+      -11098.1,
+      160.0
+     ],
+     "yaw": 0.779
+    },
+    "caldera": {
+     "cell": "Exterior: -2, 1",
+     "position": [
+      -9475.9,
+      16352.3,
+      1388.4
+     ],
+     "yaw": -0.016
+    },
+    "pelagiad": {
+     "cell": "Exterior: -1, -7",
+     "position": [
+      -352.8,
+      -56280.8,
+      1127.5
+     ],
+     "yaw": -1.537
+    },
+    "shulk_egg_mine": {
+     "cell": "Exterior: -4, -4",
+     "position": [
+      -31032.3,
+      -27911.9,
+      700.0
+     ],
+     "yaw": 0.197
+    },
+    "vivec": {
+     "cell": "Exterior: 3, -11",
+     "position": [
+      26028.1,
+      -89424.7,
+      578.5
+     ],
+     "yaw": 2.398
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 2.0,
+   "fromVariant": "shulk_egg_mine",
+   "variant": "pelagiad",
+   "route": "haul-eggs-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Tuesday",
+   "hour": 8.5,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-eggs-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 14.75,
+   "fromVariant": "caldera",
+   "variant": "balmora",
+   "route": "haul-eggs-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 17.75,
+   "fromVariant": "balmora",
+   "variant": "shulk_egg_mine",
+   "route": "haul-eggs-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Wednesday",
+   "hour": 4.0,
+   "fromVariant": "shulk_egg_mine",
+   "variant": "pelagiad",
+   "route": "haul-eggs-1-1"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 10.5,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-eggs-1-2"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 16.75,
+   "fromVariant": "caldera",
+   "variant": "vivec",
+   "route": "haul-eggs-1-5"
+  },
+  {
+   "id": "leg8",
+   "day": "Thursday",
+   "hour": 2.25,
+   "fromVariant": "vivec",
+   "variant": "shulk_egg_mine",
+   "route": "haul-eggs-1-6"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 10.25,
+   "fromVariant": "shulk_egg_mine",
+   "variant": "pelagiad",
+   "route": "haul-eggs-1-1"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 16.75,
+   "fromVariant": "pelagiad",
+   "variant": "vivec",
+   "route": "haul-eggs-1-7"
+  },
+  {
+   "id": "leg11",
+   "day": "Thursday",
+   "hour": 21.25,
+   "fromVariant": "vivec",
+   "variant": "caldera",
+   "route": "haul-eggs-1-8"
+  },
+  {
+   "id": "leg12",
+   "day": "Friday",
+   "hour": 6.75,
+   "fromVariant": "caldera",
+   "variant": "ald_ruhn",
+   "route": "haul-eggs-1-9"
+  },
+  {
+   "id": "leg13",
+   "day": "Friday",
+   "hour": 12.5,
+   "fromVariant": "ald_ruhn",
+   "variant": "balmora",
+   "route": "haul-eggs-1-10"
+  },
+  {
+   "id": "leg14",
+   "day": "Friday",
+   "hour": 20.5,
+   "fromVariant": "balmora",
+   "variant": "shulk_egg_mine",
+   "route": "haul-eggs-1-4"
+  },
+  {
+   "id": "leg15",
+   "day": "Saturday",
+   "hour": 6.75,
+   "fromVariant": "shulk_egg_mine",
+   "variant": "vivec",
+   "route": "haul-eggs-1-11"
+  },
+  {
+   "id": "leg16",
+   "day": "Saturday",
+   "hour": 14.75,
+   "fromVariant": "vivec",
+   "variant": "balmora",
+   "route": "haul-eggs-1-12"
+  },
+  {
+   "id": "leg17",
+   "day": "Saturday",
+   "hour": 23.0,
+   "fromVariant": "balmora",
+   "variant": "caldera",
+   "route": "haul-eggs-1-13"
+  },
+  {
+   "id": "leg18",
+   "day": "Sunday",
+   "hour": 2.0,
+   "fromVariant": "caldera",
+   "variant": "shulk_egg_mine",
+   "route": "haul-eggs-1-14"
+  },
+  {
+   "id": "leg19",
+   "day": "Sunday",
+   "hour": 11.0,
+   "fromVariant": "shulk_egg_mine",
+   "variant": "balmora",
+   "route": "haul-eggs-1-15"
+  },
+  {
+   "id": "leg20",
+   "day": "Sunday",
+   "hour": 21.25,
+   "fromVariant": "balmora",
+   "variant": "vivec",
+   "route": "haul-eggs-1-16"
+  },
+  {
+   "id": "leg21",
+   "day": "Monday",
+   "hour": 5.5,
+   "fromVariant": "vivec",
+   "variant": "pelagiad",
+   "route": "haul-eggs-1-17"
+  },
+  {
+   "id": "leg22",
+   "day": "Monday",
+   "hour": 10.25,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-eggs-1-2"
+  },
+  {
+   "id": "leg23",
+   "day": "Monday",
+   "hour": 16.75,
+   "fromVariant": "caldera",
+   "variant": "shulk_egg_mine",
+   "route": "haul-eggs-1-14"
+  }
+ ],
+ "revision": "8497dc2de953"
+}

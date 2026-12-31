@@ -19,9 +19,11 @@ end
 
 
 function EngineSimulation.isWalkHalted()
-    local here, center = selfActor.cell, nearby.players[1].cell
-    if not (here.isExterior and center.isExterior) then return false end
-    return math.abs(here.gridX - center.gridX) > 1 or math.abs(here.gridY - center.gridY) > 1
+    local center = nearby.players[1].cell
+    if not (selfActor.cell.isExterior and center.isExterior) then return false end
+    local p = selfActor.position
+    local x, y = p.x - center.gridX * 8192, p.y - center.gridY * 8192
+    return x < -7992 or x > 16184 or y < -7992 or y > 16184
 end
 
 

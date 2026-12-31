@@ -1,0 +1,70 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-foot-2",
+ "made": "tr-foot",
+ "initialVariant": "uman",
+ "members": [
+  "caravan_tr_foot_2_merchant",
+  "caravan_tr_foot_2_guard_a",
+  "caravan_tr_foot_2_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_foot_2_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 8.0,
+   "fromVariant": "uman",
+   "variant": "bodrum",
+   "route": "caravan-tr-foot-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 14.0,
+   "fromVariant": "bodrum",
+   "variant": "omaynis",
+   "route": "caravan-tr-foot-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 6.5,
+   "fromVariant": "omaynis",
+   "variant": "uman",
+   "route": "caravan-tr-foot-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Monday",
+   "hour": 8.0,
+   "fromVariant": "uman",
+   "variant": "bodrum",
+   "route": "caravan-tr-foot-2-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 8.0,
+   "fromVariant": "bodrum",
+   "variant": "omaynis",
+   "route": "caravan-tr-foot-2-2"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 11.5,
+   "fromVariant": "omaynis",
+   "variant": "uman",
+   "route": "caravan-tr-foot-2-3"
+  }
+ ],
+ "revision": "1c2ec91f382d"
+}

@@ -820,6 +820,7 @@ function Manager.getStoredSchedule(recordId)
         local stored = decodeStoredTable(store:getCopy(makeScheduleStoreKey(loRecordId)))
         if isUsableGeneratedEntry(stored) then
             registerRestoredEntry(stored)
+            JSONScheduleManager.invalidateEffectiveSchedules(loRecordId)
             entry = stored
         end
     end

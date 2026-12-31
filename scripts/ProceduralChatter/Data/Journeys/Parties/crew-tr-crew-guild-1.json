@@ -1,0 +1,164 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-tr-crew-guild-1",
+ "made": "tr-crew-guild",
+ "initialVariant": "shipal_sharai",
+ "members": [
+  "crew_tr_crew_guild_1_first",
+  "crew_tr_crew_guild_1_second",
+  "crew_tr_crew_guild_1_third"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Monday",
+   "hour": 3.0,
+   "fromVariant": "shipal_sharai",
+   "variant": "indomarano",
+   "route": "crew-tr-crew-guild-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Monday",
+   "hour": 12.75,
+   "fromVariant": "indomarano",
+   "variant": "sadrathim",
+   "route": "crew-tr-crew-guild-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Monday",
+   "hour": 19.5,
+   "fromVariant": "sadrathim",
+   "variant": "ahhepu",
+   "route": "crew-tr-crew-guild-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 5.5,
+   "fromVariant": "ahhepu",
+   "variant": "sarahu",
+   "route": "crew-tr-crew-guild-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 13.25,
+   "fromVariant": "sarahu",
+   "variant": "sirrilash",
+   "route": "crew-tr-crew-guild-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 3.25,
+   "fromVariant": "sirrilash",
+   "variant": "shamsi",
+   "route": "crew-tr-crew-guild-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 15.5,
+   "fromVariant": "shamsi",
+   "variant": "nim",
+   "route": "crew-tr-crew-guild-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 22.5,
+   "fromVariant": "nim",
+   "variant": "ald_iuval",
+   "route": "crew-tr-crew-guild-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 6.5,
+   "fromVariant": "ald_iuval",
+   "variant": "sarahu",
+   "route": "crew-tr-crew-guild-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 20.5,
+   "fromVariant": "sarahu",
+   "variant": "tananta",
+   "route": "crew-tr-crew-guild-1-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 3.75,
+   "fromVariant": "tananta",
+   "variant": "mirba",
+   "route": "crew-tr-crew-guild-1-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Friday",
+   "hour": 15.75,
+   "fromVariant": "mirba",
+   "variant": "ninabi",
+   "route": "crew-tr-crew-guild-1-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Friday",
+   "hour": 21.0,
+   "fromVariant": "ninabi",
+   "variant": "kuriki",
+   "route": "crew-tr-crew-guild-1-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Saturday",
+   "hour": 2.5,
+   "fromVariant": "kuriki",
+   "variant": "zarathil",
+   "route": "crew-tr-crew-guild-1-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Saturday",
+   "hour": 10.25,
+   "fromVariant": "zarathil",
+   "variant": "indomarano",
+   "route": "crew-tr-crew-guild-1-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Sunday",
+   "hour": 0.0,
+   "fromVariant": "indomarano",
+   "variant": "haniridun",
+   "route": "crew-tr-crew-guild-1-16"
+  },
+  {
+   "id": "leg17",
+   "day": "Sunday",
+   "hour": 10.5,
+   "fromVariant": "haniridun",
+   "variant": "puramindi",
+   "route": "crew-tr-crew-guild-1-17"
+  },
+  {
+   "id": "leg18",
+   "day": "Sunday",
+   "hour": 20.25,
+   "fromVariant": "puramindi",
+   "variant": "shipal_sharai",
+   "route": "crew-tr-crew-guild-1-18"
+  }
+ ],
+ "revision": "a15269a3e8fa"
+}

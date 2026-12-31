@@ -88,14 +88,19 @@ end
 
 
 local function origins()
+    local placeOf = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').placeOf
     local out = {}
     for id, row in pairs(storage.globalSection('PC_NativeOrigins'):asTable()) do
-        if type(row) ~= 'number' then out[id] = NPCState.loadStoredNativeOriginData(id) end
+        local known = Registry.get(id)
+        if type(row) ~= 'number' and not (known and placeOf(known.recordId)) then
+            out[id] = NPCState.loadStoredNativeOriginData(id)
+        end
     end
     return out
 end
 
 local function collect()
+    require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector').putAnimalsBack()
     local active = {}
     for _, actor in ipairs(world.activeActors) do active[actor.id] = true end
     for id, origin in pairs(origins()) do

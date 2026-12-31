@@ -101,6 +101,8 @@ return {
 
     BACKGROUND_FRAME_BUDGET_MS               = 1.5,
 
+    JOURNEY_FRAME_BUDGET_MS                  = 1.5,
+
     RECONCILE_FRAME_BUDGET_MS                = 2,
     SCHEDULE_MOVEMENT_ENABLED               = false,
     EXTERNAL_ANIMATION_RESERVATION_ENABLED  = false,

@@ -1,0 +1,302 @@
+{
+ "schemaVersion": 1,
+ "id": "haul-company-1",
+ "made": "haul-company",
+ "initialVariant": "caldera_mine",
+ "members": [
+  "haul_company_1_worker",
+  "haul_company_1_guard"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "haul_company_1_worker",
+ "requires": [],
+ "animals": [
+  {
+   "record": "haul_company_1_animal",
+   "spots": {
+    "ald_ruhn": {
+     "cell": "Exterior: -3, 6",
+     "position": [
+      -17424.0,
+      52280.0,
+      1815.0
+     ],
+     "yaw": 1.567
+    },
+    "balmora": {
+     "cell": "Exterior: -3, -2",
+     "position": [
+      -19494.6,
+      -11098.1,
+      160.0
+     ],
+     "yaw": 0.779
+    },
+    "caldera": {
+     "cell": "Exterior: -2, 1",
+     "position": [
+      -9475.9,
+      16352.3,
+      1388.4
+     ],
+     "yaw": -0.016
+    },
+    "caldera_mine": {
+     "cell": "Exterior: -3, 1",
+     "position": [
+      -20310.7,
+      10572.4,
+      1175.4
+     ],
+     "yaw": 1.24
+    },
+    "pelagiad": {
+     "cell": "Exterior: -1, -8",
+     "position": [
+      -691.1,
+      -57580.2,
+      1286.4
+     ],
+     "yaw": 1.604
+    },
+    "vivec": {
+     "cell": "Exterior: 3, -11",
+     "position": [
+      26028.1,
+      -89424.7,
+      578.5
+     ],
+     "yaw": 2.398
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Monday",
+   "hour": 21.0,
+   "fromVariant": "caldera_mine",
+   "variant": "pelagiad",
+   "route": "haul-company-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Tuesday",
+   "hour": 6.0,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-company-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 12.5,
+   "fromVariant": "caldera",
+   "variant": "ald_ruhn",
+   "route": "haul-company-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 18.25,
+   "fromVariant": "ald_ruhn",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Wednesday",
+   "hour": 0.25,
+   "fromVariant": "caldera_mine",
+   "variant": "pelagiad",
+   "route": "haul-company-1-1"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 9.0,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-company-1-2"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 15.5,
+   "fromVariant": "caldera",
+   "variant": "ald_ruhn",
+   "route": "haul-company-1-3"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 21.5,
+   "fromVariant": "ald_ruhn",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-4"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 3.75,
+   "fromVariant": "caldera_mine",
+   "variant": "pelagiad",
+   "route": "haul-company-1-1"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 12.75,
+   "fromVariant": "pelagiad",
+   "variant": "vivec",
+   "route": "haul-company-1-5"
+  },
+  {
+   "id": "leg11",
+   "day": "Thursday",
+   "hour": 17.5,
+   "fromVariant": "vivec",
+   "variant": "caldera",
+   "route": "haul-company-1-6"
+  },
+  {
+   "id": "leg12",
+   "day": "Friday",
+   "hour": 3.25,
+   "fromVariant": "caldera",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-7"
+  },
+  {
+   "id": "leg13",
+   "day": "Friday",
+   "hour": 6.5,
+   "fromVariant": "caldera_mine",
+   "variant": "balmora",
+   "route": "haul-company-1-8"
+  },
+  {
+   "id": "leg14",
+   "day": "Friday",
+   "hour": 12.0,
+   "fromVariant": "balmora",
+   "variant": "pelagiad",
+   "route": "haul-company-1-9"
+  },
+  {
+   "id": "leg15",
+   "day": "Friday",
+   "hour": 17.25,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-company-1-2"
+  },
+  {
+   "id": "leg16",
+   "day": "Friday",
+   "hour": 23.75,
+   "fromVariant": "caldera",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-7"
+  },
+  {
+   "id": "leg17",
+   "day": "Saturday",
+   "hour": 2.75,
+   "fromVariant": "caldera_mine",
+   "variant": "pelagiad",
+   "route": "haul-company-1-1"
+  },
+  {
+   "id": "leg18",
+   "day": "Saturday",
+   "hour": 11.5,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-company-1-2"
+  },
+  {
+   "id": "leg19",
+   "day": "Saturday",
+   "hour": 18.0,
+   "fromVariant": "caldera",
+   "variant": "balmora",
+   "route": "haul-company-1-10"
+  },
+  {
+   "id": "leg20",
+   "day": "Saturday",
+   "hour": 21.0,
+   "fromVariant": "balmora",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-11"
+  },
+  {
+   "id": "leg21",
+   "day": "Sunday",
+   "hour": 2.5,
+   "fromVariant": "caldera_mine",
+   "variant": "caldera",
+   "route": "haul-company-1-12"
+  },
+  {
+   "id": "leg22",
+   "day": "Sunday",
+   "hour": 5.5,
+   "fromVariant": "caldera",
+   "variant": "ald_ruhn",
+   "route": "haul-company-1-3"
+  },
+  {
+   "id": "leg23",
+   "day": "Sunday",
+   "hour": 11.5,
+   "fromVariant": "ald_ruhn",
+   "variant": "balmora",
+   "route": "haul-company-1-13"
+  },
+  {
+   "id": "leg24",
+   "day": "Sunday",
+   "hour": 19.75,
+   "fromVariant": "balmora",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-11"
+  },
+  {
+   "id": "leg25",
+   "day": "Monday",
+   "hour": 1.25,
+   "fromVariant": "caldera_mine",
+   "variant": "balmora",
+   "route": "haul-company-1-8"
+  },
+  {
+   "id": "leg26",
+   "day": "Monday",
+   "hour": 6.75,
+   "fromVariant": "balmora",
+   "variant": "pelagiad",
+   "route": "haul-company-1-9"
+  },
+  {
+   "id": "leg27",
+   "day": "Monday",
+   "hour": 11.75,
+   "fromVariant": "pelagiad",
+   "variant": "caldera",
+   "route": "haul-company-1-2"
+  },
+  {
+   "id": "leg28",
+   "day": "Monday",
+   "hour": 18.0,
+   "fromVariant": "caldera",
+   "variant": "caldera_mine",
+   "route": "haul-company-1-7"
+  }
+ ],
+ "revision": "d8e0e20bea14"
+}

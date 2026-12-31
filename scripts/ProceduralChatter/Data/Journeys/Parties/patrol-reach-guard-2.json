@@ -1,0 +1,220 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-reach-guard-2",
+ "made": "reach-guard",
+ "initialVariant": "faldarachsaide",
+ "members": [
+  "patrol_reach_guard_2_guard_a",
+  "patrol_reach_guard_2_guard_b",
+  "patrol_reach_guard_2_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "Sky_Main.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 14.5,
+   "fromVariant": "faldarachsaide",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Friday",
+   "hour": 18.5,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "ruari",
+   "route": "patrol-reach-guard-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Friday",
+   "hour": 23.25,
+   "fromVariant": "ruari",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Saturday",
+   "hour": 4.0,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "karthgad",
+   "route": "patrol-reach-guard-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 13.75,
+   "fromVariant": "karthgad",
+   "variant": "dragonstar_east",
+   "route": "patrol-reach-guard-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Sunday",
+   "hour": 0.5,
+   "fromVariant": "dragonstar_east",
+   "variant": "haimtir",
+   "route": "patrol-reach-guard-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 9.25,
+   "fromVariant": "haimtir",
+   "variant": "karthgad",
+   "route": "patrol-reach-guard-2-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Sunday",
+   "hour": 21.0,
+   "fromVariant": "karthgad",
+   "variant": "faldarachsaide",
+   "route": "patrol-reach-guard-2-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Monday",
+   "hour": 6.75,
+   "fromVariant": "faldarachsaide",
+   "variant": "karthwasten",
+   "route": "patrol-reach-guard-2-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Monday",
+   "hour": 11.25,
+   "fromVariant": "karthwasten",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Monday",
+   "hour": 15.75,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "faldarachsaide",
+   "route": "patrol-reach-guard-2-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Monday",
+   "hour": 19.75,
+   "fromVariant": "faldarachsaide",
+   "variant": "karthgad",
+   "route": "patrol-reach-guard-2-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Tuesday",
+   "hour": 5.5,
+   "fromVariant": "karthgad",
+   "variant": "ruari",
+   "route": "patrol-reach-guard-2-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Tuesday",
+   "hour": 18.0,
+   "fromVariant": "ruari",
+   "variant": "faldarachsaide",
+   "route": "patrol-reach-guard-2-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Wednesday",
+   "hour": 1.0,
+   "fromVariant": "faldarachsaide",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-1"
+  },
+  {
+   "id": "leg16",
+   "day": "Wednesday",
+   "hour": 5.0,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "karthgad",
+   "route": "patrol-reach-guard-2-4"
+  },
+  {
+   "id": "leg17",
+   "day": "Wednesday",
+   "hour": 14.5,
+   "fromVariant": "karthgad",
+   "variant": "karthwasten",
+   "route": "patrol-reach-guard-2-15"
+  },
+  {
+   "id": "leg18",
+   "day": "Wednesday",
+   "hour": 21.75,
+   "fromVariant": "karthwasten",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-10"
+  },
+  {
+   "id": "leg19",
+   "day": "Thursday",
+   "hour": 2.25,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "ruari",
+   "route": "patrol-reach-guard-2-2"
+  },
+  {
+   "id": "leg20",
+   "day": "Thursday",
+   "hour": 7.0,
+   "fromVariant": "ruari",
+   "variant": "karthwasten",
+   "route": "patrol-reach-guard-2-16"
+  },
+  {
+   "id": "leg21",
+   "day": "Thursday",
+   "hour": 14.25,
+   "fromVariant": "karthwasten",
+   "variant": "faldarachsaide",
+   "route": "patrol-reach-guard-2-17"
+  },
+  {
+   "id": "leg22",
+   "day": "Thursday",
+   "hour": 18.75,
+   "fromVariant": "faldarachsaide",
+   "variant": "ruari",
+   "route": "patrol-reach-guard-2-18"
+  },
+  {
+   "id": "leg23",
+   "day": "Friday",
+   "hour": 1.5,
+   "fromVariant": "ruari",
+   "variant": "gilded_shield_estate",
+   "route": "patrol-reach-guard-2-3"
+  },
+  {
+   "id": "leg24",
+   "day": "Friday",
+   "hour": 6.0,
+   "fromVariant": "gilded_shield_estate",
+   "variant": "karthwasten",
+   "route": "patrol-reach-guard-2-19"
+  },
+  {
+   "id": "leg25",
+   "day": "Friday",
+   "hour": 10.25,
+   "fromVariant": "karthwasten",
+   "variant": "faldarachsaide",
+   "route": "patrol-reach-guard-2-17"
+  }
+ ],
+ "revision": "679f1ba29c65"
+}

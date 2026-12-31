@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-telvanni-1",
+ "made": "telvanni",
+ "initialVariant": "molag_mar",
+ "members": [
+  "caravan_telvanni_1_merchant",
+  "caravan_telvanni_1_guard_a",
+  "caravan_telvanni_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_telvanni_1_merchant",
+ "requires": [
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_telvanni_1_animal",
+   "spots": {
+    "molag_mar": {
+     "cell": "Exterior: 13, -8",
+     "position": [
+      106810.1,
+      -62020.7,
+      768.9
+     ],
+     "yaw": 1.568
+    },
+    "pelagiad": {
+     "cell": "Exterior: -1, -8",
+     "position": [
+      -691.1,
+      -57580.2,
+      1286.4
+     ],
+     "yaw": 1.604
+    },
+    "seyda_neen": {
+     "cell": "Exterior: -2, -9",
+     "position": [
+      -9490.9,
+      -67002.0,
+      97.7
+     ],
+     "yaw": -1.564
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 5.0,
+   "fromVariant": "molag_mar",
+   "variant": "seyda_neen",
+   "route": "caravan-telvanni-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 9.5,
+   "fromVariant": "seyda_neen",
+   "variant": "pelagiad",
+   "route": "caravan-telvanni-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Thursday",
+   "hour": 5.0,
+   "fromVariant": "pelagiad",
+   "variant": "molag_mar",
+   "route": "caravan-telvanni-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 5.0,
+   "fromVariant": "molag_mar",
+   "variant": "seyda_neen",
+   "route": "caravan-telvanni-1-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 10.0,
+   "fromVariant": "seyda_neen",
+   "variant": "pelagiad",
+   "route": "caravan-telvanni-1-2"
+  },
+  {
+   "id": "leg6",
+   "day": "Monday",
+   "hour": 5.0,
+   "fromVariant": "pelagiad",
+   "variant": "molag_mar",
+   "route": "caravan-telvanni-1-3"
+  }
+ ],
+ "revision": "cfd9232731df"
+}

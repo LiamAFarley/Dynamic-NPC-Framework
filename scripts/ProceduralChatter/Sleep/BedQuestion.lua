@@ -202,7 +202,16 @@ local function nearestFirst(from, entries, zScale, allowed)
 end
 
 
+
+local function gettingUp()
+    local Sitting = require('scripts.ProceduralChatter.Managers.SittingGlobal')
+    for id in pairs(wants) do if Sitting.isStandingUp(id) then return true end end
+    return false
+end
+
+
 local function build(cell, cellKey, descriptors)
+    if gettingUp() then return nil end
     local sleepers = rowSleepers(cell, cellKey)
     local taken = {}
     for _, s in ipairs(sleepers) do taken[s.npc.id] = true end
@@ -274,6 +283,7 @@ function BedQuestion.onBakeResult(ev)
     if not (outstanding and outstanding.batchId ~= nil and outstanding.batchId == ev.batchId) then return end
     if ev.walks then BedQuestion.onAnswer(ev.walks) else drop() end
 end
+
 
 
 

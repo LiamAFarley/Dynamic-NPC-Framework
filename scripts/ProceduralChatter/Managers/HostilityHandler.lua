@@ -10,14 +10,35 @@ local SleepManager = require("scripts.ProceduralChatter.Managers.SleepManager")
 local PostArrivalCoordinator = require("scripts.ProceduralChatter.Schedule.PostArrivalCoordinator")
 local SequenceManager = require("scripts.ProceduralChatter.Managers.SequenceManager")
 
+local JourneyStore = require("scripts.ProceduralChatter.Schedule.Journeys.JourneyStore")
+
 local HostilityHandler = {}
 
 
 
 
 
+local function journeyFight(actor, targets)
+    require("scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector").onFight(actor, targets)
+end
+
+
+local function onAnimal(ev, hostile)
+    if hostile then
+        PCIntentStore.set(ev.npcId, "hostile", true)
+        NPCState.set(ev.npcId, "hostile")
+        journeyFight(ev.actor, ev.targets)
+    else
+        PCIntentStore.clearKey(ev.npcId, "hostile")
+        NPCState.clear(ev.npcId)
+        require('scripts.ProceduralChatter.Chooser.Endings').ended(ev.npcId, "hostility_cleared")
+    end
+    ev.actor:sendEvent("PC_HTNIntentDirty", {})
+end
+
 function HostilityHandler.onHostilityStarted(ev)
     if not ev then return end
+    if ev.animal then return onAnimal(ev, true) end
     local actor = ev.actor
     local npcId = ev.npcId or (actor and actor.id)
     if not npcId then return end
@@ -68,10 +89,12 @@ function HostilityHandler.onHostilityStarted(ev)
     if actor and Utils.isObjValid(actor) then
         actor:sendEvent("PC_HTNIntentDirty", {})
     end
+    if actor then journeyFight(actor, ev.targets) end
 end
 
 function HostilityHandler.onHostilityCleared(ev)
     if not ev then return end
+    if ev.animal then return onAnimal(ev, false) end
     local actor = ev.actor
     local npcId = ev.npcId or (actor and actor.id)
     if not npcId then return end
@@ -91,7 +114,7 @@ function HostilityHandler.onHostilityCleared(ev)
     end
 
 
-    if actor then
+    if actor and not JourneyStore.owns(npcId) then
         PostArrivalCoordinator.evaluate(actor, "hostility_cleared")
     end
 end

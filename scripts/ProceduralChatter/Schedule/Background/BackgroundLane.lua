@@ -15,6 +15,7 @@ local Placement = require('scripts.ProceduralChatter.Schedule.Background.Placeme
 local Policy = require('scripts.ProceduralChatter.Schedule.Background.Policy')
 local Store = require('scripts.ProceduralChatter.Spatial.SpatialBakeStore')
 local PCLog = require('scripts.ProceduralChatter.Shared.PCLog')
+local FrameTiming = require('scripts.ProceduralChatter.Shared.FrameTiming')
 local Track = require('scripts.ProceduralChatter.Schedule.Track.TrackDirector')
 local Wait = require('scripts.ProceduralChatter.Shared.WaitRuntime')
 local DoorSpread = require('scripts.ProceduralChatter.Schedule.Background.DoorSpread')
@@ -30,6 +31,8 @@ local queue, cursor, doorClaims = {}, 1, {}
 local confirmations = nil
 local requests = {}
 local settled = {}
+
+local tokens = {}
 local queueDay, queueHour
 local liveFallback = {}
 local needsLiveReconcile = false
@@ -93,12 +96,44 @@ local function token(snap, describedTrack)
         .. '|' .. tostring(track and (track.blockToken .. ':' .. track.segmentIndex .. ':' .. track.revision) or '')
 end
 
-local function queuedTrackMatches(moveTrack, currentDetails, currentTrack)
+local function knownToken(id, snap)
+    local minute, known = core.getGameTime() / 60, tokens[id]
+    return known and known.snap == snap and minute >= known.from and minute < known.till and known.token or nil
+end
+
+local function currentToken(id, snap)
+    local standing = knownToken(id, snap)
+    if standing then return standing end
+    local minute = core.getGameTime() / 60
+    local track = Track.describe(snap.details)
+    local authored = snap.details and snap.details.track
+    local stands = track ~= nil or not authored or authored.implicit
+    local known = { snap = snap, token = token(snap, track), from = track and track.startMinute or -math.huge,
+        till = not stands and minute or track and track.endMinute or math.huge }
+    tokens[id] = known
+    return known.token
+end
+
+
+
+local function currentFor(move, npc, day, hour)
+    if move.requested then
+        local details = Track.assignment(npc)
+        return details, details and ScheduleUtils.cellIdentity(npc.cell), Track.describe(details, npc), npc
+    end
+
+
+    local current = Schedules.buildReconcileSnapshot(day, hour).assignmentByRecordId[string.lower(npc.recordId)]
+    local details = current and current.details
+    return details, current and Placement.destination(npc, current), Track.describe(details)
+end
+
+local function queuedTrackMatches(moveTrack, currentDetails, currentTrack, owner)
     local authored = currentDetails and currentDetails.track
     local trackRequired = authored ~= nil and authored.implicit ~= true
     return (not trackRequired and moveTrack == nil)
         or (moveTrack ~= nil and currentTrack ~= nil
-            and Track.isCurrentTrack({ track = moveTrack }, currentDetails))
+            and Track.isCurrentTrack({ track = moveTrack }, currentDetails, owner))
 end
 
 local function trackOwnedTarget(target)
@@ -410,7 +445,12 @@ local function unbudgeted(reason)
 end
 
 local function considerCandidate(p, c)
-    local id, row, snap, signature, track = c.id, c.row, c.snap, c.signature, c.track
+    local id, row, snap = c.id, c.row, c.snap
+    local signature = currentToken(id, snap)
+
+
+    if settled[id] ~= signature then settled[id] = nil elseif not c.wanted then return end
+    local track = Track.describe(snap.details)
     local npc = Registry.resolve(id)
     if not npc then return end
     p.considered = p.considered + 1
@@ -576,18 +616,19 @@ function Lane.crossover(reason, onlyIds)
     local player = world.players[1]
     local playerCell = player and ScheduleUtils.cellIdentity(player.cell)
     if not onlyIds then
+        local t = FrameTiming.mark()
         discoverCold(snapshot)
+        t = FrameTiming.part("crossover.discover", t)
 
 
 
         local OccupancyTracker = require('scripts.ProceduralChatter.Schedule.OccupancyTracker')
-        local currentTargetByNpcId = {}
-        for id, row in pairs(Registry.rows()) do
-            local snap = snapshot.assignmentByRecordId[row.recordId]
-            currentTargetByNpcId[id] = (snap and snap.cellName) or false
-        end
-        local released = not restricted and OccupancyTracker.pruneAgainstSchedules(currentTargetByNpcId,
-            ScheduleUtils.sameCellIdentity) or 0
+        local released = not restricted and OccupancyTracker.pruneAgainstSchedules(function(id)
+            local row = Registry.get(id)
+            local snap = row and snapshot.assignmentByRecordId[row.recordId]
+            return row and (snap and snap.cellName or false)
+        end, ScheduleUtils.sameCellIdentity) or 0
+        FrameTiming.part("crossover.prune", t)
         if released > 0 then
             PCLog.debug('[BackgroundSchedule] occupancy prune released=%d (block-ended reservations)', released)
         end
@@ -609,27 +650,27 @@ function Lane.crossover(reason, onlyIds)
     local function select(id, row)
         local snap = row and snapshot.assignmentByRecordId[row.recordId]
         if not snap or JourneyStore.owns(id) then return end
-        local track = Track.describe(snap.details)
-        local signature = token(snap, track)
-
-
-        if settled[id] ~= signature then settled[id] = nil end
 
 
 
-        if onlyIds or settled[id] ~= signature or (row.pendingArrival
+        local wanted = onlyIds ~= nil or (row.pendingArrival
                 and (row.pendingArrival.applying
                     or ScheduleUtils.sameCellIdentity(row.pendingArrival.cellKey, playerCell)))
             or (reason == 'cell' and row.lastPlacement
-                and ScheduleUtils.sameCellIdentity(row.lastPlacement.cellKey, playerCell)) then
-            p.candidates[#p.candidates + 1] = { id = id, row = row, snap = snap, signature = signature, track = track }
+                and ScheduleUtils.sameCellIdentity(row.lastPlacement.cellKey, playerCell))
+
+        local standing = not wanted and knownToken(id, snap)
+        if wanted or not standing or settled[id] ~= standing then
+            p.candidates[#p.candidates + 1] = { id = id, row = row, snap = snap, wanted = wanted }
         end
     end
+    local t = FrameTiming.mark()
     if onlyIds then
         for id in pairs(onlyIds) do select(id, Registry.get(id)) end
     else
         for id, row in pairs(Registry.rows()) do select(id, row) end
     end
+    FrameTiming.part("crossover.select", t)
     if unbudgeted(reason) then advancePass(nil) end
 end
 
@@ -644,8 +685,8 @@ function Lane.requestSegmentPlacement(npc, details, target, observed)
         or details.allowInstant == false then return false end
     local snap = { cellName = cellKey, cellType = npc.cell.isExterior and 'exterior' or 'interior', details = details }
     requests[npc.id] = { id = npc.id, cellKey = cellKey, target = target,
-        details = details, snap = snap, signature = token(snap), track = Track.describe(details),
-        subcellMove = true, allowObserved = observed or nil }
+        details = details, snap = snap, signature = token(snap), track = Track.describe(details, npc),
+        requested = true, subcellMove = true, allowObserved = observed or nil }
     return true
 end
 
@@ -730,7 +771,8 @@ function Lane.takeUpLanded()
     DoorSpread.run(batch, takeUpArrival)
 end
 
-function Lane.drain(restricted)
+
+function Lane.drain(restricted, spent)
     restricted = restricted == true or Wait.isHolding()
     local eligible = restricted and outsideLoadedArea or nil
     if not Config.SCHEDULE_ENABLED or not Config.SCHEDULE_MOVEMENT_ENABLED then
@@ -791,13 +833,14 @@ function Lane.drain(restricted)
         queueDay, queueHour = day, math.floor(hour * 4)
     end
     local budget = tonumber(Config.BACKGROUND_FRAME_BUDGET_MS)
-    local deadline = not restricted and budget and budget > 0 and core.getRealTime() + budget / 1000 or nil
+    local deadline = not restricted and budget and budget > 0
+        and core.getRealTime() + math.max(0, budget - (spent or 0)) / 1000 or nil
     if pass then
         advancePass(deadline)
         if pass then return end
     end
     for id, move in pairs(requests) do
-        local current = Track.describe(move.details)
+        local current = Track.describe(move.details, Registry.resolve(id))
         if current and move.target and move.target.track
             and current.blockToken == move.target.track.blockToken
             and current.segmentIndex == move.target.track.segmentIndex
@@ -813,8 +856,10 @@ function Lane.drain(restricted)
     end
     local cap = Config.BACKGROUND_TELEPORT_MAX_PER_FRAME or 50
     local stop = math.min(#queue, cursor + cap - 1)
+
+    local first = cursor
     while cursor <= stop do
-        if deadline and core.getRealTime() >= deadline then break end
+        if deadline and cursor > first and core.getRealTime() >= deadline then break end
         local move = queue[cursor]
         cursor = cursor + 1
         local npc = Registry.resolve(move.id)
@@ -837,12 +882,7 @@ function Lane.drain(restricted)
                 and not move.subcellMove) then
                 local target = move.target or Placement.doorAtApply(npc, move.cellKey, doorClaims)
                 local noRoute = target == nil
-
-
-                local current = Schedules.buildReconcileSnapshot(day, hour)
-                    .assignmentByRecordId[string.lower(npc.recordId)]
-                local currentDetails = current and current.details
-                local currentCellKey = current and Placement.destination(npc, current)
+                local currentDetails, currentCellKey, currentTrack, owner = currentFor(move, npc, day, hour)
                 if not currentCellKey
                     or not ScheduleUtils.sameCellIdentity(currentCellKey, move.cellKey) then
                     noRoute = false
@@ -850,8 +890,7 @@ function Lane.drain(restricted)
                     Track.note('stale_apply_assignment')
                     target = nil
                 else
-                    local currentTrack = Track.describe(currentDetails)
-                    local queuedTrackValid = queuedTrackMatches(move.track, currentDetails, currentTrack)
+                    local queuedTrackValid = queuedTrackMatches(move.track, currentDetails, currentTrack, owner)
                     if not queuedTrackValid then
                         Track.cancelPendingPlacement(npc, target)
                         Track.note('stale_apply_signature')
@@ -863,7 +902,7 @@ function Lane.drain(restricted)
                             target = Track.resolveSegmentPlacement(npc, currentDetails, move.cellKey,
                                 not Policy.isObserved(npc), currentTrack)
                         end
-                        if target and target.track and not Track.isCurrentTrack(target, currentDetails) then
+                        if target and target.track and not Track.isCurrentTrack(target, currentDetails, owner) then
                             Track.cancelPendingPlacement(npc, target)
                             Track.note('stale_apply')
                             target = nil
@@ -1129,7 +1168,7 @@ function Lane.resetRuntimeState()
     DoorSpread.resetRuntimeState()
     queue, cursor, doorClaims, confirmations = {}, 1, {}, nil
     requests = {}
-    settled = {}
+    settled, tokens = {}, {}
     queueDay, queueHour = nil, nil
     liveFallback = {}
     needsLiveReconcile = false

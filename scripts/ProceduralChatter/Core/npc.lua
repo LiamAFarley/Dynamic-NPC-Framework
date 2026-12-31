@@ -56,6 +56,7 @@ local AudienceFocus       = require("scripts.ProceduralChatter.Local.AudienceFoc
 local FrameMemo           = require("scripts.ProceduralChatter.Shared.FrameMemo")
 local SeatExitRunner      = require("scripts.ProceduralChatter.Local.SeatExitRunner")
 local LeanPose            = require("scripts.ProceduralChatter.Local.LeanPose")
+local JourneyStore        = require("scripts.ProceduralChatter.Schedule.Journeys.JourneyStore")
 local Animate             = require("scripts.ProceduralChatter.HTN.Operators.Sequence.Actions.Animate")
 
 local function dbg(fmt, ...)
@@ -223,6 +224,7 @@ local scriptHandlers = {
         onUpdate = Timing.on and timedUpdate or onUpdate,
         onSave = function()
             return { strippedOutfit = PropManager.outfitSaveState(), outfitKeptRun = PropManager.outfitKeptRun(),
+                strippedHands = PropManager.handsSaveState(),
                 sleepBlind = SleepBlind.saveState(), presentedEquipment = EquipmentPresentation.saveState(),
                 bareHead = BareHead.saveState(), bedArmour = BedArmour.saveState() }
         end,
@@ -231,7 +233,8 @@ local scriptHandlers = {
 
 
             resetIntentAndRunCaches()
-            PropManager.loadOutfitState(savedData and savedData.strippedOutfit, savedData and savedData.outfitKeptRun)
+            PropManager.loadOutfitState(savedData and savedData.strippedOutfit, savedData and savedData.outfitKeptRun,
+                savedData and savedData.strippedHands)
             EquipmentPresentation.loadState(savedData and savedData.presentedEquipment)
             BareHead.loadState(savedData and savedData.bareHead)
             BedArmour.loadState(savedData and savedData.bedArmour)
@@ -271,6 +274,7 @@ local scriptHandlers = {
             BareHead.onActive()
         end,
         onInactive = function()
+            NPCHostility.onInactive()
             core.sendGlobalEvent('PC_ActorInactive', { npc = self.object, at = core.getSimulationTime() })
             EquipmentPresentation.closeActive()
             BareHead.onInactive()
@@ -353,6 +357,12 @@ local scriptHandlers = {
             PropManager.onEquipConfirm(data)
         end,
         PC_Dress                     = function(data) PropManager.dress(data.recordIds) end,
+        PC_MadePerson                = function(data)
+            require("scripts.ProceduralChatter.Local.MadePerson").onSetup(data)
+        end,
+        PC_DefendAgainst             = function(data)
+            require("scripts.ProceduralChatter.Local.MadePerson").onDefend(data)
+        end,
         PC_NightClothes              = BedArmour.nightClothesCame,
         PC_PutBack                   = PutBackLocal.onRequest,
         PropManager_UnequipConfirm   = function(data)
@@ -374,11 +384,7 @@ local scriptHandlers = {
 
             local owner = SequenceRunQuery.owningRunIdForNpc(self.id)
             if not data.visualsOnly and (not owner or tostring(owner) == tostring(data.runId)) then
-                for _, recordId in ipairs(data.equipmentRecordIds or {}) do
-                    PropManager.onUnequipConfirm({ propId = recordId })
-                end
-                PropManager.restoreHands()
-                PropManager.restoreOutfitAfterRun(data.runId)
+                PropManager.endRun(data.runId, data.equipmentRecordIds)
             end
 
             local keep = data.runId and Animate.beginOutros(data.runId) or {}
@@ -445,6 +451,9 @@ local scriptHandlers = {
             CompatibilityObserver.onDied()
             NPCCommon.releaseTimedHelloSuppression()
             NPCFurnitureBridges.onDied()
+            if JourneyStore.claim(self.id) or JourneyStore.placeOf(self.recordId) then
+                core.sendGlobalEvent('PC_JourneyDeath', { npcId = self.id })
+            end
         end,
 
 

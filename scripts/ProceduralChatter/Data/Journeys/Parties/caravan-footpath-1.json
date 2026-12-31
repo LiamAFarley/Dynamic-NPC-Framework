@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-footpath-1",
+ "made": "footpath",
+ "initialVariant": "suran",
+ "members": [
+  "caravan_footpath_1_merchant",
+  "caravan_footpath_1_guard_a",
+  "caravan_footpath_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_footpath_1_merchant",
+ "requires": [
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Thursday",
+   "hour": 13.0,
+   "fromVariant": "suran",
+   "variant": "pelagiad",
+   "route": "caravan-footpath-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Friday",
+   "hour": 13.5,
+   "fromVariant": "pelagiad",
+   "variant": "ebonheart",
+   "route": "caravan-footpath-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Monday",
+   "hour": 7.0,
+   "fromVariant": "ebonheart",
+   "variant": "vivec",
+   "route": "caravan-footpath-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 11.0,
+   "fromVariant": "vivec",
+   "variant": "suran",
+   "route": "caravan-footpath-1-4"
+  }
+ ],
+ "revision": "1a31055c0793"
+}

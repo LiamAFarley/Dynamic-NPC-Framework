@@ -1,0 +1,219 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-sky-crew-crown-1",
+ "made": "sky-crew-crown",
+ "initialVariant": "merduibh",
+ "members": [
+  "crew_sky_crew_crown_1_first",
+  "crew_sky_crew_crown_1_second"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "Sky_Main.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Wednesday",
+   "hour": 10.0,
+   "fromVariant": "merduibh",
+   "variant": "vars_tharnil",
+   "route": "crew-sky-crew-crown-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 15.75,
+   "fromVariant": "vars_tharnil",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Wednesday",
+   "hour": 23.0,
+   "fromVariant": "alrasaide",
+   "variant": "tuskengryd_barrow",
+   "route": "crew-sky-crew-crown-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Thursday",
+   "hour": 9.5,
+   "fromVariant": "tuskengryd_barrow",
+   "variant": "dragonstar_west",
+   "route": "crew-sky-crew-crown-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Thursday",
+   "hour": 14.75,
+   "fromVariant": "dragonstar_west",
+   "variant": "vars_tharnil",
+   "route": "crew-sky-crew-crown-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 20.25,
+   "fromVariant": "vars_tharnil",
+   "variant": "snapleg_passage",
+   "route": "crew-sky-crew-crown-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Friday",
+   "hour": 1.75,
+   "fromVariant": "snapleg_passage",
+   "variant": "tuskengryd_barrow",
+   "route": "crew-sky-crew-crown-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 9.75,
+   "fromVariant": "tuskengryd_barrow",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Friday",
+   "hour": 20.25,
+   "fromVariant": "alrasaide",
+   "variant": "merduibh",
+   "route": "crew-sky-crew-crown-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Friday",
+   "hour": 23.5,
+   "fromVariant": "merduibh",
+   "variant": "snapleg_passage",
+   "route": "crew-sky-crew-crown-1-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Saturday",
+   "hour": 6.0,
+   "fromVariant": "snapleg_passage",
+   "variant": "dragonstar_west",
+   "route": "crew-sky-crew-crown-1-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Saturday",
+   "hour": 8.75,
+   "fromVariant": "dragonstar_west",
+   "variant": "vars_tharnil",
+   "route": "crew-sky-crew-crown-1-5"
+  },
+  {
+   "id": "leg13",
+   "day": "Saturday",
+   "hour": 14.25,
+   "fromVariant": "vars_tharnil",
+   "variant": "tuskengryd_barrow",
+   "route": "crew-sky-crew-crown-1-12"
+  },
+  {
+   "id": "leg14",
+   "day": "Saturday",
+   "hour": 22.5,
+   "fromVariant": "tuskengryd_barrow",
+   "variant": "merduibh",
+   "route": "crew-sky-crew-crown-1-13"
+  },
+  {
+   "id": "leg15",
+   "day": "Sunday",
+   "hour": 5.0,
+   "fromVariant": "merduibh",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-14"
+  },
+  {
+   "id": "leg16",
+   "day": "Sunday",
+   "hour": 10.75,
+   "fromVariant": "alrasaide",
+   "variant": "vars_tharnil",
+   "route": "crew-sky-crew-crown-1-15"
+  },
+  {
+   "id": "leg17",
+   "day": "Sunday",
+   "hour": 18.0,
+   "fromVariant": "vars_tharnil",
+   "variant": "tuskengryd_barrow",
+   "route": "crew-sky-crew-crown-1-12"
+  },
+  {
+   "id": "leg18",
+   "day": "Monday",
+   "hour": 2.25,
+   "fromVariant": "tuskengryd_barrow",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-8"
+  },
+  {
+   "id": "leg19",
+   "day": "Monday",
+   "hour": 12.75,
+   "fromVariant": "alrasaide",
+   "variant": "dragonstar_west",
+   "route": "crew-sky-crew-crown-1-16"
+  },
+  {
+   "id": "leg20",
+   "day": "Monday",
+   "hour": 18.25,
+   "fromVariant": "dragonstar_west",
+   "variant": "vars_tharnil",
+   "route": "crew-sky-crew-crown-1-5"
+  },
+  {
+   "id": "leg21",
+   "day": "Monday",
+   "hour": 23.75,
+   "fromVariant": "vars_tharnil",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-2"
+  },
+  {
+   "id": "leg22",
+   "day": "Tuesday",
+   "hour": 7.0,
+   "fromVariant": "alrasaide",
+   "variant": "dragonstar_west",
+   "route": "crew-sky-crew-crown-1-16"
+  },
+  {
+   "id": "leg23",
+   "day": "Tuesday",
+   "hour": 12.5,
+   "fromVariant": "dragonstar_west",
+   "variant": "tuskengryd_barrow",
+   "route": "crew-sky-crew-crown-1-17"
+  },
+  {
+   "id": "leg24",
+   "day": "Tuesday",
+   "hour": 20.25,
+   "fromVariant": "tuskengryd_barrow",
+   "variant": "alrasaide",
+   "route": "crew-sky-crew-crown-1-8"
+  },
+  {
+   "id": "leg25",
+   "day": "Wednesday",
+   "hour": 6.75,
+   "fromVariant": "alrasaide",
+   "variant": "merduibh",
+   "route": "crew-sky-crew-crown-1-9"
+  }
+ ],
+ "revision": "4f23563b54a7"
+}

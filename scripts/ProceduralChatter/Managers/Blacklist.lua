@@ -447,6 +447,7 @@ function Blacklist.hasProfileOverride(actor, rec)
         local rows = view and view.data and view.data.npcs
         if rows then
             local row = rows[id]
+                or require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').placeRow(rows, id)
             if row == nil then return false end
             if require("scripts.ProceduralChatter.Profiles.ActorProfileShape")(row) then
                 return hasNpcSource(row)
@@ -485,6 +486,9 @@ function Blacklist._checkActorContext(actor, context, opts)
 
     if Blacklist.isHostileByDefault(actor, rec) then return true, "tier0:hostile_by_default" end
 
+    if require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').isSpawned(actor.id) then
+        return true, 'journey:spawned'
+    end
     if context ~= 'schedule'
         and require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').travelling(actor.id) then
         return true, 'journey:travelling'

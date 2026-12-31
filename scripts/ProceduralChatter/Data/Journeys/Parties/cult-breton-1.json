@@ -1,0 +1,100 @@
+{
+ "schemaVersion": 1,
+ "id": "cult-breton-1",
+ "made": "cult-breton",
+ "initialVariant": "fort_ancylis",
+ "members": [
+  "cult_breton_1_priest",
+  "cult_breton_1_lay_a"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "cult_breton_1_priest",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 17.5,
+   "fromVariant": "fort_ancylis",
+   "variant": "bal_foyen",
+   "route": "cult-breton-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 1.0,
+   "fromVariant": "bal_foyen",
+   "variant": "ebon_tower",
+   "route": "cult-breton-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 23.75,
+   "fromVariant": "ebon_tower",
+   "variant": "fort_ancylis",
+   "route": "cult-breton-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Monday",
+   "hour": 1.5,
+   "fromVariant": "fort_ancylis",
+   "variant": "old_ebonheart",
+   "route": "cult-breton-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 1.5,
+   "fromVariant": "old_ebonheart",
+   "variant": "bal_foyen",
+   "route": "cult-breton-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Tuesday",
+   "hour": 23.5,
+   "fromVariant": "bal_foyen",
+   "variant": "fort_ancylis",
+   "route": "cult-breton-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 7.0,
+   "fromVariant": "fort_ancylis",
+   "variant": "ebon_tower",
+   "route": "cult-breton-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Thursday",
+   "hour": 8.0,
+   "fromVariant": "ebon_tower",
+   "variant": "old_ebonheart",
+   "route": "cult-breton-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 13.25,
+   "fromVariant": "old_ebonheart",
+   "variant": "bal_foyen",
+   "route": "cult-breton-1-5"
+  },
+  {
+   "id": "leg10",
+   "day": "Friday",
+   "hour": 11.25,
+   "fromVariant": "bal_foyen",
+   "variant": "fort_ancylis",
+   "route": "cult-breton-1-6"
+  }
+ ],
+ "revision": "e9d351c05662"
+}

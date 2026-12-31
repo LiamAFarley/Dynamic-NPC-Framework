@@ -1,0 +1,108 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-legion-scouts-3",
+ "made": "legion-scouts",
+ "initialVariant": "ebon_tower",
+ "members": [
+  "patrol_legion_scouts_3_guard_a",
+  "patrol_legion_scouts_3_guard_b",
+  "patrol_legion_scouts_3_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 23.5,
+   "fromVariant": "ebon_tower",
+   "variant": "bal_foyen",
+   "route": "patrol-legion-scouts-3-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 18.5,
+   "fromVariant": "bal_foyen",
+   "variant": "fort_ancylis",
+   "route": "patrol-legion-scouts-3-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 22.25,
+   "fromVariant": "fort_ancylis",
+   "variant": "ebon_tower",
+   "route": "patrol-legion-scouts-3-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 20.5,
+   "fromVariant": "ebon_tower",
+   "variant": "bal_foyen",
+   "route": "patrol-legion-scouts-3-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 15.5,
+   "fromVariant": "bal_foyen",
+   "variant": "old_ebonheart",
+   "route": "patrol-legion-scouts-3-4"
+  },
+  {
+   "id": "leg6",
+   "day": "Tuesday",
+   "hour": 10.0,
+   "fromVariant": "old_ebonheart",
+   "variant": "ebon_tower",
+   "route": "patrol-legion-scouts-3-5"
+  },
+  {
+   "id": "leg7",
+   "day": "Tuesday",
+   "hour": 11.75,
+   "fromVariant": "ebon_tower",
+   "variant": "fort_ancylis",
+   "route": "patrol-legion-scouts-3-6"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 10.0,
+   "fromVariant": "fort_ancylis",
+   "variant": "old_ebonheart",
+   "route": "patrol-legion-scouts-3-7"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 7.5,
+   "fromVariant": "old_ebonheart",
+   "variant": "ebon_tower",
+   "route": "patrol-legion-scouts-3-5"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 9.25,
+   "fromVariant": "ebon_tower",
+   "variant": "bal_foyen",
+   "route": "patrol-legion-scouts-3-1"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 4.25,
+   "fromVariant": "bal_foyen",
+   "variant": "ebon_tower",
+   "route": "patrol-legion-scouts-3-8"
+  }
+ ],
+ "revision": "05389dd61d2c"
+}

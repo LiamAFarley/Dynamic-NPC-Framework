@@ -18,6 +18,7 @@ local PCIntentStore        = require('scripts.ProceduralChatter.State.HTN.PCInte
 local Utils                = require('scripts.ProceduralChatter.Shared.Utils')
 local PCLog                = require('scripts.ProceduralChatter.Shared.PCLog')
 local CellIdentity         = require('scripts.ProceduralChatter.Shared.CellIdentity')
+local MadeActors           = require('scripts.ProceduralChatter.Shared.MadeActors')
 
 local ScheduleUtils        = {}
 
@@ -272,6 +273,21 @@ function ScheduleUtils.isExteriorReturnCell(cellName, exteriorCellName)
 end
 
 
+function ScheduleUtils.findActorByFormId(id)
+    if id:match("^0x%x+$") then
+        local obj = world.getObjectByFormId("FormId:" .. id)
+        return obj and obj:isValid() and types.Actor.objectIsInstance(obj) and obj or nil
+    end
+    local made = MadeActors.find(id)
+    if made then return made end
+    for _, actor in ipairs(world.activeActors) do
+        if actor.id == id then return actor end
+    end
+    return nil
+end
+
+
+
 
 
 
@@ -283,6 +299,10 @@ end
 
 
 function ScheduleUtils.findNpcByFormId(npcId)
+    if type(npcId) == "string" and npcId:sub(1, 1) == "@" then
+        local made = MadeActors.find(npcId)
+        return made and types.NPC.objectIsInstance(made) and made or nil
+    end
     if type(npcId) ~= "string" or #npcId > 10 or not npcId:match("^0x%x+$") then
         return nil
     end

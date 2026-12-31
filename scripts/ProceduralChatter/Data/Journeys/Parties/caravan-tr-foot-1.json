@@ -1,0 +1,62 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-foot-1",
+ "made": "tr-foot",
+ "initialVariant": "almas_thirr",
+ "members": [
+  "caravan_tr_foot_1_merchant",
+  "caravan_tr_foot_1_guard_a",
+  "caravan_tr_foot_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_foot_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Thursday",
+   "hour": 5.0,
+   "fromVariant": "almas_thirr",
+   "variant": "omaynis",
+   "route": "caravan-tr-foot-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 9.5,
+   "fromVariant": "omaynis",
+   "variant": "arvud",
+   "route": "caravan-tr-foot-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 10.0,
+   "fromVariant": "arvud",
+   "variant": "hlan_oek",
+   "route": "caravan-tr-foot-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Monday",
+   "hour": 13.5,
+   "fromVariant": "hlan_oek",
+   "variant": "roa_dyr",
+   "route": "caravan-tr-foot-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 11.0,
+   "fromVariant": "roa_dyr",
+   "variant": "almas_thirr",
+   "route": "caravan-tr-foot-1-5"
+  }
+ ],
+ "revision": "c8d96188deed"
+}

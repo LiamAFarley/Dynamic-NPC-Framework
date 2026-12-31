@@ -678,6 +678,7 @@ local SHOP_ROLES = { trader = true, publican = true }
 
 
 
+
 local function browseAreaCenter(run, anchorActor)
     for _, roleName in ipairs({ "merchant", "publican", "trader", "shopkeeper" }) do
         local participant = run.participants and run.participants[roleName]
@@ -687,6 +688,7 @@ local function browseAreaCenter(run, anchorActor)
         end
     end
     if not anchorActor then return nil end
+    if anchorActor.cell.isExterior then return anchorActor.position end
     local best, bestDist = nil, math.huge
     for _, actor in ipairs(require("scripts.ProceduralChatter.Shared.ActorIndex").inCell(anchorActor.cell)) do
         if actor ~= anchorActor and types.NPC.objectIsInstance(actor) and sameCell(actor, anchorActor)

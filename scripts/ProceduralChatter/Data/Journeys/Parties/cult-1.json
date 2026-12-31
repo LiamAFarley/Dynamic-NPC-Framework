@@ -1,0 +1,98 @@
+{
+ "schemaVersion": 1,
+ "id": "cult-1",
+ "made": "cult",
+ "initialVariant": "ebonheart",
+ "members": [
+  "cult_1_priest",
+  "cult_1_lay_a",
+  "cult_1_lay_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "cult_1_priest",
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Wednesday",
+   "hour": 17.25,
+   "fromVariant": "ebonheart",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Thursday",
+   "hour": 9.0,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "cult-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Friday",
+   "hour": 2.25,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 19.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "cult-1-2"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 12.25,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-1-3"
+  },
+  {
+   "id": "leg6",
+   "day": "Sunday",
+   "hour": 5.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "cult-1-2"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 22.25,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-1-3"
+  },
+  {
+   "id": "leg8",
+   "day": "Monday",
+   "hour": 15.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "cult-1-2"
+  },
+  {
+   "id": "leg9",
+   "day": "Tuesday",
+   "hour": 8.25,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-1-3"
+  },
+  {
+   "id": "leg10",
+   "day": "Wednesday",
+   "hour": 1.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "ebonheart",
+   "route": "cult-1-4"
+  }
+ ],
+ "revision": "192d34ee7940"
+}

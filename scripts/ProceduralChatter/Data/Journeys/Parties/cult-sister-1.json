@@ -1,0 +1,122 @@
+{
+ "schemaVersion": 1,
+ "id": "cult-sister-1",
+ "made": "cult-sister",
+ "initialVariant": "buckmoth_legion_fort",
+ "members": [
+  "cult_sister_1_priest",
+  "cult_sister_1_lay_a",
+  "cult_sister_1_lay_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "cult_sister_1_priest",
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 13.75,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "cult-sister-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 3.5,
+   "fromVariant": "pelagiad",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-sister-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 17.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "cult-sister-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 11.75,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-sister-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 5.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "moonmoth_legion_fort",
+   "route": "cult-sister-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Monday",
+   "hour": 16.75,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "cult-sister-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Tuesday",
+   "hour": 0.75,
+   "fromVariant": "pelagiad",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-sister-1-2"
+  },
+  {
+   "id": "leg8",
+   "day": "Tuesday",
+   "hour": 14.5,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "cult-sister-1-1"
+  },
+  {
+   "id": "leg9",
+   "day": "Wednesday",
+   "hour": 3.25,
+   "fromVariant": "pelagiad",
+   "variant": "moonmoth_legion_fort",
+   "route": "cult-sister-1-7"
+  },
+  {
+   "id": "leg10",
+   "day": "Wednesday",
+   "hour": 11.25,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "ebonheart",
+   "route": "cult-sister-1-8"
+  },
+  {
+   "id": "leg11",
+   "day": "Wednesday",
+   "hour": 22.0,
+   "fromVariant": "ebonheart",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-sister-1-9"
+  },
+  {
+   "id": "leg12",
+   "day": "Thursday",
+   "hour": 15.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "moonmoth_legion_fort",
+   "route": "cult-sister-1-5"
+  },
+  {
+   "id": "leg13",
+   "day": "Friday",
+   "hour": 2.75,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "buckmoth_legion_fort",
+   "route": "cult-sister-1-10"
+  }
+ ],
+ "revision": "90ae3ecc08fb"
+}

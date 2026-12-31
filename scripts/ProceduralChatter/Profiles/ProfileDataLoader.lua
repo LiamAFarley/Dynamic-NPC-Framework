@@ -731,6 +731,9 @@ local function mergeNpc(key, profile, path, order, knownActivities, knownFurnitu
     if src.coldLoad ~= nil and type(src.coldLoad) ~= "boolean" then
         warn(path, "coldLoad must be true or false")
     end
+    if src.made ~= nil and type(src.made) ~= "boolean" then
+        warn(path, "made must be true or false")
+    end
     if src.worksOutdoors ~= nil and type(src.worksOutdoors) ~= "boolean" then
         warn(path, "worksOutdoors must be true or false")
     end
@@ -853,6 +856,7 @@ local function compileNpcMaps(recordId, profile)
         coldLoad = profile.coldLoad == true,
         wardrobe = profile.wardrobe,
         worksOutdoors = profile.worksOutdoors == true,
+        place = profile.made and profile._key or nil,
     }
 end
 
@@ -1337,11 +1341,12 @@ local profileValid = require("scripts.ProceduralChatter.Profiles.ActorProfileSha
 
 
 
-local function lazyMap(source, label, prepare)
+local function lazyMap(source, label, prepare, elsewhere)
     local missing = {}
     return setmetatable({}, { __index = function(t, key)
         if key == nil or missing[key] then return nil end
         local raw = source and source[key]
+        if raw == nil and elsewhere then raw = elsewhere(key) end
         if raw == nil then
             missing[key] = true
             return nil
@@ -1413,6 +1418,8 @@ function ProfileDataLoader.importActorView(bundle, cacheMeta, index)
             compileNpcEntriesWhen(profile)
             compileNpcMaps(recordId, profile)
             return true
+        end, function(recordId)
+            return require("scripts.ProceduralChatter.Schedule.Journeys.JourneyStore").placeRow(raw.npcs, recordId)
         end),
     }
     local rules = {}
@@ -1599,6 +1606,31 @@ function ProfileDataLoader.getCompiledWhen(entry)
     ProfileDataLoader.ensureLoaded()
     if type(entry) ~= "table" or not compiledWhen then return nil end
     return compiledWhen[entry]
+end
+
+
+local adopted = {}
+
+
+
+function ProfileDataLoader.adopt(recordId, place)
+    ProfileDataLoader.ensureLoaded()
+    adopted[recordId] = true
+    data.npcs[recordId] = data.npcs[place]
+    compiledNpcs[recordId] = compiledNpcs[place]
+    for _, gate in pairs(gates or {}) do gate.records[recordId] = gate.records[place] end
+end
+
+
+function ProfileDataLoader.disown()
+    local records = {}
+    for recordId in pairs(adopted) do
+        records[#records + 1] = recordId
+        data.npcs[recordId], compiledNpcs[recordId] = nil, nil
+        for _, gate in pairs(gates or {}) do gate.records[recordId] = nil end
+    end
+    adopted = {}
+    return records
 end
 
 

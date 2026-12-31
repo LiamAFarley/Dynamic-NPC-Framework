@@ -345,6 +345,34 @@ local function revisionOf(def)
     return string.format("%08x", h)
 end
 
+
+
+local function lentEquipment(def)
+    local seen, ids = {}, {}
+    local function add(recordId)
+        local key = string.lower(recordId)
+        if seen[key] then return end
+        seen[key] = true
+        ids[#ids + 1] = recordId
+    end
+    for _, recordId in ipairs(def.cleanupEquipment or {}) do add(recordId) end
+    local function scan(steps)
+        for _, step in ipairs(steps) do
+            local recordId = step.recordId
+            if recordId and recordId:sub(1, 1) ~= "@" then
+                if step.action == "prop.unequip" then
+                    seen[string.lower(recordId)] = true
+                elseif step.action == "prop.equip" then
+                    add(recordId)
+                end
+            end
+            if type(step.steps) == "table" then scan(step.steps) end
+        end
+    end
+    scan(def.steps)
+    return ids[1] and ids or nil
+end
+
 local function deepCopy(value)
     if type(value) ~= "table" then return value end
     local out = {}
@@ -2263,6 +2291,7 @@ function SequenceCompiler.compile(id, def)
         compiled.stepOrder[i] = sid
     end
     compiled.successors = adjacency
+    compiled.cleanupEquipment = lentEquipment(def)
     compiled.revision = revisionOf(def)
     return compiled, diag
 end

@@ -1,0 +1,282 @@
+{
+ "schemaVersion": 1,
+ "id": "haul-tr-haul-krage-2",
+ "made": "tr-haul-krage",
+ "initialVariant": "nadin_mine",
+ "members": [
+  "haul_tr_haul_krage_2_worker",
+  "haul_tr_haul_krage_2_guard"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "haul_tr_haul_krage_2_worker",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "animals": [
+  {
+   "record": "haul_tr_haul_krage_2_animal",
+   "spots": {
+    "ald_iuval": {
+     "cell": "Exterior: 3, -42",
+     "position": [
+      25534.1,
+      -337472.2,
+      816.0
+     ],
+     "yaw": -1.84
+    },
+    "hlerynhul": {
+     "cell": "Exterior: 1, -45",
+     "position": [
+      13124.4,
+      -361086.3,
+      1209.4
+     ],
+     "yaw": 0.003
+    },
+    "mavandes_caravanserai": {
+     "cell": "Exterior: 10, -45",
+     "position": [
+      84905.5,
+      -367616.4,
+      1344.5
+     ],
+     "yaw": -3.124
+    },
+    "nadin_mine": {
+     "cell": "Exterior: 2, -51",
+     "position": [
+      22944.4,
+      -413441.1,
+      5310.0
+     ],
+     "yaw": 0.81
+    },
+    "narsis": {
+     "cell": "Exterior: 6, -51",
+     "position": [
+      53291.8,
+      -417435.1,
+      930.7
+     ],
+     "yaw": -2.342
+    },
+    "sadrathim": {
+     "cell": "Exterior: 7, -46",
+     "position": [
+      64608.8,
+      -376417.8,
+      1115.9
+     ],
+     "yaw": -2.356
+    },
+    "shipal_sharai": {
+     "cell": "Exterior: 1, -49",
+     "position": [
+      15172.0,
+      -400045.9,
+      1536.0
+     ],
+     "yaw": 0.0
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 20.25,
+   "fromVariant": "nadin_mine",
+   "variant": "narsis",
+   "route": "haul-tr-haul-krage-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 1.75,
+   "fromVariant": "narsis",
+   "variant": "hlerynhul",
+   "route": "haul-tr-haul-krage-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 9.5,
+   "fromVariant": "hlerynhul",
+   "variant": "ald_iuval",
+   "route": "haul-tr-haul-krage-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Saturday",
+   "hour": 12.75,
+   "fromVariant": "ald_iuval",
+   "variant": "nadin_mine",
+   "route": "haul-tr-haul-krage-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 22.0,
+   "fromVariant": "nadin_mine",
+   "variant": "sadrathim",
+   "route": "haul-tr-haul-krage-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Sunday",
+   "hour": 6.5,
+   "fromVariant": "sadrathim",
+   "variant": "narsis",
+   "route": "haul-tr-haul-krage-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 12.25,
+   "fromVariant": "narsis",
+   "variant": "ald_iuval",
+   "route": "haul-tr-haul-krage-2-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Sunday",
+   "hour": 21.75,
+   "fromVariant": "ald_iuval",
+   "variant": "hlerynhul",
+   "route": "haul-tr-haul-krage-2-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Monday",
+   "hour": 1.0,
+   "fromVariant": "hlerynhul",
+   "variant": "mavandes_caravanserai",
+   "route": "haul-tr-haul-krage-2-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Monday",
+   "hour": 10.75,
+   "fromVariant": "mavandes_caravanserai",
+   "variant": "shipal_sharai",
+   "route": "haul-tr-haul-krage-2-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Monday",
+   "hour": 18.0,
+   "fromVariant": "shipal_sharai",
+   "variant": "nadin_mine",
+   "route": "haul-tr-haul-krage-2-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Monday",
+   "hour": 22.0,
+   "fromVariant": "nadin_mine",
+   "variant": "narsis",
+   "route": "haul-tr-haul-krage-2-1"
+  },
+  {
+   "id": "leg13",
+   "day": "Tuesday",
+   "hour": 3.5,
+   "fromVariant": "narsis",
+   "variant": "mavandes_caravanserai",
+   "route": "haul-tr-haul-krage-2-12"
+  },
+  {
+   "id": "leg14",
+   "day": "Tuesday",
+   "hour": 10.5,
+   "fromVariant": "mavandes_caravanserai",
+   "variant": "shipal_sharai",
+   "route": "haul-tr-haul-krage-2-10"
+  },
+  {
+   "id": "leg15",
+   "day": "Tuesday",
+   "hour": 17.75,
+   "fromVariant": "shipal_sharai",
+   "variant": "nadin_mine",
+   "route": "haul-tr-haul-krage-2-11"
+  },
+  {
+   "id": "leg16",
+   "day": "Tuesday",
+   "hour": 21.75,
+   "fromVariant": "nadin_mine",
+   "variant": "hlerynhul",
+   "route": "haul-tr-haul-krage-2-13"
+  },
+  {
+   "id": "leg17",
+   "day": "Wednesday",
+   "hour": 5.25,
+   "fromVariant": "hlerynhul",
+   "variant": "sadrathim",
+   "route": "haul-tr-haul-krage-2-14"
+  },
+  {
+   "id": "leg18",
+   "day": "Wednesday",
+   "hour": 13.75,
+   "fromVariant": "sadrathim",
+   "variant": "ald_iuval",
+   "route": "haul-tr-haul-krage-2-15"
+  },
+  {
+   "id": "leg19",
+   "day": "Thursday",
+   "hour": 0.0,
+   "fromVariant": "ald_iuval",
+   "variant": "nadin_mine",
+   "route": "haul-tr-haul-krage-2-4"
+  },
+  {
+   "id": "leg20",
+   "day": "Thursday",
+   "hour": 9.25,
+   "fromVariant": "nadin_mine",
+   "variant": "narsis",
+   "route": "haul-tr-haul-krage-2-1"
+  },
+  {
+   "id": "leg21",
+   "day": "Thursday",
+   "hour": 14.75,
+   "fromVariant": "narsis",
+   "variant": "hlerynhul",
+   "route": "haul-tr-haul-krage-2-2"
+  },
+  {
+   "id": "leg22",
+   "day": "Thursday",
+   "hour": 22.5,
+   "fromVariant": "hlerynhul",
+   "variant": "ald_iuval",
+   "route": "haul-tr-haul-krage-2-3"
+  },
+  {
+   "id": "leg23",
+   "day": "Friday",
+   "hour": 1.75,
+   "fromVariant": "ald_iuval",
+   "variant": "sadrathim",
+   "route": "haul-tr-haul-krage-2-16"
+  },
+  {
+   "id": "leg24",
+   "day": "Friday",
+   "hour": 12.0,
+   "fromVariant": "sadrathim",
+   "variant": "nadin_mine",
+   "route": "haul-tr-haul-krage-2-17"
+  }
+ ],
+ "revision": "b76ea7c296b6"
+}

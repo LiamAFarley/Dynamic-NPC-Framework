@@ -91,9 +91,18 @@ local snapshotCache = nil
 
 
 
-
-local lastSnapshot = nil
+local lastSnapshot, lastWeekQuarter, lastGeneration = nil, nil, nil
 local dirtySnapshotRecords = {}
+
+
+local changesAt, changingIn = {}, {}
+
+
+local ahead, aheadOf, aheadQueue = {}, nil, {}
+
+local askedHourly = {}
+
+local builtVariants = {}
 
 
 local effectiveTimeKey = nil
@@ -102,7 +111,6 @@ local effectiveTimeKey = nil
 local effectiveSources = {}
 local getCurrentAssignmentFromEntry
 local injectProfileOnlySchedules
-local storeEffectiveEntry
 local compileScheduleEntry
 local buildDefaultStretches
 local assignmentFromCompiled
@@ -412,7 +420,8 @@ local function profileHoursSchedule(npcProfile)
     return { default = { cell = defaultCell }, schedule = week }
 end
 
-injectProfileOnlySchedules = function()
+
+injectProfileOnlySchedules = function(recordIds)
     if not scheduleData then return end
     local loader = ProfileDataLoader
     if not loader then return end
@@ -421,8 +430,15 @@ injectProfileOnlySchedules = function()
     FrameTiming.part("schedule.profiles", t)
     local npcs = loader.getNpcs()
     if type(npcs) ~= "table" then return end
-    for recordId, npcProfile in pairs(npcs) do
-        local authored = npcProfile and not scheduleData[recordId] and not Blacklist.isDeclaredCompanion(recordId)
+    local wanted = npcs
+    if recordIds then
+        wanted = {}
+        for _, recordId in ipairs(recordIds) do wanted[recordId] = npcs[recordId] end
+    end
+    for recordId, npcProfile in pairs(wanted) do
+
+        local vacant = npcProfile and npcProfile.made and recordId == npcProfile._key
+        local authored = npcProfile and not vacant and not scheduleData[recordId] and not Blacklist.isDeclaredCompanion(recordId)
             and (npcProfile.schedule or profileHoursSchedule(npcProfile))
         if authored then
             local base = deriveBaseExteriorFromProfile(npcProfile, recordId)
@@ -504,11 +520,41 @@ end
 
 local function scheduleSourceVaries(npcProfile)
     if type(npcProfile) ~= "table" then return false end
-    if npcProfile.scheduleVariants ~= nil or setsScheduleSource(npcProfile.entries) then return true end
+    if setsScheduleSource(npcProfile.entries) then return true end
     for _, gate in ipairs(npcProfile.questConditions or {}) do
         if type(gate) == "table" and setsScheduleSource(gate.entries) then return true end
     end
     return false
+end
+
+
+local function build(entry, override, homeCell, revisions)
+    local stage = FrameTiming.mark()
+    local effective = applyProfileOverrideToEntry(entry, override, homeCell)
+    stage = FrameTiming.part("effective.override", stage)
+    local compiled = compileScheduleEntry(effective, revisions)
+    FrameTiming.part("effective.compile", stage)
+    return { entry = entry, homeCell = homeCell, effective = effective, compiled = compiled }
+end
+
+
+
+local function variantEntry(key, npcProfile, entry, override, homeCell, revisions)
+    local own = builtVariants[key]
+    if not own then
+        own = {}
+        builtVariants[key] = own
+        for _, block in pairs(npcProfile.scheduleVariants) do
+            local home = block.homeCell or homeCell
+            if block.schedule then own[block.schedule] = build(entry, block.schedule, home, revisions) end
+        end
+    end
+    local built = own[override]
+    if not (built and built.entry == entry and built.homeCell == homeCell) then
+        built = build(entry, override, homeCell, revisions)
+        own[override] = built
+    end
+    return built
 end
 
 
@@ -528,18 +574,21 @@ local function effectiveFor(key, entry, revisions)
     end
     local stage = FrameTiming.mark()
     local override, homeCell = resolveScheduleSource(key)
-    stage = FrameTiming.part("effective.resolve", stage)
+    FrameTiming.part("effective.resolve", stage)
     if built and source.entry == entry and source.generation == generation
         and source.override == override and source.homeCell == homeCell then
         source.timeKey = effectiveTimeKey
         return cached
     end
-    local effective = applyProfileOverrideToEntry(entry, override, homeCell)
-    stage = FrameTiming.part("effective.override", stage)
+    local npcProfile = ProfileDataLoader.getNpcs()[key]
+    local places = override and npcProfile and npcProfile.scheduleVariants
+    local made = places and variantEntry(key, npcProfile, entry, override, homeCell, revisions)
+        or build(entry, override, homeCell, revisions)
+    local effective, varies = made.effective, scheduleSourceVaries(npcProfile)
     effectiveSources[key] = { entry = entry, override = override, homeCell = homeCell, timeKey = effectiveTimeKey,
-        generation = generation, varies = scheduleSourceVaries(ProfileDataLoader.getNpcs()[key]) }
-    storeEffectiveEntry(key, effective, revisions)
-    FrameTiming.part("effective.compile", stage)
+        generation = generation, varies = varies }
+    askedHourly[key] = varies or nil
+    effectiveSchedules[key], compiledSchedules[key] = effective, made.compiled or ABSENT
     return effective
 end
 
@@ -569,7 +618,7 @@ local function getEntry(recordId)
         entry = getGeneratedScheduleManager().getSchedule(key)
     end
     if not entry then
-        storeEffectiveEntry(key, ABSENT)
+        effectiveSchedules[key], compiledSchedules[key] = ABSENT, ABSENT
         effectiveSources[key] = { timeKey = effectiveTimeKey }
         return nil, nil
     end
@@ -1085,15 +1134,6 @@ compileScheduleEntry = function(entry, revisions)
     return { days = days }
 end
 
-storeEffectiveEntry = function(key, effective, revisions)
-    effectiveSchedules[key] = effective
-    if effective == ABSENT or effective == nil then
-        compiledSchedules[key] = ABSENT
-    else
-        compiledSchedules[key] = compileScheduleEntry(effective, revisions)
-    end
-end
-
 local function ensureCompiled(recordId, entry)
     local key = string.lower(tostring(recordId or ""))
     local compiled = compiledSchedules[key]
@@ -1493,7 +1533,7 @@ function JSONScheduleManager.getBaseExterior(recordId)
     return entry and entry.BaseExterior or nil
 end
 
-local function resolveExteriorTargetKey(recordId, entry, cellName, cellType)
+local function resolveExteriorTargetKey(recordId, entry, cellName, cellType, dayIndex, hour)
     local baseExteriorKey = normalizeExteriorKey(entry and entry.BaseExterior)
     if cellType == "interior" then
         return nil, baseExteriorKey
@@ -1504,7 +1544,8 @@ local function resolveExteriorTargetKey(recordId, entry, cellName, cellType)
     if cellType == "exterior" and cellName then
         local anchorId = parseExteriorAnchorId(cellName)
         if anchorId then
-            local anchor = ProfileResolver.getExteriorAnchor({ actorRecordId = recordId or "" }, anchorId)
+            local anchor = ProfileResolver.getExteriorAnchor(
+                { actorRecordId = recordId or "", dayIndex = dayIndex, hour = hour }, anchorId)
             if anchor and anchor.cell then
                 local resolved = normalizeExteriorKey(anchor.cell)
                 if resolved then
@@ -1553,13 +1594,38 @@ local function assignmentShape(compiled, dayIndex, quarter)
     return slot, stretch, (quarter / 4 == startHour) and not continuation
 end
 
+local function changes(key, weekQuarter)
+    local was = changesAt[key]
+    if was == weekQuarter then return end
+    if was then changingIn[was][key] = nil end
+    changesAt[key] = weekQuarter
+    if not weekQuarter then return end
+    changingIn[weekQuarter] = changingIn[weekQuarter] or {}
+    changingIn[weekQuarter][key] = true
+end
 
-local function assignmentFor(key, entry, authored, previous, dayIndex, gameHour, revisions)
-    local stage = FrameTiming.mark()
-    local effective = effectiveFor(key, entry, revisions)
-    stage = FrameTiming.part("snapshot.effective", stage)
+
+local function nextChange(compiled, dayIndex, quarter, slot, stretch, isStart)
+    if not (compiled and compiled.days) then return nil end
+    local now = dayIndex % 7 * 96 + quarter
+    if isStart then return (now + 1) % WEEK_QUARTERS end
+    local startHour = stretch and stretch.startHour or slot and slot.startHour
+    for ahead = 1, WEEK_QUARTERS - 1 do
+        local at = (now + ahead) % WEEK_QUARTERS
+        local day, q = math.floor(at / 96), at % 96
+        if compiled.days[day].quarterHours[q] ~= slot then return at end
+        if slot and (q == 0 or q / 4 == startHour) then
+            local _, otherStretch, starts = assignmentShape(compiled, day, q)
+            if otherStretch ~= stretch or starts then return at end
+        end
+    end
+    return nil
+end
+
+
+
+local function workOut(key, entry, effective, authored, previous, dayIndex, gameHour)
     local compiled = effective and effective.Schedule and ensureCompiled(key, effective) or nil
-    stage = FrameTiming.part("snapshot.compile", stage)
     local quarter = math.floor((tonumber(gameHour) or 0) * 4) % 96
     local slot, stretch, isStart = assignmentShape(compiled, dayIndex or 0, quarter)
     local profileOnly = entry.ProfileOnly == true
@@ -1571,7 +1637,7 @@ local function assignmentFor(key, entry, authored, previous, dayIndex, gameHour,
         local cellName, cellType, details = getCurrentAssignmentFromEntry(
             effective, key, dayIndex, gameHour)
         local exteriorTargetKey, baseExteriorKey = resolveExteriorTargetKey(
-            key, effective, cellName, cellType)
+            key, effective, cellName, cellType, dayIndex, gameHour)
         assignment = {
             profileOnly = profileOnly,
 
@@ -1592,6 +1658,21 @@ local function assignmentFor(key, entry, authored, previous, dayIndex, gameHour,
             baseBucket = lowerBucketKey(baseExteriorKey),
         }
     end
+    return assignment, nextChange(compiled, dayIndex or 0, quarter, slot, stretch, isStart)
+end
+
+local function assignmentFor(key, entry, authored, previous, dayIndex, gameHour, revisions)
+    local stage = FrameTiming.mark()
+    local effective = effectiveFor(key, entry, revisions)
+    stage = FrameTiming.part("snapshot.effective", stage)
+    local ready, assignment, following = ahead[key], nil, nil
+    if ready and ready.effective == effective and ready.authored == authored
+        and aheadOf == dayIndex % 7 * 96 + math.floor(gameHour * 4) % 96 then
+        assignment, following = ready.assignment, ready.next
+    else
+        assignment, following = workOut(key, entry, effective, authored, previous, dayIndex, gameHour)
+    end
+    changes(key, following)
     FrameTiming.part("snapshot.assignment", stage)
     return assignment
 end
@@ -1603,7 +1684,6 @@ local function shallowCopy(source)
 end
 
 local function moveBucket(map, from, to, recordId)
-    if from == to then return end
     if from then
         local kept = {}
         for _, id in ipairs(map[from]) do if id ~= recordId then kept[#kept + 1] = id end end
@@ -1617,24 +1697,53 @@ local function moveBucket(map, from, to, recordId)
     end
 end
 
+local BUCKETS = { recordIdsByInteriorCell = "interiorBucket", recordIdsByExteriorTargetCell = "exteriorBucket",
+    recordIdsByBaseExteriorCell = "baseBucket" }
 
-local function patchedSnapshot(old, dayIndex, gameHour)
-    local dirty, revisions = dirtySnapshotRecords, {}
+
+
+local function patchedSnapshot(old, due, dayIndex, gameHour)
+    local marked, revisions = dirtySnapshotRecords, {}
     dirtySnapshotRecords = {}
-    local snapshot = {}
-    for name, map in pairs(old) do snapshot[name] = shallowCopy(map) end
-    for key in pairs(dirty) do
-        local was = old.assignmentByRecordId[key]
+    local snapshot = nil
+    local function changed(name)
+        snapshot = snapshot or shallowCopy(old)
+        if snapshot[name] == old[name] then snapshot[name] = shallowCopy(old[name]) end
+        return snapshot[name]
+    end
+    local function look(key, was, kept)
         local entry = scheduleData[key]
         local authored = entry ~= nil
         entry = entry or getGeneratedScheduleManager().getSchedule(key)
-        local now = entry and assignmentFor(key, entry, authored, nil, dayIndex, gameHour, revisions) or nil
-        snapshot.assignmentByRecordId[key] = now
-        moveBucket(snapshot.recordIdsByInteriorCell, was and was.interiorBucket, now and now.interiorBucket, key)
-        moveBucket(snapshot.recordIdsByExteriorTargetCell, was and was.exteriorBucket, now and now.exteriorBucket, key)
-        moveBucket(snapshot.recordIdsByBaseExteriorCell, was and was.baseBucket, now and now.baseBucket, key)
+        local now = entry and assignmentFor(key, entry, authored, kept, dayIndex, gameHour, revisions) or nil
+        if not now then
+            changes(key, nil)
+            askedHourly[key] = nil
+        end
+        if now == was then return end
+        changed("assignmentByRecordId")[key] = now
+        for name, bucket in pairs(BUCKETS) do
+            local from, to = was and was[bucket], now and now[bucket]
+            if from ~= to then moveBucket(changed(name), from, to, key) end
+        end
     end
-    return snapshot
+    for key in pairs(marked) do look(key, old.assignmentByRecordId[key], nil) end
+    for key in pairs(due) do
+        local was = old.assignmentByRecordId[key]
+        if not marked[key] then look(key, was, was) end
+    end
+    return snapshot or old
+end
+
+
+local function dueSince(from, weekQuarter)
+    local steps = (weekQuarter - from) % WEEK_QUARTERS
+    if steps > 96 then return nil end
+    local due = shallowCopy(askedHourly)
+    for step = 1, steps do
+        for key in pairs(changingIn[(from + step) % WEEK_QUARTERS] or {}) do due[key] = true end
+    end
+    return due
 end
 
 
@@ -1652,12 +1761,23 @@ function JSONScheduleManager.buildReconcileSnapshot(dayIndex, gameHour)
     local started = FrameTiming.mark()
     if snapshotCache and snapshotCache.dayIndex == dayIndex and snapshotCache.hourInt == hourInt then
         if next(dirtySnapshotRecords) ~= nil then
-            snapshotCache.snapshot = patchedSnapshot(snapshotCache.snapshot, dayIndex, gameHour)
+            snapshotCache.snapshot = patchedSnapshot(snapshotCache.snapshot, {}, dayIndex, gameHour)
             lastSnapshot = snapshotCache.snapshot
             FrameTiming.part("snapshot.patch", started)
         end
         return snapshotCache.snapshot
     end
+    local weekQuarter = (dayIndex or 0) % 7 * 96 + hourInt * 4
+    local generation = ProfileDataLoader.getGeneration()
+    local due = lastSnapshot and lastGeneration == generation and dueSince(lastWeekQuarter, weekQuarter)
+    lastWeekQuarter, lastGeneration = weekQuarter, generation
+    if due then
+        lastSnapshot = patchedSnapshot(lastSnapshot, due, dayIndex, gameHour)
+        snapshotCache = { dayIndex = dayIndex, hourInt = hourInt, snapshot = lastSnapshot }
+        FrameTiming.part("schedule.snapshot", started)
+        return lastSnapshot
+    end
+    changesAt, changingIn = {}, {}
     local assignmentByRecordId = {}
     local recordIdsByInteriorCell = {}
     local recordIdsByExteriorTargetCell = {}
@@ -1699,6 +1819,27 @@ end
 
 
 
+function JSONScheduleManager.prepareTurn(count)
+    if not (lastSnapshot and snapshotCache) then return end
+    local coming = (lastWeekQuarter + 1) % WEEK_QUARTERS
+    if aheadOf ~= coming then
+        ahead, aheadOf, aheadQueue = {}, coming, {}
+        for key in pairs(changingIn[coming] or {}) do aheadQueue[#aheadQueue + 1] = key end
+    end
+    for _ = 1, math.min(count, #aheadQueue) do
+        local key = table.remove(aheadQueue)
+        local effective, authored = effectiveSchedules[key], scheduleData[key] ~= nil
+        local entry = scheduleData[key] or getGeneratedScheduleManager().getSchedule(key)
+        if entry and effective and effective ~= ABSENT then
+            local assignment, following = workOut(key, entry, effective, authored, lastSnapshot.assignmentByRecordId[key],
+                math.floor(coming / 96), coming % 96 / 4)
+            ahead[key] = { effective = effective, authored = authored, assignment = assignment, next = following }
+        end
+    end
+end
+
+
+
 function JSONScheduleManager.revalidateEffectiveSchedules()
     validationEpoch = validationEpoch + 1
     snapshotCache = nil
@@ -1712,19 +1853,40 @@ function JSONScheduleManager.invalidateEffectiveSchedules(recordId)
         effectiveSchedules[key] = nil
         compiledSchedules[key] = nil
         effectiveSources[key] = nil
+        ahead[key] = nil
         dirtySnapshotRecords[key] = true
     else
         effectiveSchedules = {}
         compiledSchedules = {}
         effectiveSources = {}
+        builtVariants, askedHourly = {}, {}
+        ahead, aheadOf = {}, nil
         snapshotCache = nil
         lastSnapshot = nil
+    end
+end
+
+
+function JSONScheduleManager.adoptProfiles(recordIds)
+    ensureLoaded()
+    injectProfileOnlySchedules(recordIds)
+    for _, recordId in ipairs(recordIds) do JSONScheduleManager.invalidateEffectiveSchedules(recordId) end
+end
+
+
+function JSONScheduleManager.forgetProfiles(recordIds)
+    ensureLoaded()
+    for _, recordId in ipairs(recordIds) do
+        scheduleData[recordId] = nil
+        JSONScheduleManager.invalidateEffectiveSchedules(recordId)
     end
 end
 
 function JSONScheduleManager.invalidate()
     scheduleData = nil
     loaded = false
+    builtVariants, askedHourly = {}, {}
+    ahead, aheadOf = {}, nil
     effectiveSchedules = {}
     compiledSchedules = {}
     effectiveSources = {}

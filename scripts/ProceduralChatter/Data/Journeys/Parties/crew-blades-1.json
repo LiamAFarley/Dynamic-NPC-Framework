@@ -1,0 +1,144 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-blades-1",
+ "made": "crew-blades",
+ "initialVariant": "ald_ruhn",
+ "members": [
+  "crew_blades_1_first",
+  "crew_blades_1_second"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 3.25,
+   "fromVariant": "ald_ruhn",
+   "variant": "milk",
+   "route": "crew-blades-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Friday",
+   "hour": 10.75,
+   "fromVariant": "milk",
+   "variant": "bthungthumz",
+   "route": "crew-blades-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 0.5,
+   "fromVariant": "bthungthumz",
+   "variant": "druscashti",
+   "route": "crew-blades-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Saturday",
+   "hour": 6.25,
+   "fromVariant": "druscashti",
+   "variant": "yesamsi",
+   "route": "crew-blades-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 18.5,
+   "fromVariant": "yesamsi",
+   "variant": "ashanammu",
+   "route": "crew-blades-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Sunday",
+   "hour": 7.75,
+   "fromVariant": "ashanammu",
+   "variant": "adanumuran",
+   "route": "crew-blades-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 18.5,
+   "fromVariant": "adanumuran",
+   "variant": "mannammu",
+   "route": "crew-blades-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Monday",
+   "hour": 2.25,
+   "fromVariant": "mannammu",
+   "variant": "punammu",
+   "route": "crew-blades-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Monday",
+   "hour": 15.75,
+   "fromVariant": "punammu",
+   "variant": "addamasartus",
+   "route": "crew-blades-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Tuesday",
+   "hour": 5.25,
+   "fromVariant": "addamasartus",
+   "variant": "suran",
+   "route": "crew-blades-1-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Tuesday",
+   "hour": 14.75,
+   "fromVariant": "suran",
+   "variant": "mannammu",
+   "route": "crew-blades-1-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Wednesday",
+   "hour": 3.25,
+   "fromVariant": "mannammu",
+   "variant": "beshara",
+   "route": "crew-blades-1-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Wednesday",
+   "hour": 12.25,
+   "fromVariant": "beshara",
+   "variant": "vassir_didanat_cave",
+   "route": "crew-blades-1-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Thursday",
+   "hour": 1.25,
+   "fromVariant": "vassir_didanat_cave",
+   "variant": "hassour",
+   "route": "crew-blades-1-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Thursday",
+   "hour": 6.5,
+   "fromVariant": "hassour",
+   "variant": "odaishah",
+   "route": "crew-blades-1-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Thursday",
+   "hour": 19.75,
+   "fromVariant": "odaishah",
+   "variant": "ald_ruhn",
+   "route": "crew-blades-1-16"
+  }
+ ],
+ "revision": "afea3271c18d"
+}

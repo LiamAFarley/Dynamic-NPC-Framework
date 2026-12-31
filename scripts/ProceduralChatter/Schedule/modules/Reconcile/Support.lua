@@ -361,14 +361,13 @@ end
 
 
 local function pruneReservations(ctx, snapshot, actors)
-    local currentTargetByNpcId = {}
-    local function add(npcId, recordId)
-        local snap = snapshot.assignmentByRecordId[recordId]
-        currentTargetByNpcId[npcId] = (snap and snap.cellName) or false
-    end
-    for npcId, recordId in pairs(ctx.knownNpcRecordIds) do add(npcId, recordId) end
-    for _, npc in ipairs(actors) do add(npc.id, getRecordId(npc)) end
-    OccupancyTracker.pruneAgainstSchedules(currentTargetByNpcId, ScheduleUtils.sameCellIdentity)
+    local present = {}
+    for _, npc in ipairs(actors) do present[npc.id] = getRecordId(npc) end
+    OccupancyTracker.pruneAgainstSchedules(function(npcId)
+        local recordId = present[npcId] or ctx.knownNpcRecordIds[npcId]
+        local snap = recordId and snapshot.assignmentByRecordId[recordId]
+        return recordId and (snap and snap.cellName or false)
+    end, ScheduleUtils.sameCellIdentity)
 end
 
 

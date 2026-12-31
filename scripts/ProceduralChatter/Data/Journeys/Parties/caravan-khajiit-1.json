@@ -1,0 +1,95 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-khajiit-1",
+ "made": "khajiit",
+ "initialVariant": "maar_gan",
+ "members": [
+  "caravan_khajiit_1_merchant",
+  "caravan_khajiit_1_guard_a",
+  "caravan_khajiit_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_khajiit_1_merchant",
+ "requires": [
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_khajiit_1_animal",
+   "spots": {
+    "ald_ruhn": {
+     "cell": "Exterior: -3, 6",
+     "position": [
+      -17424.0,
+      52280.0,
+      1815.0
+     ],
+     "yaw": 1.567
+    },
+    "balmora": {
+     "cell": "Exterior: -3, -2",
+     "position": [
+      -19494.6,
+      -11098.1,
+      160.0
+     ],
+     "yaw": 0.779
+    },
+    "ghostgate": {
+     "cell": "Exterior: 2, 4",
+     "position": [
+      20858.5,
+      37221.3,
+      1009.3
+     ],
+     "yaw": 0.509
+    },
+    "maar_gan": {
+     "cell": "Exterior: -4, 12",
+     "position": [
+      -25012.4,
+      101728.0,
+      1464.7
+     ],
+     "yaw": -1.606
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Saturday",
+   "hour": 8.5,
+   "fromVariant": "maar_gan",
+   "variant": "ghostgate",
+   "route": "caravan-khajiit-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Sunday",
+   "hour": 12.0,
+   "fromVariant": "ghostgate",
+   "variant": "ald_ruhn",
+   "route": "caravan-khajiit-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 12.0,
+   "fromVariant": "ald_ruhn",
+   "variant": "balmora",
+   "route": "caravan-khajiit-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 10.0,
+   "fromVariant": "balmora",
+   "variant": "maar_gan",
+   "route": "caravan-khajiit-1-4"
+  }
+ ],
+ "revision": "4b635fb96c1c"
+}

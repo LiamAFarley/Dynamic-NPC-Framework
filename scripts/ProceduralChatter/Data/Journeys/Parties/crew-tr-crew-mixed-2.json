@@ -1,0 +1,164 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-tr-crew-mixed-2",
+ "made": "tr-crew-mixed",
+ "initialVariant": "darvonis",
+ "members": [
+  "crew_tr_crew_mixed_2_first",
+  "crew_tr_crew_mixed_2_second",
+  "crew_tr_crew_mixed_2_third"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Monday",
+   "hour": 5.75,
+   "fromVariant": "darvonis",
+   "variant": "ossu",
+   "route": "crew-tr-crew-mixed-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Monday",
+   "hour": 19.0,
+   "fromVariant": "ossu",
+   "variant": "mulnabi_tunnel",
+   "route": "crew-tr-crew-mixed-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 0.75,
+   "fromVariant": "mulnabi_tunnel",
+   "variant": "azurranu",
+   "route": "crew-tr-crew-mixed-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 9.5,
+   "fromVariant": "azurranu",
+   "variant": "sailen",
+   "route": "crew-tr-crew-mixed-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 20.75,
+   "fromVariant": "sailen",
+   "variant": "ilnibu",
+   "route": "crew-tr-crew-mixed-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 10.25,
+   "fromVariant": "ilnibu",
+   "variant": "tirilathran",
+   "route": "crew-tr-crew-mixed-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 17.75,
+   "fromVariant": "tirilathran",
+   "variant": "sarbiri",
+   "route": "crew-tr-crew-mixed-2-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Thursday",
+   "hour": 4.25,
+   "fromVariant": "sarbiri",
+   "variant": "nchulegfth",
+   "route": "crew-tr-crew-mixed-2-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 18.0,
+   "fromVariant": "nchulegfth",
+   "variant": "bassuranu",
+   "route": "crew-tr-crew-mixed-2-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Friday",
+   "hour": 6.75,
+   "fromVariant": "bassuranu",
+   "variant": "ossu",
+   "route": "crew-tr-crew-mixed-2-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 15.75,
+   "fromVariant": "ossu",
+   "variant": "mahsamsi",
+   "route": "crew-tr-crew-mixed-2-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Friday",
+   "hour": 21.75,
+   "fromVariant": "mahsamsi",
+   "variant": "vul",
+   "route": "crew-tr-crew-mixed-2-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Saturday",
+   "hour": 6.75,
+   "fromVariant": "vul",
+   "variant": "bazhthumz",
+   "route": "crew-tr-crew-mixed-2-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Saturday",
+   "hour": 20.5,
+   "fromVariant": "bazhthumz",
+   "variant": "marog",
+   "route": "crew-tr-crew-mixed-2-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Sunday",
+   "hour": 3.25,
+   "fromVariant": "marog",
+   "variant": "naram",
+   "route": "crew-tr-crew-mixed-2-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Sunday",
+   "hour": 8.75,
+   "fromVariant": "naram",
+   "variant": "ainabi",
+   "route": "crew-tr-crew-mixed-2-16"
+  },
+  {
+   "id": "leg17",
+   "day": "Sunday",
+   "hour": 17.75,
+   "fromVariant": "ainabi",
+   "variant": "essarhanaes",
+   "route": "crew-tr-crew-mixed-2-17"
+  },
+  {
+   "id": "leg18",
+   "day": "Monday",
+   "hour": 1.25,
+   "fromVariant": "essarhanaes",
+   "variant": "darvonis",
+   "route": "crew-tr-crew-mixed-2-18"
+  }
+ ],
+ "revision": "63943049e1d5"
+}

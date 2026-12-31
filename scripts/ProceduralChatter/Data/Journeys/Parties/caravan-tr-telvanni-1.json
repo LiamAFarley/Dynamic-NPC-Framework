@@ -1,0 +1,95 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-telvanni-1",
+ "made": "tr-telvanni",
+ "initialVariant": "ranyon_ruhn",
+ "members": [
+  "caravan_tr_telvanni_1_merchant",
+  "caravan_tr_telvanni_1_guard_a",
+  "caravan_tr_telvanni_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_telvanni_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_tr_telvanni_1_animal",
+   "spots": {
+    "ranyon_ruhn": {
+     "cell": "Exterior: 27, 12",
+     "position": [
+      228087.4,
+      103051.0,
+      3400.0
+     ],
+     "yaw": -1.605
+    },
+    "tel_mothrivra": {
+     "cell": "Exterior: 33, 2",
+     "position": [
+      273973.0,
+      22096.4,
+      1040.0
+     ],
+     "yaw": 1.6
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Wednesday",
+   "hour": 9.5,
+   "fromVariant": "ranyon_ruhn",
+   "variant": "tel_mothrivra",
+   "route": "caravan-tr-telvanni-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Friday",
+   "hour": 10.0,
+   "fromVariant": "tel_mothrivra",
+   "variant": "ranyon_ruhn",
+   "route": "caravan-tr-telvanni-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Saturday",
+   "hour": 9.5,
+   "fromVariant": "ranyon_ruhn",
+   "variant": "tel_mothrivra",
+   "route": "caravan-tr-telvanni-1-1"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 7.5,
+   "fromVariant": "tel_mothrivra",
+   "variant": "ranyon_ruhn",
+   "route": "caravan-tr-telvanni-1-2"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 8.0,
+   "fromVariant": "ranyon_ruhn",
+   "variant": "tel_mothrivra",
+   "route": "caravan-tr-telvanni-1-1"
+  },
+  {
+   "id": "leg6",
+   "day": "Tuesday",
+   "hour": 6.0,
+   "fromVariant": "tel_mothrivra",
+   "variant": "ranyon_ruhn",
+   "route": "caravan-tr-telvanni-1-2"
+  }
+ ],
+ "revision": "9c77921b2911"
+}

@@ -653,8 +653,7 @@ local function resolvePrepared(ctx)
         applyNpcBase(effective, ctx, npcProfile, compiledNpc)
         applyNpcCellOverrides(effective, ctx, npcProfile, compiledNpc)
         applyQuestConditions(effective, ctx, npcProfile)
-        local journey = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').get(ctx.actorRecordId)
-        local variant = journey and journey.activeVariant
+        local variant = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').variant(ctx.actorRecordId)
         if variant and npcProfile.scheduleVariants and npcProfile.scheduleVariants[variant] then
             applyBlock(effective, npcProfile.scheduleVariants[variant], 'journey-variant:' .. variant)
         end
@@ -752,8 +751,7 @@ end
 
 
 function ProfileResolver.journeyVariantFor(recordId)
-    local journey = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').get(normalize(recordId))
-    return journey and journey.activeVariant or nil
+    return require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').variant(normalize(recordId))
 end
 
 function ProfileResolver.resolve(ctx)
@@ -1089,8 +1087,12 @@ function ProfileResolver.getExteriorAnchor(ctx, anchorId)
 
     if ctx and ctx.actorRecordId then
         local compiledNpc = ProfileDataLoader.getCompiledNpc(ctx.actorRecordId)
-        if compiledNpc and compiledNpc.exteriorAnchors and compiledNpc.exteriorAnchors[key] then
-            return compiledNpc.exteriorAnchors[key]
+        local anchor = compiledNpc and compiledNpc.exteriorAnchors and compiledNpc.exteriorAnchors[key]
+        if anchor then
+            local own = compiledNpc.place
+                and require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').stand(compiledNpc.place, key)
+            return own and { cell = own.cell, position = own.position, yaw = own.yaw, wanderPackage = anchor.wanderPackage }
+                or anchor
         end
     end
     local anchors = sharedResolve(ctx).exteriorAnchors

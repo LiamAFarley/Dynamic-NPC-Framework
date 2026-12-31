@@ -469,6 +469,8 @@ not that home.
 
 `originCell` (optional) declares the cell the NPC's reference physically stands in — an interior cell name, an `Exterior: gx, gy` token, or an `ExteriorAnchor: id`. It is the cell the cold-NPC resolver force-loads first to learn a never-witnessed NPC's reference, so it should be the game's original placement (the ESM reference cell), not a scheduled destination. When absent, the resolver falls back to `schedule.default`, then `homeCell`, `nativePositions`, exterior anchors, and the authored schedule cells; a declared `originCell` that misses logs a warning if the NPC is found elsewhere.
 
+`made` (optional boolean) marks a profile of a place in a group whose people the mod makes itself: its key is the place, not a record, and whoever holds the place goes by it. See [the journey runtime contract](../Journeys/SCHEMA.md).
+
 `coldLoad` (optional boolean, default `false`) marks an NPC whose reference must be known before the player ever sees it. Flagged NPCs are resolved once each per playthrough, on the first update after a new game or a load (a record a save has not tried yet, and only when its plugin is loaded): the resolver looks the record up in the interior preload's cached NPC references, then loads its `originCell` and the other authored cells listed above, learns the reference and captures its native home. NPCs without the flag are never cell-loaded for discovery; they are learned on first sight or from the preload's cached references.
 
 `wardrobe` (optional list of clothing record ids) is what an NPC owns and wears all day. What is missing from its

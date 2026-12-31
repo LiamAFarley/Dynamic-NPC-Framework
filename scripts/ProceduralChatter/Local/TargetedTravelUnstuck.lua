@@ -113,6 +113,7 @@ local BLOCKER_CLEARANCE = 110
 local BLOCKER_NEAREST = 80
 local BLOCKER_AHEAD = 20
 local BLOCKER_FREE = 70
+local ANIMAL_FREE = 130
 local FORWARD_LEAST = 96
 
 local STUCK_RADIUS = 120
@@ -131,15 +132,25 @@ local function distanceToSegment(point, a, b)
 end
 
 
-local function pointPast(actor, path, goal, others)
+local function isTaken(actor, point)
+    local isAnimal = types.Creature.objectIsInstance(actor)
+    for _, other in ipairs(nearby.actors) do
+        if other.id ~= actor.id and not types.Actor.isDead(other) then
+            local free = (isAnimal or types.Creature.objectIsInstance(other)) and ANIMAL_FREE or BLOCKER_FREE
+            if safeLength(other.position - point) < free then return true end
+        end
+    end
+    return false
+end
+
+
+local function pointPast(actor, path, goal)
     local walked = 0
     for i = 1, #path - 1 do
         local segment = (path[i + 1] - path[i]):length()
         if walked + segment >= goal then
             local point = snapToNavmesh(actor, path[i] + (path[i + 1] - path[i]) * ((goal - walked) / segment))
-            for _, position in ipairs(others) do
-                if safeLength(position - point) < BLOCKER_FREE then return nil end
-            end
+            if isTaken(actor, point) then return nil end
             local lift = util.vector3(0, 0, 60)
             if hasGround(point, actor) and solidRayClear(actor.position + lift, point + lift) then
                 return point
@@ -183,7 +194,7 @@ local function findBlockerBypass(actor, target, extra)
 
     for _, blockedAt in ipairs(blockers) do
         for _, past in ipairs({ BLOCKER_CLEARANCE + extra, BLOCKER_CLEARANCE, BLOCKER_NEAREST }) do
-            local point = pointPast(actor, path, blockedAt + past, others)
+            local point = pointPast(actor, path, blockedAt + past)
             if point then return point end
         end
     end
@@ -215,10 +226,7 @@ local function findForward(actor, target, distance)
         if there then point = snapToNavmesh(actor, path[i] + (point - path[i]) * (distance / segment)) end
         if leafBetween(path[i], point) then return nil end
         if there then
-            for _, other in ipairs(nearby.actors) do
-                if other.id ~= actor.id and safeLength(other.position - point) < BLOCKER_FREE then return nil end
-            end
-            return hasGround(point, actor) and point or nil
+            return not isTaken(actor, point) and hasGround(point, actor) and point or nil
         end
         distance = distance - segment
     end
@@ -230,7 +238,7 @@ end
 local function findReseatPosition(actor)
     if onNavmesh(actor, actor.position) then return nil end
     local navPos = NavPath.nearest(actor, actor.position, util.vector3(250, 250, 120))
-    if navPos and hasGround(navPos, actor) then return navPos end
+    if navPos and hasGround(navPos, actor) and not isTaken(actor, navPos) then return navPos end
     return nil
 end
 
@@ -245,7 +253,8 @@ local function findNudgePosition(actor, target, distance)
     for _, candidate in ipairs(buildOffsets(actor, target, distance)) do
         local snapped = snapToNavmesh(actor, candidate)
         local toHead = snapped + util.vector3(0, 0, 60)
-        if onNavmesh(actor, snapped) and rayClear(fromHead, toHead, actor) and hasGround(snapped, actor) then
+        if onNavmesh(actor, snapped) and rayClear(fromHead, toHead, actor) and hasGround(snapped, actor)
+            and not isTaken(actor, snapped) then
             return snapped, false
         end
     end

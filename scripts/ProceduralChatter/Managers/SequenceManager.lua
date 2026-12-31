@@ -525,7 +525,21 @@ local function requestSeatReleaseFromRun(run, reason)
     end
 end
 
-local function sendCleanup(run, def, reason)
+
+local function filterRecords(recordIds, others, shared)
+    if not (recordIds and others) then return not shared and recordIds or nil end
+    local known, out = {}, {}
+    for _, recordId in ipairs(others) do known[string.lower(recordId)] = true end
+    for _, recordId in ipairs(recordIds) do
+        if (known[string.lower(recordId)] == true) == shared then out[#out + 1] = recordId end
+    end
+    return out[1] and out or nil
+end
+local function sharedRecords(recordIds, others) return filterRecords(recordIds, others, true) end
+local function withoutKept(recordIds, kept) return filterRecords(recordIds, kept, false) end
+
+
+local function sendCleanup(run, def, reason, keptBy)
     if not def then return end
     local seen = {}
     local released = run.releasedRoles or {}
@@ -550,7 +564,8 @@ local function sendCleanup(run, def, reason)
                     runId = run.runId,
                     reason = reason,
                     vfxIds = collectRunVfxIds(def, run),
-                    equipmentRecordIds = not releasedEarlier and def.cleanupEquipment or nil,
+                    equipmentRecordIds = not releasedEarlier and withoutKept(def.cleanupEquipment, keptBy and keptBy[npcId])
+                        or nil,
                     visualsOnly = releasedEarlier or nil,
                 })
             end
@@ -864,6 +879,30 @@ local function releasePreparedTip(pending, reason)
 end
 
 
+local function returnKept(npcId, pending)
+    if not (pending and pending.kept) then return end
+    local actor = actorFor(npcId)
+    if actor and Utils.isObjValid(actor) then
+        actor:sendEvent("PC_SequenceCleanup", { runId = pending.kept.runId, reason = "routine_end",
+            equipmentRecordIds = pending.kept.recordIds })
+    end
+end
+
+
+local function keepForNextCycle(run, def)
+    for _, participant in pairs(run.participants or {}) do
+        local pending = pendingCycles[participant.npcId]
+        local following = pending and pending.previousRun == run and SequenceLibrary[pending.definitionId]
+        local recordIds = following and sharedRecords(def.cleanupEquipment, following.cleanupEquipment)
+        if recordIds then
+            pending.kept = { runId = run.runId, recordIds = recordIds }
+            return { [participant.npcId] = recordIds }
+        end
+    end
+    return nil
+end
+
+
 local function scheduleNextCycle(run)
     if not run or run.source ~= "schedule" then return end
     local policy = run.routinePolicy
@@ -1032,6 +1071,7 @@ local function servicePendingCycle(npcId, pending, now)
             if run.source == "schedule" then stillOwned = true break end
         end
         if not stillOwned then
+            returnKept(npcId, pending)
             dropRoutineHold(npcId)
             endRoutineAssets(npcId)
 
@@ -1069,6 +1109,7 @@ local function clearPendingCycle(npcId, reason)
         local pending = pendingCycles[npcId]
         releasePreparedTip(pending, reason or "schedule_block_change")
         if pending and pending.previousRun then clearRunSpeakFocus(pending.previousRun) end
+        returnKept(npcId, pending)
         AudienceFocus.clearBeat(npcId)
         pendingCycles[npcId] = nil
         dropRoutineHold(npcId)
@@ -1308,9 +1349,6 @@ local function finishRun(run, reason)
             end
         end
     end
-
-
-    sendCleanup(run, def, "finished")
     if not (run.source == "schedule" and run.routinePolicy and run.routinePolicy.cycle) then
         clearRunSpeakFocus(run)
 
@@ -1323,6 +1361,9 @@ local function finishRun(run, reason)
 
 
     scheduleNextCycle(run)
+
+
+    sendCleanup(run, def, "finished", def and keepForNextCycle(run, def))
     require("scripts.ProceduralChatter.Managers.LeanGlobal").onRunEnded(run, true)
     local carriedHolds = requestReturn(run, reason, nil, nil, true)
     releaseRunSeatHolds(run, carriedHolds)

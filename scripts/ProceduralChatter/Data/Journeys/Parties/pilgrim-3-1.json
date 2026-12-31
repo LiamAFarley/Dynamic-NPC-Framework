@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "id": "pilgrim-3-1",
+ "made": "pilgrim-3",
+ "initialVariant": "maar_gan",
+ "members": [
+  "pilgrim_3_1_pilgrim"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 12.25,
+   "fromVariant": "maar_gan",
+   "variant": "bal_ur",
+   "route": "pilgrim-3-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 17.75,
+   "fromVariant": "bal_ur",
+   "variant": "mount_kand",
+   "route": "pilgrim-3-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Thursday",
+   "hour": 11.5,
+   "fromVariant": "mount_kand",
+   "variant": "shrine_to_stop_the_moon",
+   "route": "pilgrim-3-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 15.75,
+   "fromVariant": "shrine_to_stop_the_moon",
+   "variant": "palace_of_vivec",
+   "route": "pilgrim-3-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 4.5,
+   "fromVariant": "palace_of_vivec",
+   "variant": "fields_of_kummu",
+   "route": "pilgrim-3-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Sunday",
+   "hour": 0.5,
+   "fromVariant": "fields_of_kummu",
+   "variant": "shrine_of_pride",
+   "route": "pilgrim-3-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Sunday",
+   "hour": 18.5,
+   "fromVariant": "shrine_of_pride",
+   "variant": "koal_cave",
+   "route": "pilgrim-3-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Monday",
+   "hour": 15.75,
+   "fromVariant": "koal_cave",
+   "variant": "maar_gan",
+   "route": "pilgrim-3-1-8"
+  }
+ ],
+ "revision": "6a368fb3fe7d"
+}

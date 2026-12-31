@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "id": "visitor-visitors-imperial-1",
+ "made": "visitors-imperial",
+ "initialVariant": "gnaar_mok",
+ "members": [
+  "visitor_visitors_imperial_1_first",
+  "visitor_visitors_imperial_1_second"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Saturday",
+   "hour": 17.5,
+   "fromVariant": "gnaar_mok",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Sunday",
+   "hour": 8.75,
+   "fromVariant": "vivec",
+   "variant": "balmora",
+   "route": "visitor-visitors-imperial-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 17.25,
+   "fromVariant": "balmora",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Monday",
+   "hour": 3.75,
+   "fromVariant": "vivec",
+   "variant": "ald_velothi",
+   "route": "visitor-visitors-imperial-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 1.25,
+   "fromVariant": "ald_velothi",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 1.0,
+   "fromVariant": "vivec",
+   "variant": "caldera",
+   "route": "visitor-visitors-imperial-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 10.75,
+   "fromVariant": "caldera",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 22.5,
+   "fromVariant": "vivec",
+   "variant": "hla_oad",
+   "route": "visitor-visitors-imperial-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 6.0,
+   "fromVariant": "hla_oad",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 15.75,
+   "fromVariant": "vivec",
+   "variant": "molag_mar",
+   "route": "visitor-visitors-imperial-1-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 9.0,
+   "fromVariant": "molag_mar",
+   "variant": "vivec",
+   "route": "visitor-visitors-imperial-1-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Saturday",
+   "hour": 4.5,
+   "fromVariant": "vivec",
+   "variant": "gnaar_mok",
+   "route": "visitor-visitors-imperial-1-12"
+  }
+ ],
+ "revision": "cd784a988073"
+}

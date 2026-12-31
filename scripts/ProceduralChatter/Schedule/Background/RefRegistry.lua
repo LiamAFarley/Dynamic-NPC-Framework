@@ -43,6 +43,10 @@ function Registry.learn(npc)
     local id = tostring(npc.id)
     local row = Registry.get(id)
     handles[id] = npc
+
+    if require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').isSpawned(id) then
+        return { recordId = string.lower(npc.recordId) }
+    end
     if not row then
         local ScheduleUtils = require('scripts.ProceduralChatter.Shared.ScheduleUtils')
         row = { recordId = string.lower(npc.recordId),

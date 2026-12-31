@@ -300,6 +300,7 @@ function ColdNpcResolver.startupTick()
         end
     end
     if tried > 0 then PCLog.info('[ColdNpcResolver] resolved %d of %d coldLoad NPC(s)', found, tried) end
+    require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector').findAnimals(markers, loadCell)
 end
 
 return ColdNpcResolver

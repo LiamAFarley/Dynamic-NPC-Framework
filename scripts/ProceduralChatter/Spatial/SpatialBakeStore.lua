@@ -69,7 +69,8 @@ local DEFAULT_RESOLVER_VERSIONS = {
 
 
 
-    sitting = 13,
+
+    sitting = 14,
 
 
 

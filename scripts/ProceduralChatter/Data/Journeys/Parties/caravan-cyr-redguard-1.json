@@ -1,0 +1,104 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-cyr-redguard-1",
+ "made": "cyr-redguard",
+ "initialVariant": "anvil",
+ "members": [
+  "caravan_cyr_redguard_1_merchant",
+  "caravan_cyr_redguard_1_guard_a",
+  "caravan_cyr_redguard_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_cyr_redguard_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "Cyr_Main.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_cyr_redguard_1_animal",
+   "spots": {
+    "anvil": {
+     "cell": "Exterior: -121, -55",
+     "position": [
+      -986970.8,
+      -446662.5,
+      360.0
+     ],
+     "yaw": 0.464
+    },
+    "hal_sadek": {
+     "cell": "Exterior: -116, -55",
+     "position": [
+      -942320.8,
+      -448320.4,
+      402.2
+     ],
+     "yaw": -1.587
+    },
+    "valsar": {
+     "cell": "Exterior: -111, -54",
+     "position": [
+      -908630.9,
+      -436374.9,
+      7490.7
+     ],
+     "yaw": -3.108
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 11.5,
+   "fromVariant": "anvil",
+   "variant": "valsar",
+   "route": "caravan-cyr-redguard-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 10.0,
+   "fromVariant": "valsar",
+   "variant": "hal_sadek",
+   "route": "caravan-cyr-redguard-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 12.0,
+   "fromVariant": "hal_sadek",
+   "variant": "anvil",
+   "route": "caravan-cyr-redguard-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Monday",
+   "hour": 7.5,
+   "fromVariant": "anvil",
+   "variant": "valsar",
+   "route": "caravan-cyr-redguard-1-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 10.0,
+   "fromVariant": "valsar",
+   "variant": "hal_sadek",
+   "route": "caravan-cyr-redguard-1-2"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 8.0,
+   "fromVariant": "hal_sadek",
+   "variant": "anvil",
+   "route": "caravan-cyr-redguard-1-3"
+  }
+ ],
+ "revision": "8f99a110f5e7"
+}

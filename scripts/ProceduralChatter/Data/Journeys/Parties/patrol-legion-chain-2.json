@@ -1,0 +1,153 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-legion-chain-2",
+ "made": "legion-chain",
+ "initialVariant": "ebonheart",
+ "members": [
+  "patrol_legion_chain_2_guard_a",
+  "patrol_legion_chain_2_guard_b",
+  "patrol_legion_chain_2_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 17.0,
+   "fromVariant": "ebonheart",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-chain-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 0.5,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "patrol-legion-chain-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Wednesday",
+   "hour": 4.75,
+   "fromVariant": "pelagiad",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-chain-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Wednesday",
+   "hour": 14.75,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "patrol-legion-chain-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Thursday",
+   "hour": 5.5,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-chain-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 20.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "ebonheart",
+   "route": "patrol-legion-chain-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Friday",
+   "hour": 9.5,
+   "fromVariant": "ebonheart",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-chain-2-1"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 17.0,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "patrol-legion-chain-2-2"
+  },
+  {
+   "id": "leg9",
+   "day": "Friday",
+   "hour": 21.25,
+   "fromVariant": "pelagiad",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-chain-2-3"
+  },
+  {
+   "id": "leg10",
+   "day": "Saturday",
+   "hour": 7.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "patrol-legion-chain-2-4"
+  },
+  {
+   "id": "leg11",
+   "day": "Saturday",
+   "hour": 22.0,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-chain-2-5"
+  },
+  {
+   "id": "leg12",
+   "day": "Sunday",
+   "hour": 12.75,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "gnisis",
+   "route": "patrol-legion-chain-2-4"
+  },
+  {
+   "id": "leg13",
+   "day": "Monday",
+   "hour": 3.5,
+   "fromVariant": "gnisis",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-chain-2-5"
+  },
+  {
+   "id": "leg14",
+   "day": "Monday",
+   "hour": 18.25,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "patrol-legion-chain-2-7"
+  },
+  {
+   "id": "leg15",
+   "day": "Tuesday",
+   "hour": 4.25,
+   "fromVariant": "pelagiad",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-chain-2-8"
+  },
+  {
+   "id": "leg16",
+   "day": "Tuesday",
+   "hour": 8.5,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "pelagiad",
+   "route": "patrol-legion-chain-2-2"
+  },
+  {
+   "id": "leg17",
+   "day": "Tuesday",
+   "hour": 12.5,
+   "fromVariant": "pelagiad",
+   "variant": "ebonheart",
+   "route": "patrol-legion-chain-2-9"
+  }
+ ],
+ "revision": "eaf04c90fc7e"
+}

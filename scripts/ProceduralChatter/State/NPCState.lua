@@ -211,6 +211,8 @@ end
 
 function NPCState.saveNativeOrigin(npc)
     if isHostileByDefault(npc) then return end
+
+    if require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').isSpawned(npc.id) then return end
     local key = tostring(npc.id)
     local cellName = currentCellNameForProfile(npc)
     local cached = _homeCache[key]
@@ -475,6 +477,15 @@ function NPCState.clear(npcId)
     meta[npcId] = nil
     meta[key] = nil
     cacheSet(key, "idle", newVersion)
+end
+
+
+function NPCState.forgetCopy(npcId)
+    local key = tostring(npcId)
+    _stateStore:set(key, nil)
+    _stateVersionStore:set(key, nil)
+    states[key], meta[key] = nil, nil
+    cacheInvalidate(key)
 end
 
 

@@ -117,6 +117,9 @@ local scheduledToRoute = {}
 local STALE_CLEANUP_INTERVAL = 30.0
 local menus = { waitMenuActive = false, dialogueMenuActive = false }
 local JourneyDirector = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector')
+local JourneyStore = require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore')
+local RoamingParties = require('scripts.ProceduralChatter.Schedule.Journeys.RoamingParties')
+local MadePeople = require('scripts.ProceduralChatter.Schedule.Journeys.MadePeople')
 
 
 
@@ -266,7 +269,7 @@ local function onUpdate(dt)
     if not waitHolding then SleepManager.onUpdate(dt) end
     t = Timing:stop("update.sleep", t)
     if player then
-        local stage = t
+        local stage, began = t, core.getRealTime()
         local hour = TimeService.getHour()
 
 
@@ -282,7 +285,8 @@ local function onUpdate(dt)
         Relocator.onUpdate(dt)
         require('scripts.ProceduralChatter.Managers.TimeStepper').onUpdate()
         stage = Timing:detail("schedule.relocationAndTime", stage)
-        require('scripts.ProceduralChatter.Schedule.Background.BackgroundLane').drain(waitHolding)
+        require('scripts.ProceduralChatter.Schedule.Background.BackgroundLane').drain(waitHolding,
+            (core.getRealTime() - began) * 1000)
         stage = Timing:detail("schedule.background", stage)
         local Track = require('scripts.ProceduralChatter.Schedule.Track.TrackDirector')
         if waitHolding then
@@ -353,6 +357,9 @@ end
 local function onActorActive(actor)
     require('scripts.ProceduralChatter.Shared.ActorIndex').onActive(actor)
     if PutBack.isRunning() then return PutBack.onActorActive(actor) end
+    if types.Creature.objectIsInstance(actor) or JourneyStore.isSpawned(actor.id) then
+        return JourneyDirector.noteActive(actor)
+    end
     SequenceManager.onActorPresence(actor.id)
     if types.NPC.objectIsInstance(actor) then
         require('scripts.ProceduralChatter.Chooser.Chooser').noteActive(actor.id)
@@ -482,6 +489,8 @@ local function onSave()
     GeneratedScheduleManager.writeRoot()
     local data = SaveState.snapshotGlobal()
     data.beastClips = BeastClips.saved()
+    data.roaming = RoamingParties.saved()
+    data.made = MadePeople.saved()
     return data
 end
 
@@ -492,6 +501,8 @@ local function onLoad(data)
     SaveState.restoreGlobal(data)
     SaveState.clearGlobalTemporaryRuntime()
     resetRuntimeStateAfterSaveLoad(data and data.beastClips)
+    RoamingParties.purge(data and data.roaming)
+    MadePeople.restore(data and data.made)
     SequenceManager.prepareTableEdges()
 
 

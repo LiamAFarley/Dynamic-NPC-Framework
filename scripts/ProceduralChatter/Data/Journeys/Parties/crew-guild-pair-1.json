@@ -1,0 +1,144 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-guild-pair-1",
+ "made": "crew-guild-pair",
+ "initialVariant": "balmora",
+ "members": [
+  "crew_guild_pair_1_first",
+  "crew_guild_pair_1_second"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Monday",
+   "hour": 0.25,
+   "fromVariant": "balmora",
+   "variant": "milk",
+   "route": "crew-guild-pair-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Monday",
+   "hour": 10.75,
+   "fromVariant": "milk",
+   "variant": "mamaea",
+   "route": "crew-guild-pair-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Monday",
+   "hour": 19.75,
+   "fromVariant": "mamaea",
+   "variant": "ashir_dan",
+   "route": "crew-guild-pair-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Tuesday",
+   "hour": 4.75,
+   "fromVariant": "ashir_dan",
+   "variant": "ald_ruhn",
+   "route": "crew-guild-pair-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 15.75,
+   "fromVariant": "ald_ruhn",
+   "variant": "bensamsi",
+   "route": "crew-guild-pair-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Wednesday",
+   "hour": 5.5,
+   "fromVariant": "bensamsi",
+   "variant": "falasmaryon",
+   "route": "crew-guild-pair-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Wednesday",
+   "hour": 13.75,
+   "fromVariant": "falasmaryon",
+   "variant": "bthungthumz",
+   "route": "crew-guild-pair-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 20.25,
+   "fromVariant": "bthungthumz",
+   "variant": "odibaal",
+   "route": "crew-guild-pair-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 8.0,
+   "fromVariant": "odibaal",
+   "variant": "druscashti",
+   "route": "crew-guild-pair-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Thursday",
+   "hour": 20.5,
+   "fromVariant": "druscashti",
+   "variant": "falasmaryon",
+   "route": "crew-guild-pair-1-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 3.75,
+   "fromVariant": "falasmaryon",
+   "variant": "caldera",
+   "route": "crew-guild-pair-1-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Friday",
+   "hour": 15.25,
+   "fromVariant": "caldera",
+   "variant": "odaishah",
+   "route": "crew-guild-pair-1-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Saturday",
+   "hour": 2.75,
+   "fromVariant": "odaishah",
+   "variant": "punabi",
+   "route": "crew-guild-pair-1-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Saturday",
+   "hour": 15.25,
+   "fromVariant": "punabi",
+   "variant": "shishara",
+   "route": "crew-guild-pair-1-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Sunday",
+   "hour": 4.0,
+   "fromVariant": "shishara",
+   "variant": "hassour",
+   "route": "crew-guild-pair-1-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Sunday",
+   "hour": 17.25,
+   "fromVariant": "hassour",
+   "variant": "balmora",
+   "route": "crew-guild-pair-1-16"
+  }
+ ],
+ "revision": "306ebb40cfb5"
+}

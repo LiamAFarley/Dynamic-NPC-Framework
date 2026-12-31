@@ -1,0 +1,105 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-legion-scouts-2",
+ "made": "legion-scouts",
+ "initialVariant": "buckmoth_legion_fort",
+ "members": [
+  "patrol_legion_scouts_2_guard_a",
+  "patrol_legion_scouts_2_guard_b",
+  "patrol_legion_scouts_2_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Friday",
+   "hour": 15.0,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "elith_pal_mine",
+   "route": "patrol-legion-scouts-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 15.0,
+   "fromVariant": "elith_pal_mine",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 10.25,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 18.0,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "elith_pal_mine",
+   "route": "patrol-legion-scouts-2-1"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 18.0,
+   "fromVariant": "elith_pal_mine",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-2"
+  },
+  {
+   "id": "leg6",
+   "day": "Tuesday",
+   "hour": 13.25,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-3"
+  },
+  {
+   "id": "leg7",
+   "day": "Tuesday",
+   "hour": 21.0,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "elith_pal_mine",
+   "route": "patrol-legion-scouts-2-1"
+  },
+  {
+   "id": "leg8",
+   "day": "Wednesday",
+   "hour": 21.0,
+   "fromVariant": "elith_pal_mine",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-2"
+  },
+  {
+   "id": "leg9",
+   "day": "Thursday",
+   "hour": 16.25,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-3"
+  },
+  {
+   "id": "leg10",
+   "day": "Friday",
+   "hour": 0.0,
+   "fromVariant": "buckmoth_legion_fort",
+   "variant": "moonmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-4"
+  },
+  {
+   "id": "leg11",
+   "day": "Friday",
+   "hour": 7.5,
+   "fromVariant": "moonmoth_legion_fort",
+   "variant": "buckmoth_legion_fort",
+   "route": "patrol-legion-scouts-2-3"
+  }
+ ],
+ "revision": "748652a81434"
+}

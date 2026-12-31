@@ -35,7 +35,7 @@ The songs of Bards of Bardenfell and the voices of Dynamic Conversations are ins
    Banjo Kazooie voices: unpack `Dynamic_NPC_Framework_Chatter_Voices_1.zip` (2,177 MB) after and let it overwrite all the audio. You'll need to download the voice extra voice pack for music but you can probably skip the core voices.
    
 2. In the launcher, Data Files, Data Directories: add the folders of the required mods, then this one **below all of them**.
-3. Under Content Files turn on `UIToolkit.omwscripts`, `Dynamic_NPC_Framework_Props.esp` and `Dynamic_NPC_Framework.omwscripts`.
+3. Under Content Files turn on `UIToolkit.omwscripts`, `Dynamic_NPC_Framework_Props.esp`, `ProceduralChatter_Travellers.esp` and `Dynamic_NPC_Framework.omwscripts`.
 4. Leave the `.omwscripts` and plugins of all the other required mods **off**: `odaihtn.omwscripts`, `Daily Chores.omwscripts`, `Eating Habits.omwscripts`, the plugins of Sermons and Preachers. Only their files are used, incompatible if you actually enable the scripts.
 
 5. Settings, Visuals, Animations: turn on **Use additional animation sources** and **Smooth animation transitions**, the usual.

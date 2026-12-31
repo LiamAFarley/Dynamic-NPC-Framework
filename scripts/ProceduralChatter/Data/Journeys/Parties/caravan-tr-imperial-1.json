@@ -1,0 +1,114 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-tr-imperial-1",
+ "made": "tr-imperial",
+ "initialVariant": "old_ebonheart",
+ "members": [
+  "caravan_tr_imperial_1_merchant",
+  "caravan_tr_imperial_1_guard_a",
+  "caravan_tr_imperial_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_tr_imperial_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_tr_imperial_1_animal",
+   "spots": {
+    "aimrah": {
+     "cell": "Exterior: 12, -34",
+     "position": [
+      105479.4,
+      -272263.2,
+      503.5
+     ],
+     "yaw": 0.587
+    },
+    "old_ebonheart": {
+     "cell": "Exterior: 7, -20",
+     "position": [
+      58692.0,
+      -156947.7,
+      724.2
+     ],
+     "yaw": 0.0
+    },
+    "othrenis": {
+     "cell": "Exterior: 15, -29",
+     "position": [
+      127185.0,
+      -231813.8,
+      267.3
+     ],
+     "yaw": 2.356
+    },
+    "varon": {
+     "cell": "Exterior: 22, -22",
+     "position": [
+      182215.5,
+      -175186.0,
+      617.3
+     ],
+     "yaw": -0.32
+    },
+    "vhul": {
+     "cell": "Exterior: 10, -24",
+     "position": [
+      82817.3,
+      -195460.2,
+      248.2
+     ],
+     "yaw": -2.907
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Saturday",
+   "hour": 8.5,
+   "fromVariant": "old_ebonheart",
+   "variant": "othrenis",
+   "route": "caravan-tr-imperial-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Sunday",
+   "hour": 6.0,
+   "fromVariant": "othrenis",
+   "variant": "aimrah",
+   "route": "caravan-tr-imperial-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 7.5,
+   "fromVariant": "aimrah",
+   "variant": "vhul",
+   "route": "caravan-tr-imperial-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Thursday",
+   "hour": 10.5,
+   "fromVariant": "vhul",
+   "variant": "varon",
+   "route": "caravan-tr-imperial-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Friday",
+   "hour": 11.0,
+   "fromVariant": "varon",
+   "variant": "old_ebonheart",
+   "route": "caravan-tr-imperial-1-5"
+  }
+ ],
+ "revision": "223416663a34"
+}

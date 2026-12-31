@@ -578,6 +578,8 @@ end
 
 local QUARTER_CHUNK = 4
 
+local PREPARED_A_FRAME = 16
+
 
 
 
@@ -700,7 +702,7 @@ function JSONScheduleModule.onUpdate(dt, gameHour)
         end
         return
     end
-    advanceQuarterPass()
+    if quarterPass then advanceQuarterPass() else JSONScheduleManager.prepareTurn(PREPARED_A_FRAME) end
 end
 
 

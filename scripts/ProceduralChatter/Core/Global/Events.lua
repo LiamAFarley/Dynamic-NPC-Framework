@@ -178,7 +178,8 @@ function GlobalEvents.create(context)
             end
         end,
         PC_PersistNativeWander              = function(ev)
-            if ev and ev.npc and Blacklist.isHostileByDefault(ev.npc) then return end
+            if ev and ev.npc and (Blacklist.isHostileByDefault(ev.npc)
+                or require('scripts.ProceduralChatter.Schedule.Journeys.JourneyStore').isSpawned(ev.npc.id)) then return end
             NPCState.persistNativeWander(ev)
         end,
         PC_TargetedTravelNudge              = function(ev)
@@ -213,6 +214,7 @@ function GlobalEvents.create(context)
         PC_ConversationEnded                = function(ev)
             StaleStateCleanup.onConversationEnded(ev)
             if ev then
+                require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector').onTalkEnded({ ev.initiatorId, ev.targetId })
                 Credit.onConversationEnded(ev)
 
 
@@ -363,6 +365,7 @@ function GlobalEvents.create(context)
             HostilityHandler.onHostilityStarted(ev)
         end,
         PC_HostilityStarted                 = function(ev)
+            if ev and ev.animal then return HostilityHandler.onHostilityStarted(ev) end
             if ev and ev.actor then
                 SittingGlobal.onHostilityStarted(ev)
             end
@@ -525,7 +528,21 @@ function GlobalEvents.create(context)
         PC_PutBackDone                      = function(ev)
             require('scripts.ProceduralChatter.Managers.PutBack').onAnswer(ev)
         end,
+        PC_JourneySpawnResolved             = function(ev)
+            require('scripts.ProceduralChatter.Schedule.Journeys.RoamingParties').onSpot(ev)
+        end,
+        PC_PitchProbed                      = function(ev)
+            require('scripts.ProceduralChatter.Schedule.Journeys.PitchCheck').onProbed(ev)
+        end,
+        PC_JourneyDeath                     = function(ev)
+            require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector').cancel(ev.npcId, 'dead')
+            require('scripts.ProceduralChatter.Schedule.Journeys.MadePeople').onDeath(ev.npcId)
+        end,
         PC_ActorInactive                    = function(ev)
+            if ev and ev.animal then
+                require('scripts.ProceduralChatter.Schedule.Journeys.JourneyDirector').noteInactive(ev.npc.id, ev.npc.recordId)
+                return
+            end
             require('scripts.ProceduralChatter.Shared.ActorIndex').onInactive(ev and ev.npc, ev and ev.at)
             if ev and ev.npc then
                 SequenceManager.onActorPresence(ev.npc.id)

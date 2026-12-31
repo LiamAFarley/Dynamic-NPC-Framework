@@ -24,13 +24,24 @@ function NavPath.nearest(actor, point, half)
     return nearby.findNearestNavMeshPosition(point, options)
 end
 
-
-function NavPath.length(actor, dest, from)
-    local status, path = nearby.findPath(from or actor.position, dest, NavPath.options(actor))
+local function routeLength(from, dest, options)
+    local status, path = nearby.findPath(from, dest, options)
     if status ~= nearby.FIND_PATH_STATUS.Success or not path or #path < 2 then return nil end
     local total = 0
     for i = 1, #path - 1 do total = total + (path[i + 1] - path[i]):length() end
     return total > 0 and total or nil
+end
+
+
+function NavPath.length(actor, dest, from)
+    return routeLength(from or actor.position, dest, NavPath.options(actor))
+end
+
+
+function NavPath.dryLength(actor, dest)
+    local options = NavPath.options(actor)
+    options.includeFlags = nearby.NAVIGATOR_FLAGS.Walk + nearby.NAVIGATOR_FLAGS.OpenDoor
+    return routeLength(actor.position, dest, options)
 end
 
 

@@ -223,12 +223,12 @@ end
 
 
 
-function OccupancyTracker.pruneAgainstSchedules(currentTargetByNpcId, sameCellIdentity)
+function OccupancyTracker.pruneAgainstSchedules(targetOf, sameCellIdentity)
     local released = 0
     for cellName, entry in pairs(reservations) do
         for npcId, slot in pairs(entry) do
             if npcId ~= "count" and npcId ~= "nextSlot" and type(slot) == "number" then
-                local target = currentTargetByNpcId[npcId]
+                local target = targetOf(npcId)
                 if target ~= nil then
                     if target == false or not sameCellIdentity(target, cellName) then
                         entry[npcId] = nil

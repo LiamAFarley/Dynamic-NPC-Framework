@@ -49,6 +49,15 @@ function Observation.isCellLoaded(cellKey)
 end
 
 
+
+function Observation.isWalkable(position)
+    local cell = world.players[1].cell
+    if not cell.isExterior then return true end
+    local x, y = position.x - cell.gridX * 8192, position.y - cell.gridY * 8192
+    return x > -7992 and x < 16184 and y > -7992 and y < 16184
+end
+
+
 function Observation.isObserved(npc, destinationIdentity)
     if not npc or npc.enabled ~= true then return false end
     if destinationIdentity ~= nil then return Observation.isCellLoaded(destinationIdentity) end

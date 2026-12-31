@@ -2,6 +2,9 @@
 
 local Rules = {}
 
+
+local WALK_PACE = 300
+
 function Rules.finite(n)
     return type(n) == 'number' and n == n and n ~= math.huge and n ~= -math.huge
 end
@@ -84,17 +87,24 @@ function Rules.matches(def, stage)
     return true
 end
 
-function Rules.newRow(recordId, def, now)
+
+
+function Rules.newTrip(source, def, now)
     local dep = def.departure or {}
     local hours = dep.delayGameHours or 0
     local deadline = dep.nextDayAtHour ~= nil and
         (math.floor(now/86400)+1)*86400 + dep.nextDayAtHour*3600 or now+hours*3600
+    local members = {}
+    for slot, member in ipairs(source.members) do
+        members[slot] = {slot = slot, recordId = member.recordId, animal = member.animal, npcId = member.npcId,
+            spot = member.spots and member.spots[def.variant],
+            progressGameSeconds = 0, legIndex = 1, generation = 0}
+    end
     return {
-        schemaVersion = 1, recordId = recordId, transitionId = def.id,
+        sourceId = source.id, kind = source.kind, transitionId = def.id,
         definitionRevision = def.revision, desiredVariant = def.variant,
-        triggerObservedAtGameSeconds = now, configuredDelayGameHours = hours,
         departureNotBeforeGameSeconds = deadline, stayPolicy = dep.stayPolicy or 'hold',
-        progressGameSeconds = 0, legIndex = 1, generation = 0,
+        members = members,
     }
 end
 
@@ -112,14 +122,14 @@ function Rules.buildAttachment(route, def, cellKey, p)
     local exits=(def.departure or {}).exitRoutes or {}
     local chain=exits[cellKey]
     if not cellKey:match('^Exterior:') and not chain then return nil,'exit_route_unavailable' end
-    local elapsed=0
+    local elapsed,pace=0,route.unitsPerGameMinute or WALK_PACE
     for _,step in ipairs(chain or {}) do
         local previous=prefix[#prefix]
         local leg=clone(step)
         if leg.kind=='walk' then
             if leg.cellKey~=previous.cellKey then return nil,'exit_walk_cell_mismatch' end
             elapsed=elapsed+math.sqrt((leg.position.x-previous.position.x)^2+
-                (leg.position.y-previous.position.y)^2+(leg.position.z-previous.position.z)^2)/460
+                (leg.position.y-previous.position.y)^2+(leg.position.z-previous.position.z)^2)/pace
         elseif leg.kind=='door' then
             if leg.sourceCellKey~=previous.cellKey then return nil,'exit_door_source_mismatch' end
             for _,axis in ipairs({'x','y','z'}) do
@@ -139,8 +149,24 @@ function Rules.buildAttachment(route, def, cellKey, p)
         prefixGameMinutes=elapsed}
 end
 
-function Rules.routeForRow(route, row)
-    local a=row.routeAttachment
+
+local function withSpot(route, spot)
+    local result={schemaVersion=route.schemaVersion,revision=route.revision,mode=route.mode,legs={},points={}}
+    for i,leg in ipairs(route.legs) do result.legs[i]=leg end
+    for i,point in ipairs(route.points) do result.points[i]=point end
+    local last=route.legs[#route.legs]
+    local p={x=spot.position[1],y=spot.position[2],z=spot.position[3]}
+    local length=math.sqrt((p.x-last.position.x)^2+(p.y-last.position.y)^2+(p.z-last.position.z)^2)
+    local index,elapsed=#route.legs+1,last.elapsedGameMinutes+length/(route.unitsPerGameMinute or WALK_PACE)
+    result.legs[index]={kind='walk',cellKey=spot.cell,position=p,yaw=spot.yaw,elapsedGameMinutes=elapsed}
+    result.points[#result.points+1]={legIndex=index,cellKey=spot.cell,position=p,yaw=spot.yaw,elapsedGameMinutes=elapsed}
+    return result
+end
+
+
+function Rules.routeForMember(route, m)
+    if m.spot then return withSpot(route, m.spot) end
+    local a=m.routeAttachment
     if not a then return route end
     local result={schemaVersion=route.schemaVersion,revision=route.revision,mode=route.mode,legs=clone(a.legs),points={}}
     local offset=a.prefixGameMinutes-a.roadStartGameMinutes
@@ -185,17 +211,43 @@ function Rules.rebase(row, now, progress, running)
     row.clockAtGameSeconds = running and now or nil
 end
 
-function Rules.checkpoint(route, progress, minimumLeg)
-    local selected
-    local boundary = #route.legs + 1
-    if route.schemaVersion == 2 then
-        for i=minimumLeg,#route.legs do
-            if route.legs[i].kind ~= 'walk'
-                or (i > minimumLeg and route.legs[i].background == 'immediate') then
-                boundary=i; break
-            end
+
+function Rules.discreteLeg(route, minimumLeg)
+    if route.schemaVersion ~= 2 then return nil end
+    for i=minimumLeg,#route.legs do
+        if route.legs[i].kind ~= 'walk'
+            or (i > minimumLeg and route.legs[i].background == 'immediate') then
+            return i
         end
     end
+    return nil
+end
+
+
+
+function Rules.comesBy(route, from, to, near)
+    if not route.stretches then
+        local stretches, last = {}, nil
+        for _, point in ipairs(route.points) do
+            local at = point.elapsedGameMinutes * 60
+            if not last or last.cellKey ~= point.cellKey then
+                if last then last.to = at end
+                last = {cellKey=point.cellKey, from=at, to=math.huge}
+                stretches[#stretches+1] = last
+            end
+        end
+        route.stretches = stretches
+    end
+    for _, stretch in ipairs(route.stretches) do
+        if stretch.from > to then return false end
+        if stretch.to > from and near(stretch.cellKey) then return true end
+    end
+    return false
+end
+
+function Rules.checkpoint(route, progress, minimumLeg)
+    local selected
+    local boundary = Rules.discreteLeg(route, minimumLeg) or #route.legs + 1
     for _, point in ipairs(route.points) do
         if point.elapsedGameMinutes * 60 <= progress and point.legIndex >= minimumLeg
             and point.legIndex < boundary then
@@ -228,6 +280,22 @@ function Rules.currentPositionAttachment(route, cellKey, p)
     return best
 end
 
+
+function Rules.slice(route, from, step)
+    local legs={}
+    local start=route.legs[from].elapsedGameMinutes
+    local i=from
+    while route.legs[i] do
+        local leg=route.legs[i]
+        local elapsed=math.abs(leg.elapsedGameMinutes-start)
+        local index=#legs+1
+        legs[index]={legIndex=index,kind='walk',cellKey=leg.cellKey,position=leg.position,elapsedGameMinutes=elapsed}
+        i=i+step
+    end
+    return {schemaVersion=route.schemaVersion,revision=route.revision,mode=route.mode,
+        unitsPerGameMinute=route.unitsPerGameMinute,legs=legs,points=legs}
+end
+
 local function position(p)
     assert(type(p) == 'table', 'position required')
     for _, axis in ipairs({'x', 'y', 'z'}) do assert(Rules.finite(p[axis]), 'invalid position') end
@@ -244,28 +312,52 @@ end
 
 
 
+
+
 function Rules.expandPath(route)
-    assert(type(route.path) == 'table' and #route.path > 0, 'path required')
     local pace = route.unitsPerGameMinute
     assert(Rules.finite(pace) and pace > 0, 'unitsPerGameMinute required')
     local legs, distance = {}, 0
-    for i, p in ipairs(route.path) do
-        assert(type(p) == 'table' and Rules.finite(p[1]) and Rules.finite(p[2]) and Rules.finite(p[3]),
-            'invalid path point')
-        local q = route.path[i - 1]
-        if q then distance = distance + math.sqrt((p[1]-q[1])^2 + (p[2]-q[2])^2 + (p[3]-q[3])^2) end
-        legs[i] = {kind='walk',
-            cellKey=string.format('Exterior: %d, %d', math.floor(p[1]/8192), math.floor(p[2]/8192)),
-            position={x=p[1], y=p[2], z=p[3]}, elapsedGameMinutes=distance/pace}
+    local lastX, lastY, lastKey
+    local function point(p)
+        assert(type(p) == 'table' and Rules.finite(p[1]) and Rules.finite(p[2]) and Rules.finite(p[3]), 'invalid path point')
+        local gx, gy = math.floor(p[1]/8192), math.floor(p[2]/8192)
+        if gx ~= lastX or gy ~= lastY then lastX, lastY, lastKey = gx, gy, string.format('Exterior: %d, %d', gx, gy) end
+        return lastKey, {x=p[1], y=p[2], z=p[3]}
     end
-    local points = {}
-    for _, index in ipairs(route.pins or {}) do
-        local leg = assert(legs[index], 'pin index outside path')
-        points[#points + 1] = {legIndex=index, cellKey=leg.cellKey, position=leg.position,
-            elapsedGameMinutes=leg.elapsedGameMinutes}
+    local function walk(path, from)
+        assert(type(path) == 'table' and #path > 0, 'path required')
+        for i = from, #path do
+            local cellKey, position = point(path[i])
+            local p, q = path[i], path[i - 1]
+            if q then distance = distance + math.sqrt((p[1]-q[1])^2 + (p[2]-q[2])^2 + (p[3]-q[3])^2) end
+            legs[#legs+1] = {legIndex=#legs+1, kind='walk', cellKey=cellKey, position=position, elapsedGameMinutes=distance/pace}
+        end
     end
-    return {schemaVersion=1, revision=route.revision, mode=route.mode, legs=legs, points=points}
+    walk(route.path, 1)
+    if route.ship then
+        local _, master = point(route.ship.position)
+        local first = #legs + 1
+        if route.ship.aboard then
+            local aboard = {route.path[#route.path]}
+            for _, p in ipairs(route.ship.aboard) do aboard[#aboard+1] = p end
+            walk(aboard, 2)
+        end
+        local quay = legs[#legs]
+        local cellKey, landing = point((route.onward or {})[1])
+        legs[#legs+1] = {legIndex=#legs+1, kind='service', mode='boat', providerRecordId=route.ship.record, providerPosition=master,
+            sourceCellKey=quay.cellKey, sourcePosition=quay.position, cellKey=cellKey, position=landing,
+            elapsedGameMinutes=quay.elapsedGameMinutes}
+        legs[first].boards = #legs
+        walk(route.onward, 2)
+    end
+
+    return {schemaVersion=route.ship and 2 or 1, revision=route.revision, mode=route.mode, unitsPerGameMinute=pace,
+        legs=legs, points=legs}
 end
+
+
+local BOARDING_RANGE = 4000
 
 function Rules.validateRoute(route)
     assert(route.schemaVersion == 1 or route.schemaVersion == 2, 'unsupported journey route version')
@@ -303,7 +395,13 @@ function Rules.validateRoute(route)
                 assert(leg.mode == 'boat' or leg.mode == 'silt_strider', 'invalid service mode')
                 assert(type(leg.providerRecordId) == 'string' and leg.providerRecordId ~= '', 'service provider required')
                 position(leg.providerPosition)
-                cellPosition(leg.sourceCellKey,leg.providerPosition)
+
+                if leg.sourceCellKey:match('^Exterior: ') then
+                    local dx, dy = leg.providerPosition.x - p.x, leg.providerPosition.y - p.y
+                    assert(dx * dx + dy * dy <= BOARDING_RANGE * BOARDING_RANGE, 'the provider is nowhere near')
+                else
+                    cellPosition(leg.sourceCellKey,leg.providerPosition)
+                end
                 if leg.providerRadius ~= nil then
                     assert(Rules.finite(leg.providerRadius) and leg.providerRadius > 0 and leg.providerRadius <= 2048, 'invalid provider radius')
                 end

@@ -12,6 +12,7 @@ local types = require('openmw.types')
 local core = require('openmw.core')
 local DoorAccess = require("scripts.ProceduralChatter.Shared.DoorAccess")
 local DoorEntitlement = require("scripts.ProceduralChatter.Local.DoorEntitlement")
+local Intents = require("scripts.ProceduralChatter.State.HTN.PCIntentStore")
 local PCLog = require("scripts.ProceduralChatter.Shared.PCLog")
 local FrameTiming = require("scripts.ProceduralChatter.Shared.FrameTiming")
 
@@ -24,6 +25,8 @@ local POINT_REACHED = 48
 local SNAP_MAX, SNAP_UNSEEN_MAX = 150, 42
 local SNAP_AREA = util.vector3(150, 150, 120)
 local CHEST = util.vector3(0, 0, 54)
+
+local SEATED_WITHIN = 24
 
 local DOOR_NEAR, DOOR_NEAR_HEIGHT = 150, 180
 
@@ -120,8 +123,7 @@ local function pathLength(path)
 end
 
 
-local function ontoNavmesh(actor, flags, bounds)
-    local at = actor.position
+local function ontoNavmesh(at, flags, bounds)
     local near = nearby.findNearestNavMeshPosition(at,
             { includeFlags = flags, searchAreaHalfExtents = SNAP_AREA, agentBounds = bounds })
 
@@ -137,16 +139,25 @@ end
 
 
 
+local function standsAt(actor)
+    local at, seat = actor.position, Intents.getKey(actor.id, 'assignedSeat')
+    local pose, exit = seat and seat.finalPos, seat and seat.exitPos
+    if not (pose and exit) or (util.vector3(pose.x, pose.y, pose.z) - at):length() > SEATED_WITHIN then return at end
+    return util.vector3(exit.x, exit.y, exit.z)
+end
+
+
+
 local function router(actor)
     local flags, statuses = nearby.NAVIGATOR_FLAGS, nearby.FIND_PATH_STATUS
     local walk = flags.Walk + flags.UsePathgrid + flags.OpenDoor
     local options = { includeFlags = walk, destinationTolerance = 0,
         agentBounds = types.Actor.getPathfindingAgentBounds(actor) }
-    local source, snapped = actor.position, false
+    local source, snapped = standsAt(actor), false
     return function(dest)
         local status, path = nearby.findPath(source, dest, options)
         if status == statuses.StartPolygonNotFound and not snapped then
-            source, snapped = ontoNavmesh(actor, walk, options.agentBounds), true
+            source, snapped = ontoNavmesh(source, walk, options.agentBounds), true
             status, path = nearby.findPath(source, dest, options)
         end
         return status, path

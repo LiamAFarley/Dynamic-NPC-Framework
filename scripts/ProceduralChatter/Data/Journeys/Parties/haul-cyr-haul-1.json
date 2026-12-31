@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "id": "haul-cyr-haul-1",
+ "made": "cyr-haul",
+ "initialVariant": "fort_heath_mine",
+ "members": [
+  "haul_cyr_haul_1_worker",
+  "haul_cyr_haul_1_guard"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "haul_cyr_haul_1_worker",
+ "requires": [
+  "Tamriel_Data.esm",
+  "Cyr_Main.esm"
+ ],
+ "animals": [
+  {
+   "record": "haul_cyr_haul_1_animal",
+   "spots": {
+    "anvil": {
+     "cell": "Exterior: -121, -55",
+     "position": [
+      -986970.8,
+      -446662.5,
+      360.0
+     ],
+     "yaw": 0.464
+    },
+    "archad": {
+     "cell": "Exterior: -112, -58",
+     "position": [
+      -915260.2,
+      -466950.3,
+      331.8
+     ],
+     "yaw": 1.601
+    },
+    "brina_cross": {
+     "cell": "Exterior: -115, -48",
+     "position": [
+      -936463.0,
+      -386750.6,
+      1552.0
+     ],
+     "yaw": 2.989
+    },
+    "fort_heath_mine": {
+     "cell": "Exterior: -116, -53",
+     "position": [
+      -948590.6,
+      -431013.6,
+      298.4
+     ],
+     "yaw": -0.817
+    },
+    "marav": {
+     "cell": "Exterior: -119, -52",
+     "position": [
+      -967876.0,
+      -425287.1,
+      668.6
+     ],
+     "yaw": 3.142
+    },
+    "thresvy": {
+     "cell": "Exterior: -124, -49",
+     "position": [
+      -1008549.9,
+      -399834.1,
+      512.0
+     ],
+     "yaw": 0.785
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Sunday",
+   "hour": 0.0,
+   "fromVariant": "fort_heath_mine",
+   "variant": "archad",
+   "route": "haul-cyr-haul-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Sunday",
+   "hour": 4.5,
+   "fromVariant": "archad",
+   "variant": "anvil",
+   "route": "haul-cyr-haul-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 12.25,
+   "fromVariant": "anvil",
+   "variant": "thresvy",
+   "route": "haul-cyr-haul-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 19.0,
+   "fromVariant": "thresvy",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Monday",
+   "hour": 0.75,
+   "fromVariant": "marav",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Monday",
+   "hour": 3.25,
+   "fromVariant": "fort_heath_mine",
+   "variant": "thresvy",
+   "route": "haul-cyr-haul-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Monday",
+   "hour": 9.75,
+   "fromVariant": "thresvy",
+   "variant": "archad",
+   "route": "haul-cyr-haul-1-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Monday",
+   "hour": 19.75,
+   "fromVariant": "archad",
+   "variant": "brina_cross",
+   "route": "haul-cyr-haul-1-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Tuesday",
+   "hour": 6.0,
+   "fromVariant": "brina_cross",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Tuesday",
+   "hour": 14.0,
+   "fromVariant": "marav",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-5"
+  },
+  {
+   "id": "leg11",
+   "day": "Tuesday",
+   "hour": 16.5,
+   "fromVariant": "fort_heath_mine",
+   "variant": "thresvy",
+   "route": "haul-cyr-haul-1-6"
+  },
+  {
+   "id": "leg12",
+   "day": "Tuesday",
+   "hour": 23.0,
+   "fromVariant": "thresvy",
+   "variant": "brina_cross",
+   "route": "haul-cyr-haul-1-10"
+  },
+  {
+   "id": "leg13",
+   "day": "Wednesday",
+   "hour": 4.75,
+   "fromVariant": "brina_cross",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-9"
+  },
+  {
+   "id": "leg14",
+   "day": "Wednesday",
+   "hour": 12.75,
+   "fromVariant": "marav",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-5"
+  },
+  {
+   "id": "leg15",
+   "day": "Wednesday",
+   "hour": 15.25,
+   "fromVariant": "fort_heath_mine",
+   "variant": "brina_cross",
+   "route": "haul-cyr-haul-1-11"
+  },
+  {
+   "id": "leg16",
+   "day": "Thursday",
+   "hour": 0.0,
+   "fromVariant": "brina_cross",
+   "variant": "archad",
+   "route": "haul-cyr-haul-1-12"
+  },
+  {
+   "id": "leg17",
+   "day": "Thursday",
+   "hour": 10.25,
+   "fromVariant": "archad",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-13"
+  },
+  {
+   "id": "leg18",
+   "day": "Thursday",
+   "hour": 16.25,
+   "fromVariant": "marav",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-5"
+  },
+  {
+   "id": "leg19",
+   "day": "Thursday",
+   "hour": 18.75,
+   "fromVariant": "fort_heath_mine",
+   "variant": "archad",
+   "route": "haul-cyr-haul-1-1"
+  },
+  {
+   "id": "leg20",
+   "day": "Thursday",
+   "hour": 23.25,
+   "fromVariant": "archad",
+   "variant": "brina_cross",
+   "route": "haul-cyr-haul-1-8"
+  },
+  {
+   "id": "leg21",
+   "day": "Friday",
+   "hour": 9.5,
+   "fromVariant": "brina_cross",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-9"
+  },
+  {
+   "id": "leg22",
+   "day": "Friday",
+   "hour": 17.5,
+   "fromVariant": "marav",
+   "variant": "anvil",
+   "route": "haul-cyr-haul-1-14"
+  },
+  {
+   "id": "leg23",
+   "day": "Friday",
+   "hour": 21.0,
+   "fromVariant": "anvil",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-15"
+  },
+  {
+   "id": "leg24",
+   "day": "Saturday",
+   "hour": 1.25,
+   "fromVariant": "fort_heath_mine",
+   "variant": "marav",
+   "route": "haul-cyr-haul-1-16"
+  },
+  {
+   "id": "leg25",
+   "day": "Saturday",
+   "hour": 3.75,
+   "fromVariant": "marav",
+   "variant": "brina_cross",
+   "route": "haul-cyr-haul-1-17"
+  },
+  {
+   "id": "leg26",
+   "day": "Saturday",
+   "hour": 11.75,
+   "fromVariant": "brina_cross",
+   "variant": "thresvy",
+   "route": "haul-cyr-haul-1-18"
+  },
+  {
+   "id": "leg27",
+   "day": "Saturday",
+   "hour": 17.5,
+   "fromVariant": "thresvy",
+   "variant": "fort_heath_mine",
+   "route": "haul-cyr-haul-1-19"
+  }
+ ],
+ "revision": "524ca90f570c"
+}

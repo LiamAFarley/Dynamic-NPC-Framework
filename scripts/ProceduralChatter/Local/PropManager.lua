@@ -103,6 +103,7 @@ end
 
 
 
+
 local HAND_SLOTS = { "CarriedRight", "CarriedLeft" }
 local strippedHands = nil
 
@@ -115,7 +116,7 @@ function PropManager.stripHands()
         local item = equipment[slot]
         if item then
             strippedHands = strippedHands or {}
-            strippedHands[slot] = item
+            strippedHands[slot] = item.recordId
             equipment[slot] = nil
             changed = true
         end
@@ -123,13 +124,20 @@ function PropManager.stripHands()
     if changed then types.Actor.setEquipment(self, equipment) end
 end
 
+local function handsBack(equipment)
+    if not strippedHands then return false end
+    local inv = types.Actor.inventory(self)
+    for slot, recordId in pairs(strippedHands) do
+        if equipment[slot] == nil then equipment[slot] = inv:find(recordId) end
+    end
+    strippedHands = nil
+    return true
+end
+
 function PropManager.restoreHands()
     if not strippedHands then return end
     local equipment = types.Actor.getEquipment(self)
-    for slot, item in pairs(strippedHands) do
-        if equipment[slot] == nil and item:isValid() then equipment[slot] = item end
-    end
-    strippedHands = nil
+    handsBack(equipment)
     types.Actor.setEquipment(self, equipment)
 end
 
@@ -165,16 +173,32 @@ function PropManager.stripOutfit(keepRunId)
     if keepRunId then outfitKeptRun = tostring(keepRunId) end
 end
 
-function PropManager.restoreOutfit()
+local function outfitBack(equipment)
     outfitKeptRun = nil
-    if not strippedOutfit then return end
-    local equipment = types.Actor.getEquipment(self)
+    if not strippedOutfit then return false end
     local inv = types.Actor.inventory(self)
     for slot, recordId in pairs(strippedOutfit) do
         if equipment[slot] == nil then equipment[slot] = inv:find(recordId) end
     end
     strippedOutfit = nil
-    types.Actor.setEquipment(self, equipment)
+    return true
+end
+
+function PropManager.restoreOutfit()
+    local equipment = types.Actor.getEquipment(self)
+    if outfitBack(equipment) then types.Actor.setEquipment(self, equipment) end
+end
+
+
+local function takeOff(equipment, lent)
+    local changed = false
+    for slot, item in pairs(equipment) do
+        if item and lent[string.lower(tostring(item.recordId or ""))] then
+            equipment[slot] = nil
+            changed = true
+        end
+    end
+    return changed
 end
 
 local CLOTHING_SLOTS = { Pants = "Pants", Shoes = "Boots", Shirt = "Shirt", Belt = "Belt", Robe = "Robe",
@@ -204,14 +228,24 @@ function PropManager.outfitSaveState()
     return strippedOutfit
 end
 
+function PropManager.handsSaveState()
+    return strippedHands
+end
+
 function PropManager.outfitKeptRun()
     return outfitKeptRun
 end
 
 
-function PropManager.restoreOutfitAfterRun(runId)
-    if outfitKeptRun and outfitKeptRun == tostring(runId) then return end
-    PropManager.restoreOutfit()
+
+function PropManager.endRun(runId, lentIds)
+    local lent = {}
+    for _, recordId in ipairs(lentIds or {}) do lent[string.lower(tostring(recordId))] = true end
+    local equipment = types.Actor.getEquipment(self)
+    local changed = takeOff(equipment, lent)
+    changed = handsBack(equipment) or changed
+    if not (outfitKeptRun and outfitKeptRun == tostring(runId)) then changed = outfitBack(equipment) or changed end
+    if changed then types.Actor.setEquipment(self, equipment) end
 end
 
 
@@ -219,14 +253,16 @@ function PropManager.restoreKeptOutfit()
     if outfitKeptRun then PropManager.restoreOutfit() end
 end
 
-function PropManager.loadOutfitState(saved, keptRun)
-    strippedOutfit = nil
+local function loadedSlots(saved)
+    if type(saved) ~= "table" then return nil end
+    local slots = {}
+    for slot, recordId in pairs(saved) do slots[tonumber(slot) or slot] = recordId end
+    return next(slots) ~= nil and slots or nil
+end
+
+function PropManager.loadOutfitState(saved, keptRun, hands)
     outfitKeptRun = type(keptRun) == "string" and keptRun or nil
-    if type(saved) ~= "table" then return end
-    for slot, recordId in pairs(saved) do
-        strippedOutfit = strippedOutfit or {}
-        strippedOutfit[tonumber(slot) or slot] = recordId
-    end
+    strippedOutfit, strippedHands = loadedSlots(saved), loadedSlots(hands)
 end
 
 
@@ -236,18 +272,12 @@ function PropManager.reconcileSequenceProps()
     local activeRunId = SequenceRunQuery.owningRunIdForNpc(self.id)
     VfxPropManager.cleanupOtherRuns(activeRunId)
     if activeRunId then return end
-    if not outfitKeptRun then PropManager.restoreOutfit() end
-    local temporary = SequenceCleanupEquipment.get()
     local equipment = types.Actor.getEquipment(self)
-    local changed = false
-    for slot, item in pairs(equipment) do
-        if item and temporary[string.lower(tostring(item.recordId or ""))] then
-            equipment[slot] = nil
-            changed = true
-        end
-    end
-    if changed then
-        types.Actor.setEquipment(self, equipment)
+    local orphaned = takeOff(equipment, SequenceCleanupEquipment.get())
+    local armed = handsBack(equipment)
+    local dressed = not outfitKeptRun and outfitBack(equipment)
+    if orphaned or armed or dressed then types.Actor.setEquipment(self, equipment) end
+    if orphaned then
         PCLog.debug("[PropManager] cleared orphaned sequence equipment npc=%s", tostring(self.recordId))
     end
 end

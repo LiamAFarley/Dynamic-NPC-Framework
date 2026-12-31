@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "id": "pilgrim-1-1",
+ "made": "pilgrim-1",
+ "initialVariant": "maar_gan",
+ "members": [
+  "pilgrim_1_1_pilgrim"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Thursday",
+   "hour": 20.0,
+   "fromVariant": "maar_gan",
+   "variant": "gnisis",
+   "route": "pilgrim-1-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Friday",
+   "hour": 22.75,
+   "fromVariant": "gnisis",
+   "variant": "palace_of_vivec",
+   "route": "pilgrim-1-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 10.5,
+   "fromVariant": "palace_of_vivec",
+   "variant": "shrine_to_stop_the_moon",
+   "route": "pilgrim-1-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 22.75,
+   "fromVariant": "shrine_to_stop_the_moon",
+   "variant": "mount_kand",
+   "route": "pilgrim-1-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Tuesday",
+   "hour": 2.25,
+   "fromVariant": "mount_kand",
+   "variant": "bal_ur",
+   "route": "pilgrim-1-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Tuesday",
+   "hour": 19.25,
+   "fromVariant": "bal_ur",
+   "variant": "koal_cave",
+   "route": "pilgrim-1-1-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Thursday",
+   "hour": 0.0,
+   "fromVariant": "koal_cave",
+   "variant": "maar_gan",
+   "route": "pilgrim-1-1-7"
+  }
+ ],
+ "revision": "a7f794764427"
+}

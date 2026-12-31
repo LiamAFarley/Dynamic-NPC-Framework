@@ -1,0 +1,113 @@
+{
+ "schemaVersion": 1,
+ "id": "patrol-ordinators-1",
+ "made": "ordinators",
+ "initialVariant": "molag_mar",
+ "members": [
+  "patrol_ordinators_1_guard_a",
+  "patrol_ordinators_1_guard_b",
+  "patrol_ordinators_1_guard_c"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Monday",
+   "hour": 6.0,
+   "fromVariant": "molag_mar",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Monday",
+   "hour": 21.5,
+   "fromVariant": "ghostgate",
+   "variant": "molag_mar",
+   "route": "patrol-ordinators-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Tuesday",
+   "hour": 13.0,
+   "fromVariant": "molag_mar",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-1"
+  },
+  {
+   "id": "leg4",
+   "day": "Wednesday",
+   "hour": 4.5,
+   "fromVariant": "ghostgate",
+   "variant": "vivec",
+   "route": "patrol-ordinators-1-3"
+  },
+  {
+   "id": "leg5",
+   "day": "Wednesday",
+   "hour": 15.25,
+   "fromVariant": "vivec",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-4"
+  },
+  {
+   "id": "leg6",
+   "day": "Thursday",
+   "hour": 2.0,
+   "fromVariant": "ghostgate",
+   "variant": "molag_mar",
+   "route": "patrol-ordinators-1-2"
+  },
+  {
+   "id": "leg7",
+   "day": "Thursday",
+   "hour": 17.5,
+   "fromVariant": "molag_mar",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-1"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 9.0,
+   "fromVariant": "ghostgate",
+   "variant": "vivec",
+   "route": "patrol-ordinators-1-3"
+  },
+  {
+   "id": "leg9",
+   "day": "Friday",
+   "hour": 19.75,
+   "fromVariant": "vivec",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-4"
+  },
+  {
+   "id": "leg10",
+   "day": "Saturday",
+   "hour": 6.75,
+   "fromVariant": "ghostgate",
+   "variant": "molag_mar",
+   "route": "patrol-ordinators-1-2"
+  },
+  {
+   "id": "leg11",
+   "day": "Saturday",
+   "hour": 22.5,
+   "fromVariant": "molag_mar",
+   "variant": "ghostgate",
+   "route": "patrol-ordinators-1-1"
+  },
+  {
+   "id": "leg12",
+   "day": "Sunday",
+   "hour": 14.25,
+   "fromVariant": "ghostgate",
+   "variant": "molag_mar",
+   "route": "patrol-ordinators-1-2"
+  }
+ ],
+ "revision": "53763dcc76da"
+}

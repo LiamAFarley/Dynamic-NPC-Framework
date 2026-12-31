@@ -1,0 +1,164 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-cyr-crew-2",
+ "made": "cyr-crew",
+ "initialVariant": "archad",
+ "members": [
+  "crew_cyr_crew_2_first",
+  "crew_cyr_crew_2_second",
+  "crew_cyr_crew_2_third"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "Cyr_Main.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 20.25,
+   "fromVariant": "archad",
+   "variant": "buralca",
+   "route": "crew-cyr-crew-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 10.0,
+   "fromVariant": "buralca",
+   "variant": "beldaburo",
+   "route": "crew-cyr-crew-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Thursday",
+   "hour": 0.0,
+   "fromVariant": "beldaburo",
+   "variant": "old_thraswatch",
+   "route": "crew-cyr-crew-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Thursday",
+   "hour": 8.25,
+   "fromVariant": "old_thraswatch",
+   "variant": "agi_bay_grotto",
+   "route": "crew-cyr-crew-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Thursday",
+   "hour": 20.75,
+   "fromVariant": "agi_bay_grotto",
+   "variant": "strand",
+   "route": "crew-cyr-crew-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Friday",
+   "hour": 5.75,
+   "fromVariant": "strand",
+   "variant": "marav",
+   "route": "crew-cyr-crew-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Friday",
+   "hour": 13.5,
+   "fromVariant": "marav",
+   "variant": "sorhuk",
+   "route": "crew-cyr-crew-2-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Friday",
+   "hour": 20.25,
+   "fromVariant": "sorhuk",
+   "variant": "ansedeus",
+   "route": "crew-cyr-crew-2-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Saturday",
+   "hour": 5.25,
+   "fromVariant": "ansedeus",
+   "variant": "anvil",
+   "route": "crew-cyr-crew-2-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Saturday",
+   "hour": 12.5,
+   "fromVariant": "anvil",
+   "variant": "akna_mine",
+   "route": "crew-cyr-crew-2-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Sunday",
+   "hour": 0.0,
+   "fromVariant": "akna_mine",
+   "variant": "brina_cross",
+   "route": "crew-cyr-crew-2-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Sunday",
+   "hour": 9.0,
+   "fromVariant": "brina_cross",
+   "variant": "vilenkin",
+   "route": "crew-cyr-crew-2-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Sunday",
+   "hour": 20.75,
+   "fromVariant": "vilenkin",
+   "variant": "darach_barrow",
+   "route": "crew-cyr-crew-2-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Monday",
+   "hour": 9.0,
+   "fromVariant": "darach_barrow",
+   "variant": "thresvy",
+   "route": "crew-cyr-crew-2-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Monday",
+   "hour": 13.75,
+   "fromVariant": "thresvy",
+   "variant": "old_thraswatch",
+   "route": "crew-cyr-crew-2-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Monday",
+   "hour": 20.5,
+   "fromVariant": "old_thraswatch",
+   "variant": "darach_barrow",
+   "route": "crew-cyr-crew-2-16"
+  },
+  {
+   "id": "leg17",
+   "day": "Tuesday",
+   "hour": 4.25,
+   "fromVariant": "darach_barrow",
+   "variant": "melestrata",
+   "route": "crew-cyr-crew-2-17"
+  },
+  {
+   "id": "leg18",
+   "day": "Tuesday",
+   "hour": 16.0,
+   "fromVariant": "melestrata",
+   "variant": "archad",
+   "route": "crew-cyr-crew-2-18"
+  }
+ ],
+ "revision": "b6215fe65fc8"
+}

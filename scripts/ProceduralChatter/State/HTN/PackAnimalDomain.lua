@@ -1,0 +1,25 @@
+
+
+local WS = require("scripts.ProceduralChatter.State.HTN.PCWorldState")
+local PCDomainBuilder = require("scripts.ProceduralChatter.State.HTN.PCDomainBuilder")
+local CombatIdle = require("scripts.ProceduralChatter.HTN.Operators.Core.CombatIdleOperator")
+local JourneyWalk = require("scripts.ProceduralChatter.HTN.Operators.Schedule.JourneyWalkOperator")
+
+return function(T, factory)
+    return PCDomainBuilder:new(T, "PackAnimalRoot", factory)
+        :Select("Main")
+            :Sequence("Combat")
+                :Condition("IsHostile", function(ctx) return ctx:HasState(WS.IsHostile, 1) end)
+                :Action("CombatIdle")
+                    :Operator(CombatIdle:new())
+                :End()
+            :End()
+            :Sequence("AuthoredJourney")
+                :Condition("HasJourneyWalk", function(ctx) return ctx:HasState(WS.HasJourneyWalk, 1) end)
+                :Action("WalkJourneyLeg")
+                    :Operator(JourneyWalk:new())
+                :End()
+            :End()
+        :End()
+        :Build()
+end

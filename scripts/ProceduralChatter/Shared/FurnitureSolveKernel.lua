@@ -795,7 +795,7 @@ end
 
 
 local FACE_TARGET_REACH = 80
-local FACE_TARGET_HEIGHTS = { 18, 26, 34, 42 }
+local FACE_TARGET_HEIGHTS = { 14, 18, 22, 26, 30, 34, 38, 42 }
 local function topWithinReach(seatPos, target)
     local dir = FurnitureSolveKernel.normalize2D(target.position - seatPos)
     if not dir then return true end

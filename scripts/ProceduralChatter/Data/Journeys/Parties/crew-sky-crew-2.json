@@ -1,0 +1,163 @@
+{
+ "schemaVersion": 1,
+ "id": "crew-sky-crew-2",
+ "made": "sky-crew",
+ "initialVariant": "karthwasten",
+ "members": [
+  "crew_sky_crew_2_first",
+  "crew_sky_crew_2_second"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "requires": [
+  "Tamriel_Data.esm",
+  "Sky_Main.esm"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Saturday",
+   "hour": 4.25,
+   "fromVariant": "karthwasten",
+   "variant": "kerlingroff_mine",
+   "route": "crew-sky-crew-2-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Saturday",
+   "hour": 16.25,
+   "fromVariant": "kerlingroff_mine",
+   "variant": "heifnil_s_folly",
+   "route": "crew-sky-crew-2-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Sunday",
+   "hour": 3.75,
+   "fromVariant": "heifnil_s_folly",
+   "variant": "ruari",
+   "route": "crew-sky-crew-2-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Sunday",
+   "hour": 12.5,
+   "fromVariant": "ruari",
+   "variant": "bruaram_barrow",
+   "route": "crew-sky-crew-2-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Sunday",
+   "hour": 18.5,
+   "fromVariant": "bruaram_barrow",
+   "variant": "husteng",
+   "route": "crew-sky-crew-2-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Monday",
+   "hour": 2.5,
+   "fromVariant": "husteng",
+   "variant": "kjorgnir_barrow",
+   "route": "crew-sky-crew-2-6"
+  },
+  {
+   "id": "leg7",
+   "day": "Monday",
+   "hour": 10.0,
+   "fromVariant": "kjorgnir_barrow",
+   "variant": "karthgad",
+   "route": "crew-sky-crew-2-7"
+  },
+  {
+   "id": "leg8",
+   "day": "Monday",
+   "hour": 22.75,
+   "fromVariant": "karthgad",
+   "variant": "herlundsval_barrow",
+   "route": "crew-sky-crew-2-8"
+  },
+  {
+   "id": "leg9",
+   "day": "Tuesday",
+   "hour": 10.75,
+   "fromVariant": "herlundsval_barrow",
+   "variant": "kejev_cavern",
+   "route": "crew-sky-crew-2-9"
+  },
+  {
+   "id": "leg10",
+   "day": "Tuesday",
+   "hour": 19.25,
+   "fromVariant": "kejev_cavern",
+   "variant": "dragonstar_east",
+   "route": "crew-sky-crew-2-10"
+  },
+  {
+   "id": "leg11",
+   "day": "Wednesday",
+   "hour": 3.5,
+   "fromVariant": "dragonstar_east",
+   "variant": "kulmar",
+   "route": "crew-sky-crew-2-11"
+  },
+  {
+   "id": "leg12",
+   "day": "Wednesday",
+   "hour": 10.5,
+   "fromVariant": "kulmar",
+   "variant": "vostangar",
+   "route": "crew-sky-crew-2-12"
+  },
+  {
+   "id": "leg13",
+   "day": "Wednesday",
+   "hour": 19.25,
+   "fromVariant": "vostangar",
+   "variant": "arsaig",
+   "route": "crew-sky-crew-2-13"
+  },
+  {
+   "id": "leg14",
+   "day": "Thursday",
+   "hour": 8.0,
+   "fromVariant": "arsaig",
+   "variant": "haimtir",
+   "route": "crew-sky-crew-2-14"
+  },
+  {
+   "id": "leg15",
+   "day": "Thursday",
+   "hour": 11.5,
+   "fromVariant": "haimtir",
+   "variant": "mirilstern",
+   "route": "crew-sky-crew-2-15"
+  },
+  {
+   "id": "leg16",
+   "day": "Thursday",
+   "hour": 17.25,
+   "fromVariant": "mirilstern",
+   "variant": "bergarojh_barrow",
+   "route": "crew-sky-crew-2-16"
+  },
+  {
+   "id": "leg17",
+   "day": "Friday",
+   "hour": 8.75,
+   "fromVariant": "bergarojh_barrow",
+   "variant": "bjagherd",
+   "route": "crew-sky-crew-2-17"
+  },
+  {
+   "id": "leg18",
+   "day": "Friday",
+   "hour": 22.25,
+   "fromVariant": "bjagherd",
+   "variant": "karthwasten",
+   "route": "crew-sky-crew-2-18"
+  }
+ ],
+ "revision": "a7a1c5b94393"
+}

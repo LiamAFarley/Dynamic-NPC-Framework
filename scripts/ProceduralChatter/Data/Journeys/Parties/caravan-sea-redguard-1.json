@@ -1,0 +1,70 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-sea-redguard-1",
+ "made": "sea-redguard",
+ "initialVariant": "ebonheart",
+ "members": [
+  "caravan_sea_redguard_1_merchant",
+  "caravan_sea_redguard_1_guard_a",
+  "caravan_sea_redguard_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_sea_redguard_1_merchant",
+ "requires": [
+  "Tamriel_Data.esm",
+  "TR_Mainland.esm",
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 12.5,
+   "fromVariant": "ebonheart",
+   "variant": "teyn",
+   "route": "caravan-sea-redguard-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 10.5,
+   "fromVariant": "teyn",
+   "variant": "bal_foyen",
+   "route": "caravan-sea-redguard-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Thursday",
+   "hour": 11.5,
+   "fromVariant": "bal_foyen",
+   "variant": "almas_thirr",
+   "route": "caravan-sea-redguard-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 9.5,
+   "fromVariant": "almas_thirr",
+   "variant": "vhul",
+   "route": "caravan-sea-redguard-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Saturday",
+   "hour": 11.5,
+   "fromVariant": "vhul",
+   "variant": "old_ebonheart",
+   "route": "caravan-sea-redguard-1-5"
+  },
+  {
+   "id": "leg6",
+   "day": "Monday",
+   "hour": 8.0,
+   "fromVariant": "old_ebonheart",
+   "variant": "ebonheart",
+   "route": "caravan-sea-redguard-1-6"
+  }
+ ],
+ "revision": "05029d3a0421"
+}

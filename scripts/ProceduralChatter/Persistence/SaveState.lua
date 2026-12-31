@@ -72,6 +72,8 @@ SaveState.GLOBAL_SESSION_LIFETIMES = {
     PC_ScheduleArrivalHandoffs = storage.LIFE_TIME.Temporary,
 
     PC_LeanClaims = storage.LIFE_TIME.Temporary,
+
+    PC_JourneyRoaming = storage.LIFE_TIME.Temporary,
 }
 
 local function contains(names, wanted)

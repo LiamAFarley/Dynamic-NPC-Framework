@@ -42,8 +42,10 @@ end
 
 
 function Wardrobe.onQuery(data)
+    if require("scripts.ProceduralChatter.Managers.PutBack").isRunning()
+        or require("scripts.ProceduralChatter.Schedule.Journeys.MadePeople").outfit(data.npc) then return end
     local compiled = ProfileDataLoader.getCompiledNpc(data.npc.recordId)
-    if not (compiled and compiled.wardrobe) or require("scripts.ProceduralChatter.Managers.PutBack").isRunning() then return end
+    if not (compiled and compiled.wardrobe) then return end
     local made = give(data.npc, compiled.wardrobe)
     if made[1] then data.npc:sendEvent("PC_Dress", { recordIds = made }) end
 end

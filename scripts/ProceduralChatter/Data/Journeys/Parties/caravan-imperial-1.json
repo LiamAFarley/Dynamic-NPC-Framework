@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "id": "caravan-imperial-1",
+ "made": "imperial",
+ "initialVariant": "hla_oad",
+ "members": [
+  "caravan_imperial_1_merchant",
+  "caravan_imperial_1_guard_a",
+  "caravan_imperial_1_guard_b"
+ ],
+ "minimumMembers": 1,
+ "waitMinutes": 30,
+ "leader": "caravan_imperial_1_merchant",
+ "requires": [
+  "ProceduralChatter_Travellers.esp"
+ ],
+ "animals": [
+  {
+   "record": "caravan_imperial_1_animal",
+   "spots": {
+    "ald_ruhn": {
+     "cell": "Exterior: -3, 6",
+     "position": [
+      -17424.0,
+      52280.0,
+      1815.0
+     ],
+     "yaw": 1.567
+    },
+    "caldera": {
+     "cell": "Exterior: -2, 1",
+     "position": [
+      -9125.9,
+      16358.1,
+      1330.4
+     ],
+     "yaw": -0.016
+    },
+    "ebonheart": {
+     "cell": "Exterior: 2, -13",
+     "position": [
+      18790.7,
+      -98574.7,
+      270.3
+     ],
+     "yaw": -0.569
+    },
+    "hla_oad": {
+     "cell": "Exterior: -6, -5",
+     "position": [
+      -46813.2,
+      -35699.8,
+      403.5
+     ],
+     "yaw": -0.577
+    },
+    "maar_gan": {
+     "cell": "Exterior: -4, 12",
+     "position": [
+      -25012.4,
+      101728.0,
+      1464.7
+     ],
+     "yaw": -1.606
+    }
+   }
+  }
+ ],
+ "departures": [
+  {
+   "id": "leg1",
+   "day": "Tuesday",
+   "hour": 11.0,
+   "fromVariant": "hla_oad",
+   "variant": "ebonheart",
+   "route": "caravan-imperial-1-1"
+  },
+  {
+   "id": "leg2",
+   "day": "Wednesday",
+   "hour": 9.5,
+   "fromVariant": "ebonheart",
+   "variant": "caldera",
+   "route": "caravan-imperial-1-2"
+  },
+  {
+   "id": "leg3",
+   "day": "Thursday",
+   "hour": 12.5,
+   "fromVariant": "caldera",
+   "variant": "maar_gan",
+   "route": "caravan-imperial-1-3"
+  },
+  {
+   "id": "leg4",
+   "day": "Friday",
+   "hour": 10.0,
+   "fromVariant": "maar_gan",
+   "variant": "ald_ruhn",
+   "route": "caravan-imperial-1-4"
+  },
+  {
+   "id": "leg5",
+   "day": "Sunday",
+   "hour": 6.5,
+   "fromVariant": "ald_ruhn",
+   "variant": "hla_oad",
+   "route": "caravan-imperial-1-5"
+  }
+ ],
+ "revision": "b163ec936f49"
+}

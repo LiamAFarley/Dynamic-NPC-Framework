@@ -273,11 +273,7 @@ return function(ConversationManager, C, S)
         for _, conv in pairs(S.activeSessions) do
             PCLog.debug("[ConversationManager] Cancelling conversation for %s",
                 tostring(reason or "cancel_all"))
-            if reason == "cell_change" then
-                ConversationManager.endConversation(conv, { instant = true })
-            else
-                ConversationManager.endConversation(conv, { skipActorEvents = true })
-            end
+            ConversationManager.endConversation(conv, { skipActorEvents = true })
         end
     end
 
